@@ -1,0 +1,108 @@
+{
+  "id": "learn-with-films",
+  "category": "study",
+  "title": "Học tiếng Anh qua một cảnh phim ngắn",
+  "summary": "Dùng một cảnh ngắn để tập nghe, kiểm tra lời thoại và nói lại một câu trong tình huống của riêng bạn.",
+  "levels": [
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Chuẩn bị",
+      "body": [
+        "Chọn một cảnh **30–60 giây** có ít người nói, âm lượng rõ và phụ đề tiếng Anh cho bạn đối chiếu. Chọn một mục tiêu nghe, chẳng hạn xác định hai người đang hẹn ở đâu. Nếu khó, dùng một đoạn ngắn hơn trong cảnh đó."
+      ],
+      "examples": [
+        {
+          "en": "Let's meet by the station.",
+          "vi": "Gặp nhau cạnh nhà ga nhé."
+        },
+        {
+          "en": "Let's meet by the front door.",
+          "vi": "Gặp nhau cạnh cửa chính nhé."
+        }
+      ]
+    },
+    {
+      "heading": "Thử ngay trong một buổi",
+      "table": {
+        "head": [
+          "Thời gian",
+          "Việc làm"
+        ],
+        "rows": [
+          [
+            "2 phút",
+            "Xem không phụ đề và ghi một câu tiếng Việt nói ý chính."
+          ],
+          [
+            "3 phút",
+            "Xem lại với phụ đề tiếng Anh. Tìm lời thoại liên quan đến mục tiêu nghe rồi kiểm tra ghi chú."
+          ],
+          [
+            "3 phút",
+            "Chọn một câu dùng được trong đời sống, nghe lại và nói thử hai lần."
+          ],
+          [
+            "2 phút",
+            "Tắt phụ đề, nghe lại và thử nói câu ấy trong một tình huống mới."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Nâng cao (C1–C2) — thử chuyển cách nói sang cảnh khác",
+      "body": [
+        "Với một cảnh mới, ghi cả ý chính và một chi tiết trước khi bật phụ đề. Sau khi đối chiếu, ghi riêng bạn hiểu đúng **ý chính** chưa và nghe đúng **chi tiết** chưa. Nếu đúng ý nhưng nhầm địa điểm, buổi sau tiếp tục luyện nghe địa điểm thay vì xem thêm nhiều cảnh."
+      ],
+      "tip": "Phụ đề có thể rút gọn lời thoại. Nếu chữ và tiếng khác nhau, ưu tiên điều mình nghe rõ và bỏ qua câu còn không chắc."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Buổi đầu nên chọn cảnh nào?",
+      "options": [
+        "Một đoạn ngắn có hai người nói rõ và có phụ đề đối chiếu",
+        "Một đoạn dài nhiều nhân vật nói chồng nhau",
+        "Một cảnh ít lời và toàn tiếng nhạc"
+      ],
+      "answer": 0,
+      "explain": "Một cảnh ngắn với lời thoại rõ cho phép nghe và kiểm tra lại."
+    },
+    {
+      "prompt": "Ở lượt đầu không phụ đề, bạn nên ghi gì?",
+      "options": [
+        "Chính tả từng từ đã nghe",
+        "Một câu tóm ý chính",
+        "Danh sách mọi từ chưa biết"
+      ],
+      "answer": 1,
+      "explain": "Lượt đầu nhằm nắm chuyện đang diễn ra."
+    },
+    {
+      "prompt": "Để thử dùng câu trong cảnh mới, bạn có thể làm gì?",
+      "options": [
+        "Chỉ nghe lại cảnh cũ",
+        "Đổi cả câu sang tiếng Việt",
+        "Giữ cách mời gặp và đổi địa điểm"
+      ],
+      "answer": 2,
+      "explain": "Đổi địa điểm giúp bạn dùng lại mẫu câu thay vì chỉ lặp lời thoại."
+    },
+    {
+      "prompt": "Bạn hiểu ý chính nhưng nghe nhầm nơi hẹn, buổi sau nên luyện gì?",
+      "options": [
+        "Nghe một cảnh khác và tập bắt địa điểm",
+        "Xem nhiều cảnh mà không kiểm tra",
+        "Chỉ ghi cảnh đó là khó"
+      ],
+      "answer": 0,
+      "explain": "Mục tiêu bắt địa điểm xử lý đúng chi tiết còn yếu."
+    }
+  ],
+  "related": []
+}

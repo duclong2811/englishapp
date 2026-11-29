@@ -1,0 +1,99 @@
+{
+  "id": "intermediate-plateau",
+  "category": "study",
+  "title": "Học mãi ở B1–B2, nên đổi cách luyện thế nào?",
+  "summary": "Tìm một kỹ năng đang chững, đổi một phần trong lịch học và kiểm tra lại bằng nhiệm vụ mới cùng dạng.",
+  "levels": [
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Chuẩn bị",
+      "body": [
+        "Nếu cảm thấy học mãi mà chưa tiến, đừng đổi hết tài liệu ngay. Chọn **một việc cụ thể** còn khó, như đọc được ý chính nhưng hay bỏ sót điều kiện. Có thể dùng mục **Kiểm tra** để lấy một bài ở cấp đang học và xem lại những câu mình đã sai."
+      ],
+      "examples": [
+        {
+          "en": "I found the answer but missed the word ‘only’.",
+          "vi": "Tôi tìm thấy chỗ có đáp án nhưng bỏ sót từ ‘chỉ’."
+        }
+      ]
+    },
+    {
+      "heading": "Thử ngay trong một buổi",
+      "table": {
+        "head": [
+          "Thời gian",
+          "Việc làm"
+        ],
+        "rows": [
+          [
+            "10 phút đầu tuần",
+            "Làm một nhóm câu ngắn và ghi một lỗi lặp lại, kèm ví dụ cụ thể."
+          ],
+          [
+            "12 phút mỗi buổi, ba buổi",
+            "Dành khoảng một nửa thời gian làm bài và một nửa thời gian sửa đúng lỗi đã chọn."
+          ],
+          [
+            "10 phút cuối tuần",
+            "Dùng nhiệm vụ mới cùng dạng và thời lượng. Chấm theo cùng tiêu chí với đầu tuần."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Nâng cao (C1) — đo kỹ năng thay vì chỉ đếm bài",
+      "body": [
+        "Ví dụ, nếu bạn hay bỏ sót từ giới hạn khi đọc, ghi số câu có điều kiện mà bạn chỉ được đúng bằng chứng trên tổng số câu dạng đó. Nếu hai nhóm câu khó khác nhau hoặc quá ngắn, ghi thêm lỗi cụ thể và kiểm tra lại ở buổi sau trước khi kết luận."
+      ],
+      "tip": "Nếu sau hai lượt bạn vẫn sai cùng chỗ, đổi đúng một việc: dành thêm thời gian gạch dấu hiệu giới hạn trước khi so đáp án, rồi thử lại với bài mới."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Mục tiêu nào đủ cụ thể cho một tuần?",
+      "options": [
+        "Giỏi tiếng Anh hơn",
+        "Đọc nhiều bài hơn mọi tuần",
+        "Bớt bỏ sót từ giới hạn trong câu đọc"
+      ],
+      "answer": 2,
+      "explain": "Một lỗi cụ thể cho bạn biết cần luyện và kiểm tra điều gì."
+    },
+    {
+      "prompt": "Sau khi chọn lỗi, nên dùng nửa sau buổi luyện để làm gì?",
+      "options": [
+        "Xem lại bằng chứng và sửa đúng lỗi",
+        "Làm thêm thật nhiều câu mà không chữa",
+        "Đổi sang một kỹ năng khác ngay"
+      ],
+      "answer": 0,
+      "explain": "Chữa đúng lỗi giúp bạn thay đổi cách làm ở lượt sau."
+    },
+    {
+      "prompt": "Bài kiểm tra cuối tuần nên có đặc điểm gì?",
+      "options": [
+        "Lặp đúng bài cũ đã thuộc đáp án",
+        "Bài mới cùng dạng với thời lượng tương đương",
+        "Bài hoàn toàn khác dạng và dài hơn"
+      ],
+      "answer": 1,
+      "explain": "Bài mới cùng dạng giúp so cách làm mà không dựa vào trí nhớ đáp án."
+    },
+    {
+      "prompt": "Hai lượt đều sai cùng một lỗi, bạn nên thử gì?",
+      "options": [
+        "Thêm một bước kiểm tra dấu hiệu gây nhầm",
+        "Đổi tất cả sách và phương pháp",
+        "Giữ cách làm y như cũ và chỉ đếm số bài"
+      ],
+      "answer": 0,
+      "explain": "Thay một bước liên quan trực tiếp đến lỗi giúp bạn kiểm tra tác dụng của bước ấy."
+    }
+  ],
+  "related": []
+}

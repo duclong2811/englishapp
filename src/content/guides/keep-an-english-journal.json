@@ -1,0 +1,115 @@
+{
+  "id": "keep-an-english-journal",
+  "category": "study",
+  "title": "Viết nhật ký tiếng Anh trong 7 phút",
+  "summary": "Viết ba câu về một việc trong ngày, sửa có chọn lọc và dùng lại điểm vừa sửa ở lần viết sau.",
+  "levels": [
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Chuẩn bị",
+      "body": [
+        "Chọn **một việc thật** trong ngày. Chỉ cần viết chuyện gì xảy ra, thêm một chi tiết, rồi nói bạn thấy thế nào. Khi kể việc đã xong, thử dùng quá khứ đơn. Nếu bí từ, nói lại ý bằng từ bạn đã biết hoặc tra một từ trong mục **Từ vựng**."
+      ],
+      "examples": [
+        {
+          "en": "I walked to the market after work.",
+          "vi": "Tan làm, tôi đi bộ ra chợ."
+        },
+        {
+          "en": "I bought some apples.",
+          "vi": "Tôi mua vài quả táo."
+        },
+        {
+          "en": "I was happy to see my neighbor there.",
+          "vi": "Tôi vui vì gặp hàng xóm ở đó."
+        }
+      ]
+    },
+    {
+      "heading": "Thử ngay trong một buổi",
+      "table": {
+        "head": [
+          "Thời gian",
+          "Việc làm"
+        ],
+        "rows": [
+          [
+            "1 phút",
+            "Ghi ba từ khóa về sự việc, nơi chốn và cảm xúc."
+          ],
+          [
+            "3 phút",
+            "Viết ba câu ngắn từ các từ khóa. Giữ bản đầu để so."
+          ],
+          [
+            "2 phút",
+            "Đọc to và sửa một lỗi lặp lại, chẳng hạn quên đổi động từ về quá khứ."
+          ],
+          [
+            "1 phút",
+            "Đọc lại câu đã sửa và đánh dấu điểm cần dùng ở buổi sau."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Kiểm tra điểm đã sửa bằng bài mới",
+      "body": [
+        "Buổi sau, dành **2 phút** viết một câu mới có cùng cấu trúc trước khi nhìn bài cũ. Nếu đang luyện quá khứ, đếm trong ba câu mới có bao nhiêu động từ kể việc đã xong được chia đúng. Giữ một cặp câu trước và sau khi sửa để biết lỗi nào còn lặp."
+      ],
+      "tip": "Nếu chỉ có vài phút, viết một câu về một việc thật rồi đọc to, thay vì bỏ cả buổi."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Đề tài nào vừa sức cho ba câu đầu?",
+      "options": [
+        "Mọi việc trong tuần",
+        "Một lần đi chợ hôm nay",
+        "Toàn bộ kế hoạch năm tới"
+      ],
+      "answer": 1,
+      "explain": "Một sự việc nhỏ dễ kể đủ mà vẫn còn thời gian đọc lại."
+    },
+    {
+      "prompt": "Bạn thường quên chia quá khứ khi kể việc đã xong, nên rà gì?",
+      "options": [
+        "Các động từ kể sự việc",
+        "Chỉ độ dài của ba câu",
+        "Đổi mọi câu sang hiện tại"
+      ],
+      "answer": 0,
+      "explain": "Rà đúng các động từ giúp bạn kiểm tra lỗi đang tập sửa."
+    },
+    {
+      "prompt": "Nên giữ bản đầu để làm gì?",
+      "options": [
+        "Để viết lại nguyên bài mỗi ngày",
+        "Để chỉ đếm số chữ",
+        "Để so trước và sau khi sửa"
+      ],
+      "answer": 2,
+      "explain": "Hai bản cho thấy bạn đã sửa chính xác chỗ nào."
+    },
+    {
+      "prompt": "Cách nào cho thấy lỗi đã bớt lặp lại?",
+      "options": [
+        "Chép lại câu cũ đang mở",
+        "Dùng đúng cấu trúc trong một câu về việc khác",
+        "Viết dài hơn nhưng không rà động từ"
+      ],
+      "answer": 1,
+      "explain": "Câu mới cho thấy bạn đã dùng được cấu trúc ngoài bài cũ."
+    }
+  ],
+  "related": [
+    "past-simple-regular",
+    "past-simple-irregular"
+  ]
+}
