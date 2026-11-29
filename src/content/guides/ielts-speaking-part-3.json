@@ -1,0 +1,105 @@
+{
+  "id": "ielts-speaking-part-3",
+  "category": "ielts",
+  "title": "IELTS Speaking Part 3: phát triển một lập luận",
+  "summary": "Tập trả lời câu hỏi rộng bằng một nhận định, lý do và ví dụ, rồi giới hạn nhận định khi điều kiện thay đổi.",
+  "levels": [
+    "B2",
+    "C1"
+  ],
+  "band": "6.0–7.5",
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Chuyển từ chuyện cá nhân sang câu hỏi rộng",
+      "body": [
+        "Ở *Speaking Part 3*, giám khảo mở rộng chủ đề sang những câu hỏi cần giải thích, so sánh hoặc suy luận. Bắt đầu bằng **nhận định trả lời đúng câu hỏi**, rồi cho biết vì sao bạn nghĩ như vậy."
+      ],
+      "examples": [
+        {
+          "en": "Why might some neighborhoods share tools rather than have each household buy its own?",
+          "vi": "Vì sao một số khu dân cư có thể dùng chung dụng cụ thay vì mỗi nhà tự mua?"
+        }
+      ]
+    },
+    {
+      "heading": "Nối nhận định, lý do và ví dụ",
+      "examples": [
+        {
+          "en": "Sharing tools can save money, especially when people use them only a few times a year. For instance, neighbors could share a drill instead of buying one each.",
+          "vi": "Dùng chung dụng cụ có thể tiết kiệm tiền, nhất là khi mọi người chỉ dùng vài lần mỗi năm. Chẳng hạn, hàng xóm có thể dùng chung một chiếc khoan thay vì mỗi nhà mua một chiếc."
+        }
+      ],
+      "points": [
+        "**Nhận định** nêu lợi ích trực tiếp, ở đây là tiết kiệm tiền.",
+        "**Lý do** giải thích điều kiện tạo ra lợi ích, ở đây là ít dùng.",
+        "**Ví dụ** cụ thể hóa chính điều kiện đó, thay vì mở sang một lợi ích mới."
+      ]
+    },
+    {
+      "heading": "Nâng cao (C1): nói rõ khi nào lập luận đổi",
+      "examples": [
+        {
+          "en": "That said, sharing may be less practical if several people need the tool on the same day.",
+          "vi": "Dù vậy, dùng chung có thể kém tiện hơn nếu nhiều người cần dụng cụ vào cùng một ngày."
+        },
+        {
+          "en": "If each building had a shared tool room, residents would need less space at home.",
+          "vi": "Nếu mỗi tòa nhà có một phòng dụng cụ chung, cư dân sẽ cần ít chỗ cất đồ hơn ở nhà.",
+          "note": "Dùng điều kiện loại 2 để xét một tình huống giả định."
+        }
+      ],
+      "body": [
+        "Dùng *may* hoặc *tend to* khi bạn chỉ nêu một xu hướng. Chỉ thêm ngoại lệ nếu ngoại lệ ấy giúp người nghe hiểu **giới hạn của nhận định**."
+      ],
+      "tip": "Luyện cùng một câu hỏi hai lượt. Lượt đầu nêu lý do và ví dụ. Lượt sau thêm đúng một trường hợp mà nhận định không còn phù hợp."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Câu hỏi hỏi vì sao dùng chung dụng cụ, nên mở bằng ý nào?",
+      "options": [
+        "Lần đầu tôi dùng máy khoan ở trường.",
+        "Máy khoan có nhiều loại.",
+        "Dùng chung có thể tiết kiệm tiền khi ít dùng."
+      ],
+      "answer": 2,
+      "explain": "Câu này đưa ra lý do trực tiếp cho việc dùng chung."
+    },
+    {
+      "prompt": "Ví dụ nào minh họa rõ nhất ý tiết kiệm tiền do ít dùng?",
+      "options": [
+        "Các nhà dùng chung một chiếc khoan chỉ cần vài lần mỗi năm.",
+        "Máy khoan có thể chạy bằng pin.",
+        "Một số người thích tự sửa đồ."
+      ],
+      "answer": 0,
+      "explain": "Ví dụ cho thấy vì sao mỗi nhà có thể không cần mua riêng."
+    },
+    {
+      "prompt": "Chi tiết nào đặt giới hạn hợp lý cho lợi ích dùng chung?",
+      "options": [
+        "Dụng cụ có thể có nhiều màu.",
+        "Nhiều nhà cần cùng chiếc khoan vào một ngày.",
+        "Có thể cất khoan ở nhiều nơi."
+      ],
+      "answer": 1,
+      "explain": "Nhu cầu cùng lúc làm việc dùng chung kém tiện hơn."
+    },
+    {
+      "prompt": "Cách nói nào phù hợp nếu bạn chỉ muốn nêu một khả năng?",
+      "options": [
+        "Dùng chung luôn tiết kiệm tiền.",
+        "Dùng chung chắc chắn tiện cho mọi nhà.",
+        "Dùng chung có thể tiết kiệm tiền nếu ít sử dụng."
+      ],
+      "answer": 2,
+      "explain": "Cụm có thể và điều kiện đi kèm giới hạn phạm vi nhận định."
+    }
+  ],
+  "related": [
+    "second-conditional",
+    "linking-contrast",
+    "hedging"
+  ]
+}
