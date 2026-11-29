@@ -22,6 +22,16 @@
       "meaning": "em bé"
     },
     {
+      "id": "badminton",
+      "image": "badminton",
+      "meaning": "cầu lông"
+    },
+    {
+      "id": "balloon",
+      "image": "balloon",
+      "meaning": "bóng bay"
+    },
+    {
       "id": "banana",
       "image": "banana",
       "meaning": "quả chuối"
@@ -147,6 +157,11 @@
       "meaning": "cà rốt"
     },
     {
+      "id": "castle",
+      "image": "castle",
+      "meaning": "lâu đài"
+    },
+    {
       "id": "cat",
       "image": "cat",
       "meaning": "con mèo"
@@ -192,6 +207,16 @@
       "meaning": "điếu thuốc lá"
     },
     {
+      "id": "climbing",
+      "image": "person-climbing",
+      "meaning": "môn leo núi"
+    },
+    {
+      "id": "clown",
+      "image": "clown-face",
+      "meaning": "chú hề"
+    },
+    {
       "id": "coat",
       "image": "coat",
       "meaning": "áo khoác"
@@ -210,6 +235,16 @@
       "id": "cow",
       "image": "cow",
       "meaning": "con bò (cái)"
+    },
+    {
+      "id": "cricket",
+      "image": "cricket-game",
+      "meaning": "môn cricket; con dế"
+    },
+    {
+      "id": "cycling",
+      "image": "person-biking",
+      "meaning": "môn đạp xe"
     },
     {
       "id": "desert",
@@ -257,6 +292,11 @@
       "meaning": "quả trứng"
     },
     {
+      "id": "elderly",
+      "image": "older-person",
+      "meaning": "cao tuổi"
+    },
+    {
       "id": "elephant",
       "image": "elephant",
       "meaning": "con voi"
@@ -287,6 +327,11 @@
       "meaning": "con cá; món cá"
     },
     {
+      "id": "folder",
+      "image": "file-folder",
+      "meaning": "tập hồ sơ; thư mục"
+    },
+    {
       "id": "frog",
       "image": "frog",
       "meaning": "con ếch"
@@ -305,6 +350,11 @@
       "id": "glasses",
       "image": "glasses",
       "meaning": "kính (đeo mắt)"
+    },
+    {
+      "id": "golf",
+      "image": "person-golfing",
+      "meaning": "môn đánh gôn"
     },
     {
       "id": "grape",
@@ -335,6 +385,11 @@
       "id": "handbag",
       "image": "handbag",
       "meaning": "túi xách (nữ)"
+    },
+    {
+      "id": "headphone",
+      "image": "headphone",
+      "meaning": "tai nghe"
     },
     {
       "id": "heart",
@@ -405,6 +460,11 @@
       "id": "lock",
       "image": "locked",
       "meaning": "ổ khóa"
+    },
+    {
+      "id": "medal",
+      "image": "sports-medal",
+      "meaning": "huy chương"
     },
     {
       "id": "melon",
@@ -492,6 +552,11 @@
       "meaning": "khoai tây"
     },
     {
+      "id": "printer",
+      "image": "printer",
+      "meaning": "máy in"
+    },
+    {
       "id": "purple",
       "image": "purple-square",
       "meaning": "màu tím"
@@ -547,14 +612,34 @@
       "meaning": "vòi sen; việc tắm vòi sen; mưa rào"
     },
     {
+      "id": "skate",
+      "image": "ice-skate",
+      "meaning": "giày trượt"
+    },
+    {
+      "id": "skiing",
+      "image": "skier",
+      "meaning": "môn trượt tuyết"
+    },
+    {
       "id": "sleep",
       "image": "person-in-bed",
       "meaning": "ngủ"
     },
     {
+      "id": "slide",
+      "image": "playground-slide",
+      "meaning": "cầu trượt; trang chiếu"
+    },
+    {
       "id": "snake",
       "image": "snake",
       "meaning": "con rắn"
+    },
+    {
+      "id": "snowboarding",
+      "image": "snowboarder",
+      "meaning": "môn trượt ván trên tuyết"
     },
     {
       "id": "soap",
@@ -582,6 +667,11 @@
       "meaning": "cái thìa"
     },
     {
+      "id": "stadium",
+      "image": "stadium",
+      "meaning": "sân vận động"
+    },
+    {
       "id": "suitcase",
       "image": "luggage",
       "meaning": "va li"
@@ -597,6 +687,11 @@
       "meaning": "kính râm"
     },
     {
+      "id": "surfing",
+      "image": "person-surfing",
+      "meaning": "môn lướt sóng"
+    },
+    {
       "id": "swimsuit",
       "image": "one-piece-swimsuit",
       "meaning": "đồ bơi"
@@ -605,6 +700,11 @@
       "id": "t-shirt",
       "image": "t-shirt",
       "meaning": "áo phông, áo thun"
+    },
+    {
+      "id": "table-tennis",
+      "image": "ping-pong",
+      "meaning": "bóng bàn"
     },
     {
       "id": "thunderstorm",
@@ -662,6 +762,11 @@
       "meaning": "cái ô, cái dù"
     },
     {
+      "id": "violin",
+      "image": "violin",
+      "meaning": "đàn vi-ô-lông"
+    },
+    {
       "id": "walk",
       "image": "person-walking",
       "meaning": "đi bộ; dắt (chó) đi dạo"
@@ -670,6 +775,11 @@
       "id": "wave",
       "image": "water-wave",
       "meaning": "sóng"
+    },
+    {
+      "id": "web",
+      "image": "spider-web",
+      "meaning": "mạng nhện; mạng internet"
     },
     {
       "id": "wheelchair",
@@ -707,6 +817,10 @@
       "reason": "Đồng hồ báo thức chỉ nghĩa sau; hình dành cho alarm-clock."
     },
     {
+      "id": "angel",
+      "reason": "Hình cánh và hào quang mang biểu tượng tôn giáo."
+    },
+    {
       "id": "animal",
       "reason": "Hình một con vật cụ thể không bao quát nhóm động vật."
     },
@@ -739,6 +853,10 @@
       "reason": "Hình vỉ nướng chỉ nghĩa thứ hai, nghĩa đầu là bữa tiệc nướng ngoài trời."
     },
     {
+      "id": "barber",
+      "reason": "Cột hiệu là biển của tiệm cắt tóc, không phải người thợ; hình cắt tóc đã dùng cho haircut."
+    },
+    {
       "id": "bath",
       "reason": "Hình bồn tắm chỉ đồ vật; cảnh tắm có thể bị đọc thành bồn tắm hoặc vòi sen."
     },
@@ -763,8 +881,16 @@
       "reason": "Cùng hình ảnh bánh quy với cookie; ưu tiên cookie theo Anh-Mỹ."
     },
     {
+      "id": "blackboard",
+      "reason": "Không có hình bảng đen riêng đủ rõ trong danh mục."
+    },
+    {
       "id": "blonde",
       "reason": "Hình chân dung chủ yếu được đọc là người. Ô vàng chỉ màu, không thấy tóc."
+    },
+    {
+      "id": "board-game",
+      "reason": "Một viên xúc xắc hay một quân cờ chỉ là dụng cụ, không chỉ riêng trò chơi cờ bàn."
     },
     {
       "id": "body",
@@ -811,8 +937,16 @@
       "reason": "Bánh có nến dễ được gọi là bánh sinh nhật; bánh lát cụ thể dễ bị gọi theo loại bánh."
     },
     {
+      "id": "cassette",
+      "reason": "Hình băng VHS là băng hình, khác băng cát-xét âm thanh người học dễ hình dung."
+    },
+    {
       "id": "cereal",
       "reason": "Tô có thìa không cho biết món bên trong là ngũ cốc."
+    },
+    {
+      "id": "chess",
+      "reason": "Một quân tốt không thể hiện cả bàn cờ hay ván cờ."
     },
     {
       "id": "child",
@@ -883,6 +1017,10 @@
       "reason": "Hình có cả cơm và phần nước sốt; khó gọi riêng phần nước sốt là cà ri nếu không có tên."
     },
     {
+      "id": "dancer",
+      "reason": "Dáng người tạo thế cũng có thể là điệu nhảy cụ thể, khó nhận ra vai trò vũ công."
+    },
+    {
       "id": "dark",
       "reason": "Mặt trăng có thể chỉ ban đêm, không biểu thị trực tiếp tính chất tối."
     },
@@ -909,6 +1047,10 @@
     {
       "id": "diamond",
       "reason": "Một viên đá quý cách điệu không cho biết chắc là kim cương."
+    },
+    {
+      "id": "digital-camera",
+      "reason": "Biểu tượng máy ảnh không cho thấy rõ máy kỹ thuật số hay máy phim."
     },
     {
       "id": "dish",
@@ -947,6 +1089,10 @@
       "reason": "Biểu tượng lọ hoặc tổ rỗng thường được gọi bằng tên đồ vật."
     },
     {
+      "id": "enter",
+      "reason": "Mũi tên hoặc cửa không cho thấy người đang đi vào."
+    },
+    {
       "id": "evening",
       "reason": "Phong cảnh hoàng hôn xác định lúc mặt trời lặn hơn là cả buổi tối."
     },
@@ -967,8 +1113,16 @@
       "reason": "Nhiệt kế riêng dễ được gọi là nhiệt kế; khuôn mặt ngậm nhiệt kế cũng có thể được đọc là ốm."
     },
     {
+      "id": "film",
+      "reason": "Cuộn phim hoặc dải phim chỉ chất liệu ghi hình, không thể hiện rõ tác phẩm phim."
+    },
+    {
       "id": "flight",
       "reason": "Cái lông hoặc chiếc máy bay không biểu thị riêng một chuyến bay."
+    },
+    {
+      "id": "float",
+      "reason": "Hình phao cứu sinh là một loại phao cụ thể; từ cũng có nghĩa phụ khác xa."
     },
     {
       "id": "flour",
@@ -987,6 +1141,10 @@
       "reason": "Các hình có cả dao hoặc đĩa, nên không xác định riêng chiếc nĩa."
     },
     {
+      "id": "frame",
+      "reason": "Khung đi cùng hình bên trong làm người xem dễ gọi cả vật là tranh hoặc ảnh."
+    },
+    {
       "id": "fried",
       "reason": "Hình tôm chiên chỉ một món; người xem có thể gọi tên món thay vì cách chế biến."
     },
@@ -1001,6 +1159,10 @@
     {
       "id": "furniture",
       "reason": "Một chiếc ghế hay bàn không bao quát đồ đạc trong nhà."
+    },
+    {
+      "id": "gallery",
+      "reason": "Hình một bức tranh trong khung không thể hiện phòng trưng bày."
     },
     {
       "id": "garden",
@@ -1035,12 +1197,24 @@
       "reason": "Ô vàng không biểu thị chất liệu vàng hay ánh kim trong nghĩa đầu."
     },
     {
+      "id": "graduate",
+      "reason": "Người đội mũ tốt nghiệp cũng có thể được gọi là sinh viên; không thấy hành động tốt nghiệp."
+    },
+    {
+      "id": "granddad",
+      "reason": "Hình người lớn tuổi không thể hiện quan hệ ông cháu."
+    },
+    {
       "id": "grandfather",
       "reason": "Hình người cao tuổi không thể hiện quan hệ ông cháu."
     },
     {
       "id": "grandmother",
       "reason": "Hình người cao tuổi không thể hiện quan hệ bà cháu."
+    },
+    {
+      "id": "granny",
+      "reason": "Hình người lớn tuổi không thể hiện quan hệ bà cháu."
     },
     {
       "id": "gray",
@@ -1075,6 +1249,10 @@
       "reason": "Hình giày leo núi là dụng cụ, không thể hiện hành động."
     },
     {
+      "id": "hockey",
+      "reason": "Gậy đi cùng đĩa trượt chỉ khúc côn cầu trên băng."
+    },
+    {
       "id": "home",
       "reason": "Biểu tượng ngôi nhà thể hiện công trình, đã dùng cho house; không diễn đạt rõ tổ ấm."
     },
@@ -1085,6 +1263,10 @@
     {
       "id": "insect",
       "reason": "Một con kiến hay bọ cánh cứng chỉ một loài, không bao quát côn trùng."
+    },
+    {
+      "id": "instrument",
+      "reason": "Một loại đàn cụ thể không bao quát tất cả nhạc cụ."
     },
     {
       "id": "introduce",
@@ -1119,8 +1301,16 @@
       "reason": "Hình ghế và đèn đã dùng cho sofa, còn các hình đèn khác không phải đèn bàn hoặc đèn ngủ."
     },
     {
+      "id": "land",
+      "reason": "Cần thấy hướng chuyển động và bối cảnh để phân biệt hạ cánh với cất cánh."
+    },
+    {
       "id": "landscape",
       "reason": "Một cảnh thành phố lúc chạng vạng chỉ một kiểu phong cảnh rất cụ thể."
+    },
+    {
+      "id": "lawyer",
+      "reason": "Cân hay búa chỉ gợi pháp luật, không thể hiện chắc nghề luật sư."
     },
     {
       "id": "light",
@@ -1133,6 +1323,10 @@
     {
       "id": "man",
       "reason": "Khuôn mặt dễ lẫn với boy hoặc child, vì chủ yếu khác kiểu tóc và nét mặt."
+    },
+    {
+      "id": "manager",
+      "reason": "Một nhân vật mặc đồ công sở không xác định vai trò quản lý."
     },
     {
       "id": "meat",
@@ -1159,6 +1353,10 @@
       "reason": "Hình mặt trời sát đường chân trời có thể là bình minh hoặc hoàng hôn."
     },
     {
+      "id": "mosque",
+      "reason": "Brief loại hình gắn với tôn giáo."
+    },
+    {
       "id": "mother",
       "reason": "Một phụ nữ hoặc người chăm em bé không đủ cho biết quan hệ mẹ con."
     },
@@ -1171,12 +1369,20 @@
       "reason": "Hình mặt há miệng nhấn biểu cảm; cạnh các hình bộ phận cơ thể dễ đọc thành khuôn mặt."
     },
     {
+      "id": "museum",
+      "reason": "Hình tòa nhà có cột cũng có thể là tòa án hoặc cơ quan công cộng."
+    },
+    {
       "id": "name",
       "reason": "Thẻ tên là một đồ vật, không thể hiện bản thân cái tên nếu không có chữ."
     },
     {
       "id": "nature",
       "reason": "Một cây hoặc con vật không thể hiện cả thiên nhiên."
+    },
+    {
+      "id": "net",
+      "reason": "Nghĩa đầu là thực, ròng; hình lưới chỉ một danh từ khác."
     },
     {
       "id": "nurse",
@@ -1201,6 +1407,10 @@
     {
       "id": "pasta",
       "reason": "Hình đĩa sợi dài đã dành cho spaghetti; pasta gồm nhiều dạng mì."
+    },
+    {
+      "id": "pc",
+      "reason": "Hình màn hình và bàn phím dễ được gọi là máy tính để bàn, hẹp hơn máy tính cá nhân."
     },
     {
       "id": "pea",
@@ -1231,6 +1441,10 @@
       "reason": "Chỉ có trụ bơm; hình không cho thấy cả trạm xăng."
     },
     {
+      "id": "photograph",
+      "reason": "Hình phong cảnh trong khung cũng có thể là bức tranh."
+    },
+    {
       "id": "pink",
       "reason": "Hình trái tim hồng có thể được gọi là trái tim, và khác hình vuông của bộ màu."
     },
@@ -1243,12 +1457,40 @@
       "reason": "Hình đĩa đi cùng dao nĩa, người xem có thể gọi là bộ đồ ăn."
     },
     {
+      "id": "playground",
+      "reason": "Cầu trượt chỉ một thiết bị trong sân chơi; dành hình cho slide."
+    },
+    {
+      "id": "police-station",
+      "reason": "Xe cảnh sát không thể hiện đồn cảnh sát."
+    },
+    {
+      "id": "portrait",
+      "reason": "Hình phong cảnh không thể hiện chân dung; biểu tượng đầu người không cho thấy đó là ảnh hay tranh chân dung."
+    },
+    {
+      "id": "post-office",
+      "reason": "Hình bưu điện trong danh mục có ký hiệu gắn với hệ thống bưu chính của từng nước."
+    },
+    {
+      "id": "pour",
+      "reason": "Hình cốc nghiêng và vũng nước không cho biết chắc người dùng đang rót hay vô ý làm đổ."
+    },
+    {
+      "id": "print",
+      "reason": "Máy in chỉ thiết bị và không xác nhận việc in đang diễn ra."
+    },
+    {
       "id": "push",
       "reason": "Bàn tay đưa ngang cũng có thể là cử chỉ dừng lại, khó thấy hành động đẩy."
     },
     {
       "id": "quarter",
       "reason": "Hình mặt trăng bán nguyệt không biểu thị hình học một phần tư rõ ràng."
+    },
+    {
+      "id": "racket",
+      "reason": "Hình có bóng tennis và vợt tennis; từ dạy chung các loại vợt."
     },
     {
       "id": "rat",
@@ -1283,6 +1525,22 @@
       "reason": "Hình nút thắt nhấn nút buộc; dây cũng có thể bị đọc thành dây nhỏ."
     },
     {
+      "id": "rugby",
+      "reason": "Hình chỉ có quả bóng bầu dục và không cho thấy môn thể thao."
+    },
+    {
+      "id": "runner",
+      "reason": "Hình người chạy đã dùng cho run; khó phân biệt người chạy với hành động."
+    },
+    {
+      "id": "running",
+      "reason": "Hình người chạy đã dùng cho run; không có khác biệt hình ảnh để tách hai từ."
+    },
+    {
+      "id": "sailing",
+      "reason": "Hình thuyền buồm không thể hiện chắc hoạt động điều khiển thuyền."
+    },
+    {
       "id": "salt",
       "reason": "Lọ rắc thể hiện dụng cụ; hạt trắng bên trong không đủ để phân biệt muối."
     },
@@ -1295,12 +1553,24 @@
       "reason": "Hình hot dog có bánh mì; nghĩa đầu chỉ xúc xích."
     },
     {
+      "id": "schoolchild",
+      "reason": "Một nhân vật nhỏ tuổi không cho biết đó là học sinh."
+    },
+    {
+      "id": "screen",
+      "reason": "Hình màn hình đi cùng thiết bị máy tính nên dễ được gọi là cả máy."
+    },
+    {
       "id": "screw",
       "reason": "Hình tua vít chỉ dụng cụ để vặn vít, không phải đinh vít."
     },
     {
       "id": "seafood",
       "reason": "Một con tôm hùm không bao quát các loại hải sản."
+    },
+    {
+      "id": "sew",
+      "reason": "Hình kim và chỉ không cho thấy tay đang khâu hay may."
     },
     {
       "id": "shampoo",
@@ -1333,6 +1603,18 @@
     {
       "id": "sit",
       "reason": "Ghế trống chỉ đồ vật và không thể hiện người đang ngồi."
+    },
+    {
+      "id": "skateboarding",
+      "reason": "Ván đứng riêng mô tả dụng cụ; không có người trượt ván."
+    },
+    {
+      "id": "skating",
+      "reason": "Hình giày trượt chỉ dụng cụ, không thể hiện hoạt động trượt."
+    },
+    {
+      "id": "ski",
+      "reason": "Chiếc ủng chiếm gần hết hình; người xem có thể gọi là giày trượt tuyết."
     },
     {
       "id": "sleepy",
@@ -1371,8 +1653,16 @@
       "reason": "Tên lửa phóng không xác định rõ là tàu vũ trụ."
     },
     {
+      "id": "speaker",
+      "reason": "Hình loa chỉ nghĩa sau, nghĩa đầu là người nói."
+    },
+    {
       "id": "speed",
       "reason": "Tàu cao tốc cho thấy loại tàu, không cho biết tốc độ."
+    },
+    {
+      "id": "spill",
+      "reason": "Hình rót chất lỏng có thể cho thấy thao tác có chủ ý, không xác định tình huống làm đổ."
     },
     {
       "id": "spring",
@@ -1381,6 +1671,10 @@
     {
       "id": "stand",
       "reason": "Người đứng yên có thể được gọi là người, khó xác định động tác đứng."
+    },
+    {
+      "id": "statue",
+      "reason": "Hình Tượng Nữ thần Tự do dễ được gọi theo tên riêng và chỉ một bức tượng cụ thể."
     },
     {
       "id": "store",
@@ -1419,6 +1713,14 @@
       "reason": "Hình nhiệt kế chỉ dụng cụ để đo, không phải nhiệt độ."
     },
     {
+      "id": "text-message",
+      "reason": "Bong bóng hội thoại cũng có thể là lời nói, không riêng tin nhắn."
+    },
+    {
+      "id": "textbook",
+      "reason": "Hình sách không cho biết đó là sách giáo khoa."
+    },
+    {
       "id": "thanks",
       "reason": "Hai tay chắp có thể được hiểu là cầu nguyện hoặc xin xỏ."
     },
@@ -1429,6 +1731,10 @@
     {
       "id": "traffic",
       "reason": "Hình đèn giao thông chỉ một thiết bị, không thể hiện xe cộ đang lưu thông."
+    },
+    {
+      "id": "treasure",
+      "reason": "Hình đồng xu không thể hiện rõ kho báu."
     },
     {
       "id": "trousers",
@@ -1447,12 +1753,24 @@
       "reason": "Một loại rau hoặc củ không bao quát nhóm rau, củ."
     },
     {
+      "id": "video-game",
+      "reason": "Hình tay cầm là thiết bị điều khiển, không cho thấy trò chơi trên màn hình."
+    },
+    {
+      "id": "walking",
+      "reason": "Hình người đi bộ đã dùng cho walk; không có khác biệt hình ảnh để tách hai từ."
+    },
+    {
       "id": "wall",
       "reason": "Viên gạch là vật liệu, không phải bức tường."
     },
     {
       "id": "water",
       "reason": "Hình giọt có thể là nhiều chất lỏng và biểu tượng nước uống có dấu hiệu chỉ dẫn."
+    },
+    {
+      "id": "website",
+      "reason": "Hình toàn cầu hoặc máy tính không cho biết đó là một trang web cụ thể."
     },
     {
       "id": "winter",
