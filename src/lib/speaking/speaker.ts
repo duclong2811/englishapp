@@ -95,6 +95,15 @@ export function unlockPlayback() {
   }
 }
 
+/**
+ * Text as sent to the natural voice. A bare word or phrase gets a full stop:
+ * without one the voice tends to stop abruptly and the last sound is clipped.
+ */
+export function ttsText(text: string) {
+  const t = text.trim();
+  return /[.!?…]["')\]]*$/.test(t) ? t : `${t}.`;
+}
+
 export function ttsUrl(text: string, voice: string) {
   return `/api/speak/tts?voice=${encodeURIComponent(voice)}&text=${encodeURIComponent(text)}`;
 }
@@ -108,7 +117,7 @@ export function allowNaturalVoice(allowed: boolean) {
 async function fetchAudio(text: string, voice: VoiceChoice, signal: AbortSignal): Promise<string | null> {
   if (voice === "device" || !naturalAllowed || failures >= MAX_FAILURES) return null;
   try {
-    const res = await fetch(ttsUrl(text, voice), { signal });
+    const res = await fetch(ttsUrl(ttsText(text), voice), { signal });
     if (res.status === 401) naturalAllowed = false;
     if (!res.ok) throw new Error(`tts ${res.status}`);
     const blob = await res.blob();

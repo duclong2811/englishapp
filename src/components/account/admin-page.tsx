@@ -59,6 +59,11 @@ export function AdminPage() {
     <AdminOnly>
       {(selfId) => (
         <div className="flex flex-col gap-8">
+          <p className="-mt-4 text-sm">
+            <Link href="/admin/audio" className="font-medium text-accent hover:underline">
+              Kiểm tra âm thanh giọng đọc →
+            </Link>
+          </p>
           <StatsPanel />
           <UsersPanel selfId={selfId} />
         </div>
