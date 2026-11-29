@@ -68,31 +68,31 @@
       "explain": "Quyết định ngay lúc nói → will."
     },
     {
-      "prompt": "I've bought the tickets. We ___ see the concert on Friday.",
+      "prompt": "Bạn đã mua vé và muốn dùng *be going to* để nêu kế hoạch. Điền *We ___ see the concert on Friday.*",
       "options": [
-        "will",
+        "is going to",
         "are going to"
       ],
       "answer": 1,
-      "explain": "Kế hoạch đã chuẩn bị → be going to."
+      "explain": "We đi với are trong mẫu be going to."
     },
     {
-      "prompt": "Watch out! You ___ fall!",
+      "prompt": "Bạn thấy người kia sắp ngã và muốn cảnh báo bằng *be going to*. Điền *Watch out! You ___ fall!*",
       "options": [
         "are going to",
-        "will"
+        "going to"
       ],
       "answer": 0,
-      "explain": "Dấu hiệu trước mắt → be going to."
+      "explain": "You cần are trước going to để tạo câu hoàn chỉnh."
     },
     {
-      "prompt": "I promise I ___ tell anyone.",
+      "prompt": "Bạn muốn dùng dạng phủ định của *will* để hứa giữ kín. Điền *I promise I ___ tell anyone.*",
       "options": [
-        "am not going to",
+        "don't will",
         "won't"
       ],
       "answer": 1,
-      "explain": "Lời hứa → will / won't."
+      "explain": "Won't là dạng rút gọn của will not."
     }
   ],
   "related": [

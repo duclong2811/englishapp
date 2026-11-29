@@ -105,7 +105,7 @@
       "explain": "Mức tăng là hiệu giữa mức cuối 180 và mức đầu 120."
     },
     {
-      "prompt": "Câu nào dùng đúng *rose to*?",
+      "prompt": "Theo bảng, câu nào dùng *rose to* và nêu đúng số lượt mượn ở River vào tháng Ba?",
       "options": [
         "River's rentals rose to 60 in March.",
         "River's rentals rose to 180 in March.",

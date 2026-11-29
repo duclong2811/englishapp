@@ -79,14 +79,14 @@
       "explain": "Tell + người + điều gì."
     },
     {
-      "prompt": "What did he ___ ?",
+      "prompt": "Điền từ khi dẫn nguyên lời chào của anh ấy: *He ___, “Good morning.”*",
       "options": [
-        "tell",
-        "talk",
-        "say"
+        "told",
+        "talked",
+        "said"
       ],
       "answer": 2,
-      "explain": "Say + điều gì (không có người)."
+      "explain": "Dùng said để dẫn nguyên lời chào, còn tell có những cụm không cần người nghe như tell a story."
     },
     {
       "prompt": "How many languages do you ___ ?",

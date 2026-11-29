@@ -14,10 +14,10 @@
   "minutes": 4,
   "sections": [
     {
-      "heading": "Đường cong quên lãng",
+      "heading": "Chia thời gian ôn thành nhiều lượt",
       "body": [
-        "Não quên rất nhanh: học xong một từ, chỉ sau một ngày ta có thể quên quá nửa nếu không ôn. Nhưng **mỗi lần ôn đúng lúc sắp quên**, trí nhớ bền thêm và lần quên sau đến chậm hơn.",
-        "Vì vậy ôn **1 ngày → 3 ngày → 1 tuần → 2 tuần → 1 tháng** hiệu quả hơn nhiều so với ôn 10 lần trong một buổi."
+        "Sau khi học một từ, hãy ôn vào những buổi khác nhau. Mỗi lượt, thử **tự nhớ trước khi xem đáp án** để biết từ nào cần ôn lại sớm.",
+        "Ví dụ, bạn có thể ôn vào **ngày hôm sau**, rồi sau **vài ngày** và **một tuần**. Đây là lịch mẫu. Nếu vẫn quên từ, thử ôn sớm hơn."
       ]
     },
     {
@@ -33,13 +33,13 @@
   ],
   "quiz": [
     {
-      "prompt": "Cách ôn nào giúp nhớ lâu nhất?",
+      "prompt": "Cách nào là ví dụ về ôn cách quãng?",
       "options": [
         "Ôn 10 lần trong một buổi",
         "Ôn cách quãng tăng dần"
       ],
       "answer": 1,
-      "explain": "Lặp lại ngắt quãng."
+      "explain": "Ôn cách quãng là chia các lượt ôn ra nhiều thời điểm."
     },
     {
       "prompt": "Khi ôn thẻ, nên làm gì trước?",
