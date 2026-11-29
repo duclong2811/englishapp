@@ -1,0 +1,108 @@
+{
+  "id": "much-many-a-lot",
+  "category": "grammar",
+  "title": "Much, many hay a lot of khi nói «nhiều»?",
+  "summary": "Phân biệt danh từ đếm được và không đếm được để hỏi số lượng, nói có nhiều hoặc nói không có nhiều.",
+  "levels": [
+    "A1",
+    "A2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "Nhìn danh từ đứng sau",
+      "body": [
+        "Dùng **many** với danh từ đếm được ở số nhiều, như *books* (sách). Dùng **much** với danh từ không đếm được, như *water* (nước)."
+      ],
+      "examples": [
+        {
+          "en": "How many books do you have?",
+          "vi": "Bạn có bao nhiêu quyển sách?"
+        },
+        {
+          "en": "How much water do you need?",
+          "vi": "Bạn cần bao nhiêu nước?"
+        }
+      ]
+    },
+    {
+      "heading": "Nói có nhiều bằng a lot of",
+      "body": [
+        "**A lot of** dùng được với cả danh từ số nhiều lẫn danh từ không đếm được. Cụm này tự nhiên trong câu khẳng định thường ngày. Giữ **of** khi có danh từ theo sau."
+      ],
+      "examples": [
+        {
+          "en": "She has a lot of books.",
+          "vi": "Cô ấy có nhiều sách."
+        },
+        {
+          "en": "We drink a lot of water.",
+          "vi": "Chúng tôi uống nhiều nước."
+        }
+      ]
+    },
+    {
+      "heading": "Nói không có nhiều",
+      "body": [
+        "**Much** và **many** đều hay gặp trong câu hỏi và câu phủ định. *Many* cũng có thể dùng trong câu khẳng định, như *Many people walk to school* (Nhiều người đi bộ đến trường)."
+      ],
+      "examples": [
+        {
+          "en": "I don't have much time.",
+          "vi": "Tôi không có nhiều thời gian."
+        },
+        {
+          "en": "We don't have many chairs.",
+          "vi": "Chúng ta không có nhiều ghế."
+        }
+      ],
+      "tip": "Thử đếm trực tiếp một, hai, ba. Nếu đếm ghế, dùng many. Nếu nói về lượng nước, dùng much."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Hỏi «bao nhiêu cái ghế» bằng cụm nào?",
+      "options": [
+        "How much chairs",
+        "How many chair",
+        "How many chairs"
+      ],
+      "answer": 2,
+      "explain": "Chairs là danh từ đếm được số nhiều, nên dùng how many."
+    },
+    {
+      "prompt": "Chọn cách hỏi «Bạn cần bao nhiêu nước?»",
+      "options": [
+        "How much water do you need?",
+        "How many water do you need?",
+        "How many waters do you need?"
+      ],
+      "answer": 0,
+      "explain": "Khi nói về lượng nước, water là danh từ không đếm được."
+    },
+    {
+      "prompt": "Chọn câu tự nhiên và đúng để nói «Cô ấy có nhiều sách».",
+      "options": [
+        "She has much books.",
+        "She has a lot of books.",
+        "She has a lot books."
+      ],
+      "answer": 1,
+      "explain": "A lot of đi với danh từ số nhiều books và cần có of."
+    },
+    {
+      "prompt": "Chọn từ thích hợp cho *I don't have ___ time.*",
+      "options": [
+        "many",
+        "a lot",
+        "much"
+      ],
+      "answer": 2,
+      "explain": "Time ở đây chỉ lượng thời gian, nên dùng much."
+    }
+  ],
+  "related": [
+    "how-much-many",
+    "quantifiers"
+  ]
+}

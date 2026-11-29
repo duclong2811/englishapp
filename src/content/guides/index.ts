@@ -1,4 +1,6 @@
 // Cẩm nang guides. Add the import and list entry when adding a guide.
+import aAnThe from "./a-an-the.json";
+import comparativesSuperlatives from "./comparatives-superlatives.json";
 import fifteenMinutesADay from "./fifteen-minutes-a-day.json";
 import ieltsListeningFormCompletion from "./ielts-listening-form-completion.json";
 import ieltsListeningOverview from "./ielts-listening-overview.json";
@@ -17,11 +19,15 @@ import ieltsWritingTask2 from "./ielts-writing-task-2.json";
 import ieltsWritingTask2QuestionTypes from "./ielts-writing-task-2-question-types.json";
 import inOnAtTime from "./in-on-at-time.json";
 import makeVsDo from "./make-vs-do.json";
+import muchManyALot from "./much-many-a-lot.json";
 import presentPerfectVsPastSimple from "./present-perfect-vs-past-simple.json";
+import presentSimpleVsContinuous from "./present-simple-vs-continuous.json";
 import sayTellSpeakTalk from "./say-tell-speak-talk.json";
+import sinceVsFor from "./since-vs-for.json";
+import someVsAny from "./some-vs-any.json";
 import spacedRepetition from "./spaced-repetition.json";
 import usedToVsBeUsedTo from "./used-to-vs-be-used-to.json";
 import vietnameseCommonMistakes from "./vietnamese-common-mistakes.json";
 import willVsGoingTo from "./will-vs-going-to.json";
 
-export const guideFiles: unknown[] = [fifteenMinutesADay, ieltsListeningFormCompletion, ieltsListeningOverview, ieltsOverview, ieltsPronunciationVietnamese, ieltsReadingMatchingHeadings, ieltsReadingSkimmingScanning, ieltsReadingTfng, ieltsSpeakingPart1, ieltsSpeakingPart2, ieltsSpeakingPart3, ieltsStudyPlan, ieltsWritingTask1Charts, ieltsWritingTask1ProcessMap, ieltsWritingTask2, ieltsWritingTask2QuestionTypes, inOnAtTime, makeVsDo, presentPerfectVsPastSimple, sayTellSpeakTalk, spacedRepetition, usedToVsBeUsedTo, vietnameseCommonMistakes, willVsGoingTo];
+export const guideFiles: unknown[] = [aAnThe, comparativesSuperlatives, fifteenMinutesADay, ieltsListeningFormCompletion, ieltsListeningOverview, ieltsOverview, ieltsPronunciationVietnamese, ieltsReadingMatchingHeadings, ieltsReadingSkimmingScanning, ieltsReadingTfng, ieltsSpeakingPart1, ieltsSpeakingPart2, ieltsSpeakingPart3, ieltsStudyPlan, ieltsWritingTask1Charts, ieltsWritingTask1ProcessMap, ieltsWritingTask2, ieltsWritingTask2QuestionTypes, inOnAtTime, makeVsDo, muchManyALot, presentPerfectVsPastSimple, presentSimpleVsContinuous, sayTellSpeakTalk, sinceVsFor, someVsAny, spacedRepetition, usedToVsBeUsedTo, vietnameseCommonMistakes, willVsGoingTo];

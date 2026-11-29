@@ -1,0 +1,107 @@
+{
+  "id": "present-simple-vs-continuous",
+  "category": "grammar",
+  "title": "Hiện tại đơn hay hiện tại tiếp diễn?",
+  "summary": "Phân biệt việc thường làm với việc đang diễn ra, rồi chọn đúng dạng động từ trong câu khẳng định và câu hỏi.",
+  "levels": [
+    "A1",
+    "A2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "Hiện tại đơn nói về thói quen",
+      "body": [
+        "Dùng **hiện tại đơn** cho việc thường làm hoặc điều thường đúng. Trong câu khẳng định, thêm **-s** hoặc **-es** vào động từ với *he*, *she* hoặc *it*."
+      ],
+      "examples": [
+        {
+          "en": "I walk to school every day.",
+          "vi": "Tôi đi bộ đến trường mỗi ngày."
+        },
+        {
+          "en": "She reads after dinner.",
+          "vi": "Cô ấy đọc sách sau bữa tối."
+        }
+      ]
+    },
+    {
+      "heading": "Hiện tại tiếp diễn nói về việc đang làm",
+      "body": [
+        "Dùng **am/is/are + động từ đuôi -ing** để nói về việc đang diễn ra. Trong câu hỏi, đưa **am/is/are** lên trước chủ ngữ."
+      ],
+      "examples": [
+        {
+          "en": "I'm walking to school now.",
+          "vi": "Bây giờ tôi đang đi bộ đến trường."
+        },
+        {
+          "en": "Is she reading now?",
+          "vi": "Bây giờ cô ấy đang đọc sách à?"
+        }
+      ]
+    },
+    {
+      "heading": "So sánh hai cách hỏi",
+      "examples": [
+        {
+          "en": "Does he cook on Sundays?",
+          "vi": "Anh ấy có nấu ăn vào các Chủ nhật không?"
+        },
+        {
+          "en": "Is he cooking now?",
+          "vi": "Anh ấy đang nấu ăn à?"
+        }
+      ],
+      "tip": "Sau *does* trong câu hỏi hiện tại đơn, dùng động từ gốc như *cook*. Trong câu hỏi tiếp diễn, dùng *is* với *cooking*."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Câu nào nói về thói quen đi học?",
+      "options": [
+        "I walk to school every day.",
+        "I'm walking to school now.",
+        "Am I walking to school now?"
+      ],
+      "answer": 0,
+      "explain": "Every day cho thấy việc đi bộ lặp lại mỗi ngày."
+    },
+    {
+      "prompt": "Bạn nhìn thấy Lan đang đọc. Chọn câu mô tả.",
+      "options": [
+        "Lan read now.",
+        "Lan reads after dinner.",
+        "Lan is reading now."
+      ],
+      "answer": 2,
+      "explain": "Is reading nói về việc Lan đang làm lúc này."
+    },
+    {
+      "prompt": "Chọn câu hỏi đúng về thói quen nấu ăn của anh ấy.",
+      "options": [
+        "Does he cooks on Sundays?",
+        "Does he cook on Sundays?",
+        "Is he cook on Sundays?"
+      ],
+      "answer": 1,
+      "explain": "Sau does dùng động từ gốc cook."
+    },
+    {
+      "prompt": "Chọn cách hoàn thành *Look! They ___ in the park.*",
+      "options": [
+        "is running",
+        "running",
+        "are running"
+      ],
+      "answer": 2,
+      "explain": "They đi với are và câu đang chỉ hành động trước mắt."
+    }
+  ],
+  "related": [
+    "present-simple",
+    "present-simple-questions",
+    "present-continuous",
+    "simple-vs-continuous"
+  ]
+}

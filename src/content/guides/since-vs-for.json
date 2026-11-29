@@ -1,0 +1,101 @@
+{
+  "id": "since-vs-for",
+  "category": "grammar",
+  "title": "Since hay for khi nói «đã bao lâu»?",
+  "summary": "Phân biệt mốc bắt đầu với khoảng thời gian và dùng since hoặc for để nói về một việc còn tiếp tục đến hiện tại.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "Since chỉ mốc, for chỉ khoảng",
+      "body": [
+        "Dùng **since** để trả lời «từ khi nào». Dùng **for** để trả lời «trong bao lâu». Với việc bắt đầu trước đây và vẫn đúng bây giờ, có thể dùng **have/has + dạng quá khứ phân từ**."
+      ],
+      "examples": [
+        {
+          "en": "I've lived here since May.",
+          "vi": "Tôi sống ở đây từ tháng Năm đến giờ."
+        },
+        {
+          "en": "I've lived here for two months.",
+          "vi": "Tôi sống ở đây được hai tháng rồi."
+        }
+      ]
+    },
+    {
+      "heading": "For cũng dùng cho việc đã kết thúc",
+      "body": [
+        "Bản thân **for** chỉ độ dài thời gian. Dạng động từ và câu xung quanh cho biết việc đó còn tiếp tục hay đã xong."
+      ],
+      "examples": [
+        {
+          "en": "I lived there for two years. Now I live here.",
+          "vi": "Tôi đã sống ở đó hai năm. Bây giờ tôi sống ở đây."
+        },
+        {
+          "en": "We've been here for an hour.",
+          "vi": "Chúng tôi đã ở đây được một giờ rồi."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B1): since đi với một câu ngắn",
+      "body": [
+        "Một sự việc đã xảy ra cũng có thể là mốc bắt đầu. Sau **since**, bạn có thể nêu sự việc đó bằng một câu ngắn ở quá khứ đơn."
+      ],
+      "examples": [
+        {
+          "en": "I've lived here since I left school.",
+          "vi": "Tôi sống ở đây từ khi rời ghế nhà trường."
+        }
+      ],
+      "tip": "Thử trả lời hai câu hỏi «từ lúc nào?» và «bao lâu?». Mốc như tháng Năm đi với since, khoảng như hai tháng đi với for."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Chọn từ để nói «Tôi sống ở đây từ tháng Năm» trong *I've lived here ___ May.*",
+      "options": [
+        "for",
+        "since"
+      ],
+      "answer": 1,
+      "explain": "Tháng Năm là mốc bắt đầu, nên dùng since."
+    },
+    {
+      "prompt": "Chọn từ trong *We've been here ___ an hour.*",
+      "options": [
+        "since",
+        "for"
+      ],
+      "answer": 1,
+      "explain": "Một giờ là khoảng thời gian, nên dùng for."
+    },
+    {
+      "prompt": "Chọn từ trong *I've lived here ___ I left school.*",
+      "options": [
+        "since",
+        "for"
+      ],
+      "answer": 0,
+      "explain": "Việc rời ghế nhà trường xác định mốc bắt đầu."
+    },
+    {
+      "prompt": "Câu *I lived there for two years. Now I live here.* cho biết điều gì?",
+      "options": [
+        "Người nói vẫn sống ở chỗ cũ.",
+        "Người nói sống ở đó từ hai năm trước và vẫn ở đó.",
+        "Hai năm ở chỗ cũ đã kết thúc."
+      ],
+      "answer": 2,
+      "explain": "Câu sau cho biết người nói hiện ở nơi khác."
+    }
+  ],
+  "related": [
+    "present-perfect-for-since",
+    "present-perfect-vs-past"
+  ]
+}

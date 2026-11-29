@@ -1,0 +1,130 @@
+{
+  "id": "a-an-the",
+  "category": "grammar",
+  "title": "A, an hay the trước danh từ?",
+  "summary": "Chọn a hoặc an theo âm đầu, dùng the khi người nghe biết bạn nói đến vật nào và bỏ mạo từ khi nói chung.",
+  "levels": [
+    "A1",
+    "A2",
+    "B1"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "A và an chỉ một người hoặc một vật",
+      "body": [
+        "Dùng **a/an** trước danh từ đếm được số ít khi người nghe chưa cần biết chính xác đó là người hay vật nào. Chọn theo **âm đầu ngay sau mạo từ**."
+      ],
+      "examples": [
+        {
+          "en": "I have a bike.",
+          "vi": "Tôi có một chiếc xe đạp."
+        },
+        {
+          "en": "She has an apple.",
+          "vi": "Cô ấy có một quả táo."
+        },
+        {
+          "en": "It's an old book.",
+          "vi": "Đó là một quyển sách cũ.",
+          "note": "Âm đầu của old đứng ngay sau mạo từ."
+        }
+      ]
+    },
+    {
+      "heading": "The chỉ người nghe xác định được",
+      "body": [
+        "Dùng **the** khi người nghe biết bạn đang nói đến ai hay cái gì. Có thể vì bạn vừa nhắc đến, hoặc vì tình huống đã làm rõ."
+      ],
+      "examples": [
+        {
+          "en": "I bought a bag. The bag is blue.",
+          "vi": "Tôi mua một cái túi. Cái túi đó màu xanh dương."
+        },
+        {
+          "en": "Please close the door.",
+          "vi": "Làm ơn đóng cửa.",
+          "note": "Người nghe biết bạn nói đến cánh cửa nào trong tình huống này."
+        }
+      ]
+    },
+    {
+      "heading": "Nói chung thì có thể bỏ mạo từ",
+      "body": [
+        "Khi nói chung về một nhóm, thường dùng danh từ số nhiều không có mạo từ. Khi nói chung về một chất như nước, cũng có thể bỏ mạo từ."
+      ],
+      "examples": [
+        {
+          "en": "I like apples.",
+          "vi": "Tôi thích táo."
+        },
+        {
+          "en": "Water is important.",
+          "vi": "Nước rất quan trọng."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B1): nghe âm, đừng chỉ nhìn chữ",
+      "examples": [
+        {
+          "en": "We waited for an hour.",
+          "vi": "Chúng tôi đợi một giờ.",
+          "note": "Chữ h trong hour không được phát âm."
+        },
+        {
+          "en": "She is a university student.",
+          "vi": "Cô ấy là sinh viên đại học.",
+          "note": "University bắt đầu bằng âm /j/, như đầu từ yes."
+        }
+      ],
+      "tip": "Nếu có tính từ sau chỗ trống, hãy nghe âm đầu của tính từ đó, như trong *an old book* (một quyển sách cũ)."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Chọn từ thích hợp cho *I saw ___ old bus.*",
+      "options": [
+        "a",
+        "an",
+        "Không dùng mạo từ"
+      ],
+      "answer": 1,
+      "explain": "Old bắt đầu bằng âm nguyên âm, nên dùng an."
+    },
+    {
+      "prompt": "Chọn từ trong câu sau *I saw a dog. ___ dog was small.*",
+      "options": [
+        "A",
+        "An",
+        "The"
+      ],
+      "answer": 2,
+      "explain": "Người nghe đã biết đó là con chó vừa được nhắc đến."
+    },
+    {
+      "prompt": "Chọn câu nói chung về sở thích ăn táo.",
+      "options": [
+        "I like apples.",
+        "I like an apples.",
+        "I like a apples."
+      ],
+      "answer": 0,
+      "explain": "Danh từ số nhiều apples có thể đứng một mình khi nói về táo nói chung."
+    },
+    {
+      "prompt": "Chọn từ trong *We waited for ___ hour.*",
+      "options": [
+        "a",
+        "Không dùng mạo từ",
+        "an"
+      ],
+      "answer": 2,
+      "explain": "Hour bắt đầu bằng âm nguyên âm vì chữ h không được phát âm."
+    }
+  ],
+  "related": [
+    "articles-plurals",
+    "articles-the"
+  ]
+}

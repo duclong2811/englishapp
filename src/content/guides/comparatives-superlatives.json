@@ -1,0 +1,119 @@
+{
+  "id": "comparatives-superlatives",
+  "category": "grammar",
+  "title": "So sánh hơn và so sánh nhất khác nhau thế nào?",
+  "summary": "Chọn dạng so sánh hơn khi đối chiếu và dạng so sánh nhất khi chọn một người hoặc vật nổi bật trong nhóm.",
+  "levels": [
+    "A2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "So sánh hơn dùng để đối chiếu",
+      "body": [
+        "Với những tính từ ngắn như *small* (nhỏ), thường thêm **-er**. Với tính từ dài như *expensive* (đắt), đặt **more** trước tính từ. Khi nêu đối tượng đem so, dùng **than**."
+      ],
+      "examples": [
+        {
+          "en": "My bag is smaller than yours.",
+          "vi": "Túi của tôi nhỏ hơn túi của bạn."
+        },
+        {
+          "en": "This bike is more expensive than that one.",
+          "vi": "Xe đạp này đắt hơn chiếc kia."
+        }
+      ]
+    },
+    {
+      "heading": "So sánh nhất chọn một người hoặc vật trong nhóm",
+      "body": [
+        "Dùng **the + tính từ đuôi -est** hoặc **the most + tính từ**. Nếu cần, nói rõ nhóm bằng một cụm như *in the class* (trong lớp)."
+      ],
+      "examples": [
+        {
+          "en": "Linh is the tallest in the class.",
+          "vi": "Linh cao nhất lớp."
+        },
+        {
+          "en": "This is the most expensive bike in the shop.",
+          "vi": "Đây là chiếc xe đạp đắt nhất trong cửa hàng."
+        }
+      ]
+    },
+    {
+      "heading": "Hai dạng thường gặp cần nhớ",
+      "table": {
+        "head": [
+          "Tính từ",
+          "So sánh hơn",
+          "So sánh nhất"
+        ],
+        "rows": [
+          [
+            "*good* (tốt)",
+            "*better* (tốt hơn)",
+            "*the best* (tốt nhất)"
+          ],
+          [
+            "*bad* (tệ)",
+            "*worse* (tệ hơn)",
+            "*the worst* (tệ nhất)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "This seat is better than that one.",
+          "vi": "Chỗ ngồi này tốt hơn chỗ kia."
+        }
+      ],
+      "tip": "Chọn một cách tạo dạng cho mỗi tính từ. Dùng *smaller* (nhỏ hơn) hoặc *more expensive* (đắt hơn), không ghép more với đuôi -er."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Chọn dạng trong *This bag is ___ than that one.*",
+      "options": [
+        "the smallest",
+        "more smaller",
+        "smaller"
+      ],
+      "answer": 2,
+      "explain": "Than nêu vật đem so và smaller là dạng đúng của small."
+    },
+    {
+      "prompt": "Chọn dạng trong *This is ___ bike in the shop.* để nói chiếc xe đắt nhất.",
+      "options": [
+        "the most expensive",
+        "more expensive",
+        "the expensivest"
+      ],
+      "answer": 0,
+      "explain": "Để chọn chiếc đắt nhất trong nhóm, dùng the most expensive."
+    },
+    {
+      "prompt": "Chọn dạng so sánh hơn của *good*.",
+      "options": [
+        "gooder",
+        "better",
+        "the best"
+      ],
+      "answer": 1,
+      "explain": "Better là dạng so sánh hơn bất quy tắc của good."
+    },
+    {
+      "prompt": "Câu nào nói Linh cao nhất trong cả lớp?",
+      "options": [
+        "Linh is taller than Mai.",
+        "Linh is tall.",
+        "Linh is the tallest in the class."
+      ],
+      "answer": 2,
+      "explain": "The tallest và in the class xác định người cao nhất trong nhóm."
+    }
+  ],
+  "related": [
+    "comparatives",
+    "superlatives"
+  ]
+}
