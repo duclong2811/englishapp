@@ -26,7 +26,7 @@ The schema is in `src/lib/guides/schema.ts`; the test is in `src/lib/guides/guid
 | `quiz` | 3–8 questions: `prompt`, 2–4 unique `options`, `answer` (0-based index), `explain` (one Vietnamese sentence on why) |
 | `related` | grammar lesson ids that exist in `src/content/grammar/syllabus.ts`; leave it `[]` if none fit |
 
-In `body`, `points`, table cells and `tip`, write `**bold**` for key words and `*English*` for English words or phrases inside Vietnamese text.
+In `body`, `points`, table cells and `tip`, write `**bold**` for key words, `*English*` for English words or phrases inside Vietnamese text, and a backtick pair around an IPA transcription (for example `` `/hoʊˈtel/` ``). Always explain IPA in words too.
 
 ## Content rules
 

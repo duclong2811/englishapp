@@ -23,10 +23,16 @@ export function Marked({ text }: { text: string }) {
   );
 }
 
-/** Vietnamese explanation: *English example* in the English face, **emphasis** in bold. */
+/** Vietnamese explanation: *English example* in the English face, **emphasis** in bold, `/ipa/` as a transcription. */
 export function Explain({ text }: { text: string }) {
-  const parts = text.split(/(\*\*.*?\*\*|\*.*?\*)/g).filter(Boolean);
+  const parts = text.split(/(`[^`]+`|\*\*.*?\*\*|\*.*?\*)/g).filter(Boolean);
   const out: ReactNode[] = parts.map((p, i) => {
+    if (p.startsWith("`"))
+      return (
+        <span key={i} className="whitespace-nowrap rounded bg-line/50 px-1 font-mono text-[0.92em]" translate="no">
+          {p.slice(1, -1)}
+        </span>
+      );
     if (p.startsWith("**")) return <strong key={i}>{p.slice(2, -2)}</strong>;
     if (p.startsWith("*"))
       return (
