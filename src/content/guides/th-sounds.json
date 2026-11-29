@@ -1,0 +1,107 @@
+{
+  "id": "th-sounds",
+  "category": "mistakes",
+  "title": "Đọc âm th trong think và this thế nào?",
+  "summary": "Tập đặt lưỡi, phân biệt hai âm th theo độ rung ở cổ và đọc các từ quen thuộc mà không đổi sang t hoặc đ.",
+  "levels": [
+    "A1",
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Vì sao dễ nhầm?",
+      "body": [
+        "Tiếng Việt không có cặp âm /θ/ và /ð/ như trong *think* (nghĩ) và *this* (cái này). Chữ **th** tiếng Việt cũng được đọc theo cách khác, nên dễ thay âm tiếng Anh bằng một âm quen như t hoặc đ."
+      ]
+    },
+    {
+      "heading": "So sánh cách sai và cách sửa",
+      "table": {
+        "head": [
+          "Sai",
+          "Đúng",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Đọc *think* thành *tink* với âm /t/.",
+            "*think* (nghĩ), bắt đầu bằng /θ/.",
+            "Đặt nhẹ đầu lưỡi ở mép răng trên, để hơi đi qua và không rung cổ."
+          ],
+          [
+            "Đọc *this* mở đầu bằng đ.",
+            "*this* (cái này), bắt đầu bằng /ð/.",
+            "Giữ vị trí lưỡi như /θ/, nhưng cho cổ rung."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "I think it's time to go.",
+          "vi": "Tôi nghĩ đến giờ đi rồi."
+        },
+        {
+          "en": "This is my bag.",
+          "vi": "Đây là túi của tôi."
+        },
+        {
+          "en": "Thank you for the tea.",
+          "vi": "Cảm ơn bạn đã mời trà."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B1) — tự kiểm tra luồng hơi và độ rung",
+      "points": [
+        "Đọc chậm *think* (nghĩ), *thank* (cảm ơn), rồi *this* (cái này), *that* (cái đó). Đặt một ngón tay nhẹ lên cổ để phân biệt hai âm.",
+        "Thử giữ riêng âm đầu một chút. Hơi vẫn đi qua khe ở răng. Với /θ/ cổ không rung, còn /ð/ có rung khi bạn kéo dài âm riêng.",
+        "Đọc lại ba câu trên. Trong câu cuối, *thank* bắt đầu bằng /θ/, còn *the* bắt đầu bằng /ð/."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Từ *think* bắt đầu bằng âm nào?",
+      "options": [
+        "/ð/",
+        "/t/",
+        "/θ/"
+      ],
+      "answer": 2,
+      "explain": "Think bắt đầu bằng /θ/, luồng hơi đi qua khe ở răng mà cổ không rung."
+    },
+    {
+      "prompt": "Khi kéo dài riêng /ð/, bạn nên cảm thấy gì ở cổ?",
+      "options": [
+        "Có rung nhẹ",
+        "Không rung trong mọi trường hợp",
+        "Phải nuốt hơi"
+      ],
+      "answer": 0,
+      "explain": "Âm /ð/ có rung ở cổ khi đọc riêng và kéo dài."
+    },
+    {
+      "prompt": "Trong *Thank you for the tea*, từ nào có âm /ð/?",
+      "options": [
+        "thank",
+        "the",
+        "tea"
+      ],
+      "answer": 1,
+      "explain": "The bắt đầu bằng âm /ð/ có rung."
+    },
+    {
+      "prompt": "Nếu âm th nghe như /t/, nên thử làm gì?",
+      "options": [
+        "Chặn hẳn luồng hơi rồi bật ra",
+        "Ép răng cắn chặt lưỡi",
+        "Đặt lưỡi nhẹ ở răng và giữ khe cho hơi đi qua"
+      ],
+      "answer": 2,
+      "explain": "Hai âm th trong bài cần khe hẹp để hơi tiếp tục đi qua."
+    }
+  ],
+  "related": []
+}
