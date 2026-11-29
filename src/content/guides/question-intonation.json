@@ -1,0 +1,107 @@
+{
+  "id": "question-intonation",
+  "category": "mistakes",
+  "title": "Lên hay xuống giọng ở câu hỏi tiếng Anh?",
+  "summary": "Tập lên hoặc xuống giọng ở cuối câu hỏi tùy mục đích, rồi dùng bản ghi âm để phân biệt hỏi mới và hỏi lại.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Vì sao dễ nhầm?",
+      "body": [
+        "Trong tiếng Việt, những từ như «không», «à» hoặc «hả» thường giúp người nghe nhận ra mục đích hỏi. Thanh điệu từng tiếng cũng góp phần tạo nhịp. Trong tiếng Anh, thử nghe cả cấu trúc câu và hướng giọng ở cuối cụm, thay vì dùng một kiểu lên giọng cho mọi câu hỏi."
+      ]
+    },
+    {
+      "heading": "So sánh cách sai và cách sửa",
+      "table": {
+        "head": [
+          "Sai",
+          "Đúng",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Hỏi thông tin mới với *Where do you live?* rồi lên giọng cao đều vì nghĩ câu hỏi nào cũng phải lên.",
+            "*Where do you live?* ↘",
+            "Khi hỏi trung tính, thử hạ nhẹ giọng ở phần cuối."
+          ],
+          [
+            "Hỏi xác nhận *Is this your bag?* với giọng phẳng đều khi muốn luyện mẫu hỏi thân thiện.",
+            "*Is this your bag?* ↗",
+            "Thử nâng nhẹ giọng ở phần cuối để chờ câu trả lời có hoặc không."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Where do you live?",
+          "vi": "Bạn sống ở đâu?",
+          "note": "Mẫu luyện khi hỏi thông tin mới, giọng xuống nhẹ ↘."
+        },
+        {
+          "en": "Is this your bag?",
+          "vi": "Đây có phải túi của bạn không?",
+          "note": "Mẫu luyện hỏi có hoặc không, giọng lên nhẹ ↗."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B1) — khi hỏi lại vì chưa nghe rõ",
+      "points": [
+        "Đọc hai câu trên hai lần. Dấu **↗** là đưa giọng lên ở cuối cụm, còn **↘** là hạ giọng. Thu âm và nghe lại xem có tạo được hai hướng khác nhau không.",
+        "Thử đọc *Where do you live?* (Bạn sống ở đâu?) với giọng lên nhẹ khi cần hỏi lại vì chưa nghe rõ. Cùng một câu có thể đổi ngữ điệu theo mục đích.",
+        "Đọc chậm và nói rõ từ trước. Đừng cố kéo giọng thật cao hoặc gắn một hướng giọng bắt buộc cho mọi câu cùng loại."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Khi tập hỏi nơi ở lần đầu với giọng trung tính, mẫu nào phù hợp?",
+      "options": [
+        "Where do you live? ↗ luôn luôn",
+        "Where do you live? ↘",
+        "Where do you live? với mọi tiếng nhấn đều"
+      ],
+      "answer": 1,
+      "explain": "Câu hỏi thông tin mới thường xuống giọng ở mẫu trung tính."
+    },
+    {
+      "prompt": "Để tập câu hỏi có hoặc không với giọng lên nhẹ, chọn câu nào?",
+      "options": [
+        "Is this your bag? ↗",
+        "Where is your bag? ↘",
+        "This is my bag. ↘"
+      ],
+      "answer": 0,
+      "explain": "Is this your bag là câu hỏi có hoặc không và giọng lên nhẹ là một mẫu thường gặp."
+    },
+    {
+      "prompt": "Khi chưa nghe rõ câu trả lời về nơi ở và muốn hỏi lại, điều nào có thể đúng?",
+      "options": [
+        "Câu có where bắt buộc xuống giọng.",
+        "Bạn phải bỏ từ where.",
+        "Bạn có thể lên giọng nhẹ để hỏi lại."
+      ],
+      "answer": 2,
+      "explain": "Giọng lên cũng có thể dùng khi cần hỏi lại hoặc làm rõ."
+    },
+    {
+      "prompt": "Ký hiệu ↘ trong bài nhắc bạn làm gì?",
+      "options": [
+        "Hạ nhẹ giọng ở cuối cụm",
+        "Nâng giọng ở đầu câu",
+        "Nhấn mạnh mọi tiếng"
+      ],
+      "answer": 0,
+      "explain": "Mũi tên đi xuống chỉ hướng hạ giọng ở cuối cụm."
+    }
+  ],
+  "related": [
+    "question-words",
+    "present-simple-questions"
+  ]
+}

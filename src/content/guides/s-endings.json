@@ -1,0 +1,114 @@
+{
+  "id": "s-endings",
+  "category": "mistakes",
+  "title": "Khi nào đuôi -s đọc là /s/, /z/ hay /ɪz/?",
+  "summary": "Nhớ thêm đuôi số nhiều và ngôi thứ ba, rồi chọn cách đọc đuôi theo âm đứng ngay trước nó.",
+  "levels": [
+    "A1",
+    "A2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Vì sao dễ nhầm?",
+      "body": [
+        "Tiếng Việt có thể nói «hai quyển sách» hoặc «cô ấy đọc» mà từ «sách» và «đọc» không đổi dạng. Tiếng Anh thường thêm **-s/-es** vào danh từ đếm được ở số nhiều và động từ hiện tại đơn với *he*, *she*, *it*, nên người học dễ quên cả chữ lẫn âm."
+      ]
+    },
+    {
+      "heading": "So sánh cách sai và cách sửa",
+      "table": {
+        "head": [
+          "Sai",
+          "Đúng",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "*two book*",
+            "*two books* (hai quyển sách), đuôi /s/.",
+            "Sau /k/ trong book, đọc tiếng xì /s/ không rung cổ."
+          ],
+          [
+            "*She read every day* khi muốn nói thói quen hiện tại.",
+            "*She reads every day.* (Cô ấy đọc mỗi ngày), đuôi /z/.",
+            "Sau /d/ trong read ở hiện tại, đọc /z/ như /s/ nhưng có rung cổ."
+          ],
+          [
+            "Đọc *buses* chỉ một âm tiết.",
+            "*buses* (những chiếc xe buýt), đuôi /ɪz/.",
+            "Sau /s/ của bus, thêm một âm tiết ngắn gần như «iz»."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "I have two books.",
+          "vi": "Tôi có hai quyển sách."
+        },
+        {
+          "en": "She reads every day.",
+          "vi": "Cô ấy đọc sách mỗi ngày."
+        },
+        {
+          "en": "Two buses stop here.",
+          "vi": "Có hai chiếc xe buýt dừng ở đây."
+        }
+      ]
+    },
+    {
+      "heading": "Đọc to và nghe lại đuôi từ",
+      "points": [
+        "Đọc từng cặp *book → books* (sách), *read → reads* (đọc), *bus → buses* (xe buýt). Sau đó đọc cả ba câu phía trên.",
+        "Nghe xem có kéo dài được âm /s/ hoặc /z/ mà không thêm tiếng đệm không. Với *buses*, giữ âm tiết thêm ở cuối.",
+        "Chọn theo **âm** đứng trước đuôi. Sau các âm như /s/, /z/ hoặc /ʃ/ (âm cuối của *wash*, rửa), thường có /ɪz/. Với những âm còn lại, /s/ theo âm không rung như /k/, còn /z/ theo âm có rung như /d/ hoặc nguyên âm."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Đuôi trong từ *books* đọc thế nào?",
+      "options": [
+        "/ɪz/",
+        "/z/",
+        "/s/"
+      ],
+      "answer": 2,
+      "explain": "Âm /k/ đứng trước đuôi là âm không rung nên đuôi đọc /s/."
+    },
+    {
+      "prompt": "Chọn câu nói về thói quen hiện tại của cô ấy.",
+      "options": [
+        "She reads every day.",
+        "She read every day.",
+        "She reading every day."
+      ],
+      "answer": 0,
+      "explain": "Reads có đuôi ngôi thứ ba ở hiện tại đơn."
+    },
+    {
+      "prompt": "Từ nào có thêm một âm tiết do đuôi -s/-es?",
+      "options": [
+        "books",
+        "buses",
+        "reads"
+      ],
+      "answer": 1,
+      "explain": "Buses có thêm âm tiết /ɪz/ vì bus vốn kết thúc bằng /s/."
+    },
+    {
+      "prompt": "Muốn chọn /s/, /z/ hay /ɪz/, bạn nên nghe gì?",
+      "options": [
+        "Âm đầu từ",
+        "Âm ngay trước đuôi",
+        "Từ ngay sau từ đó"
+      ],
+      "answer": 1,
+      "explain": "Âm ngay trước đuôi quyết định cách đọc trong các mẫu này."
+    }
+  ],
+  "related": [
+    "articles-plurals",
+    "present-simple"
+  ]
+}

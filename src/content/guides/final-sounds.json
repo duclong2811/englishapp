@@ -1,0 +1,113 @@
+{
+  "id": "final-sounds",
+  "category": "mistakes",
+  "title": "Làm sao giữ âm cuối tiếng Anh khi nói?",
+  "summary": "Tập giữ phụ âm và cụm âm ở cuối từ mà không chèn tiếng đệm, rồi tự kiểm tra bằng cách đọc to.",
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Vì sao dễ nhầm?",
+      "body": [
+        "Trong tiếng Việt, cuối âm tiết chỉ có một số phụ âm và không có chuỗi phụ âm cuối như trong *next* (tiếp theo). Khi nói tiếng Anh, người học có thể quen bỏ một âm hoặc thêm tiếng đệm để dễ đọc. Hai cách đó có thể làm người nghe nhận nhầm từ."
+      ]
+    },
+    {
+      "heading": "So sánh cách sai và cách sửa",
+      "table": {
+        "head": [
+          "Sai",
+          "Đúng",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Đọc *rice* như *rye*, mất /s/.",
+            "*rice* (cơm, gạo), giữ /s/.",
+            "Đưa đầu lưỡi gần lợi trên, để hơi đi qua thành tiếng xì nhẹ."
+          ],
+          [
+            "Đọc *book* rồi thêm tiếng «ơ».",
+            "*book* (sách), dừng sau /k/.",
+            "Nâng phần sau lưỡi lên để chặn hơi rồi kết thúc từ."
+          ],
+          [
+            "Đọc *next* mất /t/ khi tập chậm.",
+            "*next* (tiếp theo), giữ cụm /kst/.",
+            "Đi từ âm /k/ ở phía sau miệng sang tiếng xì /s/, rồi đưa đầu lưỡi lên lợi cho /t/."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "I like rice.",
+          "vi": "Tôi thích ăn cơm."
+        },
+        {
+          "en": "This book is mine.",
+          "vi": "Quyển sách này là của tôi."
+        },
+        {
+          "en": "Take the next bus.",
+          "vi": "Hãy đi chuyến xe buýt tiếp theo."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B2) — giữ âm cuối khi đọc cả câu",
+      "points": [
+        "Đọc to *rice* (cơm), *book* (sách) và *next* (tiếp theo) từng từ một, mỗi từ hai lần, sau đó đọc ba câu phía trên.",
+        "Thu âm lượt thứ hai và nghe xem có tiếng «ơ» chen sau *book* hoặc giữa các âm của *next* không.",
+        "Với /k/ và /t/, bạn không cần cố bật hơi mạnh. Khi tập chậm, chú ý miệng có khép ở đúng vị trí trước khi chuyển sang từ kế tiếp không."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Âm nào cần giữ ở cuối từ *rice*?",
+      "options": [
+        "/z/",
+        "/s/",
+        "/t/"
+      ],
+      "answer": 1,
+      "explain": "Rice kết thúc bằng /s/, âm xì không rung cổ."
+    },
+    {
+      "prompt": "Bạn hay thêm «ơ» sau *book*. Nên sửa thế nào?",
+      "options": [
+        "Dừng từ sau /k/",
+        "Bỏ /k/",
+        "Đọc «ơ» to hơn"
+      ],
+      "answer": 0,
+      "explain": "Dừng sau /k/ giúp giữ đúng từ mà không thêm một âm tiết."
+    },
+    {
+      "prompt": "Cụm âm cuối của *next* khi đọc cẩn thận là gì?",
+      "options": [
+        "/ks/",
+        "/st/",
+        "/kst/"
+      ],
+      "answer": 2,
+      "explain": "Next có /k/, /s/ rồi /t/ ở cuối."
+    },
+    {
+      "prompt": "Giữ âm tắc cuối có bắt buộc phải bật hơi mạnh không?",
+      "options": [
+        "Có, ở mọi từ",
+        "Không, hãy chú ý vị trí khép của miệng",
+        "Có, nhưng chỉ với /k/"
+      ],
+      "answer": 1,
+      "explain": "Âm tắc cuối có thể được tạo mà không phát ra luồng hơi bật rõ."
+    }
+  ],
+  "related": []
+}

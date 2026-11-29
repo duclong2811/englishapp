@@ -1,0 +1,108 @@
+{
+  "id": "word-stress",
+  "category": "mistakes",
+  "title": "Nhấn âm tiết nào để từ tiếng Anh dễ nghe hơn?",
+  "summary": "Nghe ra âm tiết được nhấn, đọc bớt đều giữa các âm tiết và nhận ra một cặp từ đổi trọng âm theo cách dùng.",
+  "levels": [
+    "A2",
+    "B1",
+    "B2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Vì sao dễ nhầm?",
+      "body": [
+        "Trong tiếng Việt, mỗi âm tiết mang thanh điệu, như «ma» và «má» có thể khác nghĩa. Trong tiếng Anh, trọng âm của từ nhiều âm tiết làm một âm tiết nổi bật hơn âm tiết khác. Nếu đặt thanh giống tiếng Việt lên tiếng Anh hoặc đọc mọi âm tiết mạnh như nhau, bạn dễ làm nổi bật nhầm chỗ."
+      ]
+    },
+    {
+      "heading": "So sánh cách sai và cách sửa",
+      "table": {
+        "head": [
+          "Sai",
+          "Đúng",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Nhấn *HO-tel*.",
+            "*ho-TEL* (khách sạn).",
+            "Kéo nhẹ và làm rõ phần TEL."
+          ],
+          [
+            "Nhấn *beau-ti-FUL*.",
+            "*BEAU-ti-ful* (đẹp).",
+            "Làm nổi phần đầu, nhẹ hơn ở hai phần sau."
+          ],
+          [
+            "Nói *re-CORD* khi muốn nói đến một bản ghi.",
+            "*RE-cord* (bản ghi).",
+            "Ở cặp này, cách đọc danh từ nhấn đầu, động từ nhấn sau."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The hotel is near the beach.",
+          "vi": "Khách sạn ở gần bãi biển."
+        },
+        {
+          "en": "That's a beautiful dress.",
+          "vi": "Chiếc váy đó đẹp quá."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B2) — đọc record theo vai trò trong câu",
+      "points": [
+        "Đọc hai câu *Keep a record of your hours* (Hãy ghi lại số giờ của bạn) và *Please record the call* (Làm ơn ghi âm cuộc gọi). Vỗ nhẹ ở **RE** trong câu đầu và ở **CORD** trong câu sau.",
+        "Khi tra IPA, dấu **ˈ** đặt ngay trước âm tiết nhấn chính. Ví dụ `/hoʊˈtel/` là một cách ghi âm của *hotel*, nhấn vào phần sau dấu.",
+        "Thu một lượt, rồi nghe xem mỗi từ có một nhịp nổi hơn không. Với từ mới, tra riêng thay vì áp cách nhấn của *record* cho mọi từ."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Âm tiết nào được nhấn trong *hotel*?",
+      "options": [
+        "Âm tiết đầu",
+        "Âm tiết thứ hai",
+        "Hai âm tiết bằng nhau"
+      ],
+      "answer": 1,
+      "explain": "Hotel có trọng âm chính ở âm tiết thứ hai."
+    },
+    {
+      "prompt": "Trong IPA, dấu ˈ nằm ở đâu?",
+      "options": [
+        "Ngay trước âm tiết nhấn",
+        "Ngay sau từ",
+        "Chỉ trước âm cuối"
+      ],
+      "answer": 0,
+      "explain": "Dấu ˈ đứng ngay trước âm tiết mang trọng âm chính."
+    },
+    {
+      "prompt": "Trong *Please record the call*, phần nào được nhấn ở record?",
+      "options": [
+        "RE",
+        "Cả hai bằng nhau",
+        "CORD"
+      ],
+      "answer": 2,
+      "explain": "Record là động từ trong câu này nên nhấn âm tiết sau."
+    },
+    {
+      "prompt": "Bạn nên xử lý thế nào khi gặp một từ mới có hai âm tiết?",
+      "options": [
+        "Luôn nhấn âm đầu",
+        "Tra cách đọc của chính từ đó",
+        "Áp dấu tiếng Việt vào âm cuối"
+      ],
+      "answer": 1,
+      "explain": "Vị trí trọng âm thay đổi theo từ nên cần nghe hoặc tra cách đọc."
+    }
+  ],
+  "related": []
+}

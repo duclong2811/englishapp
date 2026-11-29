@@ -1,0 +1,115 @@
+{
+  "id": "literal-translation",
+  "category": "mistakes",
+  "title": "Làm sao tránh dịch từng chữ từ tiếng Việt?",
+  "summary": "Nhận ra ba cụm dễ dịch sát chữ, chọn cách nói tự nhiên và tập thay từ trong cả cụm khi đọc to.",
+  "levels": [
+    "A2",
+    "B1",
+    "B2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Vì sao dễ nhầm?",
+      "body": [
+        "Một ý có thể được diễn đạt bằng cấu trúc khác trong hai ngôn ngữ. Tiếng Việt nói «rất thích» và «đi bằng xe buýt», nhưng vị trí của từ chỉ mức độ và giới từ trong tiếng Anh không nhất thiết bám từng chữ tiếng Việt."
+      ]
+    },
+    {
+      "heading": "So sánh cách sai và cách sửa",
+      "table": {
+        "head": [
+          "Sai",
+          "Đúng",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "*I very like this song.*",
+            "*I really like this song.*",
+            "Dùng really trước like để diễn đạt «rất thích»."
+          ],
+          [
+            "*I go to school by the bus* khi chỉ nói cách đi.",
+            "*I go to school by bus.*",
+            "Khi chỉ phương tiện với by, dùng cụm by bus."
+          ],
+          [
+            "*I am agree with you.*",
+            "*I agree with you.*",
+            "Agree đã là động từ nên không thêm am vào mẫu này."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "I really like this song.",
+          "vi": "Tôi rất thích bài hát này."
+        },
+        {
+          "en": "I go to school by bus.",
+          "vi": "Tôi đi học bằng xe buýt."
+        },
+        {
+          "en": "I agree with you.",
+          "vi": "Tôi đồng ý với bạn."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B2) — giữ cả cụm và đổi một chi tiết",
+      "points": [
+        "Đọc ba câu đúng ở trên. Che phần tiếng Anh rồi nhìn bản dịch và thử nói lại từng câu.",
+        "Đọc *I go to work by bike* (Tôi đi làm bằng xe đạp) rồi *I'm on the bus now* (Tôi đang ở trên xe buýt). Câu đầu nói cách đi, câu sau nói bạn đang ở đâu.",
+        "Đổi *this song* thành *this book* (quyển sách này) và đọc lại cả câu. Giữ *really like* là một cụm thay vì ráp từng từ theo trật tự tiếng Việt."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Chọn câu tự nhiên cho «Tôi rất thích bài hát này».",
+      "options": [
+        "I very like this song.",
+        "I like very this song.",
+        "I really like this song."
+      ],
+      "answer": 2,
+      "explain": "Really có thể đứng ngay trước like để diễn đạt mức độ thích."
+    },
+    {
+      "prompt": "Câu nào chỉ cách đi học bằng xe buýt?",
+      "options": [
+        "I go to school by bus.",
+        "I go to school by the bus.",
+        "I go to school by a bus."
+      ],
+      "answer": 0,
+      "explain": "By bus là cụm dùng khi nói đến phương tiện đi lại."
+    },
+    {
+      "prompt": "Chọn câu có nghĩa «Tôi đồng ý với bạn».",
+      "options": [
+        "I am agree with you.",
+        "I agree with you.",
+        "I agree to you."
+      ],
+      "answer": 1,
+      "explain": "Agree là động từ chính và agree with you là cụm đúng ở đây."
+    },
+    {
+      "prompt": "Bạn đang gọi từ trên xe buýt và muốn nói mình đang ở đó. Câu nào phù hợp?",
+      "options": [
+        "I'm by bus now.",
+        "I go to work by bus.",
+        "I'm on the bus now."
+      ],
+      "answer": 2,
+      "explain": "On the bus chỉ nơi bạn đang có mặt."
+    }
+  ],
+  "related": [
+    "be-present",
+    "present-simple"
+  ]
+}
