@@ -1,0 +1,108 @@
+{
+  "id": "hear-vs-listen",
+  "category": "words",
+  "title": "Hear hay listen khi nói «nghe»?",
+  "summary": "Phân biệt việc nhận ra âm thanh với việc chú ý nghe, rồi dùng đúng listen to khi nêu người hoặc thứ bạn nghe.",
+  "levels": [
+    "A1",
+    "A2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "So sánh nhanh",
+      "table": {
+        "head": [
+          "Từ",
+          "Khi nào dùng",
+          "Cụm thường gặp"
+        ],
+        "rows": [
+          [
+            "*hear*",
+            "Nhận được âm thanh.",
+            "*hear a noise* (nghe thấy tiếng động)"
+          ],
+          [
+            "*listen*",
+            "Chú ý nghe.",
+            "*listen to music* (nghe nhạc)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ví dụ trong đời sống",
+      "examples": [
+        {
+          "en": "I can hear the rain.",
+          "vi": "Tôi nghe thấy tiếng mưa."
+        },
+        {
+          "en": "I listen to music on the bus.",
+          "vi": "Tôi nghe nhạc trên xe buýt."
+        }
+      ]
+    },
+    {
+      "heading": "Có thể chú ý nghe mà vẫn không nghe thấy",
+      "body": [
+        "Hai từ có thể xuất hiện trong cùng một câu. Dùng **listen to** khi nói rõ bạn nghe ai hoặc nghe gì. Nếu đứng một mình, **listen** không cần *to*."
+      ],
+      "examples": [
+        {
+          "en": "I was listening, but I couldn't hear you.",
+          "vi": "Tôi có chú ý nghe mà vẫn không nghe thấy bạn nói."
+        },
+        {
+          "en": "Listen! I can hear the rain.",
+          "vi": "Nghe kìa! Tôi nghe thấy tiếng mưa."
+        }
+      ],
+      "tip": "Thử hỏi mình đang nói về việc tập trung nghe hay về âm thanh tai có nghe thấy được."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Không mở nhạc, bạn bỗng nghe thấy tiếng gõ. Điền *I can ___ a noise.*",
+      "options": [
+        "hear",
+        "listen",
+        "listen at"
+      ],
+      "answer": 0,
+      "explain": "Hear diễn đạt việc âm thanh lọt vào tai và bạn nghe thấy."
+    },
+    {
+      "prompt": "Chọn câu nói bạn thường chủ động nghe nhạc trên xe buýt.",
+      "options": [
+        "I listen music on the bus.",
+        "I listen at music on the bus.",
+        "I listen to music on the bus."
+      ],
+      "answer": 2,
+      "explain": "Dùng listen to trước thứ bạn chú ý nghe."
+    },
+    {
+      "prompt": "Bạn muốn cả nhóm chú ý nghe trước khi nói tiếp. Chọn lời nhắc.",
+      "options": [
+        "Hear me at!",
+        "Listen, please.",
+        "Listen to, please."
+      ],
+      "answer": 1,
+      "explain": "Listen có thể đứng một mình khi không nêu đối tượng."
+    },
+    {
+      "prompt": "Bạn đã chú ý nghe nhưng âm thanh quá nhỏ. Điền *I was listening, but I couldn't ___ you.*",
+      "options": [
+        "listen",
+        "listen to",
+        "hear"
+      ],
+      "answer": 2,
+      "explain": "Couldn't hear nói rằng bạn không nghe thấy tiếng người kia."
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,108 @@
+{
+  "id": "bored-vs-boring",
+  "category": "words",
+  "title": "Bored hay boring khi thấy chán?",
+  "summary": "Chọn bored để nói cảm giác chán và boring để nói người, việc hoặc vật làm người khác thấy chán.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "So sánh nhanh",
+      "table": {
+        "head": [
+          "Từ",
+          "Khi nào dùng",
+          "Cụm thường gặp"
+        ],
+        "rows": [
+          [
+            "*bored*",
+            "Cảm thấy chán.",
+            "*feel bored* (thấy chán)"
+          ],
+          [
+            "*boring*",
+            "Làm người khác thấy chán.",
+            "*a boring game* (một trò chơi chán)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ví dụ trong đời sống",
+      "examples": [
+        {
+          "en": "I'm bored. Can we go out?",
+          "vi": "Mình chán quá. Ra ngoài chơi không?"
+        },
+        {
+          "en": "The game was boring.",
+          "vi": "Trò đó chán lắm."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B1) — cùng nói về một người",
+      "body": [
+        "Bạn có thể dùng **bored** và **boring** để nói về người, nhưng ý khác nhau. Nói ai đó **bored** là người đó đang thấy chán. Gọi ai đó **boring** là nhận xét họ làm người khác thấy chán."
+      ],
+      "examples": [
+        {
+          "en": "Ben was bored at the party.",
+          "vi": "Ben thấy chán trong buổi tiệc."
+        },
+        {
+          "en": "Ben is boring when he talks about work.",
+          "vi": "Ben nói chuyện công việc nghe chán lắm."
+        }
+      ],
+      "tip": "Nếu muốn nói mình đang thấy chán, nói *I'm bored*. Câu *I'm boring* là tự nhận mình làm người khác chán."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Bạn đợi lâu và bắt đầu thấy chán. Điền *I'm getting ___.*",
+      "options": [
+        "boring",
+        "bore",
+        "bored"
+      ],
+      "answer": 2,
+      "explain": "Bored mô tả cảm giác của người đang đợi."
+    },
+    {
+      "prompt": "Bộ phim khiến cả nhóm thấy chán. Điền *The film was ___.*",
+      "options": [
+        "boring",
+        "bored",
+        "bore"
+      ],
+      "answer": 0,
+      "explain": "Boring mô tả bộ phim làm người xem chán."
+    },
+    {
+      "prompt": "Câu nào nói Ben thấy chán trong buổi tiệc?",
+      "options": [
+        "Ben was boring at the party.",
+        "Ben was bored at the party.",
+        "The party was boring for everyone."
+      ],
+      "answer": 1,
+      "explain": "Ben was bored nêu cảm giác của chính Ben."
+    },
+    {
+      "prompt": "Bạn nói *My brother is boring when he talks about work*. Ý là gì?",
+      "options": [
+        "Anh tôi thấy chán khi làm việc.",
+        "Anh tôi chán vì người khác nhắc công việc.",
+        "Nghe anh tôi kể chuyện công việc thấy chán."
+      ],
+      "answer": 2,
+      "explain": "Boring nói người nghe thấy chán khi anh ấy kể."
+    }
+  ],
+  "related": []
+}

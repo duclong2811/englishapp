@@ -1,0 +1,107 @@
+{
+  "id": "fun-vs-funny",
+  "category": "words",
+  "title": "Fun hay funny khi nói «vui»?",
+  "summary": "Phân biệt một trải nghiệm thú vị với điều gây cười, và nhận ra khi funny có nghĩa là lạ.",
+  "levels": [
+    "A2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "So sánh nhanh",
+      "table": {
+        "head": [
+          "Từ",
+          "Khi nào dùng",
+          "Cụm thường gặp"
+        ],
+        "rows": [
+          [
+            "*fun*",
+            "Vui, thú vị khi làm hoặc tham gia.",
+            "*have fun* (chơi vui)"
+          ],
+          [
+            "*funny*",
+            "Buồn cười, làm người ta cười.",
+            "*a funny story* (một chuyện buồn cười)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ví dụ trong đời sống",
+      "examples": [
+        {
+          "en": "The game was fun.",
+          "vi": "Chơi trò đó vui lắm."
+        },
+        {
+          "en": "Your story was funny. We all laughed.",
+          "vi": "Chuyện bạn kể buồn cười quá. Ai cũng cười."
+        }
+      ]
+    },
+    {
+      "heading": "Funny đôi khi chỉ điều lạ",
+      "body": [
+        "**Funny** còn có thể nghĩa là **lạ**. Hãy nhìn các từ xung quanh. Nếu người nói nhắc đến mùi hoặc tiếng động khác thường, họ có thể đang nói điều lạ. Trong *a lot of fun*, **fun** là danh từ chỉ niềm vui."
+      ],
+      "examples": [
+        {
+          "en": "There's a funny smell in the kitchen.",
+          "vi": "Trong bếp có mùi gì lạ."
+        },
+        {
+          "en": "We had a lot of fun at the park.",
+          "vi": "Chúng tôi chơi rất vui ở công viên."
+        }
+      ],
+      "tip": "Bạn có thể thấy một hoạt động rất vui dù chẳng có chuyện gì gây cười."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Bạn chơi rất vui dù không có tình huống gây cười. Điền *The game was a lot of ___.*",
+      "options": [
+        "funny",
+        "fun",
+        "a fun"
+      ],
+      "answer": 1,
+      "explain": "A lot of fun diễn đạt việc chơi rất vui."
+    },
+    {
+      "prompt": "Một câu chuyện làm cả nhóm bật cười. Điền *It was a ___ story.*",
+      "options": [
+        "fun of",
+        "a lot of fun",
+        "funny"
+      ],
+      "answer": 2,
+      "explain": "Funny dùng cho câu chuyện làm người nghe cười."
+    },
+    {
+      "prompt": "Bạn nói *There's a funny smell in the kitchen*. Ở đây funny nghĩa là gì?",
+      "options": [
+        "Lạ",
+        "Thơm",
+        "Buồn cười"
+      ],
+      "answer": 0,
+      "explain": "Với smell trong ngữ cảnh này, funny nghĩa là có mùi khác thường."
+    },
+    {
+      "prompt": "Chọn lời chúc tự nhiên khi bạn mình sắp đi chơi.",
+      "options": [
+        "Have funny!",
+        "Have a fun!",
+        "Have fun!"
+      ],
+      "answer": 2,
+      "explain": "Have fun là lời chúc người kia chơi vui."
+    }
+  ],
+  "related": []
+}
