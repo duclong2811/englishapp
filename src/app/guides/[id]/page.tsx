@@ -52,6 +52,12 @@ export default async function GuidePage({ params }: PageProps<"/guides/[id]">) {
           <span className="text-ink-soft">{g.minutes} phút đọc</span>
         </p>
         <p className="mt-4 text-lg text-ink-soft text-pretty">{g.summary}</p>
+        {g.category === "ielts" ? (
+          <p className="mt-4 rounded-xl border border-line px-4 py-3 text-sm text-ink-soft text-pretty">
+            Tài liệu tự soạn để luyện kỹ năng, không phải tài liệu chính thức của IELTS. Band ghi trên là mức bài này hướng tới, không phải
+            cam kết điểm.
+          </p>
+        ) : null}
       </header>
 
       {g.sections.map((s) => (
