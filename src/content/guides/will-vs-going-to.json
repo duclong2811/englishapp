@@ -59,13 +59,13 @@
   ],
   "quiz": [
     {
-      "prompt": "A: We're out of milk. B: OK, I ___ buy some.",
+      "prompt": "B vừa quyết định đi mua sữa ngay lúc nói. Dùng dạng rút gọn của *will* để điền. *A: We're out of milk. B: OK, I ___ buy some.*",
       "options": [
         "'ll",
         "'m going to"
       ],
       "answer": 0,
-      "explain": "Quyết định ngay lúc nói → will."
+      "explain": "Dạng rút gọn 'll diễn đạt quyết định B vừa đưa ra."
     },
     {
       "prompt": "Bạn đã mua vé và muốn dùng *be going to* để nêu kế hoạch. Điền *We ___ see the concert on Friday.*",

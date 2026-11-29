@@ -41,7 +41,7 @@
       "points": [
         "*in the morning* nhưng *on Monday morning* (có thứ thì dùng on)",
         "*at night* nhưng *in the evening*",
-        "Không dùng giới từ trước *this, next, last, every*: *next week, last year*"
+        "Khi cụm tự chỉ thời điểm, thường không thêm **at**, **on** hoặc **in** trước *this*, *next*, *last* hay *every*, như *next week* (tuần tới) và *last year* (năm ngoái)."
       ],
       "examples": [
         {
@@ -101,7 +101,7 @@
         "on"
       ],
       "answer": 1,
-      "explain": "Trước next không dùng giới từ."
+      "explain": "Next week đã chỉ thời điểm, nên trong câu này không thêm in, on hay at."
     }
   ],
   "related": [
