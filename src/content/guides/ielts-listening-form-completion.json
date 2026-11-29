@@ -1,0 +1,112 @@
+{
+  "id": "ielts-listening-form-completion",
+  "category": "ielts",
+  "title": "IELTS Listening: điền biểu mẫu gọn và đúng",
+  "summary": "Luyện đoán loại thông tin còn thiếu, nghe tên hoặc số được sửa và kiểm tra giới hạn từ khi điền biểu mẫu IELTS.",
+  "levels": [
+    "B1",
+    "B2"
+  ],
+  "band": "5.0–6.5",
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Đọc nhãn và giới hạn trước",
+      "body": [
+        "Trong dạng *form completion*, bạn điền những chỗ còn trống trên biểu mẫu. Đọc giới hạn từ hoặc số ở đầu nhóm câu rồi nhìn **nhãn** của từng ô để biết mình đang chờ thông tin gì."
+      ],
+      "table": {
+        "head": [
+          "Nhãn trên mẫu",
+          "Bạn cần nghe"
+        ],
+        "rows": [
+          [
+            "*Family name*",
+            "Họ, có thể kèm đánh vần"
+          ],
+          [
+            "*Locker number*",
+            "Số tủ"
+          ],
+          [
+            "*Items to bring*",
+            "Đồ cần mang, có thể ở số nhiều"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Thử điền phiếu xưởng gốm",
+      "body": [
+        "Phiếu luyện tự soạn của một xưởng gốm có ba ô: *Family name* (họ), *Locker number* (số tủ) và *Items to bring* (đồ cần mang). Với bài này, mỗi ô chỉ nhận **một từ hoặc một số**."
+      ],
+      "examples": [
+        {
+          "en": "My last name is Vale. That's V-A-L-E.",
+          "vi": "Họ tôi là Vale, đánh vần là V-A-L-E."
+        },
+        {
+          "en": "Your locker is fourteen. Sorry, I mean forty.",
+          "vi": "Tủ của bạn là số mười bốn. Xin lỗi, ý tôi là số bốn mươi."
+        },
+        {
+          "en": "Please bring gloves. We have aprons here.",
+          "vi": "Vui lòng mang găng tay. Ở đây chúng tôi có tạp dề."
+        }
+      ]
+    },
+    {
+      "heading": "Nghe xong, kiểm tra ba điều",
+      "points": [
+        "**Đúng người, đúng ô.** Tên của nhân viên không phải họ của người đăng ký.",
+        "**Đúng thông tin cuối cùng.** Khi người nói sửa số, dùng số họ xác nhận sau cùng.",
+        "**Đúng chính tả, số ít hoặc số nhiều và giới hạn.** Đừng thêm đơn vị hay danh từ nếu mẫu đã in sẵn."
+      ],
+      "tip": "Nhờ một người đọc ba câu theo thứ tự trong khi bạn che phần lời thoại. Sau đó đọc lại cùng họ để biết mình nghe nhầm âm hay chọn nhầm thông tin."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền gì vào ô *Family name* trong phiếu xưởng gốm?",
+      "options": [
+        "Vail",
+        "Vale",
+        "My name is Vale"
+      ],
+      "answer": 1,
+      "explain": "Người đăng ký đánh vần họ của mình là V-A-L-E."
+    },
+    {
+      "prompt": "Điền gì vào ô *Locker number*?",
+      "options": [
+        "14",
+        "14 and 40",
+        "40"
+      ],
+      "answer": 2,
+      "explain": "Người nói sửa số tủ từ mười bốn thành bốn mươi."
+    },
+    {
+      "prompt": "Điền gì vào ô *Items to bring*?",
+      "options": [
+        "gloves",
+        "aprons",
+        "bring gloves"
+      ],
+      "answer": 0,
+      "explain": "Xưởng yêu cầu mang găng tay và ô chỉ nhận một từ."
+    },
+    {
+      "prompt": "Một ô hỏi *Number of guests* và sau chỗ trống đã in *people*; đáp án nào gọn đúng dữ liệu nếu bạn nghe sáu người?",
+      "options": [
+        "six people",
+        "people",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "Mẫu đã in đơn vị người nên chỗ trống chỉ cần số 6."
+    }
+  ],
+  "related": []
+}

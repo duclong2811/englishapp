@@ -1,0 +1,121 @@
+{
+  "id": "ielts-listening-overview",
+  "category": "ielts",
+  "title": "IELTS Listening: giữ nhịp từ câu đầu đến câu cuối",
+  "summary": "Nhận biết bốn phần thi Nghe, chuẩn bị trước khi nghe, bắt thông tin đã được sửa và tiếp tục làm bài khi lỡ một câu.",
+  "levels": [
+    "B1",
+    "B2"
+  ],
+  "band": "4.5–6.5",
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Bốn phần nghe khác nhau thế nào?",
+      "body": [
+        "IELTS Listening có **bốn phần**, tổng cộng **40 câu**. Phần nghe kéo dài khoảng **30 phút** và mỗi đoạn chỉ phát **một lần**. Hãy để ý hướng dẫn trên giao diện hoặc phiếu thi bạn dùng."
+      ],
+      "table": {
+        "head": [
+          "Phần",
+          "Ngữ cảnh",
+          "Điều nên chú ý"
+        ],
+        "rows": [
+          [
+            "1",
+            "Hai người nói chuyện về việc thường ngày",
+            "Tên, giờ, số hoặc thông tin đăng ký"
+          ],
+          [
+            "2",
+            "Một người nói về một tình huống đời sống",
+            "Các mốc trong lời giới thiệu hoặc hướng dẫn"
+          ],
+          [
+            "3",
+            "Cuộc trao đổi trong môi trường học tập",
+            "Ai đưa ra ý kiến nào và nhóm chốt điều gì"
+          ],
+          [
+            "4",
+            "Một người trình bày về chủ đề học thuật",
+            "Các ý lớn và ví dụ minh họa"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Đọc câu hỏi trước khi nghe",
+      "points": [
+        "Đọc **hướng dẫn của nhóm câu** để biết phải chọn đáp án hay điền từ.",
+        "Khoanh dấu hiệu giúp nhận ra thông tin, chẳng hạn tên phòng hoặc cụm *meeting time*. Với câu điền từ, đoán trước chỗ trống cần một giờ, một nơi hay một đồ vật.",
+        "Đọc cả cụm quanh chỗ trống. Người nói có thể dùng cách diễn đạt khác với từ trên đề."
+      ]
+    },
+    {
+      "heading": "Theo dõi thông tin được sửa",
+      "examples": [
+        {
+          "en": "We planned to meet at six, but the room is only free at seven. Let's start then.",
+          "vi": "Chúng ta định gặp lúc sáu giờ, nhưng phòng chỉ trống lúc bảy giờ. Vậy bắt đầu lúc đó nhé.",
+          "note": "Nếu câu hỏi hỏi giờ bắt đầu đã chốt, đáp án là bảy giờ."
+        }
+      ],
+      "body": [
+        "Khi nghe *but* hoặc *actually*, đừng vội chốt số vừa nghe. Nghe thêm để xác định người nói đang sửa số cũ hay chỉ bổ sung một chi tiết khác."
+      ]
+    },
+    {
+      "heading": "Tập cách bắt lại nhịp",
+      "points": [
+        "Nếu lỡ một câu, đánh dấu rồi chuyển mắt sang câu kế tiếp để nhận ra tín hiệu mới.",
+        "Sau lượt luyện, nghe lại đoạn quanh câu sai và ghi nguyên nhân cụ thể: chưa nhận ra âm, chốt quá sớm hay đọc sót hướng dẫn."
+      ],
+      "tip": "Khi tự luyện, thử nhờ bạn đọc ví dụ một lần trong lúc bạn che phần chữ. Mở lại lời thoại sau khi đã ghi đáp án."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Câu hỏi ghi *meeting time*. Bạn nên chuẩn bị nghe gì?",
+      "options": [
+        "Một tên riêng",
+        "Một giờ",
+        "Một địa chỉ"
+      ],
+      "answer": 1,
+      "explain": "Cụm này báo hiệu câu hỏi cần giờ hẹn."
+    },
+    {
+      "prompt": "Theo lời thoại trong bài, nhóm sẽ bắt đầu lúc mấy giờ?",
+      "options": [
+        "Six",
+        "Chưa chốt giờ",
+        "Seven"
+      ],
+      "answer": 2,
+      "explain": "Nhóm đổi sang bảy giờ vì đó là lúc phòng trống."
+    },
+    {
+      "prompt": "Bạn lỡ mất câu hiện tại và đoạn nghe vẫn chạy, nên làm gì?",
+      "options": [
+        "Chuyển mắt sang câu kế tiếp",
+        "Tiếp tục nhớ lại câu cũ cho đến khi chắc",
+        "Đợi đến cuối đoạn rồi mới đọc câu kế"
+      ],
+      "answer": 0,
+      "explain": "Chuyển sang câu kế giúp bạn nghe được tín hiệu tiếp theo."
+    },
+    {
+      "prompt": "Khi chữa bài, ghi chú nào giúp bạn luyện đúng lỗi?",
+      "options": [
+        "Phần này quá khó",
+        "Sai ba câu",
+        "Nghe được số đầu nhưng bỏ lỡ lời sửa"
+      ],
+      "answer": 2,
+      "explain": "Ghi chú này chỉ ra chính xác chỗ bạn cần nghe lại."
+    }
+  ],
+  "related": []
+}

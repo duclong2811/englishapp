@@ -1,0 +1,107 @@
+{
+  "id": "ielts-reading-tfng",
+  "category": "ielts",
+  "title": "IELTS Reading: phân biệt False và Not Given",
+  "summary": "Đối chiếu mệnh đề với bằng chứng trong bài, nhận ra chỗ mâu thuẫn và tránh tự điền vào những chi tiết đoạn văn chưa nêu.",
+  "levels": [
+    "B2",
+    "C1"
+  ],
+  "band": "5.5–7.5",
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Ba đáp án khác nhau ở bằng chứng",
+      "table": {
+        "head": [
+          "Chọn",
+          "Khi đoạn đọc"
+        ],
+        "rows": [
+          [
+            "*True*",
+            "Xác nhận đúng ý của mệnh đề."
+          ],
+          [
+            "*False*",
+            "Cho biết điều mâu thuẫn với mệnh đề."
+          ],
+          [
+            "*Not Given*",
+            "Chưa cung cấp đủ thông tin để xác nhận hoặc bác bỏ."
+          ]
+        ]
+      },
+      "body": [
+        "Dạng này hỏi về **thông tin trong bài**. Khi đề hỏi quan điểm của người viết và cho các lựa chọn *Yes*, *No* hoặc *Not Given*, hãy làm theo bộ nhãn của đề đó."
+      ]
+    },
+    {
+      "heading": "Đọc đoạn thử về một vườn trên mái",
+      "examples": [
+        {
+          "en": "A rooftop garden opened at Moss Court in May. Only residents watered the plants on weekdays, while staff covered weekends. The garden grew herbs for the building's kitchen. The report did not record how much the work cost.",
+          "vi": "Một khu vườn trên mái mở cửa ở Moss Court vào tháng Năm. Chỉ cư dân tưới cây vào ngày thường, còn nhân viên phụ trách cuối tuần. Vườn trồng rau thơm cho bếp của tòa nhà. Báo cáo không ghi chi phí thực hiện."
+        }
+      ],
+      "points": [
+        "Tách mệnh đề cần kiểm tra thành **ai, làm gì, khi nào**. Từ chỉ lượng như *all* hay *only* cũng có thể đổi đáp án.",
+        "Tìm bằng chứng có cùng đối tượng. Nếu đoạn chỉ nói về một nhóm hoặc một thời điểm khác, bạn chưa thể kết luận."
+      ]
+    },
+    {
+      "heading": "Nâng cao (C1): thiếu con số không phải bằng không",
+      "examples": [
+        {
+          "en": "The work cost nothing.",
+          "vi": "Công việc không tốn đồng nào.",
+          "note": "Đoạn nói báo cáo không ghi chi phí, nên mức chi bằng không vẫn chưa được xác nhận hay bác bỏ."
+        }
+      ],
+      "tip": "Nếu phân vân giữa *False* và *Not Given*, thử gạch dưới cụm từ trực tiếp bác bỏ mệnh đề. Nếu không tìm được, kiểm tra xem bạn có đang thêm giả định ngoài bài không."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Đoạn Moss Court có xác nhận «Khu vườn mở cửa tháng Năm» không?",
+      "options": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "answer": 0,
+      "explain": "Câu đầu nêu rõ khu vườn mở cửa vào tháng Năm."
+    },
+    {
+      "prompt": "Đánh giá «Nhân viên tưới cây cả trong tuần lẫn cuối tuần».",
+      "options": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "answer": 1,
+      "explain": "Đoạn nói chỉ cư dân tưới ngày thường, còn nhân viên phụ trách cuối tuần."
+    },
+    {
+      "prompt": "Đánh giá «Công việc không tốn đồng nào».",
+      "options": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "answer": 2,
+      "explain": "Báo cáo không nêu chi phí nên không thể kết luận mức chi bằng không."
+    },
+    {
+      "prompt": "Đánh giá «Bếp của tòa nhà dùng rau thơm trong mọi bữa trưa».",
+      "options": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "answer": 2,
+      "explain": "Đoạn nêu nơi nhận rau thơm nhưng không nói bếp dùng vào những bữa nào."
+    }
+  ],
+  "related": []
+}

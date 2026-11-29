@@ -1,0 +1,104 @@
+{
+  "id": "ielts-reading-skimming-scanning",
+  "category": "ielts",
+  "title": "IELTS Reading: đọc lướt và dò đúng chỗ",
+  "summary": "Biết khi nào cần đọc lướt để nắm ý, khi nào nên dò tên hoặc số và cách đọc kỹ quanh vị trí vừa tìm được.",
+  "levels": [
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "band": "5.0–7.0",
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Hai cách đọc, hai việc khác nhau",
+      "table": {
+        "head": [
+          "Kỹ năng",
+          "Mục đích",
+          "Cách làm"
+        ],
+        "rows": [
+          [
+            "*Skimming* (đọc lướt)",
+            "Nắm chủ đề và hướng triển khai",
+            "Nhìn tiêu đề nếu có, câu mở đoạn và các từ nối như *however*."
+          ],
+          [
+            "*Scanning* (dò thông tin)",
+            "Tìm vị trí của chi tiết cần trả lời",
+            "Dò tên, số, mốc thời gian hoặc cụm có nghĩa tương đương."
+          ]
+        ]
+      },
+      "body": [
+        "Cả hai bước giúp bạn tìm đúng chỗ. Sau khi tìm được, **đọc kỹ câu đó và câu bên cạnh** để kiểm tra điều kiện, người thực hiện hoặc sự thay đổi."
+      ]
+    },
+    {
+      "heading": "Thử với một đoạn về tủ mượn đồ",
+      "examples": [
+        {
+          "en": "The Cedar Library now lends tools as well as books. In April, it added six repair kits. Members can keep ordinary tools for a week, but repair kits must come back within two days. Staff check each kit before it goes out again.",
+          "vi": "Thư viện Cedar nay cho mượn cả dụng cụ lẫn sách. Tháng Tư, thư viện bổ sung sáu bộ dụng cụ sửa chữa. Thành viên có thể giữ dụng cụ thường trong một tuần, nhưng phải trả bộ sửa chữa trong vòng hai ngày. Nhân viên kiểm tra từng bộ trước khi cho mượn tiếp."
+        }
+      ],
+      "points": [
+        "Đọc lướt: đoạn giới thiệu **dịch vụ cho mượn dụng cụ** và cách dịch vụ vận hành.",
+        "Dò *April* nếu được hỏi thư viện thêm những gì vào tháng Tư.",
+        "Dò *repair kits* nếu được hỏi hạn trả, rồi đọc cả câu vì có hai thời hạn."
+      ]
+    },
+    {
+      "heading": "Nâng cao (B2–C1): dò ý thay vì chờ đúng chữ",
+      "body": [
+        "Câu hỏi có thể viết *return deadline*, còn đoạn văn viết *must come back within two days*. Hai cách diễn đạt dẫn tới cùng một thông tin. Tên riêng và con số thường dễ nhìn hơn, nhưng với cụm nghĩa tương đương, hãy đọc quanh từ chỉ hành động."
+      ],
+      "tip": "Tự đặt một câu hỏi về ý chính và một câu về chi tiết cho cùng một đoạn, rồi tự chọn cách đọc trước khi tìm đáp án."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Ý chính của đoạn về Cedar Library là gì?",
+      "options": [
+        "Cách sửa những dụng cụ đã hỏng",
+        "Lý do thư viện mua thêm sách",
+        "Dịch vụ cho mượn dụng cụ và quy định đi kèm"
+      ],
+      "answer": 2,
+      "explain": "Cả đoạn nói về dụng cụ cho mượn, hạn trả và việc kiểm tra trước lượt mượn sau."
+    },
+    {
+      "prompt": "Muốn biết thư viện bổ sung gì vào tháng Tư, nên dò gì trước?",
+      "options": [
+        "April",
+        "Members",
+        "a week"
+      ],
+      "answer": 0,
+      "explain": "April đưa bạn thẳng đến câu nêu thứ được bổ sung."
+    },
+    {
+      "prompt": "Thành viên được giữ bộ dụng cụ sửa chữa bao lâu?",
+      "options": [
+        "Một tuần",
+        "Tối đa hai ngày",
+        "Đến hết tháng Tư"
+      ],
+      "answer": 1,
+      "explain": "Vế sau của câu đặt hạn hai ngày riêng cho bộ sửa chữa."
+    },
+    {
+      "prompt": "Trong đoạn này, cụm nào gần nghĩa với *return deadline*?",
+      "options": [
+        "goes out again",
+        "added six repair kits",
+        "must come back within two days"
+      ],
+      "answer": 2,
+      "explain": "Cụm này cho biết hạn phải trả bộ dụng cụ."
+    }
+  ],
+  "related": []
+}
