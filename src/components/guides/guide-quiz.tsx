@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { Explain } from "@/components/grammar/rich-text";
 
 type Q = { prompt: string; options: string[]; answer: number; explain: string };
 
@@ -26,7 +27,7 @@ export function GuideQuiz({ questions }: { questions: Q[] }) {
             <li key={q.prompt}>
               <p className="font-medium text-pretty">
                 <span className="mr-1 text-ink-soft tabular-nums">{i + 1}.</span>
-                {q.prompt}
+                <Explain text={q.prompt} />
               </p>
               <div className="mt-2 flex flex-col gap-2 sm:flex-row sm:flex-wrap">
                 {q.options.map((o, j) => {
@@ -45,7 +46,7 @@ export function GuideQuiz({ questions }: { questions: Q[] }) {
                             : "border-line hover:border-accent disabled:opacity-60"
                       }`}
                     >
-                      <span lang="en">{o}</span>
+                      <Explain text={o} />
                     </button>
                   );
                 })}
@@ -53,7 +54,9 @@ export function GuideQuiz({ questions }: { questions: Q[] }) {
               {p !== null ? (
                 <p className={`mt-2 text-sm text-pretty ${p === q.answer ? "text-correct" : "text-mistake"}`}>
                   {p === q.answer ? "Đúng. " : "Chưa đúng. "}
-                  <span className="text-ink">{q.explain}</span>
+                  <span className="text-ink">
+                    <Explain text={q.explain} />
+                  </span>
                 </p>
               ) : null}
             </li>

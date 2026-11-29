@@ -21,8 +21,11 @@ export async function generateMetadata({ params }: PageProps<"/guides/[id]">): P
   return { title: g?.title ?? "Cẩm nang", description: g?.summary };
 }
 
-/** Drop any "→ …" gloss so only the English sentence is read aloud. */
-const speakText = (en: string) => en.replace(/\s*→.*$/, "");
+/** "Wrong → Right" examples: show the wrong one struck through and read only the right one aloud. */
+function splitFix(en: string) {
+  const i = en.lastIndexOf("→");
+  return i < 0 ? { wrong: null, right: en } : { wrong: en.slice(0, i).trim(), right: en.slice(i + 1).trim() };
+}
 
 export default async function GuidePage({ params }: PageProps<"/guides/[id]">) {
   const g = getGuide((await params).id);
@@ -105,18 +108,32 @@ export default async function GuidePage({ params }: PageProps<"/guides/[id]">) {
           ) : null}
           {s.examples ? (
             <ul className="mt-4 flex flex-col gap-3">
-              {s.examples.map((e) => (
-                <li key={e.en} className="flex items-start gap-3 border-l-2 border-accent pl-3">
-                  <span className="min-w-0 flex-1">
-                    <span className="en block text-lg text-pretty" lang="en">
-                      {e.en}
+              {s.examples.map((e) => {
+                const { wrong, right } = splitFix(e.en);
+                return (
+                  <li key={e.en} className="flex items-start gap-3 border-l-2 border-accent pl-3">
+                    <span className="min-w-0 flex-1">
+                      {wrong ? (
+                        <span className="en block text-pretty text-mistake line-through decoration-1" lang="en">
+                          <span className="sr-only">Sai: </span>
+                          {wrong}
+                        </span>
+                      ) : null}
+                      <span className="en block text-lg text-pretty" lang="en">
+                        {wrong ? <span className="sr-only">Đúng: </span> : null}
+                        {right}
+                      </span>
+                      <span className="block text-ink-soft text-pretty">{e.vi}</span>
+                      {e.note ? (
+                        <span className="mt-0.5 block text-sm text-pretty">
+                          <Explain text={e.note} />
+                        </span>
+                      ) : null}
                     </span>
-                    <span className="block text-ink-soft text-pretty">{e.vi}</span>
-                    {e.note ? <span className="mt-0.5 block text-sm text-pretty">{e.note}</span> : null}
-                  </span>
-                  <SpeakButton text={speakText(e.en)} compact />
-                </li>
-              ))}
+                    <SpeakButton text={right} compact />
+                  </li>
+                );
+              })}
             </ul>
           ) : null}
           {s.tip ? (
