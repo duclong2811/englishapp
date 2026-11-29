@@ -1,0 +1,107 @@
+{
+  "id": "some-vs-any",
+  "category": "grammar",
+  "title": "Khi nào dùng some, khi nào dùng any?",
+  "summary": "Chọn some hoặc any khi nói về một lượng chưa rõ, rồi nhận ra vì sao lời mời và lời xin thường dùng some.",
+  "levels": [
+    "A1",
+    "A2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "Nói về một lượng chưa rõ",
+      "body": [
+        "Dùng **some** hoặc **any** với danh từ số nhiều như *apples* (táo) và với danh từ không đếm được như *water* (nước). Khi nói có một ít hoặc có một số, thường dùng **some** trong câu khẳng định."
+      ],
+      "examples": [
+        {
+          "en": "We have some apples.",
+          "vi": "Chúng ta có vài quả táo."
+        },
+        {
+          "en": "There is some water in the cup.",
+          "vi": "Có một ít nước trong cốc."
+        }
+      ]
+    },
+    {
+      "heading": "Hỏi có không và nói không có",
+      "body": [
+        "Dùng **any** trong câu hỏi khi bạn chưa biết có hay không. Trong câu phủ định với *not*, **any** cho biết không có chút nào hoặc không có cái nào."
+      ],
+      "examples": [
+        {
+          "en": "Do we have any apples?",
+          "vi": "Chúng ta có táo không?"
+        },
+        {
+          "en": "We don't have any water.",
+          "vi": "Chúng ta không có nước."
+        }
+      ]
+    },
+    {
+      "heading": "Lời mời và lời xin dùng some",
+      "body": [
+        "Khi mời ai dùng thứ mình có, hoặc xin một ít thứ gì, bạn thường dùng **some** dù câu có dấu hỏi."
+      ],
+      "examples": [
+        {
+          "en": "Would you like some tea?",
+          "vi": "Bạn có muốn dùng chút trà không?"
+        },
+        {
+          "en": "Can I have some water?",
+          "vi": "Cho tôi xin một ít nước được không?"
+        }
+      ],
+      "tip": "Nhìn mục đích của câu hỏi. Bạn đang kiểm tra xem có hay không, hay đang mời hoặc xin?"
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Chọn từ thích hợp cho câu *I have ___ eggs.*",
+      "options": [
+        "any",
+        "some",
+        "a"
+      ],
+      "answer": 1,
+      "explain": "Câu khẳng định nói có một số quả trứng, nên dùng some."
+    },
+    {
+      "prompt": "Bạn chưa biết trong cốc có sữa không. Chọn *Is there ___ milk in the cup?*",
+      "options": [
+        "some",
+        "a",
+        "any"
+      ],
+      "answer": 2,
+      "explain": "Câu hỏi chỉ để biết có sữa hay không, nên dùng any."
+    },
+    {
+      "prompt": "Bạn đang mời khách ăn bánh mì. Chọn *Would you like ___ bread?*",
+      "options": [
+        "some",
+        "any",
+        "an"
+      ],
+      "answer": 0,
+      "explain": "Lời mời một ít bánh mì thường dùng some."
+    },
+    {
+      "prompt": "Chọn câu có nghĩa «Chúng ta không có táo».",
+      "options": [
+        "We have some apples.",
+        "Do we have any apples?",
+        "We don't have any apples."
+      ],
+      "answer": 2,
+      "explain": "Don't have any nói rằng không có quả táo nào."
+    }
+  ],
+  "related": [
+    "some-any"
+  ]
+}
