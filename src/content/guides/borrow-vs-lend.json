@@ -1,0 +1,107 @@
+{
+  "id": "borrow-vs-lend",
+  "category": "words",
+  "title": "Borrow hay lend khi mượn đồ?",
+  "summary": "Nhìn xem ai nhận đồ và ai đưa đồ để chọn borrow hoặc lend, rồi nói đúng người cho mượn và người mượn.",
+  "levels": [
+    "A2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "So sánh nhanh",
+      "table": {
+        "head": [
+          "Từ",
+          "Khi nào dùng",
+          "Cụm thường gặp"
+        ],
+        "rows": [
+          [
+            "*borrow*",
+            "Người mượn nhận đồ để dùng rồi trả.",
+            "*borrow a pen from Lan* (mượn bút của Lan)"
+          ],
+          [
+            "*lend*",
+            "Người cho mượn đưa đồ để người khác dùng rồi trả.",
+            "*lend a pen to Mai* (cho Mai mượn bút)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ví dụ trong đời sống",
+      "examples": [
+        {
+          "en": "Can I borrow your pen?",
+          "vi": "Cho mình mượn bút của bạn được không?"
+        },
+        {
+          "en": "Can you lend me your pen?",
+          "vi": "Bạn cho mình mượn bút được không?"
+        }
+      ]
+    },
+    {
+      "heading": "Một chiếc bút, hai cách kể",
+      "body": [
+        "Khi nói ai cho bạn mượn, dùng **borrow something from someone**. Khi kể mình đưa đồ cho ai mượn, dùng **lend someone something** hoặc **lend something to someone**. Dạng quá khứ của *lend* là **lent**."
+      ],
+      "examples": [
+        {
+          "en": "Mai borrowed a book from Lan.",
+          "vi": "Mai mượn một quyển sách của Lan."
+        },
+        {
+          "en": "Lan lent a book to Mai.",
+          "vi": "Lan cho Mai mượn một quyển sách."
+        }
+      ],
+      "tip": "Xác định chủ ngữ trước. Mai nhận sách nên Mai dùng borrow. Lan đưa sách nên Lan dùng lend."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Bạn cần dùng bút của người bên cạnh. Điền *Can I ___ your pen?*",
+      "options": [
+        "lend",
+        "borrow",
+        "lent"
+      ],
+      "answer": 1,
+      "explain": "Chủ ngữ I là người nhận bút để mượn."
+    },
+    {
+      "prompt": "Hôm qua Lan cho Mai mượn sách. Điền *Lan ___ Mai a book yesterday.*",
+      "options": [
+        "borrowed",
+        "lend",
+        "lent"
+      ],
+      "answer": 2,
+      "explain": "Lan đưa sách cho mượn và yesterday yêu cầu dạng quá khứ lent."
+    },
+    {
+      "prompt": "Chọn giới từ trong *I borrowed a book ___ Lan.*",
+      "options": [
+        "from",
+        "to",
+        "at"
+      ],
+      "answer": 0,
+      "explain": "From chỉ người mà bạn mượn sách của họ."
+    },
+    {
+      "prompt": "Bạn muốn hỏi người kia có thể cho mình mượn ô không. Chọn câu đúng.",
+      "options": [
+        "Can you borrow me your umbrella?",
+        "Can you lend me your umbrella?",
+        "Can I lend your umbrella from you?"
+      ],
+      "answer": 1,
+      "explain": "Trong câu hỏi này, you là người đưa ô cho mượn nên dùng lend."
+    }
+  ],
+  "related": []
+}

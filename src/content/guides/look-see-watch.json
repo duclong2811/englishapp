@@ -1,0 +1,117 @@
+{
+  "id": "look-see-watch",
+  "category": "words",
+  "title": "Look, see hay watch khi nói «nhìn, xem»?",
+  "summary": "Chọn từ phù hợp khi hướng mắt về một vật, nhận ra điều trước mắt hoặc theo dõi một việc đang diễn ra.",
+  "levels": [
+    "A1",
+    "A2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "So sánh nhanh",
+      "table": {
+        "head": [
+          "Từ",
+          "Khi nào dùng",
+          "Cụm thường gặp"
+        ],
+        "rows": [
+          [
+            "*look*",
+            "Hướng mắt về một chỗ.",
+            "*look at the photo* (nhìn bức ảnh)"
+          ],
+          [
+            "*see*",
+            "Nhìn thấy hoặc nhận ra điều trước mắt.",
+            "*see a bird* (thấy một con chim)"
+          ],
+          [
+            "*watch*",
+            "Theo dõi việc gì trong một khoảng thời gian.",
+            "*watch a game* (xem một trận đấu)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ví dụ trong đời sống",
+      "examples": [
+        {
+          "en": "Look at this photo.",
+          "vi": "Nhìn bức ảnh này đi."
+        },
+        {
+          "en": "I can see a bird in the tree.",
+          "vi": "Tôi thấy một con chim trên cây."
+        },
+        {
+          "en": "We watch TV after dinner.",
+          "vi": "Chúng tôi xem tivi sau bữa tối."
+        }
+      ]
+    },
+    {
+      "heading": "Nhìn vào vật nào thì dùng look at",
+      "body": [
+        "Khi nêu vật bạn hướng mắt tới, dùng **look at**. Khi không cần nêu vật đó thì có thể chỉ dùng **look**. Với *see* và *watch*, bạn có thể đặt vật được thấy hoặc được xem ngay sau động từ."
+      ],
+      "examples": [
+        {
+          "en": "Look! There's a bus.",
+          "vi": "Nhìn kìa! Có xe buýt."
+        },
+        {
+          "en": "Can you see the bus?",
+          "vi": "Bạn có thấy xe buýt không?"
+        }
+      ],
+      "tip": "Một câu có thể kể cả hai việc: bạn hướng mắt nhìn, rồi thấy một vật."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Bạn muốn bạn mình hướng mắt về bức ảnh. Điền *___ at this photo.*",
+      "options": [
+        "See",
+        "Look",
+        "Watch"
+      ],
+      "answer": 1,
+      "explain": "Look at dùng khi bảo ai hướng mắt về bức ảnh."
+    },
+    {
+      "prompt": "Bạn đứng cạnh cửa sổ và nhận ra có một con chim. Điền *I can ___ a bird.*",
+      "options": [
+        "look",
+        "look at",
+        "see"
+      ],
+      "answer": 2,
+      "explain": "See diễn đạt việc nhìn thấy con chim."
+    },
+    {
+      "prompt": "Bạn bật tivi để theo dõi cả trận từ đầu đến cuối. Điền *Let's ___ the game.*",
+      "options": [
+        "watch",
+        "look",
+        "look at"
+      ],
+      "answer": 0,
+      "explain": "Watch phù hợp khi theo dõi diễn biến của trận đấu."
+    },
+    {
+      "prompt": "Chọn cách nói «Nhìn bảng đi» trong lớp.",
+      "options": [
+        "Look the board.",
+        "See at the board.",
+        "Look at the board."
+      ],
+      "answer": 2,
+      "explain": "Khi nêu vật được hướng mắt tới, dùng look at."
+    }
+  ],
+  "related": []
+}

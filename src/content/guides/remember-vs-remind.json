@@ -1,0 +1,114 @@
+{
+  "id": "remember-vs-remind",
+  "category": "words",
+  "title": "Remember hay remind khi nói «nhớ, nhắc»?",
+  "summary": "Phân biệt việc tự nhớ với việc ai đó nhắc bạn, rồi dùng đúng mẫu câu khi cần nhớ làm một việc.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "So sánh nhanh",
+      "table": {
+        "head": [
+          "Từ",
+          "Khi nào dùng",
+          "Cụm thường gặp"
+        ],
+        "rows": [
+          [
+            "*remember*",
+            "Tự nhớ một người, một việc hoặc việc cần làm.",
+            "*remember her name* (nhớ tên cô ấy)"
+          ],
+          [
+            "*remind*",
+            "Nhắc ai đó nhớ.",
+            "*remind me to call* (nhắc tôi gọi điện)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ví dụ trong đời sống",
+      "examples": [
+        {
+          "en": "I remember her name.",
+          "vi": "Tôi nhớ tên cô ấy."
+        },
+        {
+          "en": "Can you remind me to call Dad?",
+          "vi": "Bạn nhắc mình gọi cho bố được không?"
+        },
+        {
+          "en": "Remember to close the window.",
+          "vi": "Nhớ đóng cửa sổ nhé."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B1) — nhớ lại hay nhớ để làm?",
+      "body": [
+        "**Remember + V-ing** nói về việc bạn nhớ lại mình đã làm. **Remember + to V** nói về việc bạn nhớ cần làm. Để nhờ ai nhắc mình làm việc gì, dùng **remind + người + to V**."
+      ],
+      "examples": [
+        {
+          "en": "I remember closing the window.",
+          "vi": "Tôi nhớ là mình đã đóng cửa sổ rồi."
+        },
+        {
+          "en": "Please remind me to close the window.",
+          "vi": "Nhắc mình đóng cửa sổ nhé."
+        }
+      ],
+      "tip": "Nếu câu có nghĩa «nhắc ai đó làm gì», hãy kiểm tra đã có từ chỉ người nhận lời nhắc sau remind chưa."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Bạn tự nhớ tên một người. Điền *I ___ her name.*",
+      "options": [
+        "remind",
+        "remember",
+        "remind me"
+      ],
+      "answer": 1,
+      "explain": "Remember diễn đạt việc bạn tự nhớ tên."
+    },
+    {
+      "prompt": "Bạn nhờ bạn mình nhắc gọi cho bố. Điền *Can you ___ me to call Dad?*",
+      "options": [
+        "remember",
+        "remember to",
+        "remind"
+      ],
+      "answer": 2,
+      "explain": "Remind đi với me là người cần được nhắc."
+    },
+    {
+      "prompt": "Câu nào nói bạn nhớ mình đã đóng cửa sổ?",
+      "options": [
+        "I remember closing the window.",
+        "Remember to close the window.",
+        "Please remind me to close the window."
+      ],
+      "answer": 0,
+      "explain": "Remember closing nói về việc đã làm mà bạn nhớ lại."
+    },
+    {
+      "prompt": "Bạn đang dặn người kia nhớ khóa cửa. Điền *Remember ___ the door.*",
+      "options": [
+        "locking",
+        "lock",
+        "to lock"
+      ],
+      "answer": 2,
+      "explain": "Remember to lock nhắc thực hiện một việc cần làm."
+    }
+  ],
+  "related": [
+    "gerund-infinitive-meaning"
+  ]
+}

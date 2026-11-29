@@ -1,8 +1,12 @@
 // Cẩm nang guides. Add the import and list entry when adding a guide.
 import aAnThe from "./a-an-the.json";
+import boredVsBoring from "./bored-vs-boring.json";
+import borrowVsLend from "./borrow-vs-lend.json";
 import comparativesSuperlatives from "./comparatives-superlatives.json";
 import fifteenMinutesADay from "./fifteen-minutes-a-day.json";
+import funVsFunny from "./fun-vs-funny.json";
 import gerundVsInfinitive from "./gerund-vs-infinitive.json";
+import hearVsListen from "./hear-vs-listen.json";
 import ieltsListeningFormCompletion from "./ielts-listening-form-completion.json";
 import ieltsListeningOverview from "./ielts-listening-overview.json";
 import ieltsOverview from "./ielts-overview.json";
@@ -20,6 +24,7 @@ import ieltsWritingTask2 from "./ielts-writing-task-2.json";
 import ieltsWritingTask2QuestionTypes from "./ielts-writing-task-2-question-types.json";
 import ifTypesCompared from "./if-types-compared.json";
 import inOnAtTime from "./in-on-at-time.json";
+import lookSeeWatch from "./look-see-watch.json";
 import makeVsDo from "./make-vs-do.json";
 import muchManyALot from "./much-many-a-lot.json";
 import mustHaveToShould from "./must-have-to-should.json";
@@ -27,6 +32,7 @@ import passiveWhenToUse from "./passive-when-to-use.json";
 import pastSimpleVsContinuous from "./past-simple-vs-continuous.json";
 import presentPerfectVsPastSimple from "./present-perfect-vs-past-simple.json";
 import presentSimpleVsContinuous from "./present-simple-vs-continuous.json";
+import rememberVsRemind from "./remember-vs-remind.json";
 import sayTellSpeakTalk from "./say-tell-speak-talk.json";
 import sinceVsFor from "./since-vs-for.json";
 import someVsAny from "./some-vs-any.json";
@@ -36,4 +42,4 @@ import vietnameseCommonMistakes from "./vietnamese-common-mistakes.json";
 import whoWhichThat from "./who-which-that.json";
 import willVsGoingTo from "./will-vs-going-to.json";
 
-export const guideFiles: unknown[] = [aAnThe, comparativesSuperlatives, fifteenMinutesADay, gerundVsInfinitive, ieltsListeningFormCompletion, ieltsListeningOverview, ieltsOverview, ieltsPronunciationVietnamese, ieltsReadingMatchingHeadings, ieltsReadingSkimmingScanning, ieltsReadingTfng, ieltsSpeakingPart1, ieltsSpeakingPart2, ieltsSpeakingPart3, ieltsStudyPlan, ieltsWritingTask1Charts, ieltsWritingTask1ProcessMap, ieltsWritingTask2, ieltsWritingTask2QuestionTypes, ifTypesCompared, inOnAtTime, makeVsDo, muchManyALot, mustHaveToShould, passiveWhenToUse, pastSimpleVsContinuous, presentPerfectVsPastSimple, presentSimpleVsContinuous, sayTellSpeakTalk, sinceVsFor, someVsAny, spacedRepetition, usedToVsBeUsedTo, vietnameseCommonMistakes, whoWhichThat, willVsGoingTo];
+export const guideFiles: unknown[] = [aAnThe, boredVsBoring, borrowVsLend, comparativesSuperlatives, fifteenMinutesADay, funVsFunny, gerundVsInfinitive, hearVsListen, ieltsListeningFormCompletion, ieltsListeningOverview, ieltsOverview, ieltsPronunciationVietnamese, ieltsReadingMatchingHeadings, ieltsReadingSkimmingScanning, ieltsReadingTfng, ieltsSpeakingPart1, ieltsSpeakingPart2, ieltsSpeakingPart3, ieltsStudyPlan, ieltsWritingTask1Charts, ieltsWritingTask1ProcessMap, ieltsWritingTask2, ieltsWritingTask2QuestionTypes, ifTypesCompared, inOnAtTime, lookSeeWatch, makeVsDo, muchManyALot, mustHaveToShould, passiveWhenToUse, pastSimpleVsContinuous, presentPerfectVsPastSimple, presentSimpleVsContinuous, rememberVsRemind, sayTellSpeakTalk, sinceVsFor, someVsAny, spacedRepetition, usedToVsBeUsedTo, vietnameseCommonMistakes, whoWhichThat, willVsGoingTo];
