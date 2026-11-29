@@ -1,0 +1,122 @@
+{
+  "id": "ielts-writing-task-2-question-types",
+  "category": "ielts",
+  "title": "IELTS Writing Task 2: đọc đúng yêu cầu trước khi lập dàn ý",
+  "summary": "Tách từng yêu cầu trong đề nghị luận, lập dàn ý tương ứng và kiểm tra bài viết đã trả lời mọi phần hay chưa.",
+  "levels": [
+    "B2",
+    "C1"
+  ],
+  "band": "5.5–7.5",
+  "minutes": 5,
+  "sections": [
+    {
+      "heading": "Gạch dưới việc đề yêu cầu bạn làm",
+      "body": [
+        "Trong **IELTS Writing Task 2**, bạn viết ít nhất **250 từ**. Trước khi chọn luận điểm, tách **chủ đề** khỏi **việc phải làm**. Có đề hỏi mức độ đồng ý, có đề yêu cầu bàn hai quan điểm, so sánh lợi và hại, hoặc trả lời hai câu hỏi riêng."
+      ],
+      "table": {
+        "head": [
+          "Yêu cầu",
+          "Dàn ý cần dành chỗ cho"
+        ],
+        "rows": [
+          [
+            "Nêu mức độ đồng ý",
+            "Lập trường rõ và những lý do bảo vệ lập trường đó."
+          ],
+          [
+            "Bàn cả hai phía và nêu ý kiến",
+            "Lý lẽ của mỗi phía và ý kiến của bạn."
+          ],
+          [
+            "Cân nhắc bên nào lớn hơn",
+            "Mặt lợi, mặt hại và cơ sở để kết luận bên nào nặng hơn."
+          ],
+          [
+            "Trả lời hai câu hỏi",
+            "Một câu trả lời riêng cho từng câu hỏi, kể cả khi cùng chủ đề."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cùng một chủ đề, hai nhiệm vụ khác nhau",
+      "examples": [
+        {
+          "en": "Some people want shared workrooms in apartment buildings to stay open in the evening. Others prefer them to close early. Discuss both views and give your own opinion.",
+          "vi": "Một số người muốn phòng làm việc chung trong chung cư mở vào buổi tối. Những người khác muốn phòng đóng cửa sớm. Hãy bàn cả hai quan điểm và nêu ý kiến của bạn."
+        },
+        {
+          "en": "In some apartment buildings, few residents use the shared workroom. Why might this happen, and what could building managers do to encourage more use?",
+          "vi": "Ở một số chung cư, ít cư dân dùng phòng làm việc chung. Vì sao có thể xảy ra tình trạng này, và ban quản lý có thể làm gì để khuyến khích nhiều người dùng hơn?"
+        }
+      ],
+      "points": [
+        "Đề thứ nhất cần lý do ủng hộ **mở muộn**, lý do ủng hộ **đóng sớm** và ý kiến của bạn.",
+        "Đề thứ hai cần **nguyên nhân** và **biện pháp phù hợp với nguyên nhân**. Nếu nguyên nhân là phòng hay kín chỗ, một lịch đặt chỗ công khai có thể giúp cư dân chọn giờ ít người."
+      ]
+    },
+    {
+      "heading": "Nâng cao (C1): nêu rõ cơ sở so sánh",
+      "body": [
+        "Nếu đề hỏi bên lợi hay hại lớn hơn, cho biết bạn đang cân nhắc theo tiêu chí gì, chẳng hạn số người chịu ảnh hưởng hay thời gian tác động. Với yêu cầu chỉ liệt kê lợi và hại, dành đủ chỗ giải thích cả hai mặt và làm theo đúng câu hỏi."
+      ],
+      "examples": [
+        {
+          "en": "Although later hours would increase costs, they would give residents who work until six time to use the room.",
+          "vi": "Dù mở muộn sẽ làm tăng chi phí, việc đó sẽ giúp cư dân làm việc đến sáu giờ có thời gian sử dụng phòng.",
+          "note": "Câu thừa nhận chi phí và nêu lợi ích cụ thể để cân nhắc."
+        }
+      ],
+      "tip": "Trước khi viết, đặt mỗi yêu cầu cạnh đoạn dự kiến trả lời. Nếu một yêu cầu chưa có đoạn hoặc câu nào xử lý, bổ sung vào dàn ý."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Đề về giờ mở cửa yêu cầu bạn làm gì?",
+      "options": [
+        "Chỉ nêu lý do mở muộn",
+        "Bàn lý do của hai phía và nêu ý kiến",
+        "Tìm nguyên nhân ít người dùng phòng"
+      ],
+      "answer": 1,
+      "explain": "Đề yêu cầu bàn hai quan điểm về giờ mở cửa và đưa ra ý kiến riêng."
+    },
+    {
+      "prompt": "Với đề về phòng ít người dùng, dàn ý nào bám đề nhất?",
+      "options": [
+        "Nguyên nhân và biện pháp tương ứng",
+        "So sánh phòng nhỏ với phòng lớn",
+        "Chỉ nêu lợi ích của phòng chung"
+      ],
+      "answer": 0,
+      "explain": "Hai câu hỏi yêu cầu giải thích nguyên nhân và đề xuất cách khuyến khích sử dụng."
+    },
+    {
+      "prompt": "Đề hỏi lợi ích có lớn hơn bất lợi không, bạn còn cần làm gì sau khi nêu cả hai?",
+      "options": [
+        "Đếm xem có bao nhiêu ý ở mỗi bên",
+        "Kể một câu chuyện không liên quan",
+        "Giải thích cơ sở để kết luận bên nào lớn hơn"
+      ],
+      "answer": 2,
+      "explain": "Câu hỏi yêu cầu cân nhắc mức độ chứ không chỉ liệt kê."
+    },
+    {
+      "prompt": "Dàn ý có phần nguyên nhân nhưng chưa có biện pháp, nên sửa thế nào?",
+      "options": [
+        "Thêm biện pháp xử lý nguyên nhân đã nêu",
+        "Bổ sung thêm một nguyên nhân và kết bài",
+        "Đổi sang giải thích quan điểm của hai nhóm"
+      ],
+      "answer": 0,
+      "explain": "Biện pháp là yêu cầu riêng của đề và cần trả lời trực tiếp."
+    }
+  ],
+  "related": [
+    "linking-cause",
+    "linking-contrast",
+    "hedging"
+  ]
+}

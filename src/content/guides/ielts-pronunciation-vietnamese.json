@@ -1,0 +1,106 @@
+{
+  "id": "ielts-pronunciation-vietnamese",
+  "category": "ielts",
+  "title": "IELTS Speaking: luyện phát âm rõ cho người Việt",
+  "summary": "Tự kiểm tra âm cuối, trọng âm của từ và cách chia cụm khi nói, rồi dùng bản ghi âm để sửa từng điểm.",
+  "levels": [
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "band": "5.0–7.0",
+  "minutes": 5,
+  "sections": [
+    {
+      "heading": "Giữ âm cuối để người nghe nhận đúng từ",
+      "body": [
+        "Bắt đầu bằng hai từ gần giống nhau. Nói từng từ chậm rồi đặt vào câu ngắn. Giữ phụ âm cuối hoặc cụm cuối đủ rõ, **không thêm một nguyên âm** ở sau. Với âm tắc cuối, bạn không cần cố bật hơi mạnh."
+      ],
+      "examples": [
+        {
+          "en": "Put the bag on the back seat.",
+          "vi": "Đặt cái túi lên ghế sau.",
+          "note": "Đối chiếu phụ âm cuối của *bag* và *back*."
+        },
+        {
+          "en": "We checked the lights before the show.",
+          "vi": "Chúng tôi kiểm tra đèn trước buổi diễn.",
+          "note": "Giữ đuôi /t/ trong *checked* và /s/ cuối cụm /ts/ trong *lights*."
+        }
+      ]
+    },
+    {
+      "heading": "Đặt trọng âm đúng âm tiết",
+      "body": [
+        "Tra phiên âm hoặc nghe từ điển để biết âm tiết nào được nhấn. Vỗ tay một nhịp ở chỗ nhấn, rồi đọc cả từ liền mạch trong câu."
+      ],
+      "examples": [
+        {
+          "en": "The hotel is next to the station.",
+          "vi": "Khách sạn nằm cạnh nhà ga.",
+          "note": "*Hotel* nhấn âm tiết thứ hai, *station* nhấn âm tiết thứ nhất."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B2–C1): chia cụm theo ý",
+      "body": [
+        "Ngắt nhẹ ở ranh giới giữa các ý. Làm nổi bật từ mang thông tin mới, thay vì nhấn đều mọi từ hoặc dừng giữa các từ đi với nhau."
+      ],
+      "examples": [
+        {
+          "en": "After lunch, we picked up the keys and drove to the lake.",
+          "vi": "Sau bữa trưa, chúng tôi lấy chìa khóa rồi lái xe đến hồ.",
+          "note": "Có thể ngắt nhẹ sau *After lunch*; đọc *picked up the keys* thành một cụm."
+        }
+      ],
+      "tip": "Thu hai bản của cùng một câu. Chọn một điểm cần sửa, chẳng hạn không thêm nguyên âm sau âm cuối, rồi nghe lại hai bản để so sánh."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Bạn hay thêm một tiếng đệm sau phụ âm cuối của *back*, nên tập gì?",
+      "options": [
+        "Dừng từ ngay sau phụ âm cuối",
+        "Kéo dài tiếng đệm cho rõ hơn",
+        "Bỏ luôn phụ âm cuối"
+      ],
+      "answer": 0,
+      "explain": "Kết thúc ở phụ âm giúp giữ cấu tạo của từ mà không sinh thêm âm tiết."
+    },
+    {
+      "prompt": "Đuôi *-ed* trong từ *checked* ở ví dụ được phát âm thế nào?",
+      "options": [
+        "/d/",
+        "/ɪd/",
+        "/t/"
+      ],
+      "answer": 2,
+      "explain": "Sau âm /k/ vô thanh, đuôi này được phát âm là /t/."
+    },
+    {
+      "prompt": "Âm tiết nào được nhấn trong *hotel*?",
+      "options": [
+        "Âm tiết thứ nhất",
+        "Âm tiết thứ hai",
+        "Cả hai mạnh như nhau"
+      ],
+      "answer": 1,
+      "explain": "Trọng âm chính của hotel nằm ở âm tiết thứ hai."
+    },
+    {
+      "prompt": "Nên ngắt nhẹ ở đâu trong câu về chuyến đi đến hồ?",
+      "options": [
+        "Giữa *picked* và *up*",
+        "Giữa *the* và *keys*",
+        "Sau *After lunch*"
+      ],
+      "answer": 2,
+      "explain": "Cụm chỉ thời gian kết thúc ở đó, nên ngắt nhẹ vẫn giữ từng cụm ý trọn vẹn."
+    }
+  ],
+  "related": [
+    "articles-plurals",
+    "past-simple-regular"
+  ]
+}

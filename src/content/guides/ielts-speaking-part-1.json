@@ -1,0 +1,121 @@
+{
+  "id": "ielts-speaking-part-1",
+  "category": "ielts",
+  "title": "IELTS Speaking Part 1: trả lời ngắn mà đủ ý",
+  "summary": "Tập trả lời câu hỏi về đời sống, thêm một chi tiết vừa đủ và chọn thì theo mốc thời gian trong câu hỏi.",
+  "levels": [
+    "B1",
+    "B2"
+  ],
+  "band": "5.0–6.5",
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Trả lời ngay vào ý được hỏi",
+      "body": [
+        "Ở *Speaking Part 1*, bạn trả lời câu hỏi về bản thân và những chủ đề quen thuộc. Hãy nêu **câu trả lời trực tiếp**, rồi thêm một lý do hoặc một chi tiết có thật nếu cần."
+      ],
+      "examples": [
+        {
+          "en": "What do you usually do while waiting for the bus?",
+          "vi": "Bạn thường làm gì trong lúc chờ xe buýt?"
+        },
+        {
+          "en": "I usually read the news on my phone. The next bus often takes ten minutes to arrive.",
+          "vi": "Tôi thường đọc tin tức trên điện thoại. Chuyến xe kế tiếp thường mất mười phút mới đến.",
+          "note": "Câu đầu trả lời câu hỏi, câu sau giải thích vì sao bạn có thời gian đọc."
+        }
+      ]
+    },
+    {
+      "heading": "Chọn thì theo điều bạn muốn nói",
+      "table": {
+        "head": [
+          "Dấu hiệu",
+          "Cách trả lời"
+        ],
+        "rows": [
+          [
+            "*usually* (thường)",
+            "Dùng hiện tại đơn cho thói quen."
+          ],
+          [
+            "*last weekend* (cuối tuần trước)",
+            "Dùng quá khứ đơn khi kể việc đã xảy ra."
+          ],
+          [
+            "*when you were younger* (khi còn nhỏ hơn)",
+            "Dùng quá khứ đơn hoặc *used to* khi kể thói quen cũ."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "I used to walk to the station, but now I take the bus.",
+          "vi": "Trước đây tôi thường đi bộ đến ga, nhưng giờ tôi đi xe buýt."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B2): tránh đoán nghĩa câu hỏi",
+      "body": [
+        "Nếu bạn không nghe rõ, hãy xin nhắc lại bằng một câu ngắn. Nếu đã hiểu câu hỏi, bắt đầu trả lời rồi chọn một chi tiết mà bạn kể được ngay."
+      ],
+      "examples": [
+        {
+          "en": "Could you repeat the question, please?",
+          "vi": "Bạn có thể nhắc lại câu hỏi được không?"
+        }
+      ],
+      "tip": "Ghi âm ba câu trả lời về thói quen đi lại, sau đó nghe xem câu đầu của mỗi câu trả lời đã đi thẳng vào ý được hỏi chưa."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Câu trả lời nào đi thẳng vào câu hỏi «Bạn thường làm gì lúc chờ xe buýt»?",
+      "options": [
+        "Xe buýt là chủ đề rất thú vị.",
+        "Tôi thường đọc tin tức trên điện thoại.",
+        "Tôi sẽ kể bạn nghe về trạm xe buýt."
+      ],
+      "answer": 1,
+      "explain": "Phương án này nêu ngay việc bạn thường làm."
+    },
+    {
+      "prompt": "Câu hỏi nhắc đến *last weekend* và bạn kể một việc đã hoàn tất, nên dùng thì nào?",
+      "options": [
+        "Hiện tại đơn",
+        "Hiện tại hoàn thành",
+        "Quá khứ đơn"
+      ],
+      "answer": 2,
+      "explain": "Cuối tuần trước là một khoảng thời gian đã kết thúc."
+    },
+    {
+      "prompt": "Chi tiết nào nối tự nhiên với câu «Tôi thường đi bộ ra ga»?",
+      "options": [
+        "Ga chỉ cách nhà tôi vài con phố.",
+        "Tôi có một người anh sống ở xa.",
+        "Xe buýt có nhiều màu."
+      ],
+      "answer": 0,
+      "explain": "Khoảng cách đến ga giải thích vì sao bạn thường đi bộ."
+    },
+    {
+      "prompt": "Nếu không nghe rõ câu hỏi, cách nào phù hợp?",
+      "options": [
+        "Trả lời ngay phần mình đoán được",
+        "Chuyển sang chủ đề đã chuẩn bị",
+        "Xin giám khảo nhắc lại câu hỏi"
+      ],
+      "answer": 2,
+      "explain": "Xin nhắc lại giúp bạn hiểu câu hỏi trước khi trả lời."
+    }
+  ],
+  "related": [
+    "present-simple",
+    "frequency-adverbs",
+    "past-simple-regular",
+    "used-to"
+  ]
+}

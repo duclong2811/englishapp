@@ -1,0 +1,123 @@
+{
+  "id": "ielts-writing-task-1-process-map",
+  "category": "ielts",
+  "title": "IELTS Writing Task 1: mô tả quy trình và bản đồ",
+  "summary": "Phân biệt tổng quan quy trình với tổng quan bản đồ, chọn thứ tự mô tả và dùng câu bị động khi cần.",
+  "levels": [
+    "B2",
+    "C1"
+  ],
+  "band": "6.0–7.5",
+  "minutes": 5,
+  "sections": [
+    {
+      "heading": "Chọn tổng quan theo loại hình",
+      "body": [
+        "Trong **IELTS Academic Writing Task 1**, viết ít nhất **150 từ**. Nếu đề cho quy trình, xác định đầu vào, kết quả và đường đi của vật liệu. Nếu đề cho hai bản đồ, xác định các thay đổi chính và phần đáng chú ý được giữ lại."
+      ],
+      "table": {
+        "head": [
+          "Dạng",
+          "Cách nhóm chi tiết"
+        ],
+        "rows": [
+          [
+            "Quy trình",
+            "Đi theo mũi tên, chia công đoạn theo chức năng hoặc theo điểm chuyển."
+          ],
+          [
+            "Bản đồ",
+            "Nhóm theo khu vực hoặc theo thay đổi, rồi đối chiếu cùng một vị trí giữa hai mốc."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Quy trình thử: thu và dùng nước mưa",
+      "body": [
+        "Sơ đồ giả định đi theo thứ tự **mái nhà → lưới lọc lá → bể chứa → luống rau**. Tổng quan có thể nêu rằng nước từ mái được lọc, chứa rồi dùng để tưới. Hãy giữ trình tự mà sơ đồ thể hiện."
+      ],
+      "examples": [
+        {
+          "en": "Rainwater runs off the roof and passes through a screen.",
+          "vi": "Nước mưa chảy khỏi mái và đi qua lưới lọc.",
+          "note": "Dùng chủ động vì câu mô tả chuyển động của nước."
+        },
+        {
+          "en": "The filtered water is stored in a tank before it is sent to the vegetable beds.",
+          "vi": "Nước đã lọc được chứa trong bể trước khi được dẫn đến các luống rau.",
+          "note": "Dùng bị động khi thao tác và đối tượng được xử lý quan trọng hơn người làm."
+        }
+      ]
+    },
+    {
+      "heading": "Bản đồ thử: sân của một trung tâm học tập",
+      "body": [
+        "Trên bản đồ giả định, mốc 2018 có lối vào phía tây, bãi sỏi phía bắc và nhà kho nhỏ ở giữa sân. Đến 2025, vườn thay bãi sỏi, nhà kho được mở rộng và lối vào phía tây giữ nguyên."
+      ],
+      "examples": [
+        {
+          "en": "The gravel area in the north was replaced by a garden, while the entrance remained on the west side.",
+          "vi": "Bãi sỏi phía bắc được thay bằng một khu vườn, còn lối vào vẫn ở phía tây."
+        },
+        {
+          "en": "The shed in the middle of the yard was enlarged.",
+          "vi": "Nhà kho ở giữa sân được mở rộng."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (C1): phân biệt kết quả và suy đoán",
+      "body": [
+        "*Was replaced by* nêu vật mới thay vị trí của vật cũ. *Was moved to* nói chính vật đó được chuyển chỗ. Nếu bản đồ không cho biết mục đích thay đổi, chỉ mô tả những gì bạn thấy."
+      ],
+      "tip": "Đọc lại để kiểm tra mốc thời gian, hướng và quan hệ trước–sau, đồng thời tìm một câu bị động có thể đổi sang chủ động nếu chủ thể thực hiện hành động rõ ràng."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Trong quy trình nước mưa, nước đi qua đâu ngay sau khi rời mái?",
+      "options": [
+        "Bể chứa",
+        "Luống rau",
+        "Lưới lọc lá"
+      ],
+      "answer": 2,
+      "explain": "Mũi tên đầu tiên dẫn nước từ mái sang lưới lọc."
+    },
+    {
+      "prompt": "Câu nào dùng bị động để nói về bước chứa nước?",
+      "options": [
+        "The water is stored in a tank.",
+        "The tank stores water.",
+        "The water runs off the roof."
+      ],
+      "answer": 0,
+      "explain": "Is stored đặt nước ở vị trí chủ ngữ và nhấn thao tác chứa."
+    },
+    {
+      "prompt": "Theo bản đồ, mô tả nào đúng về bãi sỏi?",
+      "options": [
+        "Bãi sỏi được chuyển sang phía tây.",
+        "Khu vườn thay bãi sỏi ở phía bắc.",
+        "Bãi sỏi được mở rộng ở giữa sân."
+      ],
+      "answer": 1,
+      "explain": "Hai bản đồ cho thấy khu vườn nằm đúng vị trí bãi sỏi cũ ở phía bắc."
+    },
+    {
+      "prompt": "Chi tiết nào giữ nguyên qua hai mốc?",
+      "options": [
+        "Nhà kho",
+        "Bãi sỏi",
+        "Lối vào phía tây"
+      ],
+      "answer": 2,
+      "explain": "Lối vào vẫn ở phía tây trong cả hai bản đồ."
+    }
+  ],
+  "related": [
+    "passive-basics",
+    "time-clauses"
+  ]
+}

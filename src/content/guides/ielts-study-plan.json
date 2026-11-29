@@ -1,0 +1,116 @@
+{
+  "id": "ielts-study-plan",
+  "category": "ielts",
+  "title": "IELTS: lập lịch ôn từ lỗi của chính bạn",
+  "summary": "Lập lịch ôn vừa sức từ một lượt tự kiểm tra, chọn lỗi để luyện có chủ đích và dùng lượt kiểm tra lại để điều chỉnh.",
+  "levels": [
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "band": "4.5–7.0",
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Tìm đúng lỗi trước khi chia lịch",
+      "body": [
+        "Chọn một nhiệm vụ ngắn ở mỗi kỹ năng và ghi lại điều đã làm được cùng một lỗi có thể sửa. Đổi nhận xét chung như **đọc chậm** thành việc quan sát được, chẳng hạn tìm đúng đoạn nhưng bỏ sót từ chỉ thời hạn."
+      ],
+      "points": [
+        "Nghe hoặc đọc: ghi câu sai và bằng chứng đã bỏ sót.",
+        "Nói hoặc viết: chọn một chỗ người khác khó hiểu và thử làm lại."
+      ],
+      "examples": [
+        {
+          "en": "I found the right sentence but missed the word ‘before’.",
+          "vi": "Tôi tìm đúng câu nhưng bỏ sót từ ‘trước’."
+        }
+      ]
+    },
+    {
+      "heading": "Xếp lịch mẫu cho tuần bận",
+      "body": [
+        "Đây là một lịch minh họa nếu bạn chỉ rảnh vài buổi ngắn. Hãy thay số buổi hoặc thời lượng theo lịch của mình."
+      ],
+      "table": {
+        "head": [
+          "Buổi",
+          "Việc làm",
+          "Dấu vết để kiểm tra"
+        ],
+        "rows": [
+          [
+            "Thứ Hai, 20 phút",
+            "Luyện một nhóm câu Nghe điền từ",
+            "Ghi lại lúc chốt đáp án trước khi nghe hết"
+          ],
+          [
+            "Thứ Tư, 20 phút",
+            "Luyện dò mốc thời gian khi Đọc",
+            "Gạch dưới cụm làm bằng chứng"
+          ],
+          [
+            "Thứ Sáu, 25 phút",
+            "Viết một tổng quan và thu một câu trả lời Nói",
+            "Giữ bản đầu và bản sửa"
+          ],
+          [
+            "Cuối tuần, 20 phút",
+            "Làm bài mới cùng dạng từng mắc lỗi",
+            "Đối chiếu nguyên nhân sai với buổi trước"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Nâng cao (C1): kiểm tra khả năng áp dụng",
+      "body": [
+        "Chọn bài **chưa làm** để kiểm tra. Nếu bạn chỉ làm đúng ở bài cũ, có thể bạn nhớ đáp án; nếu dùng được cách làm ở bài mới, hãy giữ cách đó và chuyển dần sang lỗi khác."
+      ],
+      "tip": "Sau mỗi tuần, giữ lại một thói quen hiệu quả và đổi một việc chưa giúp bạn sửa lỗi, rồi tiếp tục theo dõi lỗi ấy ở tuần sau."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Ghi chú nào giúp chọn bài luyện cho buổi sau?",
+      "options": [
+        "Reading khó.",
+        "Tìm đúng đoạn nhưng bỏ sót mốc thời gian.",
+        "Tuần này chưa đạt mục tiêu."
+      ],
+      "answer": 1,
+      "explain": "Ghi chú nêu một lỗi cụ thể có thể luyện lại."
+    },
+    {
+      "prompt": "Làm gì sau khi sửa một câu trả lời Nói?",
+      "options": [
+        "Giữ cả bản đầu và bản sửa để so sánh",
+        "Xóa ngay bản đầu và chuyển chủ đề",
+        "Chỉ ghi lại số phút đã luyện"
+      ],
+      "answer": 0,
+      "explain": "Hai bản cho thấy người nghe có dễ hiểu hơn ở chỗ vừa sửa hay không."
+    },
+    {
+      "prompt": "Muốn biết cách làm có áp dụng được không, nên chọn bài nào?",
+      "options": [
+        "Bài cũ đã thuộc đáp án",
+        "Bất kỳ bài khó hơn dù khác dạng",
+        "Một bài mới cùng dạng"
+      ],
+      "answer": 2,
+      "explain": "Bài mới cùng dạng kiểm tra được cách làm mà không dựa vào nhớ đáp án."
+    },
+    {
+      "prompt": "Nếu ít thời gian trong tuần, kế hoạch nào phù hợp nhất?",
+      "options": [
+        "Đặt lịch ngắn và gắn từng buổi với một lỗi cụ thể",
+        "Chờ tới khi có cả ngày rảnh mới luyện",
+        "Làm nhiều dạng trong một buổi và bỏ phần xem lại"
+      ],
+      "answer": 0,
+      "explain": "Lịch ngắn với một mục tiêu rõ giúp bạn biết mình đã sửa được gì."
+    }
+  ],
+  "related": []
+}
