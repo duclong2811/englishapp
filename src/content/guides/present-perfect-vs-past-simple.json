@@ -2,7 +2,7 @@
   "id": "present-perfect-vs-past-simple",
   "category": "grammar",
   "title": "Hiện tại hoàn thành hay quá khứ đơn?",
-  "summary": "Cặp thì người Việt nhầm nhiều nhất. Mẹo: có thời điểm cụ thể trong quá khứ thì dùng quá khứ đơn; còn liên quan đến bây giờ thì dùng hiện tại hoàn thành.",
+  "summary": "Phân biệt việc xảy ra vào một thời điểm đã qua với kinh nghiệm tính đến nay hoặc việc bắt đầu trước đây và vẫn tiếp diễn.",
   "levels": [
     "A2",
     "B1"
@@ -12,7 +12,7 @@
     {
       "heading": "Khác nhau ở đâu?",
       "body": [
-        "Tiếng Việt chỉ cần nói *đã*. Tiếng Anh phải chọn: việc đó **gắn với một lúc đã qua** (quá khứ đơn) hay **còn liên quan đến bây giờ** (hiện tại hoàn thành)."
+        "Khi nêu **lúc một việc xảy ra** trong một khoảng quá khứ đã kết thúc, thường dùng quá khứ đơn. Hiện tại hoàn thành có thể nói về kinh nghiệm đến nay hoặc việc bắt đầu trước đây và vẫn tiếp diễn."
       ],
       "table": {
         "head": [
@@ -21,12 +21,12 @@
         ],
         "rows": [
           [
-            "Thời điểm cụ thể: yesterday, last year, in 2020, ago",
-            "Không nói lúc nào: ever, never, already, yet, just"
+            "Mốc xảy ra của việc đã qua, như *yesterday* (hôm qua).",
+            "Khoảng tính đến nay hoặc mốc bắt đầu, như *since 2020* (từ năm 2020 đến nay)."
           ],
           [
-            "Việc đã xong, chuyện cũ",
-            "Kết quả còn đến bây giờ"
+            "Kể sự việc trong một khoảng quá khứ đã kết thúc.",
+            "Nói về kinh nghiệm đến nay, việc còn tiếp tục hoặc kết quả liên quan đến hiện tại."
           ],
           [
             "*I lost my keys yesterday.*",
@@ -38,15 +38,15 @@
     {
       "heading": "Ba câu hỏi để chọn đúng",
       "points": [
-        "Câu có thời điểm quá khứ cụ thể không (yesterday, last week, ago, when I was young)? Có thì dùng **quá khứ đơn**.",
-        "Câu nói về **kinh nghiệm đến nay** (ever, never, three times)? Dùng **hiện tại hoàn thành**.",
+        "Bạn đang nêu **lúc sự việc xảy ra** trong một khoảng đã qua, như *last week* (tuần trước)? Dùng quá khứ đơn trong mẫu này. Mốc sau **since** chỉ lúc việc **bắt đầu**, nên có thể đi với hiện tại hoàn thành khi việc vẫn tiếp diễn.",
+        "Bạn đang tổng kết **kinh nghiệm đến nay**? Dùng hiện tại hoàn thành, chẳng hạn với *so far* (tính đến nay).",
         "Câu có **for / since** và việc **vẫn đang tiếp diễn**? Dùng **hiện tại hoàn thành**."
       ],
       "examples": [
         {
           "en": "I visited Hue in 2019.",
           "vi": "Tôi đã đến Huế năm 2019.",
-          "note": "Có năm cụ thể → quá khứ đơn."
+          "note": "In 2019 cho biết lúc chuyến đi xảy ra."
         },
         {
           "en": "I've been to Hue twice.",
@@ -56,7 +56,7 @@
         {
           "en": "She has worked here since 2020.",
           "vi": "Cô ấy làm ở đây từ năm 2020.",
-          "note": "Đến giờ vẫn làm → hiện tại hoàn thành."
+          "note": "Since 2020 cho biết lúc cô ấy bắt đầu làm việc, và cô ấy vẫn làm ở đây."
         }
       ]
     },
@@ -74,19 +74,19 @@
           "note": "For + vẫn đang sống → have lived."
         }
       ],
-      "tip": "Hỏi *When…?* thì trả lời bằng quá khứ đơn: *When did you arrive? — I arrived at nine.* Không dùng *When have you arrived?*"
+      "tip": "Khi hỏi **một việc đã xảy ra lúc nào**, dùng quá khứ đơn trong mẫu *When did you arrive? — I arrived at nine.* (Bạn đến lúc mấy giờ? — Tôi đến lúc chín giờ.) Từ *when* cũng dùng được khi hỏi về hiện tại hoặc tương lai."
     }
   ],
   "quiz": [
     {
-      "prompt": "I ___ to Japan three times.",
+      "prompt": "Tính đến nay, tôi đã đến Nhật ba lần. Điền *So far, I ___ to Japan three times.*",
       "options": [
         "have been",
         "went",
         "was"
       ],
       "answer": 0,
-      "explain": "Kinh nghiệm đến nay, không nói lúc nào → have been."
+      "explain": "So far cùng ngữ cảnh tính đến nay khiến have been là lựa chọn phù hợp."
     },
     {
       "prompt": "We ___ the film last night.",
@@ -114,7 +114,7 @@
         "did"
       ],
       "answer": 1,
-      "explain": "When…? → quá khứ đơn."
+      "explain": "Câu hỏi hỏi lúc việc mua điện thoại đã xảy ra, nên dùng did với buy."
     }
   ],
   "related": [

@@ -1,8 +1,8 @@
 {
   "id": "ielts-overview",
   "category": "ielts",
-  "title": "IELTS gồm những gì? Cấp độ nào đạt band mấy?",
-  "summary": "Tổng quan bốn phần thi Nghe, Đọc, Viết, Nói; thời gian, số câu và cách quy đổi tương đối giữa cấp độ CEFR trong app và band IELTS.",
+  "title": "IELTS gồm những gì? Nên luyện kỹ năng nào trước?",
+  "summary": "Nắm thể thức bốn phần thi IELTS và chọn cách luyện theo mục tiêu, điểm từng kỹ năng và những lỗi bạn thường mắc.",
   "levels": [
     "B1",
     "B2",
@@ -28,7 +28,7 @@
           [
             "Reading",
             "60 phút",
-            "3 bài đọc, 40 câu (Academic hoặc General Training)"
+            "3 phần, 40 câu. Academic có ba bài đọc dài. General Training có nhiều văn bản ngắn ở hai phần đầu và một bài dài ở phần cuối."
           ],
           [
             "Writing",
@@ -47,40 +47,17 @@
       ]
     },
     {
-      "heading": "Cấp độ trong app và band IELTS",
+      "heading": "Dùng band để định hướng việc luyện",
       "body": [
-        "Quy đổi dưới đây chỉ mang tính tương đối, để bạn biết nên học cấp nào cho mục tiêu của mình."
-      ],
-      "table": {
-        "head": [
-          "Cấp độ",
-          "Band IELTS tương đối"
-        ],
-        "rows": [
-          [
-            "B1",
-            "4.0–5.0"
-          ],
-          [
-            "B2",
-            "5.5–6.5"
-          ],
-          [
-            "C1",
-            "7.0–8.0"
-          ],
-          [
-            "C2",
-            "8.5–9.0"
-          ]
-        ]
-      }
+        "**Band IELTS** và cấp độ **CEFR** trong app là hai thang khác nhau. Một band mục tiêu không quy định bạn phải học hết một cấp nào trong app.",
+        "Xem kết quả từng kỹ năng và ghi một lỗi hay lặp lại, chẳng hạn nghe được số đầu nhưng bỏ lỡ lời sửa. Dùng thông tin đó để chọn bài luyện phù hợp."
+      ]
     },
     {
       "heading": "Lộ trình gợi ý",
       "points": [
-        "Mục tiêu **5.5–6.5**: học hết B1 và B2 trong app (ngữ pháp, từ vựng, viết, nói).",
-        "Mục tiêu **7.0+**: thêm C1, đặc biệt các bài văn phong và lập luận.",
+        "Đặt mục tiêu cho từng kỹ năng dựa vào yêu cầu nơi bạn nộp kết quả và bài luyện gần nhất.",
+        "Ưu tiên kỹ năng còn cách xa mục tiêu nhất và chọn một lỗi cụ thể để luyện.",
         "Từ 2–3 tháng trước khi thi: luyện đề và kỹ năng làm bài trong mục này."
       ],
       "tip": "Band được tính trung bình bốn kỹ năng. Kỹ năng yếu nhất thường kéo điểm xuống, hãy dành thêm thời gian cho nó."
@@ -108,14 +85,14 @@
       "explain": "4 phần, 40 câu."
     },
     {
-      "prompt": "Mục tiêu 6.5 nên học đến cấp nào trong app?",
+      "prompt": "Bạn đã đặt band mục tiêu nhưng chưa biết nên luyện gì trước. Bước nào phù hợp?",
       "options": [
-        "A2",
-        "B2",
-        "C2"
+        "Chọn một cấp trong app chỉ dựa trên band mục tiêu.",
+        "Xem kết quả từng kỹ năng và chọn một lỗi hay lặp lại để luyện.",
+        "Dành thời gian bằng nhau cho mọi kỹ năng dù kết quả khác nhau."
       ],
       "answer": 1,
-      "explain": "B2 tương đối 5.5–6.5."
+      "explain": "Kết quả từng kỹ năng và lỗi cụ thể giúp bạn chọn bài luyện phù hợp."
     }
   ]
 }

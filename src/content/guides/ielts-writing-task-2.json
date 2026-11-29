@@ -24,7 +24,7 @@
           ],
           [
             "30 phút",
-            "Viết bốn đoạn"
+            "Viết bài theo dàn ý đã chọn"
           ],
           [
             "5 phút",
@@ -34,11 +34,11 @@
       }
     },
     {
-      "heading": "Dàn ý bốn đoạn",
+      "heading": "Dàn ý bốn đoạn tham khảo",
       "points": [
         "**Mở bài** (2–3 câu): viết lại đề bằng từ của bạn + nêu rõ quan điểm.",
-        "**Thân bài 1**: luận điểm thứ nhất + giải thích + ví dụ.",
-        "**Thân bài 2**: luận điểm thứ hai (hoặc mặt ngược lại) + giải thích + ví dụ.",
+        "**Thân bài 1**: xử lý yêu cầu hoặc luận điểm thứ nhất, có giải thích và ví dụ phù hợp.",
+        "**Thân bài 2**: xử lý yêu cầu hoặc luận điểm còn lại, có giải thích và ví dụ phù hợp.",
         "**Kết bài** (2 câu): nhắc lại quan điểm, không thêm ý mới."
       ],
       "examples": [
@@ -57,6 +57,9 @@
           "vi": "Phải thừa nhận… Dù vậy…",
           "note": "Từ dẫn dắt (C1)."
         }
+      ],
+      "body": [
+        "Đây là **một cách bố trí** tùy yêu cầu đề. Nếu đề yêu cầu bàn cả hai quan điểm, dành chỗ cho lý lẽ của từng phía và nêu ý kiến của bạn. Nếu đề có hai câu hỏi, trả lời rõ từng câu trong phần thân bài."
       ]
     },
     {
@@ -81,7 +84,7 @@
           ],
           [
             "Grammatical range and accuracy",
-            "Câu phức đa dạng và ít lỗi"
+            "Dùng các cấu trúc ngữ pháp đa dạng, phù hợp và chính xác."
           ]
         ]
       },
