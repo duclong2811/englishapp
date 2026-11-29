@@ -1,0 +1,320 @@
+{
+  "id": "fixed-subjunctive",
+  "level": "C2",
+  "title": "Be that as it may, come what may, suffice it to say",
+  "summary": "Giả định cách trong cụm cố định: be that as it may, come what may, suffice it to say, so be it, God forbid, far be it from me to.",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "The budget is tiny and the deadline is close.",
+      "vi": "Ngân sách ít, hạn chót lại gần."
+    },
+    {
+      "who": "B",
+      "en": "[[Be that as it may]], we must finish on time.",
+      "vi": "Dù vậy, chúng ta phải xong đúng hạn."
+    },
+    {
+      "who": "A",
+      "en": "And if the client rejects it?",
+      "vi": "Nếu khách hàng từ chối thì sao?"
+    },
+    {
+      "who": "B",
+      "en": "[[So be it]]. We'll have done our best.",
+      "vi": "Thì đành vậy. Chúng ta đã cố hết sức."
+    },
+    {
+      "who": "A",
+      "en": "[[Far be it from me to]] complain, but I'm exhausted.",
+      "vi": "Tôi không có ý phàn nàn, nhưng tôi kiệt sức rồi."
+    },
+    {
+      "who": "B",
+      "en": "[[Suffice it to say]], we all are. [[Come what may]], we finish Friday.",
+      "vi": "Chỉ cần nói là ai cũng vậy. Dù có chuyện gì, thứ Sáu ta xong."
+    }
+  ],
+  "sections": [
+    {
+      "part": "Nhượng bộ",
+      "heading": "Be that as it may, come what may",
+      "rule": "**Be that as it may** = dù vậy (thừa nhận ý người kia rồi phản bác). **Come what may** = dù có chuyện gì xảy ra. Động từ ở dạng giả định cách (be, come).",
+      "body": [],
+      "examples": [
+        {
+          "en": "It's expensive. [[Be that as it may]], it's the best.",
+          "vi": "Nó đắt. Dù vậy, nó là tốt nhất.",
+          "why": "Thừa nhận rồi phản bác."
+        },
+        {
+          "en": "[[Come what may]], I'll support you.",
+          "vi": "Dù có chuyện gì, tôi vẫn ủng hộ bạn.",
+          "why": "Cam kết chắc chắn."
+        }
+      ],
+      "check": {
+        "prompt": "You're right that it's risky. Be that as it ___, we have to try.",
+        "options": [
+          "may",
+          "might",
+          "can"
+        ],
+        "answer": 0,
+        "explain": "Be that as it may."
+      }
+    },
+    {
+      "part": "Nói gọn",
+      "heading": "Suffice it to say, so be it",
+      "rule": "**Suffice it to say (that)…** = chỉ cần nói rằng (không đi vào chi tiết). **So be it** = thì đành vậy, chấp nhận.",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[Suffice it to say]], the trip was a disaster.",
+          "vi": "Chỉ cần nói là chuyến đi là một thảm họa.",
+          "why": "Không kể chi tiết."
+        },
+        {
+          "en": "If they say no, [[so be it]].",
+          "vi": "Nếu họ từ chối thì đành vậy.",
+          "why": "Chấp nhận kết quả."
+        }
+      ],
+      "check": {
+        "prompt": "___ it to say, I won't go there again.",
+        "options": [
+          "Suffice",
+          "Sufficient",
+          "Suffices"
+        ],
+        "answer": 0,
+        "explain": "Suffice it to say."
+      }
+    },
+    {
+      "part": "Rào trước",
+      "heading": "Far be it from me to…, God forbid",
+      "rule": "**Far be it from me to + V, but…** = tôi không có ý… nhưng (rào trước khi chê, khuyên). **God forbid (that)…** = cầu cho đừng xảy ra.",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[Far be it from me to]] criticize, but this is wrong.",
+          "vi": "Tôi không có ý chỉ trích, nhưng thế này là sai.",
+          "why": "Rào trước khi chê."
+        },
+        {
+          "en": "[[God forbid]] anything happens to them.",
+          "vi": "Cầu cho họ không gặp chuyện gì.",
+          "why": "Mong điều xấu đừng xảy ra."
+        }
+      ],
+      "check": {
+        "prompt": "Far be it from me ___ tell you what to do, but…",
+        "options": [
+          "to",
+          "for",
+          "that"
+        ],
+        "answer": 0,
+        "explain": "Far be it from me to + V."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Be it that as it may, we'll go.",
+      "right": "Be that as it may, we'll go.",
+      "why": "Cụm cố định: Be that as it may."
+    },
+    {
+      "wrong": "Come what will, I'll stay.",
+      "right": "Come what may, I'll stay.",
+      "why": "Come what may."
+    },
+    {
+      "wrong": "Sufficient to say, it failed.",
+      "right": "Suffice it to say, it failed.",
+      "why": "Suffice it to say."
+    },
+    {
+      "wrong": "Far be it for me to judge.",
+      "right": "Far be it from me to judge.",
+      "why": "Far be it from me."
+    },
+    {
+      "wrong": "So it be.",
+      "right": "So be it.",
+      "why": "So be it."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "It's raining. ___ that as it may, the match will go ahead.",
+      "options": [
+        "Be",
+        "Being",
+        "Is"
+      ],
+      "answer": 0,
+      "explain": "Be that as it may."
+    },
+    {
+      "type": "choice",
+      "prompt": "Come what ___, I'll finish this book.",
+      "options": [
+        "may",
+        "might",
+        "will"
+      ],
+      "answer": 0,
+      "explain": "Come what may."
+    },
+    {
+      "type": "choice",
+      "prompt": "Suffice it to ___, he didn't get the job.",
+      "options": [
+        "say",
+        "tell",
+        "speak"
+      ],
+      "answer": 0,
+      "explain": "Suffice it to say."
+    },
+    {
+      "type": "choice",
+      "prompt": "If he wants to leave, so ___ it.",
+      "options": [
+        "be",
+        "is",
+        "was"
+      ],
+      "answer": 0,
+      "explain": "So be it."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào rào trước khi góp ý?",
+      "options": [
+        "Far be it from me to interfere, but you look tired.",
+        "You look tired."
+      ],
+      "answer": 0,
+      "explain": "Far be it from me to."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ that as it may, the law is the law.",
+      "hint": "be",
+      "answers": [
+        "Be"
+      ],
+      "explain": "Be that as it may."
+    },
+    {
+      "type": "fill",
+      "prompt": "Far be it ___ me to complain.",
+      "hint": "giới từ",
+      "answers": [
+        "from"
+      ],
+      "explain": "Far be it from me."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ forbid that we ever need it.",
+      "hint": "Chúa",
+      "answers": [
+        "God",
+        "Heaven"
+      ],
+      "explain": "God forbid."
+    },
+    {
+      "type": "fill",
+      "prompt": "Come ___ may, we'll stay together.",
+      "hint": "gì",
+      "answers": [
+        "what"
+      ],
+      "explain": "Come what may."
+    },
+    {
+      "type": "order",
+      "vi": "Dù vậy, chúng ta vẫn phải thử.",
+      "words": [
+        "Be",
+        "that",
+        "as",
+        "it",
+        "may",
+        "we",
+        "still",
+        "have",
+        "to",
+        "try."
+      ],
+      "explain": "Be that as it may."
+    },
+    {
+      "type": "order",
+      "vi": "Thì đành vậy.",
+      "words": [
+        "So",
+        "be",
+        "it."
+      ],
+      "explain": "So be it."
+    },
+    {
+      "type": "fix",
+      "sentence": "Sufficient it to say, it was a mistake.",
+      "answers": [
+        "Suffice it to say, it was a mistake."
+      ],
+      "explain": "Suffice it to say."
+    },
+    {
+      "type": "fix",
+      "sentence": "Far be it for me to tell you.",
+      "answers": [
+        "Far be it from me to tell you."
+      ],
+      "explain": "From me."
+    },
+    {
+      "type": "fix",
+      "sentence": "Come what might, I'll be there.",
+      "answers": [
+        "Come what may, I'll be there."
+      ],
+      "explain": "Come what may."
+    },
+    {
+      "type": "translate",
+      "vi": "Dù có chuyện gì, tôi vẫn ở bên bạn.",
+      "answers": [
+        "Come what may, I'll be by your side.",
+        "Come what may, I will be by your side.",
+        "Come what may, I'll stand by you.",
+        "Come what may, I will stand by you.",
+        "Come what may, I'll be with you.",
+        "Come what may, I will be there for you."
+      ],
+      "explain": "Come what may."
+    },
+    {
+      "type": "translate",
+      "vi": "Chỉ cần nói là tôi sẽ không quay lại đó.",
+      "answers": [
+        "Suffice it to say, I won't go back there.",
+        "Suffice it to say that I won't go back there.",
+        "Suffice it to say, I will not go back there.",
+        "Suffice it to say, I won't be going back there.",
+        "Suffice it to say, I'm not going back there."
+      ],
+      "explain": "Suffice it to say."
+    }
+  ]
+}

@@ -191,7 +191,34 @@ export const C1_UNITS: { id: string; title: string; lessons: string[] }[] = [
   { id: "c1-patterns", title: "Mẫu câu nâng cao", lessons: ["participle-advanced", "verb-complement", "modals-advanced", "purpose-advanced", "comparison-advanced"] },
 ];
 
-export type GrammarLevel = "A1" | "A2" | "B1" | "B2" | "C1";
+export const C2_SYLLABUS: { id: string; title: string }[] = [
+  { id: "register", title: "Văn phong: chọn từ trang trọng hay thân mật" },
+  { id: "understatement", title: "Nói giảm và mỉa mai: not exactly, hardly ideal" },
+  { id: "vague-language", title: "Nói ước lượng: or so, -ish, sort of, and whatnot" },
+  { id: "fixed-phrases", title: "Needless to say, to say the least, by no means" },
+  { id: "cleft-advanced", title: "It isn't … but …, All that…, The thing is…" },
+  { id: "inversion-formal", title: "Were they to, rarely if ever, so much so that" },
+  { id: "noun-phrases", title: "Cụm danh từ dài trong văn viết" },
+  { id: "absolute-clauses", title: "The work done, weather permitting: mệnh đề tuyệt đối" },
+  { id: "tense-nuance", title: "I've been meaning to, I'd been hoping: sắc thái thì" },
+  { id: "would-have-thought", title: "I would have thought, you'd think, I dare say" },
+  { id: "fixed-subjunctive", title: "Be that as it may, come what may, suffice it to say" },
+  { id: "implied-conditionals", title: "Given, assuming, without, otherwise: điều kiện ngầm" },
+  { id: "reference", title: "The former, the latter, such, this + danh từ" },
+  { id: "concession", title: "Albeit, notwithstanding, granted, be it…" },
+  { id: "reporting-stance", title: "Claim, contend, concede: động từ thể hiện lập trường" },
+  { id: "intensifiers", title: "Utterly, deeply, highly, bitterly: trạng từ nhấn đi kèm" },
+];
+
+/** C2 chapters in teaching order. */
+export const C2_UNITS: { id: string; title: string; lessons: string[] }[] = [
+  { id: "c2-style", title: "Văn phong và sắc thái", lessons: ["register", "understatement", "vague-language", "fixed-phrases"] },
+  { id: "c2-structure", title: "Cấu trúc câu nâng cao", lessons: ["cleft-advanced", "inversion-formal", "noun-phrases", "absolute-clauses"] },
+  { id: "c2-meaning", title: "Thì, giả định và hàm ý", lessons: ["tense-nuance", "would-have-thought", "fixed-subjunctive", "implied-conditionals"] },
+  { id: "c2-text", title: "Liên kết và lập trường", lessons: ["reference", "concession", "reporting-stance", "intensifiers"] },
+];
+
+export type GrammarLevel = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
 
 export const GRAMMAR_LEVELS: Record<GrammarLevel, { syllabus: { id: string; title: string }[]; units: { id: string; title: string; lessons: string[] }[] }> = {
   A1: { syllabus: A1_SYLLABUS, units: A1_UNITS },
@@ -199,4 +226,5 @@ export const GRAMMAR_LEVELS: Record<GrammarLevel, { syllabus: { id: string; titl
   B1: { syllabus: B1_SYLLABUS, units: B1_UNITS },
   B2: { syllabus: B2_SYLLABUS, units: B2_UNITS },
   C1: { syllabus: C1_SYLLABUS, units: C1_UNITS },
+  C2: { syllabus: C2_SYLLABUS, units: C2_UNITS },
 };

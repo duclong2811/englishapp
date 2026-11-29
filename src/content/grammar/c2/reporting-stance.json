@@ -1,0 +1,330 @@
+{
+  "id": "reporting-stance",
+  "level": "C2",
+  "title": "Claim, contend, concede: động từ thể hiện lập trường",
+  "summary": "Động từ tường thuật cho biết thái độ người viết: claim (chưa chắc đúng), argue/contend (lập luận), concede (thừa nhận), note/observe, dismiss, acknowledge.",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "What does the article say about remote work?",
+      "vi": "Bài báo nói gì về làm việc từ xa?"
+    },
+    {
+      "who": "B",
+      "en": "The author [[contends]] that it boosts productivity.",
+      "vi": "Tác giả lập luận rằng nó tăng năng suất."
+    },
+    {
+      "who": "A",
+      "en": "Is there evidence?",
+      "vi": "Có bằng chứng không?"
+    },
+    {
+      "who": "B",
+      "en": "Some. Critics [[claim]] the data are weak.",
+      "vi": "Có chút. Người phản biện cho rằng số liệu yếu."
+    },
+    {
+      "who": "A",
+      "en": "Does the author respond?",
+      "vi": "Tác giả có phản hồi không?"
+    },
+    {
+      "who": "B",
+      "en": "She [[concedes]] that more research is needed, but [[dismisses]] most objections.",
+      "vi": "Bà thừa nhận cần nghiên cứu thêm, nhưng gạt bỏ phần lớn phản đối."
+    }
+  ],
+  "sections": [
+    {
+      "part": "Trung lập",
+      "heading": "Say, state, note, observe, report",
+      "rule": "**state, note, observe, report** tường thuật **trung lập**, không cho biết người viết đồng ý hay không.",
+      "body": [],
+      "examples": [
+        {
+          "en": "The report [[notes]] that sales rose.",
+          "vi": "Báo cáo ghi nhận doanh số tăng.",
+          "why": "Note: trung lập."
+        },
+        {
+          "en": "The author [[observes]] that cities are growing.",
+          "vi": "Tác giả nhận xét rằng các thành phố đang lớn lên.",
+          "why": "Observe: nhận xét."
+        }
+      ],
+      "check": {
+        "prompt": "Neutral reporting verb:",
+        "options": [
+          "state",
+          "claim",
+          "allege"
+        ],
+        "answer": 0,
+        "explain": "State: trung lập."
+      }
+    },
+    {
+      "part": "Nghi ngờ",
+      "heading": "Claim, allege, assert: người viết giữ khoảng cách",
+      "rule": "**claim / allege / assert** cho thấy người viết **chưa chắc điều đó đúng** (allege hay dùng cho cáo buộc pháp lý).",
+      "body": [],
+      "examples": [
+        {
+          "en": "He [[claims]] to have met the president.",
+          "vi": "Anh ta khẳng định đã gặp tổng thống.",
+          "why": "Người viết nghi ngờ."
+        },
+        {
+          "en": "Police [[allege]] that he stole the car.",
+          "vi": "Cảnh sát cáo buộc anh ta lấy cắp xe.",
+          "why": "Allege: chưa chứng minh."
+        }
+      ],
+      "check": {
+        "prompt": "The company ___ that its product cures colds, but there's no proof.",
+        "options": [
+          "claims",
+          "proves",
+          "shows"
+        ],
+        "answer": 0,
+        "explain": "Claim: chưa chắc đúng."
+      }
+    },
+    {
+      "part": "Lập luận",
+      "heading": "Argue, contend, concede, acknowledge, dismiss",
+      "rule": "**argue / contend / maintain** = lập luận, khẳng định. **concede / acknowledge** = thừa nhận (thường điểm bất lợi). **dismiss / reject** = gạt bỏ.",
+      "body": [],
+      "examples": [
+        {
+          "en": "She [[contends]] that the law is unfair.",
+          "vi": "Bà lập luận rằng luật bất công.",
+          "why": "Contend: lập luận mạnh."
+        },
+        {
+          "en": "He [[conceded]] that he had been wrong.",
+          "vi": "Ông ấy thừa nhận mình đã sai.",
+          "why": "Concede: thừa nhận."
+        },
+        {
+          "en": "The minister [[dismissed]] the criticism.",
+          "vi": "Bộ trưởng gạt bỏ lời chỉ trích.",
+          "why": "Dismiss: bác bỏ."
+        }
+      ],
+      "check": {
+        "prompt": "The coach ___ that the team had played badly.",
+        "options": [
+          "conceded",
+          "claimed",
+          "alleged"
+        ],
+        "answer": 0,
+        "explain": "Thừa nhận điểm bất lợi → conceded."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The study proves that coffee may cause stress.",
+      "right": "The study suggests that coffee may cause stress.",
+      "why": "Prove quá mạnh khi chỉ là khả năng."
+    },
+    {
+      "wrong": "He conceded that he was right all along.",
+      "right": "He maintained that he was right all along.",
+      "why": "Concede dùng cho thừa nhận điểm bất lợi."
+    },
+    {
+      "wrong": "Police alleged him stealing.",
+      "right": "Police alleged that he had stolen it.",
+      "why": "Allege + that + mệnh đề."
+    },
+    {
+      "wrong": "She argued about that prices were too high.",
+      "right": "She argued that prices were too high.",
+      "why": "Argue that."
+    },
+    {
+      "wrong": "The minister dismissed of the claims.",
+      "right": "The minister dismissed the claims.",
+      "why": "Dismiss + tân ngữ."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "The author ___ that the city needs more parks.",
+      "options": [
+        "argues",
+        "alleges",
+        "dismisses"
+      ],
+      "answer": 0,
+      "explain": "Lập luận → argues."
+    },
+    {
+      "type": "choice",
+      "prompt": "He ___ to be a doctor, but nobody believed him.",
+      "options": [
+        "claimed",
+        "noted",
+        "conceded"
+      ],
+      "answer": 0,
+      "explain": "Chưa chắc đúng → claimed."
+    },
+    {
+      "type": "choice",
+      "prompt": "The CEO ___ that mistakes had been made.",
+      "options": [
+        "acknowledged",
+        "alleged",
+        "claimed"
+      ],
+      "answer": 0,
+      "explain": "Thừa nhận → acknowledged."
+    },
+    {
+      "type": "choice",
+      "prompt": "The report ___ that unemployment fell by 2%.",
+      "options": [
+        "notes",
+        "alleges",
+        "contends"
+      ],
+      "answer": 0,
+      "explain": "Trung lập → notes."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào thể hiện người viết nghi ngờ?",
+      "options": [
+        "The firm claims its water is the purest.",
+        "The firm states its address."
+      ],
+      "answer": 0,
+      "explain": "Claim: nghi ngờ."
+    },
+    {
+      "type": "fill",
+      "prompt": "She ___ the idea as unrealistic.",
+      "hint": "gạt bỏ",
+      "answers": [
+        "dismissed",
+        "rejected"
+      ],
+      "explain": "Dismiss: gạt bỏ."
+    },
+    {
+      "type": "fill",
+      "prompt": "Critics ___ that the data are incomplete.",
+      "hint": "lập luận",
+      "answers": [
+        "argue",
+        "contend",
+        "maintain"
+      ],
+      "explain": "Lập luận."
+    },
+    {
+      "type": "fill",
+      "prompt": "He finally ___ that he had made an error.",
+      "hint": "thừa nhận",
+      "answers": [
+        "conceded",
+        "admitted",
+        "acknowledged"
+      ],
+      "explain": "Concede / admit."
+    },
+    {
+      "type": "fill",
+      "prompt": "The man is ___ to have taken bribes.",
+      "hint": "allege",
+      "answers": [
+        "alleged"
+      ],
+      "explain": "Be alleged to: bị cáo buộc."
+    },
+    {
+      "type": "order",
+      "vi": "Tác giả lập luận rằng luật bất công.",
+      "words": [
+        "The",
+        "author",
+        "argues",
+        "that",
+        "the",
+        "law",
+        "is",
+        "unfair."
+      ],
+      "explain": "Argue that."
+    },
+    {
+      "type": "order",
+      "vi": "Ông ấy thừa nhận mình đã sai.",
+      "words": [
+        "He",
+        "conceded",
+        "that",
+        "he",
+        "had",
+        "been",
+        "wrong."
+      ],
+      "explain": "Concede."
+    },
+    {
+      "type": "fix",
+      "sentence": "The research proves that tea might help sleep.",
+      "answers": [
+        "The research suggests that tea might help sleep."
+      ],
+      "explain": "Suggest phù hợp với might."
+    },
+    {
+      "type": "fix",
+      "sentence": "She argued about that the plan would fail.",
+      "answers": [
+        "She argued that the plan would fail."
+      ],
+      "explain": "Argue that."
+    },
+    {
+      "type": "fix",
+      "sentence": "The police alleged him to steal the car.",
+      "answers": [
+        "The police alleged that he had stolen the car."
+      ],
+      "explain": "Allege that + mệnh đề."
+    },
+    {
+      "type": "translate",
+      "vi": "Tác giả thừa nhận cần thêm nghiên cứu.",
+      "answers": [
+        "The author concedes that more research is needed.",
+        "The author acknowledges that more research is needed.",
+        "The author admits that more research is needed.",
+        "The author concedes that further research is needed.",
+        "The author acknowledges that further research is needed."
+      ],
+      "explain": "Concede / acknowledge."
+    },
+    {
+      "type": "translate",
+      "vi": "Công ty khẳng định sản phẩm an toàn, nhưng chưa có bằng chứng.",
+      "answers": [
+        "The company claims the product is safe, but there is no evidence.",
+        "The company claims that the product is safe, but there is no evidence.",
+        "The company claims its product is safe, but there's no evidence.",
+        "The company claims the product is safe, but there is no proof yet.",
+        "The company claims that its product is safe, but there is no evidence yet."
+      ],
+      "explain": "Claim: chưa chắc đúng."
+    }
+  ]
+}

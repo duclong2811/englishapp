@@ -1,0 +1,326 @@
+{
+  "id": "concession",
+  "level": "C2",
+  "title": "Albeit, notwithstanding, granted, be it…",
+  "summary": "Nhượng bộ trang trọng: albeit + tính từ/trạng từ, notwithstanding, granted (that), be it X or Y, while/whilst + V-ing, for all + danh từ.",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "How was the conference?",
+      "vi": "Hội nghị thế nào?"
+    },
+    {
+      "who": "B",
+      "en": "Useful, [[albeit]] a bit long.",
+      "vi": "Hữu ích, dù hơi dài."
+    },
+    {
+      "who": "A",
+      "en": "Did the new plan get approved?",
+      "vi": "Kế hoạch mới có được duyệt không?"
+    },
+    {
+      "who": "B",
+      "en": "Yes, [[notwithstanding]] some objections.",
+      "vi": "Có, bất chấp vài ý kiến phản đối."
+    },
+    {
+      "who": "A",
+      "en": "[[Granted]], it's expensive. But it's worth it.",
+      "vi": "Đúng là nó đắt. Nhưng đáng tiền."
+    },
+    {
+      "who": "B",
+      "en": "[[For all]] its cost, it will save us money later.",
+      "vi": "Dù tốn kém như vậy, sau này nó sẽ tiết kiệm cho ta."
+    }
+  ],
+  "sections": [
+    {
+      "part": "Albeit",
+      "heading": "Albeit + tính từ / trạng từ / cụm giới từ",
+      "rule": "**albeit** = dù (rất trang trọng), theo sau là **tính từ, trạng từ hoặc cụm từ ngắn**, không theo sau mệnh đề đầy đủ.",
+      "body": [],
+      "examples": [
+        {
+          "en": "It was a success, [[albeit]] a small one.",
+          "vi": "Đó là một thành công, dù nhỏ.",
+          "why": "Albeit + cụm danh từ ngắn."
+        },
+        {
+          "en": "He agreed, [[albeit]] reluctantly.",
+          "vi": "Anh ấy đồng ý, dù miễn cưỡng.",
+          "why": "Albeit + trạng từ."
+        }
+      ],
+      "check": {
+        "prompt": "The project was finished, albeit ___.",
+        "options": [
+          "late",
+          "it was late",
+          "was late"
+        ],
+        "answer": 0,
+        "explain": "Albeit + tính từ/trạng từ, không mệnh đề."
+      }
+    },
+    {
+      "part": "Notwithstanding",
+      "heading": "Notwithstanding, for all, granted",
+      "rule": "**notwithstanding + danh từ** = bất chấp (văn pháp lý, trang trọng; có thể đứng sau danh từ). **for all + danh từ** = dù có… **granted (that)** = phải công nhận rằng.",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[Notwithstanding]] the risks, they invested.",
+          "vi": "Bất chấp rủi ro, họ vẫn đầu tư.",
+          "why": "Notwithstanding + danh từ."
+        },
+        {
+          "en": "[[For all]] his money, he isn't happy.",
+          "vi": "Dù có nhiều tiền, anh ấy không hạnh phúc.",
+          "why": "For all + danh từ."
+        },
+        {
+          "en": "[[Granted]], the hotel is old, but it's clean.",
+          "vi": "Công nhận là khách sạn cũ, nhưng sạch.",
+          "why": "Granted: thừa nhận một điểm."
+        }
+      ],
+      "check": {
+        "prompt": "___ all her experience, she made a basic mistake.",
+        "options": [
+          "For",
+          "Despite",
+          "Although"
+        ],
+        "answer": 0,
+        "explain": "For all + danh từ."
+      }
+    },
+    {
+      "part": "Be it, while",
+      "heading": "Be it X or Y, while / whilst + V-ing",
+      "rule": "**be it X or Y** = dù là X hay Y (giả định cách, trang trọng). **while + V-ing / tính từ** = trong khi, mặc dù (rút gọn).",
+      "body": [],
+      "examples": [
+        {
+          "en": "Every child, [[be it]] rich or poor, deserves education.",
+          "vi": "Mọi trẻ em, dù giàu hay nghèo, đều xứng đáng được học.",
+          "why": "Be it X or Y."
+        },
+        {
+          "en": "[[While]] admitting his mistake, he refused to resign.",
+          "vi": "Dù thừa nhận sai lầm, ông ấy từ chối từ chức.",
+          "why": "While + V-ing."
+        }
+      ],
+      "check": {
+        "prompt": "Any change, ___ it big or small, must be approved.",
+        "options": [
+          "be",
+          "is",
+          "being"
+        ],
+        "answer": 0,
+        "explain": "Be it X or Y."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "It worked, albeit it was slow.",
+      "right": "It worked, albeit slowly.",
+      "why": "Albeit không theo sau mệnh đề."
+    },
+    {
+      "wrong": "For all he has money, he is unhappy.",
+      "right": "For all his money, he is unhappy.",
+      "why": "For all + danh từ."
+    },
+    {
+      "wrong": "Notwithstanding of the rain, they played.",
+      "right": "Notwithstanding the rain, they played.",
+      "why": "Không thêm of."
+    },
+    {
+      "wrong": "Is it big or small, every gift counts.",
+      "right": "Be it big or small, every gift counts.",
+      "why": "Be it X or Y."
+    },
+    {
+      "wrong": "While admitted the error, he stayed.",
+      "right": "While admitting the error, he stayed.",
+      "why": "While + V-ing."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "She accepted the job, ___ with some doubts.",
+      "options": [
+        "albeit",
+        "although",
+        "despite"
+      ],
+      "answer": 0,
+      "explain": "Albeit + cụm ngắn."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ the objections, the law was passed.",
+      "options": [
+        "Notwithstanding",
+        "Albeit",
+        "Although"
+      ],
+      "answer": 0,
+      "explain": "Notwithstanding + danh từ."
+    },
+    {
+      "type": "choice",
+      "prompt": "For ___ its faults, it's a great city.",
+      "options": [
+        "all",
+        "every",
+        "whole"
+      ],
+      "answer": 0,
+      "explain": "For all."
+    },
+    {
+      "type": "choice",
+      "prompt": "Every guest, ___ it a minister or a student, is welcome.",
+      "options": [
+        "be",
+        "was",
+        "being"
+      ],
+      "answer": 0,
+      "explain": "Be it X or Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào đúng?",
+      "options": [
+        "He agreed, albeit reluctantly.",
+        "He agreed, albeit he was reluctant."
+      ],
+      "answer": 0,
+      "explain": "Albeit + trạng từ."
+    },
+    {
+      "type": "fill",
+      "prompt": "___, the price is high, but the quality is excellent.",
+      "hint": "công nhận",
+      "answers": [
+        "Granted",
+        "Admittedly"
+      ],
+      "explain": "Granted."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ all his talent, he never became famous.",
+      "hint": "giới từ",
+      "answers": [
+        "For"
+      ],
+      "explain": "For all."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ agreeing with the plan, I have some concerns.",
+      "hint": "trong khi",
+      "answers": [
+        "While",
+        "Whilst"
+      ],
+      "explain": "While + V-ing."
+    },
+    {
+      "type": "fill",
+      "prompt": "It was a victory, ___ a narrow one.",
+      "hint": "dù",
+      "answers": [
+        "albeit"
+      ],
+      "explain": "Albeit."
+    },
+    {
+      "type": "order",
+      "vi": "Dù có nhiều tiền, anh ấy không vui.",
+      "words": [
+        "For",
+        "all",
+        "his",
+        "money",
+        "he",
+        "is",
+        "not",
+        "happy."
+      ],
+      "explain": "For all + danh từ."
+    },
+    {
+      "type": "order",
+      "vi": "Bất chấp rủi ro, họ vẫn đầu tư.",
+      "words": [
+        "Notwithstanding",
+        "the",
+        "risks",
+        "they",
+        "invested."
+      ],
+      "explain": "Notwithstanding."
+    },
+    {
+      "type": "fix",
+      "sentence": "The plan worked, albeit it was expensive.",
+      "answers": [
+        "The plan worked, albeit at a high cost."
+      ],
+      "explain": "Albeit + cụm ngắn."
+    },
+    {
+      "type": "fix",
+      "sentence": "Notwithstanding of the delay, we finished.",
+      "answers": [
+        "Notwithstanding the delay, we finished."
+      ],
+      "explain": "Bỏ of."
+    },
+    {
+      "type": "fix",
+      "sentence": "For all she tried, she failed.",
+      "answers": [
+        "For all her efforts, she failed."
+      ],
+      "explain": "For all + danh từ."
+    },
+    {
+      "type": "translate",
+      "vi": "Đó là một bước tiến, dù nhỏ.",
+      "answers": [
+        "It was a step forward, albeit a small one.",
+        "It's a step forward, albeit a small one.",
+        "It was progress, albeit small.",
+        "It was a step forward, though a small one.",
+        "It is a step forward, albeit a small one."
+      ],
+      "explain": "Albeit."
+    },
+    {
+      "type": "translate",
+      "vi": "Mọi người, dù già hay trẻ, đều có thể tham gia.",
+      "answers": [
+        "Everyone, be it young or old, can take part.",
+        "Everyone, be they young or old, can take part.",
+        "Everyone, young or old, can take part.",
+        "Everyone, be it old or young, can take part.",
+        "Everyone, whether young or old, can take part.",
+        "Anyone, be it young or old, can join."
+      ],
+      "explain": "Be it X or Y."
+    }
+  ]
+}

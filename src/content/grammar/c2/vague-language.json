@@ -1,0 +1,326 @@
+{
+  "id": "vague-language",
+  "level": "C2",
+  "title": "Nói ước lượng: or so, -ish, sort of, and whatnot",
+  "summary": "Người bản ngữ nói ước lượng cho tự nhiên: or so, -ish, roughly, sort of, kind of, and stuff, and whatnot, the odd + danh từ.",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "When should we meet?",
+      "vi": "Mấy giờ mình gặp nhau?"
+    },
+    {
+      "who": "B",
+      "en": "Seven[[ish]]? The traffic's [[sort of]] unpredictable.",
+      "vi": "Khoảng bảy giờ nhé? Kẹt xe khó đoán lắm."
+    },
+    {
+      "who": "A",
+      "en": "How many people are coming?",
+      "vi": "Bao nhiêu người đến?"
+    },
+    {
+      "who": "B",
+      "en": "Twenty [[or so]]. Bring drinks, snacks, [[and stuff]].",
+      "vi": "Khoảng hai mươi người. Mang nước, đồ ăn vặt các thứ nhé."
+    },
+    {
+      "who": "A",
+      "en": "Any special plans?",
+      "vi": "Có kế hoạch gì đặc biệt không?"
+    },
+    {
+      "who": "B",
+      "en": "Music, games [[and whatnot]]. And [[the odd]] speech.",
+      "vi": "Âm nhạc, trò chơi đủ thứ. Và vài bài phát biểu lác đác."
+    }
+  ],
+  "sections": [
+    {
+      "part": "Con số",
+      "heading": "Or so, -ish, roughly, give or take",
+      "rule": "Khi không cần chính xác: **số + or so**, **số / giờ + -ish** (thân mật), **roughly / approximately** (trung tính, trang trọng), **give or take + số**.",
+      "body": [],
+      "examples": [
+        {
+          "en": "It takes an hour [[or so]].",
+          "vi": "Mất khoảng một tiếng.",
+          "why": "Or so đứng sau số."
+        },
+        {
+          "en": "Let's meet at eight[[ish]].",
+          "vi": "Gặp nhau tầm tám giờ nhé.",
+          "why": "-ish: rất thân mật."
+        },
+        {
+          "en": "The project costs [[roughly]] $2 million.",
+          "vi": "Dự án tốn khoảng 2 triệu đô.",
+          "why": "Roughly: dùng được trong công việc."
+        }
+      ],
+      "check": {
+        "prompt": "Trong báo cáo công việc, chọn:",
+        "options": [
+          "approximately 300 people",
+          "300ish people"
+        ],
+        "answer": 0,
+        "explain": "Báo cáo: approximately."
+      }
+    },
+    {
+      "part": "Làm mềm",
+      "heading": "Sort of, kind of, a bit",
+      "rule": "**sort of / kind of** làm mềm một tính từ hoặc động từ (văn nói): *I'm sort of tired* = hơi mệt. Không dùng trong văn viết trang trọng.",
+      "body": [],
+      "examples": [
+        {
+          "en": "I [[kind of]] like it.",
+          "vi": "Tôi cũng hơi thích.",
+          "why": "Kind of: làm mềm, văn nói."
+        },
+        {
+          "en": "It's [[sort of]] complicated.",
+          "vi": "Chuyện hơi phức tạp.",
+          "why": "Sort of: tránh giải thích dài."
+        }
+      ],
+      "check": {
+        "prompt": "Văn phong của 'It was kind of boring.' là:",
+        "options": [
+          "informal speech",
+          "formal writing"
+        ],
+        "answer": 0,
+        "explain": "Kind of: văn nói."
+      }
+    },
+    {
+      "part": "Danh sách",
+      "heading": "And stuff, and whatnot, the odd + danh từ",
+      "rule": "Kết thúc danh sách không đầy đủ: **and stuff / and things** (thân mật), **and whatnot** (thân mật, hơi đùa), **and so on / etc.** (trung tính). **the odd + danh từ** = thỉnh thoảng có vài.",
+      "body": [],
+      "examples": [
+        {
+          "en": "We talked about work, family [[and stuff]].",
+          "vi": "Chúng tôi nói chuyện công việc, gia đình các thứ.",
+          "why": "And stuff: văn nói."
+        },
+        {
+          "en": "I drink [[the odd]] glass of wine.",
+          "vi": "Thỉnh thoảng tôi uống một ly rượu.",
+          "why": "The odd: lác đác, thỉnh thoảng."
+        }
+      ],
+      "check": {
+        "prompt": "In an essay, end a list with:",
+        "options": [
+          "and so on",
+          "and stuff",
+          "and whatnot"
+        ],
+        "answer": 0,
+        "explain": "Văn viết: and so on."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "It takes or so an hour.",
+      "right": "It takes an hour or so.",
+      "why": "Or so đứng sau số."
+    },
+    {
+      "wrong": "The meeting starts at nineish, as stated in the official notice.",
+      "right": "The meeting starts at approximately nine, as stated in the official notice.",
+      "why": "Văn bản chính thức: approximately."
+    },
+    {
+      "wrong": "The results were sort of significant (p < 0.05).",
+      "right": "The results were statistically significant (p < 0.05).",
+      "why": "Văn học thuật không dùng sort of."
+    },
+    {
+      "wrong": "I drink odd coffee.",
+      "right": "I drink the odd coffee.",
+      "why": "The odd + danh từ."
+    },
+    {
+      "wrong": "We discussed budgets, risks and stuffs.",
+      "right": "We discussed budgets, risks and so on.",
+      "why": "Văn viết: and so on (stuff không thêm s)."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "The trip takes three hours ___.",
+      "options": [
+        "or so",
+        "or such",
+        "so or"
+      ],
+      "answer": 0,
+      "explain": "Số + or so."
+    },
+    {
+      "type": "choice",
+      "prompt": "Text to a friend: 'See you at six___!'",
+      "options": [
+        "ish",
+        "or approximately",
+        "roughly speaking"
+      ],
+      "answer": 0,
+      "explain": "Thân mật: -ish."
+    },
+    {
+      "type": "choice",
+      "prompt": "In a report: 'The survey had ___ 500 responses.'",
+      "options": [
+        "approximately",
+        "like",
+        "sort of"
+      ],
+      "answer": 0,
+      "explain": "Báo cáo: approximately."
+    },
+    {
+      "type": "choice",
+      "prompt": "He's not a big drinker, but he has the ___ beer.",
+      "options": [
+        "odd",
+        "strange",
+        "few"
+      ],
+      "answer": 0,
+      "explain": "The odd = thỉnh thoảng."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào hợp với bài luận?",
+      "options": [
+        "Cities face traffic, pollution, and so on.",
+        "Cities face traffic, pollution and stuff."
+      ],
+      "answer": 0,
+      "explain": "Văn viết: and so on."
+    },
+    {
+      "type": "fill",
+      "prompt": "We'll need ten chairs ___ so.",
+      "hint": "or",
+      "answers": [
+        "or"
+      ],
+      "explain": "Or so."
+    },
+    {
+      "type": "fill",
+      "prompt": "It's ___ of hard to explain.",
+      "hint": "sort ;; kind",
+      "answers": [
+        "sort",
+        "kind"
+      ],
+      "explain": "Sort of / kind of."
+    },
+    {
+      "type": "fill",
+      "prompt": "The cost is ___ 2,000 dollars, give or take.",
+      "hint": "khoảng",
+      "answers": [
+        "roughly",
+        "about",
+        "around"
+      ],
+      "explain": "Roughly / about."
+    },
+    {
+      "type": "fill",
+      "prompt": "We bought snacks, balloons and ___.",
+      "hint": "đủ thứ (thân mật)",
+      "answers": [
+        "whatnot",
+        "stuff",
+        "things"
+      ],
+      "explain": "And whatnot / stuff."
+    },
+    {
+      "type": "order",
+      "vi": "Mất khoảng một tiếng.",
+      "words": [
+        "It",
+        "takes",
+        "an",
+        "hour",
+        "or",
+        "so."
+      ],
+      "explain": "Or so."
+    },
+    {
+      "type": "order",
+      "vi": "Thỉnh thoảng tôi ăn một cái bánh.",
+      "words": [
+        "I",
+        "have",
+        "the",
+        "odd",
+        "cake."
+      ],
+      "explain": "The odd + danh từ."
+    },
+    {
+      "type": "fix",
+      "sentence": "We need or so twenty chairs.",
+      "answers": [
+        "We need twenty chairs or so."
+      ],
+      "explain": "Or so đứng sau số."
+    },
+    {
+      "type": "fix",
+      "sentence": "I sometimes have odd cigarette.",
+      "answers": [
+        "I sometimes have the odd cigarette."
+      ],
+      "explain": "The odd."
+    },
+    {
+      "type": "fix",
+      "sentence": "The essay covers history, culture and stuffs.",
+      "answers": [
+        "The essay covers history, culture and so on."
+      ],
+      "explain": "Văn viết: and so on."
+    },
+    {
+      "type": "translate",
+      "vi": "Gặp nhau tầm bảy giờ nhé.",
+      "answers": [
+        "Let's meet at sevenish.",
+        "Let's meet around seven.",
+        "Let's meet at about seven.",
+        "See you at sevenish.",
+        "Let's meet at seven or so.",
+        "Let's meet at around seven."
+      ],
+      "explain": "-ish / around."
+    },
+    {
+      "type": "translate",
+      "vi": "Có khoảng năm mươi người đến.",
+      "answers": [
+        "About fifty people came.",
+        "Fifty or so people came.",
+        "Around fifty people came.",
+        "Roughly fifty people came.",
+        "Approximately fifty people came.",
+        "About 50 people came."
+      ],
+      "explain": "Or so / about."
+    }
+  ]
+}

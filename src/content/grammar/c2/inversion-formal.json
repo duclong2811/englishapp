@@ -1,0 +1,320 @@
+{
+  "id": "inversion-formal",
+  "level": "C2",
+  "title": "Were they to, rarely if ever, so much so that",
+  "summary": "Đảo ngữ và cấu trúc trang trọng hiếm gặp: Were they to + V, Should it be…, Rarely if ever, Nor/Neither + đảo, so much so that, little + đảo.",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "What if the company raised prices again?",
+      "vi": "Nếu công ty lại tăng giá thì sao?"
+    },
+    {
+      "who": "B",
+      "en": "[[Were they to]] do that, customers would leave.",
+      "vi": "Nếu họ làm vậy, khách hàng sẽ bỏ đi."
+    },
+    {
+      "who": "A",
+      "en": "Do they ever listen to complaints?",
+      "vi": "Họ có bao giờ nghe phàn nàn không?"
+    },
+    {
+      "who": "B",
+      "en": "[[Rarely, if ever]]. [[Nor do they]] answer emails.",
+      "vi": "Hiếm khi, nếu có. Họ cũng chẳng trả lời email."
+    },
+    {
+      "who": "A",
+      "en": "Are customers angry?",
+      "vi": "Khách có giận không?"
+    },
+    {
+      "who": "B",
+      "en": "Very, [[so much so that]] some started a petition.",
+      "vi": "Rất giận, đến mức một số người lập kiến nghị."
+    }
+  ],
+  "sections": [
+    {
+      "part": "Were to",
+      "heading": "Were + S + to V, Should + S + V",
+      "rule": "Điều kiện **rất khó xảy ra**, văn trang trọng: **Were + S + to + V** = If S were to… **Should + S + V** = If S should… (có thể xảy ra, lịch sự).",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[Were the president to]] resign, there would be chaos.",
+          "vi": "Nếu tổng thống từ chức, sẽ có hỗn loạn.",
+          "why": "Were + S + to V: rất khó xảy ra."
+        },
+        {
+          "en": "[[Should you require]] further assistance, contact us.",
+          "vi": "Nếu cần hỗ trợ thêm, xin liên hệ.",
+          "why": "Should + S + V: thư trang trọng."
+        }
+      ],
+      "check": {
+        "prompt": "___ prices to double, we would close the shop.",
+        "options": [
+          "Were",
+          "Should",
+          "Had"
+        ],
+        "answer": 0,
+        "explain": "Were + S + to V."
+      }
+    },
+    {
+      "part": "Nor, little",
+      "heading": "Nor / Neither + đảo, Little + đảo",
+      "rule": "**Nor / Neither + trợ động từ + S** nối thêm ý phủ định. **Little + trợ động từ + S + V** = hoàn toàn không (biết, ngờ).",
+      "body": [],
+      "examples": [
+        {
+          "en": "He didn't apologize, [[nor did he]] explain.",
+          "vi": "Anh ấy không xin lỗi, cũng chẳng giải thích.",
+          "why": "Nor + did + S."
+        },
+        {
+          "en": "[[Little did they]] know the truth.",
+          "vi": "Họ hoàn toàn không biết sự thật.",
+          "why": "Little + did + S + V."
+        }
+      ],
+      "check": {
+        "prompt": "She hasn't called, ___ has she written.",
+        "options": [
+          "nor",
+          "or",
+          "and"
+        ],
+        "answer": 0,
+        "explain": "Nor + đảo."
+      }
+    },
+    {
+      "part": "Rarely if ever, so much so",
+      "heading": "Rarely, if ever / so much so that / such that",
+      "rule": "**rarely, if ever** = hầu như không bao giờ. **…, so much so that…** = đến mức mà. **Such + be + danh từ + that** (trang trọng).",
+      "body": [],
+      "examples": [
+        {
+          "en": "He [[rarely, if ever]], takes a holiday.",
+          "vi": "Anh ấy hầu như chẳng bao giờ nghỉ phép.",
+          "why": "Rarely, if ever: nhấn mạnh."
+        },
+        {
+          "en": "She loved the city, [[so much so that]] she stayed.",
+          "vi": "Cô ấy yêu thành phố, đến mức ở lại luôn.",
+          "why": "So much so that."
+        }
+      ],
+      "check": {
+        "prompt": "The film was popular, so much ___ that they made a sequel.",
+        "options": [
+          "so",
+          "such",
+          "as"
+        ],
+        "answer": 0,
+        "explain": "So much so that."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Were they to raised prices, we would leave.",
+      "right": "Were they to raise prices, we would leave.",
+      "why": "Were + S + to + V nguyên mẫu."
+    },
+    {
+      "wrong": "He didn't call, nor he wrote.",
+      "right": "He didn't call, nor did he write.",
+      "why": "Nor + đảo."
+    },
+    {
+      "wrong": "Little they knew what would happen.",
+      "right": "Little did they know what would happen.",
+      "why": "Little + did + S + V."
+    },
+    {
+      "wrong": "It was hot, so much that we stayed in.",
+      "right": "It was hot, so much so that we stayed in.",
+      "why": "So much so that."
+    },
+    {
+      "wrong": "Should you needed help, ask me.",
+      "right": "Should you need help, ask me.",
+      "why": "Should + S + V nguyên mẫu."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "___ you wish to cancel, please notify us in writing.",
+      "options": [
+        "Should",
+        "Were",
+        "Had"
+      ],
+      "answer": 0,
+      "explain": "Should + S + V: trang trọng."
+    },
+    {
+      "type": "choice",
+      "prompt": "Were the plan ___, thousands would benefit.",
+      "options": [
+        "to succeed",
+        "succeed",
+        "succeeded"
+      ],
+      "answer": 0,
+      "explain": "Were + S + to V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Little ___ she realize how famous she would become.",
+      "options": [
+        "did",
+        "does",
+        "had"
+      ],
+      "answer": 0,
+      "explain": "Little + did + S + V."
+    },
+    {
+      "type": "choice",
+      "prompt": "He rarely, ___ ever, complains.",
+      "options": [
+        "if",
+        "or",
+        "so"
+      ],
+      "answer": 0,
+      "explain": "Rarely, if ever."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào đúng?",
+      "options": [
+        "She didn't laugh, nor did she smile.",
+        "She didn't laugh, nor she smiled."
+      ],
+      "answer": 0,
+      "explain": "Nor + đảo."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ they to find out, they would be furious.",
+      "hint": "be",
+      "answers": [
+        "Were"
+      ],
+      "explain": "Were + S + to V."
+    },
+    {
+      "type": "fill",
+      "prompt": "I don't eat meat, ___ do I drink milk.",
+      "hint": "liên từ",
+      "answers": [
+        "nor",
+        "neither"
+      ],
+      "explain": "Nor / neither + đảo."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ did we know that he was a famous actor.",
+      "hint": "ít",
+      "answers": [
+        "Little"
+      ],
+      "explain": "Little + did."
+    },
+    {
+      "type": "fill",
+      "prompt": "He was nervous, so much ___ that he forgot his lines.",
+      "hint": "so",
+      "answers": [
+        "so"
+      ],
+      "explain": "So much so that."
+    },
+    {
+      "type": "order",
+      "vi": "Họ hoàn toàn không biết sự thật.",
+      "words": [
+        "Little",
+        "did",
+        "they",
+        "know",
+        "the",
+        "truth."
+      ],
+      "explain": "Little + did + S + V."
+    },
+    {
+      "type": "order",
+      "vi": "Nếu quý khách cần thêm thông tin xin gọi chúng tôi.",
+      "words": [
+        "Should",
+        "you",
+        "need",
+        "more",
+        "information",
+        "please",
+        "call",
+        "us."
+      ],
+      "explain": "Should + S + V."
+    },
+    {
+      "type": "fix",
+      "sentence": "Little we knew about the plan.",
+      "answers": [
+        "Little did we know about the plan."
+      ],
+      "explain": "Little + đảo."
+    },
+    {
+      "type": "fix",
+      "sentence": "He didn't help, nor he said sorry.",
+      "answers": [
+        "He didn't help, nor did he say sorry."
+      ],
+      "explain": "Nor + đảo."
+    },
+    {
+      "type": "fix",
+      "sentence": "Were she to found out, she would be upset.",
+      "answers": [
+        "Were she to find out, she would be upset."
+      ],
+      "explain": "To + V nguyên mẫu."
+    },
+    {
+      "type": "translate",
+      "vi": "Nếu chính phủ tăng thuế, người dân sẽ phản đối.",
+      "answers": [
+        "Were the government to raise taxes, people would protest.",
+        "If the government were to raise taxes, people would protest.",
+        "Were the government to increase taxes, people would protest.",
+        "If the government raised taxes, people would protest.",
+        "Were the government to raise taxes, the public would protest."
+      ],
+      "explain": "Were + S + to V."
+    },
+    {
+      "type": "translate",
+      "vi": "Anh ấy hầu như chẳng bao giờ đến muộn.",
+      "answers": [
+        "He rarely, if ever, arrives late.",
+        "He is rarely, if ever, late.",
+        "He rarely if ever arrives late.",
+        "He rarely, if ever, comes late.",
+        "He is hardly ever late."
+      ],
+      "explain": "Rarely, if ever."
+    }
+  ]
+}

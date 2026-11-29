@@ -1,0 +1,327 @@
+{
+  "id": "absolute-clauses",
+  "level": "C2",
+  "title": "The work done, weather permitting: mệnh đề tuyệt đối",
+  "summary": "Mệnh đề có chủ ngữ riêng không cần liên từ: The work done, we left; Weather permitting; All things considered; Other things being equal.",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "Are we still going to the beach tomorrow?",
+      "vi": "Mai mình vẫn đi biển chứ?"
+    },
+    {
+      "who": "B",
+      "en": "[[Weather permitting]], yes.",
+      "vi": "Nếu thời tiết cho phép thì có."
+    },
+    {
+      "who": "A",
+      "en": "And the report?",
+      "vi": "Còn báo cáo thì sao?"
+    },
+    {
+      "who": "B",
+      "en": "[[The report finished]], I'm free all weekend.",
+      "vi": "Báo cáo xong rồi, mình rảnh cả cuối tuần."
+    },
+    {
+      "who": "A",
+      "en": "Great. Should we drive or take the bus?",
+      "vi": "Tuyệt. Lái xe hay đi xe buýt?"
+    },
+    {
+      "who": "B",
+      "en": "[[All things considered]], the bus is cheaper.",
+      "vi": "Cân nhắc mọi thứ thì xe buýt rẻ hơn."
+    }
+  ],
+  "sections": [
+    {
+      "part": "Cấu tạo",
+      "heading": "Danh từ + V3 / V-ing, mệnh đề chính",
+      "rule": "Mệnh đề tuyệt đối = **danh từ (chủ ngữ riêng) + V3 / V-ing**, không có liên từ, đứng trước hoặc sau mệnh đề chính. Văn viết, kể chuyện.",
+      "formula": [
+        {
+          "text": "[Danh từ] + V3 / V-ing, S + V…"
+        }
+      ],
+      "body": [],
+      "examples": [
+        {
+          "en": "[[The work done]], we went home.",
+          "vi": "Xong việc, chúng tôi về nhà.",
+          "why": "= When the work was done."
+        },
+        {
+          "en": "[[Her voice shaking]], she began to speak.",
+          "vi": "Giọng run run, cô ấy bắt đầu nói.",
+          "why": "Danh từ + V-ing: trạng thái đi kèm."
+        },
+        {
+          "en": "He sat there, [[his eyes closed]].",
+          "vi": "Anh ấy ngồi đó, mắt nhắm lại.",
+          "why": "Đứng sau mệnh đề chính."
+        }
+      ],
+      "check": {
+        "prompt": "The guests ___, we started cleaning up.",
+        "options": [
+          "having left",
+          "leaving them",
+          "left them"
+        ],
+        "answer": 0,
+        "explain": "Danh từ + having + V3: việc xong trước."
+      }
+    },
+    {
+      "part": "Cụm cố định",
+      "heading": "Weather permitting, all things considered…",
+      "rule": "Một số mệnh đề tuyệt đối đã thành cụm cố định: **weather permitting, all things considered, other things being equal, time permitting, that being said / that said**.",
+      "body": [],
+      "examples": [
+        {
+          "en": "We'll eat outside, [[weather permitting]].",
+          "vi": "Nếu thời tiết cho phép, chúng ta ăn ngoài trời.",
+          "why": "Cụm cố định."
+        },
+        {
+          "en": "[[All things considered]], it was a success.",
+          "vi": "Xét mọi mặt, đó là một thành công.",
+          "why": "Kết luận cân nhắc."
+        }
+      ],
+      "check": {
+        "prompt": "___ permitting, we'll visit the museum too.",
+        "options": [
+          "Time",
+          "Times",
+          "Timing"
+        ],
+        "answer": 0,
+        "explain": "Time permitting."
+      }
+    },
+    {
+      "part": "Với with",
+      "heading": "With + danh từ + V3 / V-ing (thông dụng hơn)",
+      "rule": "Văn nói và văn viết thường ngày hay thêm **with**: *With the work done, we left.* Không có with thì trang trọng, văn chương hơn.",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[With the exams over]], students relaxed.",
+          "vi": "Thi xong, sinh viên thư giãn.",
+          "why": "With + danh từ + tính từ / V3."
+        },
+        {
+          "en": "[[The exams over]], students relaxed.",
+          "vi": "Thi xong, sinh viên thư giãn.",
+          "why": "Không with: văn chương hơn."
+        }
+      ],
+      "check": {
+        "prompt": "Văn phong nào thông dụng hơn?",
+        "options": [
+          "With the sun setting, we walked home.",
+          "The sun setting, we walked home."
+        ],
+        "answer": 0,
+        "explain": "With: thông dụng hơn."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The work was done, we went home.",
+      "right": "The work done, we went home.",
+      "why": "Mệnh đề tuyệt đối bỏ was (hoặc dùng When the work was done)."
+    },
+    {
+      "wrong": "Weather permits, we'll go hiking.",
+      "right": "Weather permitting, we'll go hiking.",
+      "why": "Cụm cố định: permitting."
+    },
+    {
+      "wrong": "All things considering, it was fine.",
+      "right": "All things considered, it was fine.",
+      "why": "Considered (V3)."
+    },
+    {
+      "wrong": "Her hands shook, she opened the letter.",
+      "right": "Her hands shaking, she opened the letter.",
+      "why": "Mệnh đề tuyệt đối: V-ing."
+    },
+    {
+      "wrong": "Time permitted, we'll visit Hue.",
+      "right": "Time permitting, we'll visit Hue.",
+      "why": "Time permitting."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "___ permitting, the concert will be held outdoors.",
+      "options": [
+        "Weather",
+        "The weather was",
+        "If weather"
+      ],
+      "answer": 0,
+      "explain": "Weather permitting."
+    },
+    {
+      "type": "choice",
+      "prompt": "All things ___, the trip was worth it.",
+      "options": [
+        "considered",
+        "considering",
+        "consider"
+      ],
+      "answer": 0,
+      "explain": "All things considered."
+    },
+    {
+      "type": "choice",
+      "prompt": "The meeting ___, everyone went to lunch.",
+      "options": [
+        "over",
+        "was over",
+        "overing"
+      ],
+      "answer": 0,
+      "explain": "Danh từ + tính từ / V3."
+    },
+    {
+      "type": "choice",
+      "prompt": "He stood at the door, his hands ___ in his pockets.",
+      "options": [
+        "buried",
+        "burying",
+        "bury"
+      ],
+      "answer": 0,
+      "explain": "Trạng thái bị động → V3."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào trang trọng, văn chương hơn?",
+      "options": [
+        "The dinner eaten, they sat by the fire.",
+        "After they ate dinner, they sat by the fire."
+      ],
+      "answer": 0,
+      "explain": "Mệnh đề tuyệt đối: văn chương."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ permitting, we'll stop in Hoi An.",
+      "hint": "thời gian",
+      "answers": [
+        "Time"
+      ],
+      "explain": "Time permitting."
+    },
+    {
+      "type": "fill",
+      "prompt": "Other things ___ equal, the cheaper option is better.",
+      "hint": "be",
+      "answers": [
+        "being"
+      ],
+      "explain": "Other things being equal."
+    },
+    {
+      "type": "fill",
+      "prompt": "The shopping ___, we went for coffee.",
+      "hint": "do",
+      "answers": [
+        "done"
+      ],
+      "explain": "Danh từ + V3."
+    },
+    {
+      "type": "fill",
+      "prompt": "She left the room, her face ___ red.",
+      "hint": "turn",
+      "answers": [
+        "turning"
+      ],
+      "explain": "Danh từ + V-ing."
+    },
+    {
+      "type": "order",
+      "vi": "Nếu thời tiết cho phép chúng ta sẽ đi bơi.",
+      "words": [
+        "Weather",
+        "permitting",
+        "we",
+        "will",
+        "go",
+        "swimming."
+      ],
+      "explain": "Weather permitting."
+    },
+    {
+      "type": "order",
+      "vi": "Xong việc, chúng tôi về nhà.",
+      "words": [
+        "The",
+        "work",
+        "done",
+        "we",
+        "went",
+        "home."
+      ],
+      "explain": "Danh từ + V3."
+    },
+    {
+      "type": "fix",
+      "sentence": "All things considering, I'd stay.",
+      "answers": [
+        "All things considered, I'd stay."
+      ],
+      "explain": "Considered."
+    },
+    {
+      "type": "fix",
+      "sentence": "Weather permits, the match will start at six.",
+      "answers": [
+        "Weather permitting, the match will start at six."
+      ],
+      "explain": "Weather permitting."
+    },
+    {
+      "type": "fix",
+      "sentence": "The guests were gone, we cleaned up.",
+      "answers": [
+        "The guests gone, we cleaned up."
+      ],
+      "explain": "Mệnh đề tuyệt đối bỏ were."
+    },
+    {
+      "type": "translate",
+      "vi": "Xét mọi mặt, đó là một quyết định đúng.",
+      "answers": [
+        "All things considered, it was the right decision.",
+        "All things considered, it was a good decision.",
+        "All things considered, that was the right decision.",
+        "All things considered, it was a wise decision.",
+        "All in all, it was the right decision."
+      ],
+      "explain": "All things considered."
+    },
+    {
+      "type": "translate",
+      "vi": "Thi xong, chúng tôi đi du lịch.",
+      "answers": [
+        "With the exams over, we went traveling.",
+        "With the exams over, we went on a trip.",
+        "The exams over, we went traveling.",
+        "The exams over, we went on a trip.",
+        "With the exams finished, we went traveling.",
+        "With the exams over, we went travelling."
+      ],
+      "explain": "With + danh từ + over."
+    }
+  ]
+}

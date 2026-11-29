@@ -1,0 +1,347 @@
+{
+  "id": "understatement",
+  "level": "C2",
+  "title": "Nói giảm và mỉa mai: not exactly, hardly ideal",
+  "summary": "Người bản ngữ hay nói giảm để chê nhẹ hoặc mỉa mai: not exactly cheap, hardly ideal, not the best, a bit of a problem, could be better.",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "How was the hotel?",
+      "vi": "Khách sạn thế nào?"
+    },
+    {
+      "who": "B",
+      "en": "It was [[not exactly]] luxurious.",
+      "vi": "Không hẳn là sang trọng lắm."
+    },
+    {
+      "who": "A",
+      "en": "Ha. And the location?",
+      "vi": "Ha. Còn vị trí?"
+    },
+    {
+      "who": "B",
+      "en": "Next to a building site. [[Hardly ideal]] for sleeping.",
+      "vi": "Cạnh công trường. Chẳng lý tưởng gì để ngủ."
+    },
+    {
+      "who": "A",
+      "en": "Sounds like [[a bit of]] a disaster.",
+      "vi": "Nghe hơi giống thảm họa."
+    },
+    {
+      "who": "B",
+      "en": "Well, the breakfast [[could have been worse]].",
+      "vi": "À, bữa sáng thì cũng không đến nỗi."
+    }
+  ],
+  "sections": [
+    {
+      "part": "Nói giảm",
+      "heading": "Not exactly, not the most, not very",
+      "rule": "Thay vì chê thẳng, người Anh-Mỹ hay **phủ định một từ tích cực**: *not exactly cheap* = khá đắt; *not the most exciting* = khá chán.",
+      "body": [],
+      "table": {
+        "head": [
+          "Nói giảm",
+          "Nghĩa thật"
+        ],
+        "rows": [
+          [
+            "not exactly cheap",
+            "đắt"
+          ],
+          [
+            "not the best idea",
+            "ý tồi"
+          ],
+          [
+            "not very helpful",
+            "vô dụng"
+          ],
+          [
+            "could be better",
+            "khá tệ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The film was [[not exactly]] a masterpiece.",
+          "vi": "Bộ phim chẳng phải kiệt tác gì.",
+          "why": "Ý thật: phim dở."
+        },
+        {
+          "en": "That was [[not the best]] decision.",
+          "vi": "Đó không phải quyết định hay nhất.",
+          "why": "Ý thật: quyết định sai."
+        }
+      ],
+      "check": {
+        "prompt": "'The service was not exactly fast.' nghĩa là:",
+        "options": [
+          "The service was slow.",
+          "The service was very fast."
+        ],
+        "answer": 0,
+        "explain": "Nói giảm: not exactly fast = chậm."
+      }
+    },
+    {
+      "part": "Hardly, a bit of",
+      "heading": "Hardly + tính từ tích cực, a bit of a + danh từ",
+      "rule": "**hardly ideal / hardly surprising** = chẳng lý tưởng / chẳng ngạc nhiên. **a bit of a + danh từ xấu** làm nhẹ lời chê: *a bit of a mess*.",
+      "body": [],
+      "examples": [
+        {
+          "en": "Rain on your wedding day is [[hardly ideal]].",
+          "vi": "Mưa đúng ngày cưới thì chẳng lý tưởng gì.",
+          "why": "Hardly ideal = khá tệ."
+        },
+        {
+          "en": "It's [[hardly surprising]] that he quit.",
+          "vi": "Anh ấy nghỉ việc cũng chẳng có gì lạ.",
+          "why": "Hardly surprising = dễ hiểu thôi."
+        },
+        {
+          "en": "We have [[a bit of a]] problem.",
+          "vi": "Chúng ta có chút vấn đề.",
+          "why": "A bit of a: làm nhẹ (thường là vấn đề lớn)."
+        }
+      ],
+      "check": {
+        "prompt": "It's ___ surprising he's tired; he worked all night.",
+        "options": [
+          "hardly",
+          "hard",
+          "nearly"
+        ],
+        "answer": 0,
+        "explain": "Hardly surprising = chẳng lạ."
+      }
+    },
+    {
+      "part": "Mỉa mai",
+      "heading": "Mỉa mai: nói ngược ý",
+      "rule": "**Mỉa mai (irony)**: nói ngược với điều mình nghĩ, nhận ra qua ngữ cảnh và giọng: *Great, another meeting!* = chán quá.",
+      "body": [],
+      "examples": [
+        {
+          "en": "Oh, [[brilliant]]. The printer's broken again.",
+          "vi": "Ôi tuyệt thật. Máy in lại hỏng.",
+          "why": "Brilliant ở đây nghĩa ngược: bực mình."
+        },
+        {
+          "en": "[[Lovely]] weather for a picnic!",
+          "vi": "Thời tiết đẹp ghê để đi dã ngoại!",
+          "why": "Nói khi trời mưa: mỉa mai."
+        }
+      ],
+      "check": {
+        "prompt": "It's pouring with rain. Someone says 'What a beautiful day!' This is:",
+        "options": [
+          "ironic",
+          "a compliment",
+          "a question"
+        ],
+        "answer": 0,
+        "explain": "Nói ngược ý → mỉa mai."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The trip was not exactly cheap, so it was a bargain.",
+      "right": "The trip was not exactly cheap, so we spent a lot.",
+      "why": "Not exactly cheap = đắt."
+    },
+    {
+      "wrong": "It's hard ideal to work at night.",
+      "right": "It's hardly ideal to work at night.",
+      "why": "Hardly (gần như không), không phải hard."
+    },
+    {
+      "wrong": "We have a bit a problem.",
+      "right": "We have a bit of a problem.",
+      "why": "A bit of a + danh từ."
+    },
+    {
+      "wrong": "The food could be worse, so it was terrible.",
+      "right": "The food could have been worse, so it wasn't too bad.",
+      "why": "Could have been worse = cũng tạm."
+    },
+    {
+      "wrong": "That's hardly surprised.",
+      "right": "That's hardly surprising.",
+      "why": "Surprising (gây ngạc nhiên)."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "'The hotel wasn't exactly clean.' The hotel was:",
+      "options": [
+        "dirty",
+        "very clean",
+        "new"
+      ],
+      "answer": 0,
+      "explain": "Nói giảm: không sạch."
+    },
+    {
+      "type": "choice",
+      "prompt": "Missing your flight is ___ ideal.",
+      "options": [
+        "hardly",
+        "hard",
+        "highly"
+      ],
+      "answer": 0,
+      "explain": "Hardly ideal."
+    },
+    {
+      "type": "choice",
+      "prompt": "Our car broke down. That's a bit ___ a problem.",
+      "options": [
+        "of",
+        "for",
+        "to"
+      ],
+      "answer": 0,
+      "explain": "A bit of a problem."
+    },
+    {
+      "type": "choice",
+      "prompt": "'Oh great, another Monday!' The speaker feels:",
+      "options": [
+        "annoyed",
+        "excited",
+        "grateful"
+      ],
+      "answer": 0,
+      "explain": "Mỉa mai → bực."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào là nói giảm?",
+      "options": [
+        "The speech wasn't the most inspiring.",
+        "The speech was terrible."
+      ],
+      "answer": 0,
+      "explain": "Not the most inspiring: nói giảm."
+    },
+    {
+      "type": "fill",
+      "prompt": "The food was not ___ delicious. Nobody finished it.",
+      "hint": "chính xác",
+      "answers": [
+        "exactly"
+      ],
+      "explain": "Not exactly + tính từ tích cực."
+    },
+    {
+      "type": "fill",
+      "prompt": "It's ___ surprising that sales fell after the price rise.",
+      "hint": "chẳng",
+      "answers": [
+        "hardly"
+      ],
+      "explain": "Hardly surprising."
+    },
+    {
+      "type": "fill",
+      "prompt": "We've got a bit ___ a situation here.",
+      "hint": "giới từ",
+      "answers": [
+        "of"
+      ],
+      "explain": "A bit of a."
+    },
+    {
+      "type": "fill",
+      "prompt": "The exam could have ___ worse.",
+      "hint": "be",
+      "answers": [
+        "been"
+      ],
+      "explain": "Could have been worse."
+    },
+    {
+      "type": "order",
+      "vi": "Đó không hẳn là ý hay.",
+      "words": [
+        "That",
+        "is",
+        "not",
+        "exactly",
+        "a",
+        "good",
+        "idea."
+      ],
+      "explain": "Not exactly: nói giảm."
+    },
+    {
+      "type": "order",
+      "vi": "Chúng ta có chút vấn đề.",
+      "words": [
+        "We",
+        "have",
+        "a",
+        "bit",
+        "of",
+        "a",
+        "problem."
+      ],
+      "explain": "A bit of a."
+    },
+    {
+      "type": "fix",
+      "sentence": "It's hard ideal to drive in this rain.",
+      "answers": [
+        "It's hardly ideal to drive in this rain."
+      ],
+      "explain": "Hardly ideal."
+    },
+    {
+      "type": "fix",
+      "sentence": "That's hardly surprised after what happened.",
+      "answers": [
+        "That's hardly surprising after what happened."
+      ],
+      "explain": "Surprising."
+    },
+    {
+      "type": "fix",
+      "sentence": "We had a bit a disaster with the cake.",
+      "answers": [
+        "We had a bit of a disaster with the cake."
+      ],
+      "explain": "A bit of a."
+    },
+    {
+      "type": "translate",
+      "vi": "Nhà hàng đó không hẳn là rẻ.",
+      "answers": [
+        "That restaurant isn't exactly cheap.",
+        "That restaurant is not exactly cheap.",
+        "The restaurant isn't exactly cheap.",
+        "The restaurant is not exactly cheap.",
+        "That restaurant isn't what you'd call cheap."
+      ],
+      "explain": "Not exactly + tính từ."
+    },
+    {
+      "type": "translate",
+      "vi": "Mất điện cả ngày thì chẳng lý tưởng gì.",
+      "answers": [
+        "A power cut all day is hardly ideal.",
+        "Having no power all day is hardly ideal.",
+        "A blackout all day is hardly ideal.",
+        "A power outage all day is hardly ideal.",
+        "A whole day without power is hardly ideal."
+      ],
+      "explain": "Hardly ideal."
+    }
+  ]
+}

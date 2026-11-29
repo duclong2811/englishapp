@@ -1,0 +1,325 @@
+{
+  "id": "noun-phrases",
+  "level": "C2",
+  "title": "Cụm danh từ dài trong văn viết",
+  "summary": "Văn học thuật gói nhiều thông tin vào cụm danh từ: bổ nghĩa trước (a rapidly growing market) và sau (the decision to close the factory).",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "My essay sounds too simple.",
+      "vi": "Bài luận của mình nghe đơn giản quá."
+    },
+    {
+      "who": "B",
+      "en": "Combine your sentences. Instead of 'The market is online. It is growing fast.'",
+      "vi": "Gộp câu lại. Thay vì 'The market is online. It is growing fast.'"
+    },
+    {
+      "who": "A",
+      "en": "…write '[[a rapidly growing online market]]'?",
+      "vi": "…viết '[[a rapidly growing online market]]' à?"
+    },
+    {
+      "who": "B",
+      "en": "Exactly. And '[[the government's decision to raise taxes last year]]'.",
+      "vi": "Đúng. Và '[[the government's decision to raise taxes last year]]'."
+    },
+    {
+      "who": "A",
+      "en": "That packs a lot into one phrase!",
+      "vi": "Gói được nhiều ý trong một cụm ghê!"
+    },
+    {
+      "who": "B",
+      "en": "Yes, but keep [[the main noun]] clear, or readers get lost.",
+      "vi": "Ừ, nhưng giữ danh từ chính rõ ràng, không người đọc bị lạc."
+    }
+  ],
+  "sections": [
+    {
+      "part": "Bổ nghĩa trước",
+      "heading": "Trạng từ + tính từ + danh từ + danh từ chính",
+      "rule": "Trước danh từ chính có thể xếp: **(trạng từ) + tính từ + danh từ bổ nghĩa + DANH TỪ CHÍNH**: *a rapidly growing online market*.",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[a highly skilled software engineer]]",
+          "vi": "một kỹ sư phần mềm tay nghề cao",
+          "why": "Trạng từ + tính từ + danh từ + danh từ chính (engineer)."
+        },
+        {
+          "en": "[[long-term health problems]]",
+          "vi": "các vấn đề sức khỏe dài hạn",
+          "why": "Tính từ ghép có gạch nối đứng trước."
+        },
+        {
+          "en": "[[a five-year research project]]",
+          "vi": "một dự án nghiên cứu năm năm",
+          "why": "Số + danh từ số ít có gạch nối (five-year)."
+        }
+      ],
+      "check": {
+        "prompt": "a project that lasts three years = a ___ project",
+        "options": [
+          "three-year",
+          "three-years",
+          "three years' long"
+        ],
+        "answer": 0,
+        "explain": "Tính từ ghép: three-year (không s)."
+      }
+    },
+    {
+      "part": "Bổ nghĩa sau",
+      "heading": "Danh từ + giới từ / to V / V-ing / V3",
+      "rule": "Sau danh từ chính có thể thêm **cụm giới từ, to V, V-ing, V3**: *the decision to close the factory*, *people living in cities*, *the report published yesterday*.",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[the decision to close]] the factory",
+          "vi": "quyết định đóng cửa nhà máy",
+          "why": "Danh từ + to V."
+        },
+        {
+          "en": "[[people living in rural areas]]",
+          "vi": "người dân sống ở vùng nông thôn",
+          "why": "Danh từ + V-ing (= who live)."
+        },
+        {
+          "en": "[[the data collected last year]]",
+          "vi": "dữ liệu thu thập năm ngoái",
+          "why": "Danh từ + V3 (bị động)."
+        }
+      ],
+      "check": {
+        "prompt": "the report which was published in May = the report ___ in May",
+        "options": [
+          "published",
+          "publishing",
+          "to publish"
+        ],
+        "answer": 0,
+        "explain": "Bị động → V3."
+      }
+    },
+    {
+      "part": "Rõ ràng",
+      "heading": "Đừng xếp quá nhiều danh từ",
+      "rule": "Quá 3 danh từ liền nhau làm câu khó đọc: *the city water supply quality control committee*. Tách bằng **of / for**: *the committee for water quality in the city*.",
+      "body": [],
+      "examples": [
+        {
+          "en": "the committee [[for]] water quality",
+          "vi": "ủy ban về chất lượng nước",
+          "why": "Tách bằng for cho dễ đọc."
+        },
+        {
+          "en": "[[the quality of]] public transport",
+          "vi": "chất lượng giao thông công cộng",
+          "why": "Tách bằng of."
+        }
+      ],
+      "check": {
+        "prompt": "Dễ đọc hơn:",
+        "options": [
+          "the quality of education in rural schools",
+          "rural school education quality level"
+        ],
+        "answer": 0,
+        "explain": "Tách bằng of / in."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "a three-years project",
+      "right": "a three-year project",
+      "why": "Tính từ ghép số + danh từ: không thêm s."
+    },
+    {
+      "wrong": "a growing rapidly market",
+      "right": "a rapidly growing market",
+      "why": "Trạng từ đứng trước tính từ."
+    },
+    {
+      "wrong": "people live in cities face more stress",
+      "right": "people living in cities face more stress",
+      "why": "Rút gọn: V-ing."
+    },
+    {
+      "wrong": "the data collecting last year",
+      "right": "the data collected last year",
+      "why": "Bị động → V3."
+    },
+    {
+      "wrong": "the decision of closing the factory",
+      "right": "the decision to close the factory",
+      "why": "Decision + to V."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "a ___ growing population",
+      "options": [
+        "rapidly",
+        "rapid",
+        "rapidness"
+      ],
+      "answer": 0,
+      "explain": "Trạng từ + tính từ."
+    },
+    {
+      "type": "choice",
+      "prompt": "A course that lasts ten weeks is:",
+      "options": [
+        "a ten-week course",
+        "a ten-weeks course",
+        "a ten weeks course"
+      ],
+      "answer": 0,
+      "explain": "Tính từ ghép: ten-week (không s)."
+    },
+    {
+      "type": "choice",
+      "prompt": "students ___ abroad often feel lonely",
+      "options": [
+        "studying",
+        "studied",
+        "study"
+      ],
+      "answer": 0,
+      "explain": "Chủ động → V-ing."
+    },
+    {
+      "type": "choice",
+      "prompt": "the money ___ by the charity last year",
+      "options": [
+        "raised",
+        "raising",
+        "to raise"
+      ],
+      "answer": 0,
+      "explain": "Bị động → V3."
+    },
+    {
+      "type": "choice",
+      "prompt": "Cụm nào dễ đọc hơn?",
+      "options": [
+        "the cost of living in big cities",
+        "big city living cost level"
+      ],
+      "answer": 0,
+      "explain": "Tách bằng of / in."
+    },
+    {
+      "type": "fill",
+      "prompt": "the government's plan ___ new schools",
+      "hint": "build",
+      "answers": [
+        "to build"
+      ],
+      "explain": "Plan + to V."
+    },
+    {
+      "type": "fill",
+      "prompt": "a ___ trained medical team",
+      "hint": "high",
+      "answers": [
+        "highly"
+      ],
+      "explain": "Trạng từ + V3."
+    },
+    {
+      "type": "fill",
+      "prompt": "children ___ in poverty",
+      "hint": "live",
+      "answers": [
+        "living"
+      ],
+      "explain": "Rút gọn: V-ing."
+    },
+    {
+      "type": "fill",
+      "prompt": "the results ___ in the report",
+      "hint": "show",
+      "answers": [
+        "shown"
+      ],
+      "explain": "Bị động → V3."
+    },
+    {
+      "type": "order",
+      "vi": "một kỹ sư phần mềm tay nghề cao",
+      "words": [
+        "a",
+        "highly",
+        "skilled",
+        "software",
+        "engineer"
+      ],
+      "explain": "Trạng từ + tính từ + danh từ."
+    },
+    {
+      "type": "order",
+      "vi": "quyết định đóng cửa nhà máy",
+      "words": [
+        "the",
+        "decision",
+        "to",
+        "close",
+        "the",
+        "factory"
+      ],
+      "explain": "Danh từ + to V."
+    },
+    {
+      "type": "fix",
+      "sentence": "We started a two-years study.",
+      "answers": [
+        "We started a two-year study."
+      ],
+      "explain": "Không thêm s."
+    },
+    {
+      "type": "fix",
+      "sentence": "It is a developing quickly city.",
+      "answers": [
+        "It is a quickly developing city."
+      ],
+      "explain": "Trạng từ trước tính từ."
+    },
+    {
+      "type": "fix",
+      "sentence": "People work at night need more rest.",
+      "answers": [
+        "People working at night need more rest."
+      ],
+      "explain": "Rút gọn: V-ing."
+    },
+    {
+      "type": "translate",
+      "vi": "những người sống ở nông thôn",
+      "answers": [
+        "people living in rural areas",
+        "people living in the countryside",
+        "people who live in rural areas",
+        "people who live in the countryside",
+        "those living in rural areas"
+      ],
+      "explain": "Danh từ + V-ing."
+    },
+    {
+      "type": "translate",
+      "vi": "dữ liệu thu thập trong năm 2024",
+      "answers": [
+        "the data collected in 2024",
+        "data collected in 2024",
+        "the data that was collected in 2024",
+        "the data which was collected in 2024",
+        "the data gathered in 2024"
+      ],
+      "explain": "Danh từ + V3."
+    }
+  ]
+}

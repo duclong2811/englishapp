@@ -1,0 +1,323 @@
+{
+  "id": "fixed-phrases",
+  "level": "C2",
+  "title": "Needless to say, to say the least, by no means",
+  "summary": "Cụm cố định giúp văn viết và nói tự nhiên: needless to say, to say the least, by no means, as it were, so to speak, if anything, if not.",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "How did the launch go?",
+      "vi": "Buổi ra mắt thế nào?"
+    },
+    {
+      "who": "B",
+      "en": "[[To say the least]], it was chaotic.",
+      "vi": "Nói nhẹ nhất thì nó hỗn loạn."
+    },
+    {
+      "who": "A",
+      "en": "Was it a failure?",
+      "vi": "Thất bại à?"
+    },
+    {
+      "who": "B",
+      "en": "[[By no means]]. Sales were good, [[if not]] great.",
+      "vi": "Không hề. Doanh số tốt, nếu không muốn nói là rất tốt."
+    },
+    {
+      "who": "A",
+      "en": "So the team's happy?",
+      "vi": "Vậy cả nhóm vui chứ?"
+    },
+    {
+      "who": "B",
+      "en": "[[Needless to say]], we celebrated. [[If anything]], we're too relaxed now.",
+      "vi": "Khỏi phải nói, bọn mình đã ăn mừng. Nếu có gì thì là giờ hơi lơi lỏng quá."
+    }
+  ],
+  "sections": [
+    {
+      "part": "Nhấn và giảm",
+      "heading": "To say the least, needless to say",
+      "rule": "**to say the least** = nói nhẹ nhất (thật ra còn tệ / hơn nữa). **needless to say** = khỏi phải nói (điều hiển nhiên).",
+      "body": [],
+      "examples": [
+        {
+          "en": "The meeting was long, [[to say the least]].",
+          "vi": "Cuộc họp dài, nói nhẹ nhất là vậy.",
+          "why": "Thực tế: rất dài."
+        },
+        {
+          "en": "[[Needless to say]], I missed the train.",
+          "vi": "Khỏi phải nói, tôi lỡ tàu.",
+          "why": "Kết quả hiển nhiên."
+        }
+      ],
+      "check": {
+        "prompt": "The flight was delayed nine hours. It was annoying, to ___ the least.",
+        "options": [
+          "say",
+          "tell",
+          "speak"
+        ],
+        "answer": 0,
+        "explain": "To say the least."
+      }
+    },
+    {
+      "part": "Phủ định mạnh",
+      "heading": "By no means, not by any means, far from",
+      "rule": "**by no means / not by any means / far from** = hoàn toàn không: *It's by no means easy* = chẳng dễ chút nào.",
+      "body": [],
+      "examples": [
+        {
+          "en": "The plan is [[by no means]] perfect.",
+          "vi": "Kế hoạch còn lâu mới hoàn hảo.",
+          "why": "By no means = hoàn toàn không."
+        },
+        {
+          "en": "The problem is [[far from]] solved.",
+          "vi": "Vấn đề còn lâu mới được giải quyết.",
+          "why": "Far from + tính từ / V3."
+        }
+      ],
+      "check": {
+        "prompt": "This is ___ no means the end of the story.",
+        "options": [
+          "by",
+          "in",
+          "at"
+        ],
+        "answer": 0,
+        "explain": "By no means."
+      }
+    },
+    {
+      "part": "Điều chỉnh ý",
+      "heading": "If anything, if not, as it were, so to speak",
+      "rule": "**if anything** = nếu có thì ngược lại. **X, if not Y** = X, thậm chí Y. **as it were / so to speak** = có thể nói là (dùng từ theo nghĩa bóng).",
+      "body": [],
+      "examples": [
+        {
+          "en": "He isn't lazy. [[If anything]], he works too hard.",
+          "vi": "Anh ấy không lười. Nếu có thì là làm việc quá sức.",
+          "why": "If anything: ngược lại."
+        },
+        {
+          "en": "It's difficult, [[if not]] impossible.",
+          "vi": "Nó khó, thậm chí bất khả thi.",
+          "why": "If not: mạnh hơn nữa."
+        },
+        {
+          "en": "She's the heart of the team, [[so to speak]].",
+          "vi": "Cô ấy là trái tim của đội, có thể nói vậy.",
+          "why": "So to speak: nghĩa bóng."
+        }
+      ],
+      "check": {
+        "prompt": "The new version isn't slower. ___, it's faster.",
+        "options": [
+          "If anything",
+          "If not",
+          "So to speak"
+        ],
+        "answer": 0,
+        "explain": "Ngược lại → If anything."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Needless to say that I was tired.",
+      "right": "Needless to say, I was tired.",
+      "why": "Needless to say + dấu phẩy."
+    },
+    {
+      "wrong": "It was difficult, to say at least.",
+      "right": "It was difficult, to say the least.",
+      "why": "To say the least."
+    },
+    {
+      "wrong": "It's by any means perfect.",
+      "right": "It's by no means perfect.",
+      "why": "By no means."
+    },
+    {
+      "wrong": "The task is far from finish.",
+      "right": "The task is far from finished.",
+      "why": "Far from + V3."
+    },
+    {
+      "wrong": "He isn't rude. If not, he's too polite.",
+      "right": "He isn't rude. If anything, he's too polite.",
+      "why": "Ngược lại → if anything."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "The hotel was disappointing, to say the ___.",
+      "options": [
+        "least",
+        "less",
+        "little"
+      ],
+      "answer": 0,
+      "explain": "To say the least."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ to say, the children loved the zoo.",
+      "options": [
+        "Needless",
+        "Useless",
+        "No need"
+      ],
+      "answer": 0,
+      "explain": "Needless to say."
+    },
+    {
+      "type": "choice",
+      "prompt": "Winning the game is far ___ certain.",
+      "options": [
+        "from",
+        "of",
+        "to"
+      ],
+      "answer": 0,
+      "explain": "Far from."
+    },
+    {
+      "type": "choice",
+      "prompt": "It's an important, ___ the most important, issue.",
+      "options": [
+        "if not",
+        "if anything",
+        "as it were"
+      ],
+      "answer": 0,
+      "explain": "X, if not Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào nghĩa là 'hoàn toàn không dễ'?",
+      "options": [
+        "It's by no means easy.",
+        "It's by all means easy."
+      ],
+      "answer": 0,
+      "explain": "By no means."
+    },
+    {
+      "type": "fill",
+      "prompt": "The experiment was a success, to say the ___.",
+      "hint": "ít nhất",
+      "answers": [
+        "least"
+      ],
+      "explain": "To say the least."
+    },
+    {
+      "type": "fill",
+      "prompt": "She isn't shy. If ___, she talks too much.",
+      "hint": "đại từ",
+      "answers": [
+        "anything"
+      ],
+      "explain": "If anything."
+    },
+    {
+      "type": "fill",
+      "prompt": "He is, ___ to speak, the brain of the company.",
+      "hint": "so",
+      "answers": [
+        "so"
+      ],
+      "explain": "So to speak."
+    },
+    {
+      "type": "fill",
+      "prompt": "The road is by ___ means safe.",
+      "hint": "phủ định",
+      "answers": [
+        "no"
+      ],
+      "explain": "By no means."
+    },
+    {
+      "type": "order",
+      "vi": "Khỏi phải nói, chúng tôi rất vui.",
+      "words": [
+        "Needless",
+        "to",
+        "say",
+        "we",
+        "were",
+        "very",
+        "happy."
+      ],
+      "explain": "Needless to say."
+    },
+    {
+      "type": "order",
+      "vi": "Vấn đề còn lâu mới được giải quyết.",
+      "words": [
+        "The",
+        "problem",
+        "is",
+        "far",
+        "from",
+        "solved."
+      ],
+      "explain": "Far from."
+    },
+    {
+      "type": "fix",
+      "sentence": "Needless to say that we lost.",
+      "answers": [
+        "Needless to say, we lost."
+      ],
+      "explain": "Bỏ that."
+    },
+    {
+      "type": "fix",
+      "sentence": "The plan is by any means perfect.",
+      "answers": [
+        "The plan is by no means perfect."
+      ],
+      "explain": "By no means."
+    },
+    {
+      "type": "fix",
+      "sentence": "It was boring, to say at least.",
+      "answers": [
+        "It was boring, to say the least."
+      ],
+      "explain": "To say the least."
+    },
+    {
+      "type": "translate",
+      "vi": "Kế hoạch này còn lâu mới hoàn hảo.",
+      "answers": [
+        "This plan is far from perfect.",
+        "This plan is by no means perfect.",
+        "The plan is far from perfect.",
+        "The plan is by no means perfect.",
+        "This plan is not perfect by any means."
+      ],
+      "explain": "Far from / by no means."
+    },
+    {
+      "type": "translate",
+      "vi": "Nhiệm vụ đó khó, thậm chí là bất khả thi.",
+      "answers": [
+        "The task is difficult, if not impossible.",
+        "That task is difficult, if not impossible.",
+        "The mission is difficult, if not impossible.",
+        "That task is hard, if not impossible.",
+        "The task is hard, if not impossible."
+      ],
+      "explain": "X, if not Y."
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "id": "would-have-thought",
+  "level": "C2",
+  "title": "I would have thought, you'd think, I dare say",
+  "summary": "Nói ý kiến hoặc ngạc nhiên một cách tinh tế: I would have thought, you'd think, I should think, I dare say, I wouldn't know.",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "The new phone sold out in one hour.",
+      "vi": "Điện thoại mới bán hết trong một giờ."
+    },
+    {
+      "who": "B",
+      "en": "Really? [[I would have thought]] it was too expensive.",
+      "vi": "Thật à? Mình cứ tưởng nó đắt quá chứ."
+    },
+    {
+      "who": "A",
+      "en": "[[You'd think]] people would wait for a discount.",
+      "vi": "Cứ tưởng người ta sẽ chờ giảm giá."
+    },
+    {
+      "who": "B",
+      "en": "[[I dare say]] they'll make another batch soon.",
+      "vi": "Mình đoán là họ sẽ sớm sản xuất thêm."
+    },
+    {
+      "who": "A",
+      "en": "Will the price drop?",
+      "vi": "Giá có giảm không?"
+    },
+    {
+      "who": "B",
+      "en": "[[I wouldn't know]]. [[I should think]] not for a while.",
+      "vi": "Mình chịu. Mình nghĩ một thời gian nữa cũng chưa giảm."
+    }
+  ],
+  "sections": [
+    {
+      "part": "Ngạc nhiên",
+      "heading": "I would have thought, you'd think",
+      "rule": "**I would have thought (that)…** = tôi cứ tưởng (nhưng hóa ra không, hoặc phản bác nhẹ). **You'd think (that)…** = cứ tưởng là… (ngạc nhiên vì thực tế khác).",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[I would have thought]] she'd be happy.",
+          "vi": "Tôi cứ tưởng cô ấy sẽ vui.",
+          "why": "Thực tế: cô ấy không vui."
+        },
+        {
+          "en": "[[You'd think]] a hotel this expensive would have Wi-Fi.",
+          "vi": "Cứ tưởng khách sạn đắt thế phải có Wi-Fi.",
+          "why": "Ngạc nhiên vì thiếu."
+        }
+      ],
+      "check": {
+        "prompt": "The shop was empty. ___ think a sale would bring customers.",
+        "options": [
+          "You'd",
+          "You",
+          "You'll"
+        ],
+        "answer": 0,
+        "explain": "You'd think: ngạc nhiên."
+      }
+    },
+    {
+      "part": "Đoán chắc nhẹ",
+      "heading": "I should think, I dare say, I imagine",
+      "rule": "**I should think / I imagine / I dare say** = tôi đoán là (khá chắc nhưng nói nhẹ). Phủ định: **I should think not**.",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[I should think]] it'll take about a week.",
+          "vi": "Tôi đoán mất khoảng một tuần.",
+          "why": "Đoán, khá chắc."
+        },
+        {
+          "en": "[[I dare say]] you're right.",
+          "vi": "Có lẽ bạn đúng.",
+          "why": "Dare say: hơi cổ, lịch sự."
+        }
+      ],
+      "check": {
+        "prompt": "Will it rain? I should think ___, look at the sky.",
+        "options": [
+          "so",
+          "it",
+          "yes"
+        ],
+        "answer": 0,
+        "explain": "I should think so."
+      }
+    },
+    {
+      "part": "Chối khéo",
+      "heading": "I wouldn't know, I couldn't say",
+      "rule": "**I wouldn't know / I couldn't say** = tôi chịu, không biết (từ chối khéo, đôi khi hàm ý chuyện đó không liên quan đến mình).",
+      "body": [],
+      "examples": [
+        {
+          "en": "How much does he earn? [[I wouldn't know]].",
+          "vi": "Anh ấy kiếm bao nhiêu? Tôi chịu.",
+          "why": "Chối khéo."
+        },
+        {
+          "en": "[[I couldn't say]] when they'll arrive.",
+          "vi": "Tôi không dám nói khi nào họ đến.",
+          "why": "Lịch sự, không chắc."
+        }
+      ],
+      "check": {
+        "prompt": "Is the boss in a good mood? — I wouldn't ___.",
+        "options": [
+          "know",
+          "knowing",
+          "known"
+        ],
+        "answer": 0,
+        "explain": "I wouldn't know."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I would think that he will come, but he didn't.",
+      "right": "I would have thought that he would come, but he didn't.",
+      "why": "Cứ tưởng (thực tế khác) → would have thought."
+    },
+    {
+      "wrong": "You think a bank would open on Saturdays!",
+      "right": "You'd think a bank would open on Saturdays!",
+      "why": "Ngạc nhiên → You'd think."
+    },
+    {
+      "wrong": "I should think yes.",
+      "right": "I should think so.",
+      "why": "I should think so."
+    },
+    {
+      "wrong": "I dare to say you're right.",
+      "right": "I dare say you're right.",
+      "why": "Cụm cố định: I dare say."
+    },
+    {
+      "wrong": "I don't would know.",
+      "right": "I wouldn't know.",
+      "why": "I wouldn't know."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "I would have ___ the train would be faster.",
+      "options": [
+        "thought",
+        "think",
+        "thinking"
+      ],
+      "answer": 0,
+      "explain": "I would have thought."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ think they'd fix the road after so many accidents.",
+      "options": [
+        "You'd",
+        "You will",
+        "You did"
+      ],
+      "answer": 0,
+      "explain": "You'd think."
+    },
+    {
+      "type": "choice",
+      "prompt": "Will the shop be open on Sunday? I should think ___.",
+      "options": [
+        "not",
+        "no",
+        "don't"
+      ],
+      "answer": 0,
+      "explain": "I should think not."
+    },
+    {
+      "type": "choice",
+      "prompt": "Who won the game? I couldn't ___.",
+      "options": [
+        "say",
+        "tell it",
+        "speak"
+      ],
+      "answer": 0,
+      "explain": "I couldn't say."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào thể hiện ngạc nhiên vì thực tế khác?",
+      "options": [
+        "I would have thought he'd call.",
+        "I think he'll call."
+      ],
+      "answer": 0,
+      "explain": "Would have thought."
+    },
+    {
+      "type": "fill",
+      "prompt": "I ___ have thought you'd know the answer.",
+      "hint": "trợ động từ",
+      "answers": [
+        "would",
+        "'d"
+      ],
+      "explain": "I would have thought."
+    },
+    {
+      "type": "fill",
+      "prompt": "I dare ___ she'll be late again.",
+      "hint": "say",
+      "answers": [
+        "say"
+      ],
+      "explain": "I dare say."
+    },
+    {
+      "type": "fill",
+      "prompt": "You'd ___ a five-star hotel would have hot water.",
+      "hint": "think",
+      "answers": [
+        "think"
+      ],
+      "explain": "You'd think."
+    },
+    {
+      "type": "fill",
+      "prompt": "Is it expensive? — I ___ imagine so.",
+      "hint": "trợ động từ",
+      "answers": [
+        "would",
+        "'d",
+        "should"
+      ],
+      "explain": "I would / should imagine."
+    },
+    {
+      "type": "order",
+      "vi": "Tôi cứ tưởng cô ấy sẽ đồng ý.",
+      "words": [
+        "I",
+        "would",
+        "have",
+        "thought",
+        "she",
+        "would",
+        "agree."
+      ],
+      "explain": "Would have thought."
+    },
+    {
+      "type": "order",
+      "vi": "Tôi chịu, không biết.",
+      "words": [
+        "I",
+        "would",
+        "not",
+        "know."
+      ],
+      "explain": "I wouldn't know."
+    },
+    {
+      "type": "fix",
+      "sentence": "You think a museum would be open on holidays!",
+      "answers": [
+        "You'd think a museum would be open on holidays!"
+      ],
+      "explain": "You'd think."
+    },
+    {
+      "type": "fix",
+      "sentence": "I dare to say it will work.",
+      "answers": [
+        "I dare say it will work."
+      ],
+      "explain": "I dare say."
+    },
+    {
+      "type": "fix",
+      "sentence": "Will he come? I should think yes.",
+      "answers": [
+        "Will he come? I should think so."
+      ],
+      "explain": "I should think so."
+    },
+    {
+      "type": "translate",
+      "vi": "Cứ tưởng anh ấy phải biết chứ.",
+      "answers": [
+        "You'd think he would know.",
+        "You would think he would know.",
+        "You'd think he'd know.",
+        "I would have thought he would know.",
+        "I'd have thought he would know."
+      ],
+      "explain": "You'd think / would have thought."
+    },
+    {
+      "type": "translate",
+      "vi": "Tôi đoán mất khoảng hai tiếng.",
+      "answers": [
+        "I should think it'll take about two hours.",
+        "I should think it will take about two hours.",
+        "I imagine it'll take about two hours.",
+        "I imagine it will take about two hours.",
+        "I'd imagine it will take about two hours.",
+        "I dare say it'll take about two hours."
+      ],
+      "explain": "I should think / I imagine."
+    }
+  ]
+}

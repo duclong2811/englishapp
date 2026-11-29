@@ -1,0 +1,354 @@
+{
+  "id": "register",
+  "level": "C2",
+  "title": "Văn phong: chọn từ trang trọng hay thân mật",
+  "summary": "Cùng một ý, chọn từ theo ngữ cảnh: get/obtain, ask/inquire, need/require, start/commence; tránh trộn văn phong trong một văn bản.",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "Can you check my email to the director?",
+      "vi": "Bạn xem giúp email mình gửi giám đốc nhé?"
+    },
+    {
+      "who": "B",
+      "en": "Sure. 'Can you [[get]] me the report?' sounds too casual.",
+      "vi": "Được. 'Can you get me the report?' nghe xuồng xã quá."
+    },
+    {
+      "who": "A",
+      "en": "What should I write instead?",
+      "vi": "Thế mình nên viết gì?"
+    },
+    {
+      "who": "B",
+      "en": "Try 'Could you [[provide]] me with the report?'",
+      "vi": "Thử 'Could you [[provide]] me with the report?'"
+    },
+    {
+      "who": "A",
+      "en": "And 'I [[need]] it [[before]] Monday'?",
+      "vi": "Còn 'I need it before Monday'?"
+    },
+    {
+      "who": "B",
+      "en": "'I would [[require]] it [[prior to]] Monday.' But don't overdo it!",
+      "vi": "'I would [[require]] it [[prior to]] Monday.' Nhưng đừng trang trọng quá!"
+    }
+  ],
+  "sections": [
+    {
+      "part": "Cặp từ",
+      "heading": "Thân mật và trang trọng",
+      "rule": "Văn viết trang trọng (email công việc, báo cáo, đơn từ) ưa **động từ gốc Latin một chữ** thay cho **cụm động từ** thân mật.",
+      "body": [],
+      "table": {
+        "head": [
+          "Thân mật",
+          "Trang trọng"
+        ],
+        "rows": [
+          [
+            "get",
+            "obtain, receive"
+          ],
+          [
+            "ask about",
+            "inquire about"
+          ],
+          [
+            "need",
+            "require"
+          ],
+          [
+            "start",
+            "commence"
+          ],
+          [
+            "find out",
+            "ascertain, discover"
+          ],
+          [
+            "before",
+            "prior to"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please [[inquire]] at the front desk.",
+          "vi": "Xin hỏi tại quầy lễ tân.",
+          "why": "Thông báo trang trọng: inquire thay ask."
+        },
+        {
+          "en": "The meeting will [[commence]] at nine.",
+          "vi": "Cuộc họp sẽ bắt đầu lúc chín giờ.",
+          "why": "Văn bản chính thức: commence."
+        },
+        {
+          "en": "We need to [[find out]] what happened.",
+          "vi": "Chúng ta cần tìm hiểu chuyện gì đã xảy ra.",
+          "why": "Nói chuyện thường ngày: find out."
+        }
+      ],
+      "check": {
+        "prompt": "Trong thư xin việc, chọn:",
+        "options": [
+          "I would like to obtain more information.",
+          "I wanna get more info."
+        ],
+        "answer": 0,
+        "explain": "Văn phong trang trọng: obtain."
+      }
+    },
+    {
+      "part": "Nhất quán",
+      "heading": "Không trộn văn phong",
+      "rule": "Lỗi thường gặp ở trình độ cao: **trộn** từ quá trang trọng với từ lóng trong cùng một văn bản. Chọn một mức và giữ suốt.",
+      "body": [],
+      "examples": [
+        {
+          "en": "We [[regret to inform]] you that the event is canceled.",
+          "vi": "Chúng tôi rất tiếc phải thông báo rằng sự kiện bị hủy.",
+          "why": "Trang trọng từ đầu đến cuối."
+        },
+        {
+          "en": "Sorry, the party's off. See you soon!",
+          "vi": "Tiếc quá, tiệc hủy rồi. Hẹn gặp lại nhé!",
+          "why": "Thân mật từ đầu đến cuối."
+        }
+      ],
+      "check": {
+        "prompt": "Câu nào bị trộn văn phong?",
+        "options": [
+          "We regret to inform you the party's totally off, guys.",
+          "We regret to inform you that the event has been canceled."
+        ],
+        "answer": 0,
+        "explain": "Regret to inform (trang trọng) + guys (thân mật)."
+      }
+    },
+    {
+      "part": "Đừng quá đà",
+      "heading": "Trang trọng không phải là khó hiểu",
+      "rule": "Văn phong tốt là **phù hợp**, không phải dài và khó. Trong email công việc hằng ngày, câu **rõ, ngắn, lịch sự** tốt hơn câu đầy từ Latin.",
+      "body": [],
+      "examples": [
+        {
+          "en": "Could you send me the file by Friday?",
+          "vi": "Anh gửi tôi file trước thứ Sáu được không?",
+          "why": "Email công việc: rõ và lịch sự là đủ."
+        },
+        {
+          "en": "I would be grateful if you could [[forward]] the document.",
+          "vi": "Tôi rất cảm kích nếu anh chuyển tiếp tài liệu.",
+          "why": "Thư rất trang trọng, cho người lạ."
+        }
+      ],
+      "check": {
+        "prompt": "Email nội bộ cho đồng nghiệp, chọn:",
+        "options": [
+          "Could you send me the slides?",
+          "I hereby request that you transmit the slides."
+        ],
+        "answer": 0,
+        "explain": "Rõ và lịch sự, không quá đà."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Dear Sir, I wanna ask about the job.",
+      "right": "Dear Sir, I would like to inquire about the position.",
+      "why": "Thư trang trọng không dùng wanna."
+    },
+    {
+      "wrong": "The meeting will commence at nine, so don't be late, guys.",
+      "right": "The meeting will commence at nine; please be punctual.",
+      "why": "Không trộn văn phong."
+    },
+    {
+      "wrong": "Please revert back to me.",
+      "right": "Please reply to me.",
+      "why": "Revert back thừa và sai nghĩa; dùng reply hoặc get back to."
+    },
+    {
+      "wrong": "I require a coffee, mate.",
+      "right": "I need a coffee, mate.",
+      "why": "Văn nói thân mật dùng need."
+    },
+    {
+      "wrong": "Prior to the meeting, we gonna check the data.",
+      "right": "Prior to the meeting, we will check the data.",
+      "why": "Không trộn gonna vào câu trang trọng."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "In a formal report: 'We need more data.' → 'Further data are ___.'",
+      "options": [
+        "required",
+        "needed badly",
+        "wanted"
+      ],
+      "answer": 0,
+      "explain": "Trang trọng: required."
+    },
+    {
+      "type": "choice",
+      "prompt": "Formal notice: 'Please ___ at reception.'",
+      "options": [
+        "inquire",
+        "ask around",
+        "check out"
+      ],
+      "answer": 0,
+      "explain": "Trang trọng: inquire."
+    },
+    {
+      "type": "choice",
+      "prompt": "Chat with a friend: 'When does the film ___?'",
+      "options": [
+        "start",
+        "commence",
+        "initiate"
+      ],
+      "answer": 0,
+      "explain": "Văn nói: start."
+    },
+    {
+      "type": "choice",
+      "prompt": "Formal letter: 'We ___ any inconvenience caused.'",
+      "options": [
+        "regret",
+        "are sorry about",
+        "feel bad about"
+      ],
+      "answer": 0,
+      "explain": "Trang trọng: regret."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào phù hợp email cho khách hàng mới?",
+      "options": [
+        "I'm writing to inquire about your rates.",
+        "Hey, what are your prices?"
+      ],
+      "answer": 0,
+      "explain": "Trang trọng, lịch sự."
+    },
+    {
+      "type": "fill",
+      "prompt": "Formal: The ceremony will ___ at 10 a.m.",
+      "hint": "start",
+      "answers": [
+        "commence",
+        "begin"
+      ],
+      "explain": "Trang trọng: commence."
+    },
+    {
+      "type": "fill",
+      "prompt": "Formal: Please ___ the form prior to the interview.",
+      "hint": "fill in",
+      "answers": [
+        "complete"
+      ],
+      "explain": "Trang trọng: complete."
+    },
+    {
+      "type": "fill",
+      "prompt": "Formal: We need to ___ the cause of the problem.",
+      "hint": "find out",
+      "answers": [
+        "ascertain",
+        "determine",
+        "establish"
+      ],
+      "explain": "Trang trọng: ascertain."
+    },
+    {
+      "type": "fill",
+      "prompt": "Formal: ___ to the meeting, please read the report.",
+      "hint": "before",
+      "answers": [
+        "Prior"
+      ],
+      "explain": "Prior to."
+    },
+    {
+      "type": "order",
+      "vi": "Xin vui lòng hỏi tại quầy lễ tân.",
+      "words": [
+        "Please",
+        "inquire",
+        "at",
+        "the",
+        "front",
+        "desk."
+      ],
+      "explain": "Inquire: trang trọng."
+    },
+    {
+      "type": "order",
+      "vi": "Cuộc họp sẽ bắt đầu lúc chín giờ.",
+      "words": [
+        "The",
+        "meeting",
+        "will",
+        "commence",
+        "at",
+        "nine."
+      ],
+      "explain": "Commence: văn bản chính thức."
+    },
+    {
+      "type": "fix",
+      "sentence": "Dear Sir, I wanna apply for the job.",
+      "answers": [
+        "Dear Sir, I would like to apply for the job."
+      ],
+      "explain": "Thư trang trọng không dùng wanna."
+    },
+    {
+      "type": "fix",
+      "sentence": "Please revert back to me by Friday.",
+      "answers": [
+        "Please reply to me by Friday."
+      ],
+      "explain": "Bỏ revert back."
+    },
+    {
+      "type": "fix",
+      "sentence": "We regret to inform you that the show is totally canceled, guys.",
+      "answers": [
+        "We regret to inform you that the show has been canceled."
+      ],
+      "explain": "Không trộn văn phong."
+    },
+    {
+      "type": "translate",
+      "vi": "Chúng tôi rất tiếc phải thông báo rằng chuyến bay bị hủy.",
+      "answers": [
+        "We regret to inform you that the flight has been canceled.",
+        "We regret to inform you that the flight has been cancelled.",
+        "We regret to inform you that your flight has been canceled.",
+        "We regret to inform you that the flight was canceled.",
+        "We are sorry to inform you that the flight has been canceled."
+      ],
+      "explain": "Regret to inform: trang trọng."
+    },
+    {
+      "type": "translate",
+      "vi": "Tôi viết thư này để hỏi về vị trí kế toán.",
+      "answers": [
+        "I am writing to inquire about the accountant position.",
+        "I'm writing to inquire about the accountant position.",
+        "I am writing to inquire about the position of accountant.",
+        "I am writing to ask about the accountant position.",
+        "I am writing to inquire about the accounting position."
+      ],
+      "explain": "Inquire about."
+    }
+  ]
+}

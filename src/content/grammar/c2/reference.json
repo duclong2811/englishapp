@@ -1,0 +1,319 @@
+{
+  "id": "reference",
+  "level": "C2",
+  "title": "The former, the latter, such, this + danh từ",
+  "summary": "Quy chiếu trong văn bản để tránh lặp: the former/the latter, this/these + danh từ tóm ý, such + danh từ, the same, respectively.",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "Should I study in Hanoi or in Da Nang?",
+      "vi": "Mình nên học ở Hà Nội hay Đà Nẵng?"
+    },
+    {
+      "who": "B",
+      "en": "[[The former]] has more universities; [[the latter]] is cheaper.",
+      "vi": "Nơi trước có nhiều trường hơn; nơi sau rẻ hơn."
+    },
+    {
+      "who": "A",
+      "en": "Rent in Hanoi has doubled. [[This increase]] worries me.",
+      "vi": "Tiền thuê ở Hà Nội tăng gấp đôi. Mức tăng này làm mình lo."
+    },
+    {
+      "who": "B",
+      "en": "[[Such costs]] are common in big cities.",
+      "vi": "Chi phí như vậy là bình thường ở thành phố lớn."
+    },
+    {
+      "who": "A",
+      "en": "My sister and brother study law and medicine, [[respectively]].",
+      "vi": "Chị và anh mình lần lượt học luật và y."
+    },
+    {
+      "who": "B",
+      "en": "Then ask them. They faced [[the same]] choice.",
+      "vi": "Vậy hỏi họ đi. Họ từng gặp đúng lựa chọn đó."
+    }
+  ],
+  "sections": [
+    {
+      "part": "Former, latter",
+      "heading": "The former / the latter, respectively",
+      "rule": "Khi vừa nhắc **hai** thứ: **the former** = cái thứ nhất, **the latter** = cái thứ hai. **respectively** = lần lượt (theo đúng thứ tự đã nêu).",
+      "body": [],
+      "examples": [
+        {
+          "en": "Tea and coffee are popular; [[the latter]] has more caffeine.",
+          "vi": "Trà và cà phê đều phổ biến; cà phê có nhiều caffeine hơn.",
+          "why": "The latter = coffee."
+        },
+        {
+          "en": "Lan and Mai are 20 and 25, [[respectively]].",
+          "vi": "Lan và Mai lần lượt 20 và 25 tuổi.",
+          "why": "Respectively: theo thứ tự."
+        }
+      ],
+      "check": {
+        "prompt": "We visited Hue and Hoi An. The ___ is famous for its lanterns.",
+        "options": [
+          "latter",
+          "later",
+          "last"
+        ],
+        "answer": 0,
+        "explain": "Thứ hai (Hoi An) → the latter."
+      }
+    },
+    {
+      "part": "Tóm ý",
+      "heading": "This / these + danh từ tóm ý",
+      "rule": "Thay vì *this* trơ trọi, văn viết tốt dùng **this / these + danh từ tóm lại ý trước**: *this increase, this decision, these changes*.",
+      "body": [],
+      "examples": [
+        {
+          "en": "Prices rose by 20%. [[This increase]] hit poor families hardest.",
+          "vi": "Giá tăng 20%. Mức tăng này ảnh hưởng nặng nhất đến hộ nghèo.",
+          "why": "This + danh từ tóm ý."
+        },
+        {
+          "en": "The company cut 500 jobs. [[This decision]] was criticized.",
+          "vi": "Công ty cắt 500 việc làm. Quyết định này bị chỉ trích.",
+          "why": "Rõ hơn This was criticized."
+        }
+      ],
+      "check": {
+        "prompt": "Sales fell for three months. ___ worried the investors.",
+        "options": [
+          "This decline",
+          "This",
+          "It this"
+        ],
+        "answer": 0,
+        "explain": "This + danh từ: rõ ràng hơn."
+      }
+    },
+    {
+      "part": "Such, the same",
+      "heading": "Such + danh từ, the same, do so",
+      "rule": "**such + danh từ** = những… như vậy (quy chiếu loại). **the same** = điều giống vậy. **do so** = làm việc đó (tránh lặp động từ).",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[Such problems]] are common in new apps.",
+          "vi": "Những vấn đề như vậy thường gặp ở ứng dụng mới.",
+          "why": "Such + danh từ số nhiều."
+        },
+        {
+          "en": "Users may update now, but few [[do so]].",
+          "vi": "Người dùng có thể cập nhật ngay, nhưng ít ai làm vậy.",
+          "why": "Do so = update."
+        }
+      ],
+      "check": {
+        "prompt": "Staff can work from home, but most choose not to do ___.",
+        "options": [
+          "so",
+          "it so",
+          "such"
+        ],
+        "answer": 0,
+        "explain": "Do so."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Rice and bread are staples; the later is more common in Europe.",
+      "right": "Rice and bread are staples; the latter is more common in Europe.",
+      "why": "Latter (cái sau), không phải later."
+    },
+    {
+      "wrong": "Prices went up. This worried everyone, this.",
+      "right": "Prices went up. This increase worried everyone.",
+      "why": "This + danh từ tóm ý."
+    },
+    {
+      "wrong": "Such a problems are common.",
+      "right": "Such problems are common.",
+      "why": "Such + danh từ số nhiều (không a)."
+    },
+    {
+      "wrong": "Nam and Hoa are doctor and lawyer respectively.",
+      "right": "Nam and Hoa are a doctor and a lawyer, respectively.",
+      "why": "Mạo từ và dấu phẩy trước respectively."
+    },
+    {
+      "wrong": "You can leave early if you want to do it so.",
+      "right": "You can leave early if you want to do so.",
+      "why": "Do so."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "I like both cats and dogs, but the ___ need more attention.",
+      "options": [
+        "latter",
+        "later",
+        "lately"
+      ],
+      "answer": 0,
+      "explain": "The latter (dogs)."
+    },
+    {
+      "type": "choice",
+      "prompt": "The two cities have 2 and 8 million people, ___.",
+      "options": [
+        "respectively",
+        "respectfully",
+        "respective"
+      ],
+      "answer": 0,
+      "explain": "Respectively."
+    },
+    {
+      "type": "choice",
+      "prompt": "The firm closed two factories. ___ shocked the town.",
+      "options": [
+        "This move",
+        "This one",
+        "It this"
+      ],
+      "answer": 0,
+      "explain": "This + danh từ tóm ý."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ mistakes are easy to avoid.",
+      "options": [
+        "Such",
+        "Such a",
+        "So"
+      ],
+      "answer": 0,
+      "explain": "Such + danh từ số nhiều."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào rõ ràng hơn?",
+      "options": [
+        "The policy changed. This change surprised many.",
+        "The policy changed. This surprised many."
+      ],
+      "answer": 0,
+      "explain": "This + danh từ."
+    },
+    {
+      "type": "fill",
+      "prompt": "Between tennis and golf, I prefer the ___.",
+      "hint": "thứ nhất",
+      "answers": [
+        "former"
+      ],
+      "explain": "The former."
+    },
+    {
+      "type": "fill",
+      "prompt": "You may bring guests, but please tell us if you do ___.",
+      "hint": "thay thế",
+      "answers": [
+        "so"
+      ],
+      "explain": "Do so."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ behavior will not be accepted.",
+      "hint": "như vậy",
+      "answers": [
+        "Such"
+      ],
+      "explain": "Such + danh từ."
+    },
+    {
+      "type": "fill",
+      "prompt": "The rent rose by 30%. This ___ forced many to move.",
+      "hint": "danh từ",
+      "answers": [
+        "increase",
+        "rise"
+      ],
+      "explain": "This + danh từ."
+    },
+    {
+      "type": "order",
+      "vi": "Lan và Mai lần lượt 20 và 25 tuổi.",
+      "words": [
+        "Lan",
+        "and",
+        "Mai",
+        "are",
+        "20",
+        "and",
+        "25",
+        "respectively."
+      ],
+      "explain": "Respectively."
+    },
+    {
+      "type": "order",
+      "vi": "Những vấn đề như vậy rất phổ biến.",
+      "words": [
+        "Such",
+        "problems",
+        "are",
+        "very",
+        "common."
+      ],
+      "explain": "Such + danh từ."
+    },
+    {
+      "type": "fix",
+      "sentence": "Coffee and tea are popular; the later has less caffeine.",
+      "answers": [
+        "Coffee and tea are popular; the latter has less caffeine."
+      ],
+      "explain": "Latter."
+    },
+    {
+      "type": "fix",
+      "sentence": "Such a mistakes cost money.",
+      "answers": [
+        "Such mistakes cost money."
+      ],
+      "explain": "Bỏ a."
+    },
+    {
+      "type": "fix",
+      "sentence": "They can leave early, but few do it so.",
+      "answers": [
+        "They can leave early, but few do so."
+      ],
+      "explain": "Do so."
+    },
+    {
+      "type": "translate",
+      "vi": "Giá vé tăng gấp đôi. Mức tăng này làm nhiều người tức giận.",
+      "answers": [
+        "Ticket prices doubled. This increase angered many people.",
+        "Ticket prices doubled. This rise angered many people.",
+        "Ticket prices doubled. This increase made many people angry.",
+        "The ticket price doubled. This increase angered many people.",
+        "Ticket prices have doubled. This increase has angered many people."
+      ],
+      "explain": "This + danh từ."
+    },
+    {
+      "type": "translate",
+      "vi": "Anh tôi và chị tôi lần lượt là bác sĩ và giáo viên.",
+      "answers": [
+        "My brother and sister are a doctor and a teacher, respectively.",
+        "My brother and my sister are a doctor and a teacher, respectively.",
+        "My brother and sister are a doctor and a teacher respectively.",
+        "My older brother and sister are a doctor and a teacher, respectively.",
+        "My brother and sister are doctor and teacher, respectively."
+      ],
+      "explain": "Respectively."
+    }
+  ]
+}

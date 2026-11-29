@@ -4,7 +4,7 @@
  */
 export type OpenTask = {
   id: string;
-  level: "A1" | "A2" | "B1" | "B2" | "C1";
+  level: "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
   mode: "write" | "speak";
   /** What to do, in Vietnamese. */
   task: string;
@@ -14,7 +14,7 @@ export type OpenTask = {
   focus: string;
 };
 
-const t = (level: "A1" | "A2" | "B1" | "B2" | "C1", mode: "write" | "speak", id: string, focus: string, minWords: number, task: string, hint: string): OpenTask => ({
+const t = (level: "A1" | "A2" | "B1" | "B2" | "C1" | "C2", mode: "write" | "speak", id: string, focus: string, minWords: number, task: string, hint: string): OpenTask => ({
   id: `${level.toLowerCase()}-${mode}-${id}`,
   level,
   mode,
@@ -155,4 +155,30 @@ export const OPEN_TASKS: OpenTask[] = [
   t("C1", "speak", "decision", "modals-advanced", 40, "Trời mưa to và bạn đã lỡ chuyến xe. Bạn sẽ làm gì? Nói cả cảm xúc lúc đó.", "I might as well … It may well … I could have done with …"),
   t("C1", "speak", "precautions", "purpose-advanced", 40, "Kể những thói quen bạn làm để tránh rắc rối khi đi xa.", "I always … in case … I … so as not to … for fear of …"),
   t("C1", "speak", "change", "comparison-advanced", 45, "Thành phố bạn sống đã thay đổi thế nào trong mười năm qua?", "It's considerably … Traffic is twice as … The more …, the … It's all the more …"),
+  // C2 writing (graded with the B2 AI rules, see docs/ai-policy.md)
+  t("C2", "write", "two-versions", "register", 120, "Viết cùng một thông báo (công ty dời ngày nghỉ lễ) theo hai văn phong: email trang trọng gửi khách hàng và tin nhắn thân mật gửi đồng nghiệp.", "Dear valued customers, We regret to inform you … / Hey team, just a heads-up …"),
+  t("C2", "write", "review", "understatement", 100, "Viết bài đánh giá hài hước, dùng lối nói giảm, về một khách sạn hoặc nhà hàng tệ.", "The service was not exactly quick … The view was hardly ideal … a bit of a disaster …"),
+  t("C2", "write", "column", "fixed-phrases", 120, "Viết một đoạn báo ngắn về việc người trẻ bỏ phố về quê.", "Needless to say, … to say the least … This is by no means … If anything, …"),
+  t("C2", "write", "correction", "cleft-advanced", 100, "Một bài báo hiểu sai về công việc của bạn. Viết thư ngắn đính chính.", "It isn't … that …, it's … What actually happened was … All we did was …"),
+  t("C2", "write", "policy", "inversion-formal", 120, "Viết đoạn văn trang trọng phân tích hậu quả nếu thành phố cấm xe máy.", "Were the city to ban motorbikes, … Rarely, if ever, … so much so that …"),
+  t("C2", "write", "abstract", "noun-phrases", 120, "Viết đoạn tóm tắt kiểu học thuật cho một nghiên cứu (tự tưởng tượng) về thói quen dùng điện thoại của sinh viên.", "This study examines the rapidly growing use of … Data collected from … The findings suggest …"),
+  t("C2", "write", "memoir", "absolute-clauses", 100, "Viết một đoạn hồi ký về một buổi chiều đáng nhớ, văn phong giàu hình ảnh.", "The sun setting behind the hills, we … Her hands trembling, she … All things considered, …"),
+  t("C2", "write", "reply", "would-have-thought", 100, "Phản hồi lịch sự nhưng sắc sảo một email đề xuất mà bạn thấy chưa hợp lý.", "I would have thought … You'd think … I should think … I dare say …"),
+  t("C2", "write", "essay", "concession", 140, "Bài luận: du lịch đại trà mang lại lợi ích hay tác hại cho các thành phố như Hội An?", "Granted, tourism … albeit … Notwithstanding … For all its benefits, …"),
+  t("C2", "write", "summary", "reporting-stance", 130, "Tóm tắt một cuộc tranh luận (tự chọn chủ đề) giữa hai chuyên gia, thể hiện rõ ai lập luận gì, thừa nhận gì.", "Dr Lan contends that … Her critics claim … She concedes that … but dismisses …"),
+  t("C2", "write", "analysis", "reference", 120, "So sánh hai lựa chọn: học thạc sĩ trong nước và du học. Dùng quy chiếu để tránh lặp.", "The former … the latter … This difference … Such costs … respectively"),
+  t("C2", "write", "letter", "intensifiers", 100, "Viết thư cảm ơn hoặc phàn nàn mạnh mẽ nhưng lịch sự, dùng trạng từ nhấn đi kèm.", "I was deeply moved … highly recommended … bitterly disappointed … utterly unacceptable"),
+  // C2 speaking
+  t("C2", "speak", "small-talk", "vague-language", 50, "Kể về cuối tuần vừa rồi một cách tự nhiên như người bản ngữ.", "We got there at seven-ish … twenty people or so … food, music and whatnot …"),
+  t("C2", "speak", "story", "understatement", 50, "Kể một chuyến đi mà mọi thứ đều hỏng, nhưng kể bằng giọng nói giảm, hài hước.", "It wasn't exactly … hardly ideal … a bit of a … could have been worse"),
+  t("C2", "speak", "misunderstanding", "cleft-advanced", 45, "Giải thích một hiểu lầm giữa bạn và người khác.", "It wasn't … that …, it was … What happened was … The thing is, …"),
+  t("C2", "speak", "catching-up", "tense-nuance", 45, "Gọi điện cho một người bạn cũ đã lâu không liên lạc.", "I've been meaning to … I'd been hoping … Will you be …"),
+  t("C2", "speak", "opinion", "would-have-thought", 45, "Nói về một tin tức gần đây làm bạn ngạc nhiên.", "I would have thought … You'd think … I dare say …"),
+  t("C2", "speak", "resolve", "fixed-subjunctive", 40, "Nói về một mục tiêu bạn quyết theo đuổi dù khó khăn.", "Be that as it may, … Come what may, … Suffice it to say, …"),
+  t("C2", "speak", "advice", "implied-conditionals", 45, "Khuyên một người bạn đang định nghỉ việc để khởi nghiệp.", "Given … Assuming … Without savings, you'd … A sensible person would …"),
+  t("C2", "speak", "debate", "concession", 50, "Tranh luận: có nên cấm điện thoại trong lớp học?", "Granted, … albeit … For all its advantages, … be it … or …"),
+  t("C2", "speak", "news", "reporting-stance", 45, "Kể lại một cuộc tranh cãi trên mạng gần đây, nêu rõ lập trường các bên.", "One side claims … The other argues … Some concede … others dismiss …"),
+  t("C2", "speak", "describe", "absolute-clauses", 40, "Tả lại một khoảnh khắc đẹp bạn nhớ mãi.", "The rain stopping, we … Weather permitting, … her eyes shining, …"),
+  t("C2", "speak", "reaction", "intensifiers", 40, "Phản ứng trước một tin rất vui và một tin rất buồn.", "I'm absolutely thrilled … deeply sorry … highly unlikely … utterly shocked"),
+  t("C2", "speak", "presentation", "fixed-phrases", 45, "Mở đầu và kết thúc một bài thuyết trình ngắn về dự án của bạn.", "Needless to say, … to say the least … by no means … if anything, …"),
 ];

@@ -1,0 +1,321 @@
+{
+  "id": "implied-conditionals",
+  "level": "C2",
+  "title": "Given, assuming, without, otherwise: điều kiện ngầm",
+  "summary": "Điều kiện không cần if: given (that), assuming, providing, without + danh từ, otherwise, or, but for; và câu ngầm điều kiện với would.",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "[[Given]] the traffic, we'll be late.",
+      "vi": "Với tình hình kẹt xe này, chúng ta sẽ muộn."
+    },
+    {
+      "who": "B",
+      "en": "[[Assuming]] the meeting starts on time, yes.",
+      "vi": "Nếu cuộc họp bắt đầu đúng giờ thì đúng vậy."
+    },
+    {
+      "who": "A",
+      "en": "[[Without]] your map, we'd be lost.",
+      "vi": "Không có bản đồ của bạn chắc mình lạc rồi."
+    },
+    {
+      "who": "B",
+      "en": "Call them, [[otherwise]] they'll start without us.",
+      "vi": "Gọi cho họ đi, không thì họ bắt đầu luôn đấy."
+    },
+    {
+      "who": "A",
+      "en": "[[A good manager would]] wait for us.",
+      "vi": "Một người quản lý tốt sẽ chờ chúng ta."
+    },
+    {
+      "who": "B",
+      "en": "True, [[or]] we can just join online.",
+      "vi": "Đúng, hoặc mình tham gia trực tuyến cũng được."
+    }
+  ],
+  "sections": [
+    {
+      "part": "Given, assuming",
+      "heading": "Given (that), assuming (that), providing",
+      "rule": "**Given (that) / given + danh từ** = xét đến, vì (điều đã biết). **Assuming (that)** = giả sử, nếu. **Providing / provided (that)** = với điều kiện.",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[Given]] his age, he's very fit.",
+          "vi": "Xét tuổi của ông ấy, ông ấy rất khỏe.",
+          "why": "Given + danh từ: xét đến."
+        },
+        {
+          "en": "[[Assuming]] the weather is good, we'll go.",
+          "vi": "Nếu trời đẹp, chúng ta sẽ đi.",
+          "why": "Assuming = if."
+        }
+      ],
+      "check": {
+        "prompt": "___ that he has no experience, he did well.",
+        "options": [
+          "Given",
+          "Unless",
+          "Even"
+        ],
+        "answer": 0,
+        "explain": "Given that: xét đến."
+      }
+    },
+    {
+      "part": "Without, otherwise",
+      "heading": "Without + danh từ, otherwise, or",
+      "rule": "**Without / but for + danh từ** = nếu không có. **otherwise / or (else)** = nếu không thì. Mệnh đề kết quả vẫn dùng **would**.",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[Without]] your help, I would have failed.",
+          "vi": "Không có bạn giúp, tôi đã thất bại.",
+          "why": "Without = if it hadn't been for."
+        },
+        {
+          "en": "Hurry, [[or]] you'll miss the bus.",
+          "vi": "Nhanh lên, không thì lỡ xe buýt.",
+          "why": "Or = otherwise."
+        }
+      ],
+      "check": {
+        "prompt": "___ water, plants would die.",
+        "options": [
+          "Without",
+          "Unless",
+          "Given"
+        ],
+        "answer": 0,
+        "explain": "Without + danh từ."
+      }
+    },
+    {
+      "part": "Would ngầm",
+      "heading": "Would không có if: điều kiện ẩn trong câu",
+      "rule": "Điều kiện có thể **ẩn trong chủ ngữ hoặc cụm từ**: *A real friend would help* (= if he were a real friend). *To hear him talk, you'd think…* (= if you heard him).",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[A true professional would]] never do that.",
+          "vi": "Người chuyên nghiệp thật sự sẽ không bao giờ làm vậy.",
+          "why": "= If he were a true professional."
+        },
+        {
+          "en": "[[To hear her]], you'd think she owned the company.",
+          "vi": "Nghe cô ấy nói, cứ tưởng cô ấy là chủ công ty.",
+          "why": "To hear = if you heard."
+        }
+      ],
+      "check": {
+        "prompt": "'A good doctor would explain the risks' means:",
+        "options": [
+          "If he were a good doctor, he would explain.",
+          "The doctor explained the risks."
+        ],
+        "answer": 0,
+        "explain": "Điều kiện ẩn trong chủ ngữ."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Given he is tired, so he should rest.",
+      "right": "Given that he is tired, he should rest.",
+      "why": "Không thêm so."
+    },
+    {
+      "wrong": "Without you helped, I would fail.",
+      "right": "Without your help, I would fail.",
+      "why": "Without + danh từ."
+    },
+    {
+      "wrong": "Assuming it will rain, we'll stay in.",
+      "right": "Assuming it rains, we'll stay in.",
+      "why": "Assuming + hiện tại đơn cho tương lai."
+    },
+    {
+      "wrong": "Hurry up, unless you'll be late.",
+      "right": "Hurry up, otherwise you'll be late.",
+      "why": "Nếu không thì → otherwise."
+    },
+    {
+      "wrong": "A good friend will help, if he were a good friend.",
+      "right": "A good friend would help.",
+      "why": "Điều kiện ẩn → would."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "___ the circumstances, you did the right thing.",
+      "options": [
+        "Given",
+        "Unless",
+        "Otherwise"
+      ],
+      "answer": 0,
+      "explain": "Given + danh từ."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ the price is right, I'll buy it.",
+      "options": [
+        "Assuming",
+        "Without",
+        "Given to"
+      ],
+      "answer": 0,
+      "explain": "Assuming = if."
+    },
+    {
+      "type": "choice",
+      "prompt": "Take a map, ___ you might get lost.",
+      "options": [
+        "otherwise",
+        "unless",
+        "given"
+      ],
+      "answer": 0,
+      "explain": "Otherwise."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ electricity, life would be very different.",
+      "options": [
+        "Without",
+        "Unless",
+        "Given that"
+      ],
+      "answer": 0,
+      "explain": "Without + danh từ."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào có điều kiện ẩn?",
+      "options": [
+        "A sensible person would save money.",
+        "She saved some money."
+      ],
+      "answer": 0,
+      "explain": "Would + chủ ngữ ẩn điều kiện."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ that it's late, let's stop here.",
+      "hint": "xét đến",
+      "answers": [
+        "Given"
+      ],
+      "explain": "Given that."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ your support, we couldn't have done it.",
+      "hint": "không có",
+      "answers": [
+        "Without",
+        "But for"
+      ],
+      "explain": "Without + danh từ."
+    },
+    {
+      "type": "fill",
+      "prompt": "Leave now, ___ you'll miss the train.",
+      "hint": "không thì",
+      "answers": [
+        "otherwise",
+        "or"
+      ],
+      "explain": "Otherwise / or."
+    },
+    {
+      "type": "fill",
+      "prompt": "To ___ him talk, you'd think he was a genius.",
+      "hint": "hear",
+      "answers": [
+        "hear"
+      ],
+      "explain": "To hear = if you heard."
+    },
+    {
+      "type": "order",
+      "vi": "Không có bạn, tôi đã lạc.",
+      "words": [
+        "Without",
+        "you",
+        "I",
+        "would",
+        "have",
+        "got",
+        "lost."
+      ],
+      "explain": "Without + danh từ."
+    },
+    {
+      "type": "order",
+      "vi": "Giả sử trời đẹp, chúng ta sẽ đi.",
+      "words": [
+        "Assuming",
+        "the",
+        "weather",
+        "is",
+        "good",
+        "we",
+        "will",
+        "go."
+      ],
+      "explain": "Assuming."
+    },
+    {
+      "type": "fix",
+      "sentence": "Without you helped, we would have lost.",
+      "answers": [
+        "Without your help, we would have lost."
+      ],
+      "explain": "Without + danh từ."
+    },
+    {
+      "type": "fix",
+      "sentence": "Assuming it will be sunny, we'll go out.",
+      "answers": [
+        "Assuming it is sunny, we'll go out."
+      ],
+      "explain": "Assuming + hiện tại đơn."
+    },
+    {
+      "type": "fix",
+      "sentence": "Study hard, unless you'll fail.",
+      "answers": [
+        "Study hard, otherwise you'll fail."
+      ],
+      "explain": "Otherwise."
+    },
+    {
+      "type": "translate",
+      "vi": "Xét tình hình kinh tế, kết quả này khá tốt.",
+      "answers": [
+        "Given the economic situation, this result is quite good.",
+        "Given the state of the economy, this result is quite good.",
+        "Given the economic situation, these results are quite good.",
+        "Considering the economic situation, this result is quite good.",
+        "Given the economic situation, this result is pretty good."
+      ],
+      "explain": "Given + danh từ."
+    },
+    {
+      "type": "translate",
+      "vi": "Một người bạn thật sự sẽ giúp bạn.",
+      "answers": [
+        "A true friend would help you.",
+        "A real friend would help you.",
+        "A true friend would help.",
+        "A real friend would help.",
+        "A good friend would help you."
+      ],
+      "explain": "Điều kiện ẩn → would."
+    }
+  ]
+}

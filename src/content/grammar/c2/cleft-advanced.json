@@ -1,0 +1,322 @@
+{
+  "id": "cleft-advanced",
+  "level": "C2",
+  "title": "It isn't … but …, All that…, The thing is…",
+  "summary": "Câu chẻ nâng cao để sửa ý, nhấn mạnh: It isn't X that…, it's Y; All (that) I did was…; The thing is…; What happened was…",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "Are you upset because I was late?",
+      "vi": "Bạn giận vì mình đến muộn à?"
+    },
+    {
+      "who": "B",
+      "en": "[[It isn't]] the lateness [[that]] bothers me, [[it's]] the lying.",
+      "vi": "Không phải chuyện muộn làm mình khó chịu, mà là chuyện nói dối."
+    },
+    {
+      "who": "A",
+      "en": "I didn't lie! [[All I did was]] forget to call.",
+      "vi": "Mình đâu có nói dối! Mình chỉ quên gọi thôi."
+    },
+    {
+      "who": "B",
+      "en": "[[The thing is]], you said you were in a meeting.",
+      "vi": "Vấn đề là bạn nói bạn đang họp."
+    },
+    {
+      "who": "A",
+      "en": "[[What happened was]] that the meeting ended early.",
+      "vi": "Chuyện là cuộc họp kết thúc sớm."
+    },
+    {
+      "who": "B",
+      "en": "[[What I'd like]] is an honest answer.",
+      "vi": "Điều mình muốn là một câu trả lời thật lòng."
+    }
+  ],
+  "sections": [
+    {
+      "part": "Sửa ý",
+      "heading": "It isn't X that…, it's Y",
+      "rule": "Để **sửa hiểu lầm**: **It isn't / wasn't X that…, it's / it was Y**. Nhấn mạnh hơn câu thường rất nhiều.",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[It isn't]] the money [[that]] matters, [[it's]] the principle.",
+          "vi": "Không phải tiền mới quan trọng, mà là nguyên tắc.",
+          "why": "Sửa ý: không phải X mà là Y."
+        },
+        {
+          "en": "[[It wasn't]] Minh [[who]] broke it, [[it was]] me.",
+          "vi": "Không phải Minh làm vỡ, mà là tôi.",
+          "why": "Người → who."
+        }
+      ],
+      "check": {
+        "prompt": "It isn't the price ___ worries me, it's the quality.",
+        "options": [
+          "that",
+          "what",
+          "which it"
+        ],
+        "answer": 0,
+        "explain": "It isn't X that…"
+      }
+    },
+    {
+      "part": "All, the thing",
+      "heading": "All (that) S did was + V, The thing is…",
+      "rule": "**All (that) + S + did was + V (nguyên mẫu)** = tôi chỉ… (giảm nhẹ lỗi). **The thing is / The problem is (that)…** = vấn đề là (đưa ra lý do, thường văn nói).",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[All I did was]] ask a question.",
+          "vi": "Tôi chỉ hỏi một câu thôi mà.",
+          "why": "All … was + V nguyên mẫu (không to)."
+        },
+        {
+          "en": "[[The thing is]], we don't have the budget.",
+          "vi": "Vấn đề là chúng ta không có ngân sách.",
+          "why": "Văn nói, đưa ra lý do."
+        }
+      ],
+      "check": {
+        "prompt": "All I did ___ touch it, and it broke!",
+        "options": [
+          "was",
+          "is to",
+          "did"
+        ],
+        "answer": 0,
+        "explain": "All I did was + V."
+      }
+    },
+    {
+      "part": "What happened",
+      "heading": "What happened was…, What I'd like is…",
+      "rule": "**What happened was (that)…** mở đầu lời kể / giải thích. **What + S + would like / need / mean is…** nhấn điều mong muốn.",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[What happened was]] that the server crashed.",
+          "vi": "Chuyện là máy chủ bị sập.",
+          "why": "Mở đầu lời giải thích."
+        },
+        {
+          "en": "[[What I mean is]], we need more time.",
+          "vi": "Ý tôi là chúng ta cần thêm thời gian.",
+          "why": "Làm rõ ý mình."
+        }
+      ],
+      "check": {
+        "prompt": "___ happened was that I lost my keys.",
+        "options": [
+          "What",
+          "That",
+          "It"
+        ],
+        "answer": 0,
+        "explain": "What happened was."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "It isn't the money what matters, it's the time.",
+      "right": "It isn't the money that matters, it's the time.",
+      "why": "It isn't X that."
+    },
+    {
+      "wrong": "All I did was to ask.",
+      "right": "All I did was ask.",
+      "why": "Sau All I did was: V nguyên mẫu."
+    },
+    {
+      "wrong": "The thing is that, we're late.",
+      "right": "The thing is, we're late.",
+      "why": "The thing is + dấu phẩy (hoặc that, không cả hai)."
+    },
+    {
+      "wrong": "What happened it was the car broke down.",
+      "right": "What happened was that the car broke down.",
+      "why": "Bỏ it."
+    },
+    {
+      "wrong": "It wasn't Lan which called, it was Mai.",
+      "right": "It wasn't Lan who called, it was Mai.",
+      "why": "Người → who."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "It wasn't the noise ___ woke me up, it was the light.",
+      "options": [
+        "that",
+        "what",
+        "it"
+      ],
+      "answer": 0,
+      "explain": "It wasn't X that."
+    },
+    {
+      "type": "choice",
+      "prompt": "All she did was ___ a mistake.",
+      "options": [
+        "make",
+        "to make",
+        "making"
+      ],
+      "answer": 0,
+      "explain": "All … was + V."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ thing is, I don't really like seafood.",
+      "options": [
+        "The",
+        "A",
+        "This"
+      ],
+      "answer": 0,
+      "explain": "The thing is."
+    },
+    {
+      "type": "choice",
+      "prompt": "What I'd like ___ a little more respect.",
+      "options": [
+        "is",
+        "it is",
+        "are"
+      ],
+      "answer": 0,
+      "explain": "What I'd like is."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào sửa hiểu lầm?",
+      "options": [
+        "It isn't the work that's hard, it's the hours.",
+        "The work is hard and the hours are long."
+      ],
+      "answer": 0,
+      "explain": "It isn't X, it's Y."
+    },
+    {
+      "type": "fill",
+      "prompt": "It isn't the food ___ I miss, it's the people.",
+      "hint": "đại từ",
+      "answers": [
+        "that"
+      ],
+      "explain": "It isn't X that."
+    },
+    {
+      "type": "fill",
+      "prompt": "All I did ___ say hello.",
+      "hint": "be",
+      "answers": [
+        "was"
+      ],
+      "explain": "All I did was."
+    },
+    {
+      "type": "fill",
+      "prompt": "What ___ was that the bus never came.",
+      "hint": "happen",
+      "answers": [
+        "happened"
+      ],
+      "explain": "What happened was."
+    },
+    {
+      "type": "fill",
+      "prompt": "It wasn't me ___ took your pen, it was Nam.",
+      "hint": "đại từ",
+      "answers": [
+        "who",
+        "that"
+      ],
+      "explain": "Người → who/that."
+    },
+    {
+      "type": "order",
+      "vi": "Tôi chỉ hỏi một câu thôi.",
+      "words": [
+        "All",
+        "I",
+        "did",
+        "was",
+        "ask",
+        "a",
+        "question."
+      ],
+      "explain": "All I did was + V."
+    },
+    {
+      "type": "order",
+      "vi": "Vấn đề là chúng ta hết thời gian.",
+      "words": [
+        "The",
+        "thing",
+        "is",
+        "we",
+        "have",
+        "run",
+        "out",
+        "of",
+        "time."
+      ],
+      "explain": "The thing is."
+    },
+    {
+      "type": "fix",
+      "sentence": "All I did was to open the window.",
+      "answers": [
+        "All I did was open the window."
+      ],
+      "explain": "Bỏ to."
+    },
+    {
+      "type": "fix",
+      "sentence": "It isn't the cost what worries me.",
+      "answers": [
+        "It isn't the cost that worries me."
+      ],
+      "explain": "It isn't X that."
+    },
+    {
+      "type": "fix",
+      "sentence": "What happened it was that we got lost.",
+      "answers": [
+        "What happened was that we got lost."
+      ],
+      "explain": "Bỏ it."
+    },
+    {
+      "type": "translate",
+      "vi": "Không phải giá cả, mà là dịch vụ làm tôi thất vọng.",
+      "answers": [
+        "It isn't the price that disappointed me, it's the service.",
+        "It wasn't the price that disappointed me, it was the service.",
+        "It's not the price that disappointed me, it's the service.",
+        "It wasn't the price that let me down, it was the service.",
+        "It isn't the price that disappoints me, it's the service."
+      ],
+      "explain": "It isn't X that…, it's Y."
+    },
+    {
+      "type": "translate",
+      "vi": "Chuyện là tôi quên điện thoại ở nhà.",
+      "answers": [
+        "What happened was that I left my phone at home.",
+        "What happened was I left my phone at home.",
+        "What happened was that I forgot my phone at home.",
+        "What happened was I forgot my phone at home.",
+        "The thing is, I left my phone at home."
+      ],
+      "explain": "What happened was."
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "id": "tense-nuance",
+  "level": "C2",
+  "title": "I've been meaning to, I'd been hoping: sắc thái thì",
+  "summary": "Thì mang sắc thái: I've been meaning to (định mãi chưa làm), I'd been hoping (đã mong), will be doing (hỏi lịch sự), was forever doing (bực mình).",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "Hi! [[I've been meaning to]] call you for weeks.",
+      "vi": "Chào! Mình định gọi bạn mấy tuần nay rồi."
+    },
+    {
+      "who": "B",
+      "en": "Ha, me too. [[I'd been hoping]] we could meet before Tet.",
+      "vi": "Ha, mình cũng vậy. Mình đã mong gặp bạn trước Tết."
+    },
+    {
+      "who": "A",
+      "en": "[[Will you be coming]] to the reunion?",
+      "vi": "Bạn có đến buổi họp lớp không?"
+    },
+    {
+      "who": "B",
+      "en": "Maybe. Is Nam going? He [[was always]] [[showing off]].",
+      "vi": "Có lẽ. Nam có đi không? Cậu ấy suốt ngày khoe khoang."
+    },
+    {
+      "who": "A",
+      "en": "He's changed. He [[is being]] really helpful these days.",
+      "vi": "Cậu ấy thay đổi rồi. Dạo này cậu ấy tử tế lắm."
+    },
+    {
+      "who": "B",
+      "en": "Then I'll come!",
+      "vi": "Vậy mình đi!"
+    }
+  ],
+  "sections": [
+    {
+      "part": "Định mãi",
+      "heading": "I've been meaning to, I'd been hoping",
+      "rule": "**I've been meaning to + V** = định làm từ lâu mà chưa làm (thường kèm áy náy). **I'd been hoping / I had been wanting** = đã mong (có thể không thành).",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[I've been meaning to]] reply to your email.",
+          "vi": "Tôi định trả lời email của bạn mãi mà chưa làm.",
+          "why": "Áy náy vì chưa làm."
+        },
+        {
+          "en": "[[I'd been hoping]] for a quiet weekend.",
+          "vi": "Tôi đã mong một cuối tuần yên tĩnh.",
+          "why": "Mong mà không thành."
+        }
+      ],
+      "check": {
+        "prompt": "I've ___ meaning to fix that door for months.",
+        "options": [
+          "been",
+          "be",
+          "being"
+        ],
+        "answer": 0,
+        "explain": "I've been meaning to."
+      }
+    },
+    {
+      "part": "Hỏi lịch sự",
+      "heading": "Will you be + V-ing? (hỏi kế hoạch, không ép)",
+      "rule": "**Will you be + V-ing?** hỏi kế hoạch một cách **trung tính, lịch sự**, không nghe như lời nhờ: *Will you be using the car?* (khác *Will you use…?*).",
+      "body": [],
+      "examples": [
+        {
+          "en": "[[Will you be joining]] us for dinner?",
+          "vi": "Anh có dùng bữa tối với chúng tôi không?",
+          "why": "Hỏi kế hoạch, lịch sự."
+        },
+        {
+          "en": "[[Will you be needing]] anything else?",
+          "vi": "Quý khách có cần gì thêm không?",
+          "why": "Nhân viên phục vụ hay dùng."
+        }
+      ],
+      "check": {
+        "prompt": "Polite question about plans:",
+        "options": [
+          "Will you be using the meeting room?",
+          "Will you use the meeting room?"
+        ],
+        "answer": 0,
+        "explain": "Will you be + V-ing: lịch sự, trung tính."
+      }
+    },
+    {
+      "part": "Thái độ",
+      "heading": "Always + tiếp diễn, is being + tính từ",
+      "rule": "**be + always / forever / constantly + V-ing** = than phiền về thói quen khó chịu. **is being + tính từ** = đang cư xử (khác bình thường): *He's being rude*.",
+      "body": [],
+      "examples": [
+        {
+          "en": "She's [[always losing]] her keys.",
+          "vi": "Cô ấy suốt ngày làm mất chìa khóa.",
+          "why": "Than phiền về thói quen."
+        },
+        {
+          "en": "You'[[re being]] silly.",
+          "vi": "Bạn đang ngớ ngẩn đấy.",
+          "why": "Hành vi lúc này, không phải tính cách."
+        }
+      ],
+      "check": {
+        "prompt": "He's usually calm, but today he ___ really rude.",
+        "options": [
+          "is being",
+          "is",
+          "was been"
+        ],
+        "answer": 0,
+        "explain": "Hành vi lúc này → is being."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I mean to call you for weeks.",
+      "right": "I've been meaning to call you for weeks.",
+      "why": "Định mãi chưa làm → have been meaning."
+    },
+    {
+      "wrong": "Will you use the car tonight? I'm just asking.",
+      "right": "Will you be using the car tonight? I'm just asking.",
+      "why": "Hỏi kế hoạch trung tính → will you be using."
+    },
+    {
+      "wrong": "He always loses his phone, it's so annoying!",
+      "right": "He's always losing his phone, it's so annoying!",
+      "why": "Than phiền → be always + V-ing."
+    },
+    {
+      "wrong": "She is being a teacher.",
+      "right": "She is a teacher.",
+      "why": "Nghề nghiệp, không dùng is being."
+    },
+    {
+      "wrong": "I've been meaning call her.",
+      "right": "I've been meaning to call her.",
+      "why": "Meaning + to V."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "I've ___ to clean the garage for ages.",
+      "options": [
+        "been meaning",
+        "meant",
+        "meaning"
+      ],
+      "answer": 0,
+      "explain": "I've been meaning to."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ you be staying for lunch?",
+      "options": [
+        "Will",
+        "Do",
+        "Are"
+      ],
+      "answer": 0,
+      "explain": "Will you be + V-ing."
+    },
+    {
+      "type": "choice",
+      "prompt": "My brother is ___ borrowing my clothes!",
+      "options": [
+        "always",
+        "never",
+        "ever"
+      ],
+      "answer": 0,
+      "explain": "Than phiền: always + V-ing."
+    },
+    {
+      "type": "choice",
+      "prompt": "Stop it, you're ___ ridiculous.",
+      "options": [
+        "being",
+        "been",
+        "be"
+      ],
+      "answer": 0,
+      "explain": "Hành vi lúc này → being."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào thể hiện áy náy vì chưa làm?",
+      "options": [
+        "I've been meaning to visit you.",
+        "I visited you."
+      ],
+      "answer": 0,
+      "explain": "Been meaning to."
+    },
+    {
+      "type": "fill",
+      "prompt": "I'd ___ hoping to finish early, but the meeting ran late.",
+      "hint": "be",
+      "answers": [
+        "been"
+      ],
+      "explain": "I'd been hoping."
+    },
+    {
+      "type": "fill",
+      "prompt": "Will you ___ the projector this afternoon?",
+      "hint": "use",
+      "answers": [
+        "be using"
+      ],
+      "explain": "Will you be + V-ing."
+    },
+    {
+      "type": "fill",
+      "prompt": "He's ___ interrupting people. It drives me crazy.",
+      "hint": "luôn luôn",
+      "answers": [
+        "always",
+        "constantly",
+        "forever"
+      ],
+      "explain": "Than phiền."
+    },
+    {
+      "type": "fill",
+      "prompt": "You're ___ very quiet today. Are you OK?",
+      "hint": "be",
+      "answers": [
+        "being"
+      ],
+      "explain": "Hành vi lúc này."
+    },
+    {
+      "type": "order",
+      "vi": "Tôi định gọi cho bạn mãi.",
+      "words": [
+        "I",
+        "have",
+        "been",
+        "meaning",
+        "to",
+        "call",
+        "you."
+      ],
+      "explain": "Been meaning to."
+    },
+    {
+      "type": "order",
+      "vi": "Anh có dùng bữa với chúng tôi không?",
+      "words": [
+        "Will",
+        "you",
+        "be",
+        "joining",
+        "us",
+        "for",
+        "dinner?"
+      ],
+      "explain": "Will you be + V-ing."
+    },
+    {
+      "type": "fix",
+      "sentence": "I mean to tell you this for days.",
+      "answers": [
+        "I've been meaning to tell you this for days."
+      ],
+      "explain": "Định mãi chưa làm."
+    },
+    {
+      "type": "fix",
+      "sentence": "She always complains about everything, it's annoying!",
+      "answers": [
+        "She's always complaining about everything, it's annoying!"
+      ],
+      "explain": "Than phiền → be always + V-ing."
+    },
+    {
+      "type": "fix",
+      "sentence": "He is being a doctor in Hanoi.",
+      "answers": [
+        "He is a doctor in Hanoi."
+      ],
+      "explain": "Nghề nghiệp không dùng is being."
+    },
+    {
+      "type": "translate",
+      "vi": "Tôi định đọc cuốn sách đó lâu rồi.",
+      "answers": [
+        "I've been meaning to read that book for a long time.",
+        "I have been meaning to read that book for a long time.",
+        "I've been meaning to read that book for ages.",
+        "I've been meaning to read that book.",
+        "I have been meaning to read that book for ages."
+      ],
+      "explain": "Been meaning to."
+    },
+    {
+      "type": "translate",
+      "vi": "Anh ấy suốt ngày đến muộn.",
+      "answers": [
+        "He's always arriving late.",
+        "He is always arriving late.",
+        "He's always coming late.",
+        "He's always late.",
+        "He's forever arriving late.",
+        "He's constantly arriving late."
+      ],
+      "explain": "Be always + V-ing."
+    }
+  ]
+}

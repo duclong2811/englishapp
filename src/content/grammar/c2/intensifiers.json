@@ -1,0 +1,350 @@
+{
+  "id": "intensifiers",
+  "level": "C2",
+  "title": "Utterly, deeply, highly, bitterly: trạng từ nhấn đi kèm",
+  "summary": "Trạng từ nhấn đi với tính từ cố định: utterly ridiculous, deeply concerned, highly unlikely, bitterly disappointed, painfully aware, fully aware.",
+  "dialogue": [
+    {
+      "who": "A",
+      "en": "Did you hear the news about the factory?",
+      "vi": "Bạn nghe tin về nhà máy chưa?"
+    },
+    {
+      "who": "B",
+      "en": "Yes. The workers are [[bitterly disappointed]].",
+      "vi": "Rồi. Công nhân vô cùng thất vọng."
+    },
+    {
+      "who": "A",
+      "en": "Will it reopen?",
+      "vi": "Nó có mở lại không?"
+    },
+    {
+      "who": "B",
+      "en": "It's [[highly unlikely]].",
+      "vi": "Rất khó xảy ra."
+    },
+    {
+      "who": "A",
+      "en": "The manager is [[deeply concerned]] about them.",
+      "vi": "Quản lý rất lo cho họ."
+    },
+    {
+      "who": "B",
+      "en": "He should be. The decision was [[utterly ridiculous]].",
+      "vi": "Đáng lẽ phải vậy. Quyết định đó hoàn toàn vô lý."
+    }
+  ],
+  "sections": [
+    {
+      "part": "Cặp cố định",
+      "heading": "Trạng từ + tính từ hay đi cùng",
+      "rule": "Người bản ngữ **không dùng very với mọi thứ**: có những cặp cố định nghe tự nhiên hơn hẳn. Học theo cụm.",
+      "body": [],
+      "table": {
+        "head": [
+          "Trạng từ",
+          "Đi với"
+        ],
+        "rows": [
+          [
+            "highly",
+            "unlikely, likely, effective, recommended"
+          ],
+          [
+            "deeply",
+            "concerned, moved, grateful"
+          ],
+          [
+            "bitterly",
+            "disappointed, cold, opposed"
+          ],
+          [
+            "utterly",
+            "ridiculous, exhausted, impossible"
+          ],
+          [
+            "fully / painfully",
+            "aware"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "This restaurant is [[highly recommended]].",
+          "vi": "Nhà hàng này rất được khuyên dùng.",
+          "why": "Highly + recommended."
+        },
+        {
+          "en": "We were [[deeply moved]] by her speech.",
+          "vi": "Chúng tôi rất xúc động trước bài phát biểu của cô ấy.",
+          "why": "Deeply + moved."
+        },
+        {
+          "en": "It was [[bitterly cold]] that night.",
+          "vi": "Đêm đó lạnh buốt.",
+          "why": "Bitterly + cold."
+        }
+      ],
+      "check": {
+        "prompt": "The plan is ___ unlikely to succeed.",
+        "options": [
+          "highly",
+          "deeply",
+          "bitterly"
+        ],
+        "answer": 0,
+        "explain": "Highly unlikely."
+      }
+    },
+    {
+      "part": "Tính từ tuyệt đối",
+      "heading": "Utterly, absolutely với tính từ mạnh",
+      "rule": "Tính từ đã mạnh (exhausted, ridiculous, furious, impossible) đi với **absolutely / utterly / completely**, **không** đi với very.",
+      "body": [],
+      "examples": [
+        {
+          "en": "I'm [[absolutely exhausted]].",
+          "vi": "Tôi mệt rã rời.",
+          "why": "Exhausted mạnh → absolutely."
+        },
+        {
+          "en": "That's [[utterly ridiculous]].",
+          "vi": "Thật hoàn toàn vô lý.",
+          "why": "Không nói very ridiculous."
+        }
+      ],
+      "check": {
+        "prompt": "After the marathon, I was ___ exhausted.",
+        "options": [
+          "absolutely",
+          "very",
+          "highly"
+        ],
+        "answer": 0,
+        "explain": "Tính từ mạnh → absolutely."
+      }
+    },
+    {
+      "part": "Phân biệt",
+      "heading": "Fully aware và painfully aware",
+      "rule": "Một tính từ có thể đi với nhiều trạng từ mang **sắc thái khác**: **fully aware** (biết rõ), **painfully aware** (biết rõ và thấy khổ, ngượng).",
+      "body": [],
+      "examples": [
+        {
+          "en": "We are [[fully aware]] of the risks.",
+          "vi": "Chúng tôi biết rõ các rủi ro.",
+          "why": "Trung tính, chắc chắn."
+        },
+        {
+          "en": "She was [[painfully aware]] that everyone was watching.",
+          "vi": "Cô ấy biết rõ mọi người đang nhìn, thấy rất ngượng.",
+          "why": "Kèm cảm giác khó chịu."
+        }
+      ],
+      "check": {
+        "prompt": "He was ___ aware of his poor English during the interview.",
+        "options": [
+          "painfully",
+          "highly",
+          "bitterly"
+        ],
+        "answer": 0,
+        "explain": "Biết rõ và khổ sở → painfully aware."
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "It's very impossible.",
+      "right": "It's completely impossible.",
+      "why": "Tính từ tuyệt đối không đi với very."
+    },
+    {
+      "wrong": "I'm highly disappointed with the result.",
+      "right": "I'm bitterly disappointed with the result.",
+      "why": "Bitterly disappointed."
+    },
+    {
+      "wrong": "This book is deeply recommended.",
+      "right": "This book is highly recommended.",
+      "why": "Highly recommended."
+    },
+    {
+      "wrong": "It's highly cold today.",
+      "right": "It's bitterly cold today.",
+      "why": "Bitterly cold."
+    },
+    {
+      "wrong": "That idea is very ridiculous.",
+      "right": "That idea is utterly ridiculous.",
+      "why": "Utterly ridiculous."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "The government is ___ concerned about inflation.",
+      "options": [
+        "deeply",
+        "highly",
+        "bitterly"
+      ],
+      "answer": 0,
+      "explain": "Deeply concerned."
+    },
+    {
+      "type": "choice",
+      "prompt": "It's ___ likely that prices will rise.",
+      "options": [
+        "highly",
+        "deeply",
+        "utterly"
+      ],
+      "answer": 0,
+      "explain": "Highly likely."
+    },
+    {
+      "type": "choice",
+      "prompt": "The fans were ___ disappointed by the loss.",
+      "options": [
+        "bitterly",
+        "highly",
+        "fully"
+      ],
+      "answer": 0,
+      "explain": "Bitterly disappointed."
+    },
+    {
+      "type": "choice",
+      "prompt": "That's ___ ridiculous!",
+      "options": [
+        "utterly",
+        "very",
+        "highly"
+      ],
+      "answer": 0,
+      "explain": "Utterly ridiculous."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào tự nhiên hơn?",
+      "options": [
+        "I'm absolutely furious.",
+        "I'm very furious."
+      ],
+      "answer": 0,
+      "explain": "Tính từ mạnh → absolutely."
+    },
+    {
+      "type": "fill",
+      "prompt": "We are ___ aware of the problem.",
+      "hint": "đầy đủ",
+      "answers": [
+        "fully",
+        "well"
+      ],
+      "explain": "Fully aware."
+    },
+    {
+      "type": "fill",
+      "prompt": "I am ___ grateful for your help.",
+      "hint": "sâu sắc",
+      "answers": [
+        "deeply",
+        "truly",
+        "extremely"
+      ],
+      "explain": "Deeply grateful."
+    },
+    {
+      "type": "fill",
+      "prompt": "The new drug is ___ effective.",
+      "hint": "cao",
+      "answers": [
+        "highly"
+      ],
+      "explain": "Highly effective."
+    },
+    {
+      "type": "fill",
+      "prompt": "It was ___ cold on the mountain.",
+      "hint": "buốt",
+      "answers": [
+        "bitterly"
+      ],
+      "explain": "Bitterly cold."
+    },
+    {
+      "type": "order",
+      "vi": "Tôi mệt rã rời.",
+      "words": [
+        "I",
+        "am",
+        "absolutely",
+        "exhausted."
+      ],
+      "explain": "Absolutely + tính từ mạnh."
+    },
+    {
+      "type": "order",
+      "vi": "Điều đó rất khó xảy ra.",
+      "words": [
+        "That",
+        "is",
+        "highly",
+        "unlikely."
+      ],
+      "explain": "Highly unlikely."
+    },
+    {
+      "type": "fix",
+      "sentence": "It's very impossible to finish today.",
+      "answers": [
+        "It's completely impossible to finish today."
+      ],
+      "explain": "Tính từ tuyệt đối."
+    },
+    {
+      "type": "fix",
+      "sentence": "This hotel is deeply recommended.",
+      "answers": [
+        "This hotel is highly recommended."
+      ],
+      "explain": "Highly recommended."
+    },
+    {
+      "type": "fix",
+      "sentence": "We were highly moved by the film.",
+      "answers": [
+        "We were deeply moved by the film."
+      ],
+      "explain": "Deeply moved."
+    },
+    {
+      "type": "translate",
+      "vi": "Chúng tôi vô cùng thất vọng về kết quả.",
+      "answers": [
+        "We are bitterly disappointed with the result.",
+        "We were bitterly disappointed with the result.",
+        "We are bitterly disappointed by the result.",
+        "We were bitterly disappointed by the result.",
+        "We are deeply disappointed with the result.",
+        "We were deeply disappointed with the result."
+      ],
+      "explain": "Bitterly disappointed."
+    },
+    {
+      "type": "translate",
+      "vi": "Cuốn sách này rất được khuyên đọc.",
+      "answers": [
+        "This book is highly recommended.",
+        "This book comes highly recommended.",
+        "The book is highly recommended.",
+        "The book comes highly recommended.",
+        "This book is strongly recommended."
+      ],
+      "explain": "Highly recommended."
+    }
+  ]
+}
