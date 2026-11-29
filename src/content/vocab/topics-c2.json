@@ -1,4 +1,349 @@
 {
   "about": "Chủ đề từ vựng C2. Mỗi từ thuộc đúng một chủ đề; thứ tự trong danh sách là thứ tự học.",
-  "topics": []
+  "topics": [
+    {
+      "id": "c2-home",
+      "title": "Nhà cửa, kiến trúc và đồ dùng",
+      "description": "Nhà ở, công trình, không gian và vật dụng sinh hoạt.",
+      "words": [
+        "homestead", "acreage", "habitation", "annex", "edifice", "spire", "turret", "pedestal",
+        "rickety", "derelict", "seedy", "capacious", "commode", "domesticity", "floodgates"
+      ]
+    },
+    {
+      "id": "c2-food",
+      "title": "Đồ ăn, đồ uống và chế biến",
+      "description": "Hương vị, nguyên liệu, phụ gia và cách chế biến.",
+      "words": [
+        "delicatessen", "confection", "palate", "palatable", "unadulterated", "adulterate", "additive", "caffeinate",
+        "calorific", "leaven", "leavening", "emulsify", "emulsification", "emulsifier"
+      ]
+    },
+    {
+      "id": "c2-body",
+      "title": "Ngoại hình, tư thế và vận động",
+      "description": "Dáng vẻ, trang phục, cử động và khả năng vận động.",
+      "words": [
+        "postural", "prostrate", "recumbent", "prone", "squint", "squirm", "squirmy", "quiver",
+        "shamble", "totter", "flit", "agility", "agile", "athleticism", "dribble", "muscle-bound",
+        "elephantine", "mien", "locomotion", "side-step", "huddle", "romp", "romper", "frolic"
+      ]
+    },
+    {
+      "id": "c2-health",
+      "title": "Sức khỏe và chăm sóc y tế",
+      "description": "Chức năng cơ thể, bệnh lý, điều trị và hồi phục.",
+      "words": [
+        "practitioner", "midwifery", "physiological", "salivary", "exude", "bout", "wheeze", "laryngitis",
+        "gout", "dwarfism", "depressive", "contagion", "sterility", "antidote", "astringent", "tranquilize",
+        "hypnotherapy", "incise", "resuscitate", "resuscitation", "recuperate", "recuperation", "recuperative", "lassitude",
+        "succumb", "corpse"
+      ]
+    },
+    {
+      "id": "c2-wildlife",
+      "title": "Động vật và hệ sinh thái",
+      "description": "Các loài, tập tính và đặc điểm sinh học của động vật, cây cối.",
+      "words": [
+        "zoology", "zoologist", "avian", "plumage", "magpie", "buzzard", "perch", "scavenger",
+        "vermin", "maggot", "chrysalis", "reptilian", "venomous", "blubber", "blubbery", "ruminant",
+        "parasitic", "blight", "echolocation", "echolocate", "vestigial", "slither", "teem"
+      ]
+    },
+    {
+      "id": "c2-land",
+      "title": "Địa hình, biển và khí tượng",
+      "description": "Địa hình, vùng nước, hiện tượng thời tiết và cảnh quan.",
+      "words": [
+        "topography", "topographical", "thicket", "moor", "rift", "cay", "shoal", "floe",
+        "vortex", "maelstrom", "ebb", "gale", "whirlwind", "torrential", "meteorological", "meteorology",
+        "seismic", "stratosphere", "plume", "vicinity"
+      ]
+    },
+    {
+      "id": "c2-transport",
+      "title": "Di chuyển, vận tải và du lịch",
+      "description": "Phương tiện, đường đi, hàng hải và các chuyến đi.",
+      "words": [
+        "hull", "mariner", "circumnavigate", "circumnavigation", "locomotive", "hitch", "autopilot", "metalled",
+        "promenade", "ecotourism", "hotelier", "consign", "consignment"
+      ]
+    },
+    {
+      "id": "c2-materials",
+      "title": "Vật liệu, chế tạo và cơ cấu",
+      "description": "Hình dạng, vật liệu, bề mặt, mối nối và thao tác cơ học.",
+      "words": [
+        "ore", "epoxy", "malleable", "malleability", "utilitarian", "contraption", "conduit", "swivel",
+        "hoist", "prise", "protrude", "protrusion", "embed", "overlay", "interlocking", "collide",
+        "mesh", "splinter", "cocoon", "mottled", "angular", "angularity", "brim", "suffuse",
+        "hermetic", "adhesion", "adhere", "mangle", "singe", "dampen", "slab"
+      ]
+    },
+    {
+      "id": "c2-science",
+      "title": "Khoa học tự nhiên và kỹ thuật",
+      "description": "Lực, năng lượng, hóa chất, thiết bị và các quá trình vật lý.",
+      "words": [
+        "cosmic", "gravitational", "kinetic", "elasticity", "electrode", "collider", "transmitter", "telescopic",
+        "declination", "spatial", "proximal", "combustion", "carbonize", "condensation", "crystallization", "sulphur",
+        "brimstone", "sulphuric", "pressurize", "pressurization", "distillation", "distill", "synthesis"
+      ]
+    },
+    {
+      "id": "c2-visual-arts",
+      "title": "Mỹ thuật, thiết kế và di sản",
+      "description": "Phong cách mỹ thuật, kỹ thuật tạo hình và công việc bảo tồn.",
+      "words": [
+        "artifact", "curator", "curate", "preservationist", "archival", "ephemera", "scroll", "etch",
+        "etching", "portraiture", "modernism", "baroque", "surrealism", "surrealist", "impressionistic", "inartistic",
+        "philistine", "totemic", "drabness", "opulent", "opulence", "ornate", "adornment", "bauble"
+      ]
+    },
+    {
+      "id": "c2-performance",
+      "title": "Sân khấu, phim ảnh và âm nhạc",
+      "description": "Biểu diễn, biên đạo, quay phim và âm thanh.",
+      "words": [
+        "impresario", "virtuoso", "virtuosity", "choreography", "choreographical", "acrobatics", "acrobatic", "improvisational",
+        "ad-lib-adjective", "ad-lib-verb", "soliloquize", "cinematographer", "cinematography", "lyricist", "lyrical", "melodious",
+        "jarring", "deaden", "resounding", "glitzy", "glitz", "histrionic", "buffoonery", "recitation",
+        "interlude", "echo", "reverberate", "resound", "reverberation", "reverb", "whir", "shimmer",
+        "ponderous"
+      ]
+    },
+    {
+      "id": "c2-publishing",
+      "title": "Sách, báo chí và xuất bản",
+      "description": "Tư liệu, ấn phẩm, đưa tin và công việc biên tập.",
+      "words": [
+        "anthology", "sheaf", "facsimile", "reissue", "blurb", "snippet", "disseminate", "dissemination",
+        "anonymity", "informant", "revelatory", "taste-maker", "lurid", "testimonial"
+      ]
+    },
+    {
+      "id": "c2-education",
+      "title": "Đào tạo, kỹ năng và học thuật",
+      "description": "Năng khiếu, quá trình học hỏi và môi trường đào tạo.",
+      "words": [
+        "vocational", "extracurricular", "headmistress", "precocious", "aptitude", "knack", "adept", "neophyte",
+        "emulate", "emulation", "edification", "edify", "scholarly", "colloquium", "smattering"
+      ]
+    },
+    {
+      "id": "c2-research",
+      "title": "Nghiên cứu, dữ liệu và lập luận",
+      "description": "Phương pháp, số liệu, độ minh bạch, bằng chứng và lập luận.",
+      "words": [
+        "methodology", "methodological", "qualitative", "parameter", "correlation", "correlate", "proportional", "hypothesis",
+        "hypothetical", "hypothesize", "posit", "conjecture", "substantiate", "skew", "axiom", "axiomatic",
+        "truism", "fallacy", "paradoxical", "antithesis", "antithetical", "cogent", "proposition", "anthropological",
+        "genomic", "irrelevancy", "opaque", "opacity"
+      ]
+    },
+    {
+      "id": "c2-business",
+      "title": "Kinh doanh, thị trường và tài chính",
+      "description": "Thương mại, sở hữu, giao dịch và phân bổ nguồn tiền.",
+      "words": [
+        "commodity", "mercantile", "conglomerate", "magnate", "proprietary", "marketability", "profitability", "clinch",
+        "subsidize", "subsidy", "beneficiary", "accrue", "remittance", "remit", "austerity", "economize",
+        "subsistence", "subsist", "eke-out", "breadwinner", "allot", "allotment", "dole-out", "solicit"
+      ]
+    },
+    {
+      "id": "c2-work",
+      "title": "Công việc và tổ chức",
+      "description": "Phối hợp, quản lý, điều kiện làm việc và vận hành tổ chức.",
+      "words": [
+        "centralized", "decentralize", "autonomous", "automate", "computerize", "liaise", "intermediary", "contractual",
+        "stipulation", "requisition", "drudgery", "menial", "emolument", "painstaking", "meticulous", "haphazard",
+        "utilization", "selectivity", "materialization", "fruition", "cull", "promotable", "unmediated"
+      ]
+    },
+    {
+      "id": "c2-law",
+      "title": "Pháp luật, thủ tục và thực thi",
+      "description": "Quy định, điều kiện, xử lý vi phạm và giải quyết tranh chấp.",
+      "words": [
+        "counsel", "regulatory", "accountability", "procedural", "stringent", "stipulate", "punitive", "deterrent",
+        "misdemeanor", "interrogation", "interrogate", "apprehend", "cordon", "vandal", "vandalize", "loiter",
+        "proscribe", "proscription", "forfeiture", "vindicate", "vindication", "recourse", "banish", "banishment",
+        "prescriptive", "unexcused", "bona-fide", "grievance"
+      ]
+    },
+    {
+      "id": "c2-power",
+      "title": "Quyền lực, chiến lược và xung đột",
+      "description": "Lãnh đạo, địa vị, chiến thuật và đối đầu có tổ chức.",
+      "words": [
+        "incumbent", "standing", "eminence", "eminent", "preeminent", "exalted", "plutocrat", "crony",
+        "behest", "tactic", "tactical", "gambit", "topple", "relegate", "legion", "mercenary",
+        "besiege", "minefield", "armory", "buccaneer", "maverick", "helm", "blitz", "mutinous",
+        "brandish"
+      ]
+    },
+    {
+      "id": "c2-community",
+      "title": "Cộng đồng, hòa nhập và hòa giải",
+      "description": "Quan hệ trong nhóm, hòa nhập, bất đồng và đóng góp cộng đồng.",
+      "words": [
+        "integration", "assimilation", "assimilate", "milieu", "egalitarian", "philanthropy", "philanthropic", "philanthropist",
+        "munificence", "reconciliation", "reconcile", "mediate", "mediation", "conciliation", "conciliatory", "concurrence",
+        "dissension", "provocation", "remonstrate", "remonstrance", "deviant", "posterity", "brouhaha", "fete",
+        "octogenarian", "anarchic", "provincial", "parochial", "insular", "condone"
+      ]
+    },
+    {
+      "id": "c2-belief",
+      "title": "Tôn giáo, triết học và lối sống",
+      "description": "Tín ngưỡng, nghi lễ, lối sống và các trường phái tư tưởng.",
+      "words": [
+        "secular", "ordain", "apostle", "minster", "exorcism", "exorcist", "divination", "primeval",
+        "ethos", "individualism", "materialism", "materialistic", "solipsism", "stoicism", "cultish", "puritanical",
+        "virginal", "infernal", "hermit", "monastic", "cloister", "pyre"
+      ]
+    },
+    {
+      "id": "c2-fiction",
+      "title": "Văn chương, hình tượng và tự sự",
+      "description": "Cách kể chuyện, hình tượng, giọng điệu và thủ pháp văn chương.",
+      "words": [
+        "parable", "allegory", "allegorical", "archetypal", "archetype", "fabulate", "fabulation", "verisimilitude",
+        "allusion", "allude", "innuendo", "proverbial", "oblique", "ironic", "farcical", "fabled",
+        "mystique"
+      ]
+    },
+    {
+      "id": "c2-mind",
+      "title": "Tư duy, trí nhớ và suy xét",
+      "description": "Nhận thức, ký ức, suy ngẫm và cách hình thành nhận định.",
+      "words": [
+        "cognitive", "confabulate", "confabulation", "preoccupation", "brood", "ruminate", "rumination", "ruminative",
+        "mull-over", "preconception", "presuppose", "presupposition", "hindsight", "retrospection", "gravitate", "inscrutable"
+      ]
+    },
+    {
+      "id": "c2-emotions",
+      "title": "Cảm xúc, ký ức và phản ứng",
+      "description": "Niềm vui, hoài nhớ, lo âu, sửng sốt và phản ứng trước mất mát.",
+      "words": [
+        "nostalgia", "nostalgic", "wistful", "melancholy", "forlorn", "bereft", "lament", "lamentation",
+        "wallow", "angst", "angsty", "unnerve", "unnerving", "hysterical", "hysteria", "consternation",
+        "aghast", "wrack", "revulsion", "abhor", "elated", "elation", "euphoria", "euphoric",
+        "rapture", "rapturous", "enthuse", "ardor", "ravish", "mesmeric", "tantalize", "predilection",
+        "averse", "remorseful", "glory-in", "indignant", "ignominious", "hapless", "qualm"
+      ]
+    },
+    {
+      "id": "c2-character",
+      "title": "Tính cách, thói quen và đời sống riêng",
+      "description": "Khí chất, sự kiên trì, lối sống riêng và cách ứng xử.",
+      "words": [
+        "idiosyncratic", "eccentricity", "idiosyncrasy", "tenacity", "tenacious", "wayward", "timidity", "nonchalant",
+        "equable", "indolent", "indolence", "flighty", "flightiness", "gauche", "unobtrusive", "unobtrusiveness",
+        "taciturn", "taciturnity", "undemonstrative", "tetchy", "ingenuous", "magnanimous", "magnanimity", "indulgence",
+        "cosset", "solitude", "solitary", "solitariness", "reclusive", "recluse", "cloistered", "repose",
+        "unharried", "attuned", "prissy", "spontaneity", "tacit", "coax"
+      ]
+    },
+    {
+      "id": "c2-hostility",
+      "title": "Đối đầu, giả dối và đánh giá người khác",
+      "description": "Gây hấn, lừa dối, khoe mình, chê trách và khen ngợi.",
+      "words": [
+        "malicious", "malice", "menacing", "menace", "confrontational", "belligerent", "belligerence", "ferocity",
+        "treacherous", "callous", "abhorrent", "depraved", "depravity", "prurient", "prurience", "ingrate",
+        "haughty", "snobbery", "patronize", "patronizing", "affectation", "posturing", "self-aggrandizement", "proprietorial",
+        "feign", "dissemble", "artifice", "ingratiate", "ingratiating", "blandishment", "contrive", "indiscretion",
+        "disparage", "disparaging", "disparagement", "rebuke", "reproach", "denounce", "denunciation", "revile",
+        "derision", "derisive", "contemptuous", "disdainful", "laud", "laudatory", "notoriety", "fractious",
+        "surreptitious", "treachery", "fabricate", "fabrication"
+      ]
+    },
+    {
+      "id": "c2-change",
+      "title": "Thay đổi, diễn tiến và thời gian",
+      "description": "Quá trình hình thành, lan rộng, tăng giảm và đổi thay theo thời gian.",
+      "words": [
+        "chronology", "retrospective", "extant", "antediluvian", "outmoded", "nascent", "incipient", "inchoate",
+        "burgeoning", "proliferation", "pervasive", "pervasiveness", "rife", "disperse", "dispersal", "diffuse",
+        "intersperse", "interweave", "instantaneous", "prolong", "ephemeral", "ephemerality", "wane", "diminish",
+        "attrition", "flagging", "moribund", "stabilize", "equilibrium", "fluctuation", "fluctuate", "rebound",
+        "residual", "residue", "undiminishing", "materialize", "inexorable", "irrevocable", "herald", "embody",
+        "embodiment", "induce", "engender", "unravel", "happenstance", "inexorability"
+      ]
+    },
+    {
+      "id": "c2-obstacles",
+      "title": "Khó khăn, rủi ro và hệ quả",
+      "description": "Trở ngại, áp lực, tác hại và khả năng vượt qua.",
+      "words": [
+        "hinder", "hamper", "hindrance", "encumber", "encumbrance", "unencumbered", "arduous", "stultify",
+        "unfeasible", "unpromising", "counterproductive", "calamitous", "calamity", "brink", "imposition", "inducement",
+        "abject", "constrained", "crippling", "enabler", "perversity", "perverse"
+      ]
+    },
+    {
+      "id": "c2-qualities",
+      "title": "Tính chất, mức độ và giá trị",
+      "description": "Mức độ, phẩm chất, sự tương xứng và mức độ phù hợp.",
+      "words": [
+        "merit", "detract", "paramount", "myriad", "meager", "deficient", "superfluous", "redundancy",
+        "trifle", "mediocrity", "unexceptional", "mundanity", "impeccable", "unsurpassed", "infallible", "infallibility",
+        "veritable", "intrinsic", "authenticity", "bogus", "spurious", "uncanny", "aberration", "incongruous",
+        "incongruity", "amorphous", "imperceptible", "austere", "sandwiched", "voracity", "unsuspected", "ostensible",
+        "unequivocal", "encompass", "all-encompassing", "commensurate", "patchy"
+      ]
+    },
+    {
+      "id": "c2-language",
+      "title": "Ngôn ngữ và cách diễn đạt",
+      "description": "Ý nghĩa, âm tiết, khẩu ngữ và các kiểu diễn đạt.",
+      "words": [
+        "corpus", "connotation", "connote", "denote", "denotation", "articulation", "syllabic", "polysyllabic",
+        "attributive", "interrogative", "colloquial", "idiomatic", "jargon", "euphemism", "euphemistic", "rhetoric",
+        "rhetorical", "babble", "brevity", "wordsmith", "wordage", "demystify", "demystification", "deprecate",
+        "presentational", "arcane"
+      ]
+    },
+    {
+      "id": "c2-markers",
+      "title": "Từ nối, mức độ và diễn tiến",
+      "description": "Quan hệ giữa ý, thời điểm, mức độ và cách đánh giá sự việc.",
+      "words": [
+        "hitherto", "nigh", "chronologically", "instantaneously", "summarily", "enduringly", "inexorably", "irrevocably",
+        "tacitly", "unequivocally", "infallibly", "verily", "ostensibly", "paradoxically", "dubiously", "spuriously",
+        "vis-a-vis", "proportionally", "commensurately", "intrinsically", "wholly", "abundantly", "formidably", "infernally",
+        "resoundingly", "notoriously", "imperceptibly", "unexceptionally", "redundantly", "superfluously", "incongruously", "unfeasibly",
+        "paralyzingly", "calamitously", "catastrophically"
+      ]
+    },
+    {
+      "id": "c2-manner",
+      "title": "Trạng từ chỉ thái độ và cảm xúc",
+      "description": "Cách bộc lộ cảm xúc, cư xử và phản ứng với người khác.",
+      "words": [
+        "nostalgically", "wistfully", "forlornly", "hauntingly", "unnervingly", "hysterically", "indignantly", "euphorically",
+        "rapturously", "exaltedly", "tantalizingly", "compellingly", "magnanimously", "indulgently", "ingenuously", "nonchalantly",
+        "undemonstratively", "unobtrusively", "surreptitiously", "ingratiatingly", "patronizingly", "haughtily", "contemptuously", "derisively",
+        "disparagingly", "deprecatingly", "venomously", "maliciously", "menacingly", "confrontationally", "mutinously", "treacherously",
+        "callously", "abhorrently", "ignominiously", "deviantly", "histrionically", "interrogatively", "indolently", "ponderously",
+        "austerely", "opulently", "luridly"
+      ]
+    },
+    {
+      "id": "c2-process-adverbs",
+      "title": "Trạng từ chỉ phương thức và góc nhìn",
+      "description": "Cách hành động, cách diễn đạt và góc nhìn chuyên môn.",
+      "words": [
+        "methodologically", "anthropologically", "physiologically", "genomically", "gravitationally", "kinetically", "spatially", "topographically",
+        "telescopically", "vestigially", "acrobatically", "melodiously", "lyrically", "impressionistically", "euphemistically", "figuratively",
+        "rhetorically", "colloquially", "idiomatically", "verbatim", "cogently", "arcanely", "anticlimactically", "diligently",
+        "meticulously", "painstakingly", "impeccably", "stringently", "arduously", "tenaciously", "haphazardly", "patchily",
+        "deficiently", "amorphously", "inchoately", "counterproductively", "stultifyingly", "precociously", "autonomously", "tactically",
+        "contractually", "punitively", "philanthropically", "secularly"
+      ]
+    }
+  ]
 }
