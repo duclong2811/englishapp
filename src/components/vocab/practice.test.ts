@@ -4,6 +4,7 @@ vi.mock("server-only", () => ({}));
 
 const { getVocabData } = await import("@/lib/vocab/data");
 const { buildSession, makeCloze } = await import("./practice");
+const { hasPicture } = await import("./quiz");
 
 const words = (await getVocabData()).getStudyWords().map((w) => ({
   id: w.id,
@@ -69,5 +70,34 @@ describe("topic-sized pools", () => {
         expect(q.options.some((o) => o.startsWith("lời chào"))).toBe(false);
       }
     }
+  });
+});
+
+describe("picture questions", () => {
+  const pictured = words.filter(hasPicture);
+
+  it("has pictured words to practise", () => {
+    expect(pictured.length).toBeGreaterThanOrEqual(10);
+  });
+
+  it("offers only pictured words, never a synonym, with the answer among them", () => {
+    const byHeadword = new Map(words.map((w) => [w.headword, w]));
+    for (let run = 0; run < 50; run++) {
+      for (const q of buildSession(pictured, pictured, true, 10, true)) {
+        expect(q.kind).toBe("picture");
+        expect(q.options[q.answer]).toBe(q.word.headword);
+        expect(new Set(q.options).size).toBe(4);
+        for (const o of q.options) {
+          const w = byHeadword.get(o)!;
+          expect(hasPicture(w), `${q.word.id}: ${o} has a picture`).toBe(true);
+        }
+      }
+    }
+  });
+
+  it("turns meaning questions into picture questions in mixed practice when it can", () => {
+    const kinds = new Set(buildSession(pictured, pictured, false, 10).map((q) => q.kind));
+    expect(kinds.has("picture")).toBe(true);
+    expect(kinds.has("meaning")).toBe(false);
   });
 });

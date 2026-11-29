@@ -5,6 +5,7 @@ import { useSyncExternalStore } from "react";
 import { Illustration } from "@/components/illustration";
 import { LevelPicker, useLevelSelection } from "@/components/level-picker";
 import { LEVELS, type Level } from "@/lib/levels";
+import { wordImage } from "@/lib/vocab/word-images";
 import { dueIds, getServerSnapshot, getSnapshot, learnedCount, subscribe } from "@/lib/vocab/srs-store";
 
 export type OverviewTopic = { id: string; title: string; description: string; level: Level; sets: string[][] };
@@ -114,6 +115,12 @@ export function VocabOverview({
               </Link>
             </div>
           </section>
+          {levelIds.some((id) => wordImage(id)) ? (
+            <Link href="/vocabulary/pictures" className={tile}>
+              <span>Nhìn hình chọn từ</span>
+              <span aria-hidden="true" className="text-accent">→</span>
+            </Link>
+          ) : null}
           {TESTED.has(level) ? (
             <>
               <Link href={`/flashcards?level=${lv}&tab=vocab`} className={tile}>

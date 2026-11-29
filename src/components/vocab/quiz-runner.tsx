@@ -3,12 +3,14 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { SpeakButton } from "@/components/speak-button";
+import { wordImage } from "@/lib/vocab/word-images";
 import type { Kind, Question } from "./quiz";
 
 const PROMPT: Record<Kind, string> = {
   listen: "Nghe và chọn nghĩa đúng",
   cloze: "Chọn từ điền vào chỗ trống",
   meaning: "Chọn từ tiếng Anh có nghĩa này",
+  picture: "Nhìn hình, chọn từ đúng",
 };
 
 export const primaryButton =
@@ -116,6 +118,29 @@ export function QuizRunner({
             </p>
             <p className="mt-3 text-ink-soft">{q.cloze.vi}</p>
           </>
+        ) : null}
+
+        {q.kind === "picture" ? (
+          <div className="mt-4 flex flex-col items-center gap-3">
+            {/* eslint-disable-next-line @next/next/no-img-element -- Static SVG, no image optimizer needed. */}
+            <img
+              key={index}
+              src={`/word-images/${wordImage(q.word.id)}.svg`}
+              alt={`Hình minh họa: ${q.word.meaning}`}
+              width={160}
+              height={160}
+              decoding="async"
+              className="size-36 sm:size-40"
+            />
+            {answered ? (
+              <span className="flex items-center gap-3">
+                <span lang="en" className="en text-3xl">
+                  {q.word.headword}
+                </span>
+                <SpeakButton key={`s${index}`} text={q.word.headword} label="Nghe từ" compact />
+              </span>
+            ) : null}
+          </div>
         ) : null}
 
         {q.kind === "meaning" ? <p className="mt-4 text-3xl font-semibold text-pretty">{q.word.meaning}</p> : null}

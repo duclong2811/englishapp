@@ -1,5 +1,7 @@
 // Question building for vocabulary quizzes (practice mode and set learning).
 
+import { wordImage } from "@/lib/vocab/word-images";
+
 export type PracticeWord = {
   id: string;
   headword: string;
@@ -11,7 +13,7 @@ export type PracticeWord = {
   examples: { en: string; vi: string }[];
 };
 
-export type Kind = "listen" | "cloze" | "meaning";
+export type Kind = "listen" | "cloze" | "meaning" | "picture";
 
 export type Question = {
   kind: Kind;
@@ -82,13 +84,22 @@ export function sharesSense(a: string[], b: string[]) {
   return a.some((x) => b.some((y) => within(x, y) || within(y, x)));
 }
 
+/** Words that have a checked picture. */
+export const hasPicture = (w: PracticeWord) => wordImage(w.id) !== undefined;
+
+/**
+ * Mixed session. A "meaning" question becomes a "picture" one when the word has a picture and
+ * at least three other pictured words can serve as distractors. With `pictureOnly`, every
+ * question is a picture question (pool and distractors should then all have pictures).
+ */
 export function buildSession(
   pool: PracticeWord[],
   all: PracticeWord[],
   canSpeak: boolean,
   size = SESSION_SIZE,
+  pictureOnly = false,
 ): Question[] {
-  const kinds: Kind[] = canSpeak ? ["listen", "cloze", "meaning"] : ["cloze", "meaning"];
+  const kinds: Kind[] = pictureOnly ? ["picture"] : canSpeak ? ["listen", "cloze", "meaning"] : ["cloze", "meaning"];
   const picked = shuffle(pool).slice(0, size);
   return picked.map((word, i) => {
     // Leave out near-synonyms (any shared Vietnamese sense, e.g. big/large "lớn",
@@ -111,6 +122,16 @@ export function buildSession(
     const distinct = (answer: string, label: (w: PracticeWord) => string) => distinctFrom(candidates, answer, label);
 
     let kind = kinds[i % kinds.length];
+    if (kind === "meaning" && hasPicture(word)) kind = "picture";
+    if (kind === "picture") {
+      // Only other pictured words: an unpictured synonym ("couch" for the sofa) could also fit.
+      const options = [word.headword, ...distinctFrom(candidates.filter(hasPicture), word.headword, (w) => w.headword)];
+      if (options.length === 4) {
+        const shuffled = shuffle(options);
+        return { kind, word, options: shuffled, answer: shuffled.indexOf(word.headword) };
+      }
+      kind = "meaning";
+    }
     const cloze = kind === "cloze" ? makeCloze(word) : null;
     if (kind === "cloze" && !cloze) kind = "meaning";
 

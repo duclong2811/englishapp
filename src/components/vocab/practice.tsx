@@ -12,7 +12,8 @@ export { buildSession, makeCloze } from "./quiz";
 const MIN_POOL = 4;
 const noopSubscribe = () => () => {};
 
-export function Practice({ words }: { words: PracticeWord[] }) {
+/** Mixed practice, or with `pictures` a session of picture questions only (words must all have pictures). */
+export function Practice({ words, pictures = false }: { words: PracticeWord[]; pictures?: boolean }) {
   const state = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
   const canSpeak = useSyncExternalStore(noopSubscribe, () => "speechSynthesis" in window, () => false);
   const [session, setSession] = useState<Question[] | null>(null);
@@ -25,7 +26,7 @@ export function Practice({ words }: { words: PracticeWord[] }) {
   const byId = new Map(words.map((w) => [w.id, w]));
 
   function start() {
-    setSession(buildSession(pool, words, canSpeak));
+    setSession(buildSession(pool, words, canSpeak, SESSION_SIZE, pictures));
     setMissed(null);
     setRound((r) => r + 1);
   }
@@ -33,16 +34,20 @@ export function Practice({ words }: { words: PracticeWord[] }) {
   if (!session) {
     return (
       <section className="max-w-[42rem]">
-        <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">Luyện tập từ vựng</h1>
+        <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">{pictures ? "Nhìn hình chọn từ" : "Luyện tập từ vựng"}</h1>
         <p className="mt-3 text-lg text-ink-soft text-pretty">
-          {SESSION_SIZE} câu trộn ba dạng: nghe chọn nghĩa, điền từ vào câu, và nhìn nghĩa chọn từ.
+          {pictures
+            ? `${SESSION_SIZE} câu: nhìn hình rồi chọn từ tiếng Anh đúng trong bốn từ. Chọn xong, bấm loa để nghe cách đọc.`
+            : `${SESSION_SIZE} câu trộn các dạng: nghe chọn nghĩa, điền từ vào câu, nhìn nghĩa hoặc nhìn hình chọn từ.`}
         </p>
         <p className="mt-2 text-ink-soft text-pretty" aria-live="polite">
           {state === null
             ? "Đang tải…"
             : usingLearned
-              ? `Câu hỏi lấy từ ${learned.length} từ bạn đã học.`
-              : `Bạn chưa học đủ ${MIN_POOL} từ nên câu hỏi lấy từ cả ${words.length} từ cốt lõi.`}
+              ? `Câu hỏi lấy từ ${learned.length} từ ${pictures ? "có hình " : ""}bạn đã học.`
+              : pictures
+                ? `Câu hỏi lấy từ ${words.length} từ có hình.`
+                : `Bạn chưa học đủ ${MIN_POOL} từ nên câu hỏi lấy từ cả ${words.length} từ cốt lõi.`}
         </p>
         <button type="button" onClick={start} disabled={state === null} className={`${primaryButton} mt-8 disabled:opacity-50`}>
           Bắt đầu
