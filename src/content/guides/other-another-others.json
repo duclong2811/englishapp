@@ -1,0 +1,117 @@
+{
+  "id": "other-another-others",
+  "category": "words",
+  "title": "Other, another hay others khi nói «khác»?",
+  "summary": "Phân biệt khi cần thêm một cái, khi nói đến vài cái khác và khi có thể bỏ danh từ vì người nghe đã hiểu.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "So sánh nhanh",
+      "table": {
+        "head": [
+          "Dạng",
+          "Cách dùng",
+          "Cụm thường gặp"
+        ],
+        "rows": [
+          [
+            "*another*",
+            "Thêm một người hoặc vật nữa, hoặc chọn một người hay vật khác.",
+            "*another cup* (thêm một cốc)"
+          ],
+          [
+            "*other*",
+            "Đứng trước danh từ, chẳng hạn số nhiều hoặc danh từ không đếm được.",
+            "*other shops* (những cửa hàng khác)"
+          ],
+          [
+            "*others*",
+            "Chỉ những người hoặc vật khác, đứng thay cho danh từ số nhiều.",
+            "*some … others …* (một số …, những người khác …)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ví dụ trong đời sống",
+      "examples": [
+        {
+          "en": "Can I have another cup of tea?",
+          "vi": "Cho tôi thêm một cốc trà được không?"
+        },
+        {
+          "en": "Are there any other shops near here?",
+          "vi": "Gần đây còn cửa hàng nào khác không?"
+        },
+        {
+          "en": "Some came early, but others came late.",
+          "vi": "Một số người đến sớm, còn những người khác đến muộn."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B1) — the other và the others",
+      "body": [
+        "Khi đã xác định nhóm, **the other** có thể chỉ người hoặc vật còn lại trong hai. **The others** có thể chỉ những người hay vật còn lại trong nhóm. Sau **others** và **the others**, đừng lặp lại danh từ đã được hiểu."
+      ],
+      "examples": [
+        {
+          "en": "I have two keys. One is here, and the other is in my bag.",
+          "vi": "Tôi có hai chìa khóa. Một cái ở đây, cái còn lại ở trong túi."
+        },
+        {
+          "en": "Three of the five cups are clean. The others are dirty.",
+          "vi": "Ba trong năm cái cốc đã sạch. Những cái còn lại vẫn bẩn."
+        }
+      ],
+      "tip": "Nếu danh từ số nhiều còn xuất hiện ngay sau chỗ trống, chọn other thay vì others."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Bạn đã uống một cốc và muốn thêm một cốc. Điền *Can I have ___ cup?*",
+      "options": [
+        "other",
+        "another",
+        "others"
+      ],
+      "answer": 1,
+      "explain": "Another đứng trước cup để chỉ thêm một cốc."
+    },
+    {
+      "prompt": "Bạn đã xem một cửa hàng và muốn xem vài cửa hàng khác. Điền *Let's try some ___ shops.*",
+      "options": [
+        "others",
+        "another",
+        "other"
+      ],
+      "answer": 2,
+      "explain": "Other đứng trước danh từ số nhiều shops."
+    },
+    {
+      "prompt": "Chọn từ thay cho danh từ số nhiều trong *Some people walked, and ___ took the bus.*",
+      "options": [
+        "others",
+        "other",
+        "another"
+      ],
+      "answer": 0,
+      "explain": "Others có thể đứng thay cho other people."
+    },
+    {
+      "prompt": "Có đúng hai chiếc chìa khóa. Điền *One is here. ___ is in my bag.*",
+      "options": [
+        "The others",
+        "The other",
+        "Others"
+      ],
+      "answer": 1,
+      "explain": "The other chỉ chiếc còn lại trong hai chiếc đã xác định."
+    }
+  ],
+  "related": []
+}

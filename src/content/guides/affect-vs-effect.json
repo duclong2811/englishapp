@@ -1,0 +1,107 @@
+{
+  "id": "affect-vs-effect",
+  "category": "words",
+  "title": "Affect hay effect khi nói «ảnh hưởng»?",
+  "summary": "Phân biệt affect chỉ hành động tác động và effect chỉ kết quả hoặc ảnh hưởng, rồi nhận ra một cách dùng trang trọng.",
+  "levels": [
+    "B2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "So sánh nhanh",
+      "table": {
+        "head": [
+          "Dạng",
+          "Cách dùng",
+          "Cụm thường gặp"
+        ],
+        "rows": [
+          [
+            "*affect*",
+            "Thường là động từ, nghĩa là tác động đến.",
+            "*affect your sleep* (ảnh hưởng đến giấc ngủ)"
+          ],
+          [
+            "*effect*",
+            "Thường là danh từ, nghĩa là tác động hoặc kết quả.",
+            "*have an effect on sleep* (có ảnh hưởng đến giấc ngủ)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ví dụ trong đời sống",
+      "examples": [
+        {
+          "en": "Noise affects my sleep.",
+          "vi": "Tiếng ồn ảnh hưởng đến giấc ngủ của tôi."
+        },
+        {
+          "en": "The new hours had a good effect on my sleep.",
+          "vi": "Giờ làm mới có tác động tốt đến giấc ngủ của tôi."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B2) — effect cũng có thể là động từ",
+      "body": [
+        "Trong văn trang trọng, **effect** còn là động từ nghĩa là **thực hiện hoặc tạo ra**. Cụm **effect change** nói đến việc tạo ra thay đổi. Trong câu thường ngày, có thể nói *bring about change* (tạo ra thay đổi)."
+      ],
+      "examples": [
+        {
+          "en": "The new manager hopes to effect change.",
+          "vi": "Quản lý mới hy vọng sẽ tạo ra thay đổi."
+        },
+        {
+          "en": "The price change affects our plans.",
+          "vi": "Việc đổi giá ảnh hưởng đến kế hoạch của chúng tôi."
+        }
+      ],
+      "tip": "Với nghĩa thông dụng, nói affect something hoặc have an effect on something."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Chọn từ trong *Will this noise ___ your sleep?*",
+      "options": [
+        "effect",
+        "affect",
+        "effects"
+      ],
+      "answer": 1,
+      "explain": "Sau will cần động từ và affect diễn đạt tác động đến."
+    },
+    {
+      "prompt": "Điền từ trong *The change had an ___ on our plans.*",
+      "options": [
+        "affect",
+        "affects",
+        "effect"
+      ],
+      "answer": 2,
+      "explain": "Sau an cần danh từ và cụm đúng là have an effect on."
+    },
+    {
+      "prompt": "Chọn câu nói lớp học mới có tác động tốt đến thói quen đọc.",
+      "options": [
+        "The new class had a good effect on my reading habits.",
+        "The new class had a good affect on my reading habits.",
+        "The new class affected on my reading habits."
+      ],
+      "answer": 0,
+      "explain": "Effect là danh từ và đi với on trong cụm này."
+    },
+    {
+      "prompt": "Trong văn trang trọng, *effect change* có nghĩa gì?",
+      "options": [
+        "Chịu ảnh hưởng của thay đổi",
+        "Tạo ra thay đổi",
+        "Đo tác động của thay đổi"
+      ],
+      "answer": 1,
+      "explain": "Effect ở đây là động từ có nghĩa tạo ra hoặc thực hiện."
+    }
+  ],
+  "related": []
+}
