@@ -1,0 +1,129 @@
+{
+  "id": "ielts-writing-task-1-charts",
+  "category": "ielts",
+  "title": "IELTS Writing Task 1: mô tả biểu đồ có chọn lọc",
+  "summary": "Đọc đơn vị và mốc thời gian, chọn ý tổng quan, nhóm số liệu để so sánh và dùng đúng cách diễn đạt mức tăng.",
+  "levels": [
+    "B2",
+    "C1"
+  ],
+  "band": "5.5–7.5",
+  "minutes": 5,
+  "sections": [
+    {
+      "heading": "Đọc trục, chú giải và đơn vị",
+      "body": [
+        "Với biểu đồ trong **IELTS Academic Writing Task 1**, bạn viết **ít nhất 150 từ**. Có thể dành khoảng **20 phút** cho bài này. Trước khi viết, ghi nhanh biểu đồ đo gì, đo bằng đơn vị nào, so sánh những nhóm nào và có mốc thời gian hay không."
+      ],
+      "points": [
+        "Biểu đồ nhiều mốc: tìm hướng tăng, giảm, ổn định hoặc đổi thứ hạng.",
+        "Biểu đồ một mốc: so sánh nhóm cao, thấp hoặc chênh lệch rõ. Dùng từ chỉ mức cao thấp, không tự suy ra nhóm nào đang tăng."
+      ]
+    },
+    {
+      "heading": "Đọc số liệu thử về lượt mượn xe",
+      "body": [
+        "Bảng dưới là số liệu giả định cho một biểu đồ cột. Mỗi số cho biết tổng **lượt mượn** trong tháng tại một điểm mượn."
+      ],
+      "table": {
+        "head": [
+          "Điểm mượn",
+          "Tháng Một",
+          "Tháng Hai",
+          "Tháng Ba"
+        ],
+        "rows": [
+          [
+            "River",
+            "120",
+            "150",
+            "180"
+          ],
+          [
+            "Hill",
+            "180",
+            "160",
+            "140"
+          ],
+          [
+            "Park",
+            "100",
+            "100",
+            "100"
+          ]
+        ]
+      },
+      "points": [
+        "**Mở bài** nêu nội dung và khoảng thời gian của biểu đồ bằng lời của bạn.",
+        "**Tổng quan** nêu hai hướng trái ngược ở River và Hill, đồng thời nhắc Park ổn định.",
+        "**Chi tiết** có thể nhóm River với Hill để so điểm đầu và cuối, rồi nêu Park ở đoạn còn lại. Chọn số giúp chứng minh ý chính."
+      ]
+    },
+    {
+      "heading": "Viết tổng quan và một câu dẫn số",
+      "examples": [
+        {
+          "en": "Overall, rentals rose at River and fell at Hill, while the figure for Park remained unchanged.",
+          "vi": "Nhìn chung, lượt mượn tăng ở River và giảm ở Hill, trong khi số lượt ở Park giữ nguyên."
+        },
+        {
+          "en": "Rentals at River rose from 120 in January to 180 in March, an increase of 60.",
+          "vi": "Lượt mượn ở River tăng từ 120 vào tháng Một lên 180 vào tháng Ba, tức tăng 60 lượt."
+        }
+      ],
+      "body": [
+        "Dùng *rose to* để nêu **mức cuối** và *rose by* để nêu **mức tăng**. Nếu biểu đồ chỉ cho số lượt, bạn có thể viết thẳng bằng lượt và không cần đổi sang phần trăm."
+      ]
+    },
+    {
+      "heading": "Nâng cao (C1): chọn điểm đổi thứ hạng",
+      "body": [
+        "Hill dẫn trước River trong tháng Một và tháng Hai, sau đó River vượt Hill vào tháng Ba. Đây là so sánh có ích vì cho thấy kết quả của hai hướng biến động. Biểu đồ không cho biết vì sao lượt mượn thay đổi."
+      ],
+      "tip": "Khi đọc lại, dò lần lượt tên điểm mượn, đơn vị, mốc tháng và chiều thay đổi, rồi kiểm tra đã viết ít nhất 150 từ."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Ý nào nên đưa vào tổng quan của bảng?",
+      "options": [
+        "River tăng, Hill giảm, Park giữ nguyên",
+        "River có 150 lượt trong tháng Hai",
+        "Hill giảm vì trời mưa"
+      ],
+      "answer": 0,
+      "explain": "Phương án này bao quát hướng biến động của cả ba điểm mà không suy đoán."
+    },
+    {
+      "prompt": "Mức tăng của River từ tháng Một đến tháng Ba là bao nhiêu?",
+      "options": [
+        "120 lượt",
+        "180 lượt",
+        "60 lượt"
+      ],
+      "answer": 2,
+      "explain": "Mức tăng là hiệu giữa mức cuối 180 và mức đầu 120."
+    },
+    {
+      "prompt": "Câu nào dùng đúng *rose to*?",
+      "options": [
+        "River's rentals rose to 60 in March.",
+        "River's rentals rose to 180 in March.",
+        "River's rentals rose to 120 between January and March."
+      ],
+      "answer": 1,
+      "explain": "Sau rose to là mức cuối, ở đây là 180 lượt."
+    },
+    {
+      "prompt": "River vượt Hill vào tháng nào theo bảng?",
+      "options": [
+        "Tháng Một",
+        "Tháng Hai",
+        "Tháng Ba"
+      ],
+      "answer": 2,
+      "explain": "Tháng Ba là mốc duy nhất River có số lượt cao hơn Hill."
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,113 @@
+{
+  "id": "ielts-reading-matching-headings",
+  "category": "ielts",
+  "title": "IELTS Reading: chọn tiêu đề khớp cả đoạn",
+  "summary": "Tóm ý đoạn bằng một câu ngắn, phân biệt ý chính với ví dụ và loại tiêu đề có từ trùng nhưng sai trọng tâm.",
+  "levels": [
+    "B2",
+    "C1"
+  ],
+  "band": "6.0–7.5",
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Tiêu đề phải bao quát cả đoạn",
+      "body": [
+        "Trong dạng *matching headings*, bạn nối mỗi đoạn được hỏi với tiêu đề diễn đạt **ý chính**. Danh sách có tiêu đề thừa và mỗi tiêu đề chỉ dùng một lần. Hãy tóm ý đoạn trước khi quyết định giữa hai lựa chọn gần nhau."
+      ],
+      "points": [
+        "Ghi một cụm trả lời câu **đoạn này nói gì về chủ đề?** Tên chủ đề một mình thường quá rộng.",
+        "Để ý câu sau *but* hoặc *however*. Đoạn có thể mở bằng bối cảnh rồi chuyển sang ý chính."
+      ]
+    },
+    {
+      "heading": "Hai đoạn thử về một xưởng sửa đồ",
+      "examples": [
+        {
+          "en": "A. Mill Lane opened a repair desk on weekdays, but few people could visit during work hours. The team moved the sessions to Saturday mornings. Neighbors who had never used the service began to bring in broken lamps and radios.",
+          "vi": "A. Mill Lane mở điểm sửa đồ vào ngày thường, nhưng ít người đến được trong giờ làm. Nhóm chuyển các buổi sửa đồ sang sáng thứ Bảy. Những người hàng xóm chưa từng dùng dịch vụ bắt đầu mang đèn và đài hỏng đến."
+        },
+        {
+          "en": "B. Volunteers once checked every item as soon as it arrived. Now visitors write down what went wrong before joining the queue. This lets the team send simple repairs to one table and jobs that need more time to another.",
+          "vi": "B. Trước đây, tình nguyện viên kiểm tra từng món ngay khi nhận. Nay khách ghi lại lỗi trước khi vào hàng. Nhờ vậy, nhóm đưa các món dễ sửa đến một bàn và các món tốn thời gian hơn đến bàn khác."
+        }
+      ],
+      "table": {
+        "head": [
+          "Mã",
+          "Tiêu đề để thử"
+        ],
+        "rows": [
+          [
+            "i",
+            "*A new way to sort repair jobs* (Cách mới để phân loại việc sửa)"
+          ],
+          [
+            "ii",
+            "*How to fix lamps and radios* (Cách sửa đèn và đài)"
+          ],
+          [
+            "iii",
+            "*Changing the hours to reach more people* (Đổi giờ để phục vụ thêm nhiều người)"
+          ],
+          [
+            "iv",
+            "*Finding more volunteers* (Tìm thêm tình nguyện viên)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Nâng cao (C1): loại tiêu đề hẹp và tiêu đề rộng",
+      "body": [
+        "Tiêu đề về đèn và đài quá hẹp vì hai món chỉ minh họa ai bắt đầu đến và mang gì theo. Tiêu đề kiểu *Changes at a community service* (Những thay đổi ở một dịch vụ cộng đồng) quá rộng vì có thể gán cho cả hai đoạn."
+      ],
+      "tip": "Với hai tiêu đề còn phân vân, chỉ ra câu nào trong đoạn giải thích hoặc minh họa từng tiêu đề, rồi chọn tiêu đề bao quát được nhiều ý liên quan nhất."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Tiêu đề nào hợp nhất với đoạn A?",
+      "options": [
+        "i",
+        "ii",
+        "iii",
+        "iv"
+      ],
+      "answer": 2,
+      "explain": "Đoạn kể việc chuyển sang sáng thứ Bảy để nhiều người đến được."
+    },
+    {
+      "prompt": "Tiêu đề nào hợp nhất với đoạn B?",
+      "options": [
+        "i",
+        "ii",
+        "iii",
+        "iv"
+      ],
+      "answer": 0,
+      "explain": "Đoạn mô tả cách nhận thông tin rồi chia đồ cần sửa sang hai bàn."
+    },
+    {
+      "prompt": "Vì sao tiêu đề ii dễ gây nhầm khi đọc đoạn A?",
+      "options": [
+        "Vì đèn và đài không xuất hiện",
+        "Vì đèn và đài là ví dụ chứ đoạn không hướng dẫn sửa",
+        "Vì đoạn nói cách tìm tình nguyện viên"
+      ],
+      "answer": 1,
+      "explain": "Hai món đồ chỉ cho thấy khách mang gì đến sau khi đổi giờ."
+    },
+    {
+      "prompt": "Tìm thấy cùng một từ ở tiêu đề và ở đoạn, bước tiếp theo là gì?",
+      "options": [
+        "Chọn ngay tiêu đề đó",
+        "Đếm số từ giống nhau",
+        "Kiểm tra tiêu đề có bao quát ý cả đoạn không"
+      ],
+      "answer": 2,
+      "explain": "Từ trùng có thể chỉ nằm trong một chi tiết phụ."
+    }
+  ],
+  "related": []
+}
