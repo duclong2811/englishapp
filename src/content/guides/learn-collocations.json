@@ -1,0 +1,108 @@
+{
+  "id": "learn-collocations",
+  "category": "study",
+  "title": "Học cụm từ trong 10 phút thay vì học từng từ",
+  "summary": "Chọn cụm có ví dụ, tập nhớ cả cụm khi gặp tình huống quen và kiểm tra lại mà không nhìn ghi chú.",
+  "levels": [
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Chuẩn bị",
+      "body": [
+        "Chọn **ba cụm** trong một chủ đề từ mục **Từ vựng**, chẳng hạn chuyện ở nhà. Ưu tiên một cặp từ đi cùng nhau trong câu ví dụ. Ghi cả cụm và tình huống dùng vào sổ để lúc ôn có gợi ý mà vẫn phải tự nhớ tiếng Anh."
+      ],
+      "examples": [
+        {
+          "en": "I do the dishes after dinner.",
+          "vi": "Tôi rửa bát sau bữa tối."
+        },
+        {
+          "en": "Let's make a plan for the weekend.",
+          "vi": "Lên kế hoạch cuối tuần đi."
+        }
+      ]
+    },
+    {
+      "heading": "Thử ngay trong một buổi",
+      "table": {
+        "head": [
+          "Thời gian",
+          "Việc làm"
+        ],
+        "rows": [
+          [
+            "2 phút",
+            "Chọn ba cụm và đọc câu ví dụ cho từng cụm."
+          ],
+          [
+            "3 phút",
+            "Viết một gợi ý tiếng Việt cho mỗi cụm. Ví dụ «rửa bát sau bữa tối» cho *do the dishes*."
+          ],
+          [
+            "3 phút",
+            "Che tiếng Anh, đọc gợi ý và nói lại cả cụm. Đặt một câu mới với một cụm hay quên."
+          ],
+          [
+            "2 phút",
+            "Mở ghi chú đối chiếu và đánh dấu cụm nào cần xem lại."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ôn lại bằng tình huống mới",
+      "body": [
+        "Hôm sau, tự kiểm tra ba cụm trong **3 phút** trước khi mở ghi chú. Ghi số cụm nói đúng cả hai phần, chẳng hạn **2/3**. Bạn có thể dùng mục **Ôn tập** cho các từ đã học, rồi tự thêm bước đặt một câu với cụm ở ngoài thẻ."
+      ],
+      "tip": "Nếu nhớ danh từ nhưng chọn sai động từ, ghi lại cả cụm. Lượt sau hãy đổi người hoặc thời điểm để tập dùng cụm trong một câu mới."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Muốn nhớ cách nói «rửa bát», nên ghi gì?",
+      "options": [
+        "Chỉ ghi dishes",
+        "Ghi cả *do the dishes* và một tình huống dùng",
+        "Chỉ ghi mọi nghĩa của do"
+      ],
+      "answer": 1,
+      "explain": "Cả cụm nhắc bạn chọn đúng động từ đi cùng dishes."
+    },
+    {
+      "prompt": "Cách nào kiểm tra được bạn tự nhớ cụm?",
+      "options": [
+        "Đọc lại khi đáp án đang mở",
+        "Chép lại đúng câu mẫu",
+        "Che cụm tiếng Anh rồi nói từ gợi ý tiếng Việt"
+      ],
+      "answer": 2,
+      "explain": "Khi che đáp án, bạn phải tự lấy cụm từ trí nhớ."
+    },
+    {
+      "prompt": "Nếu nhớ dishes nhưng nói nhầm động từ, chấm thế nào?",
+      "options": [
+        "Đánh dấu cụm đó cần ôn lại",
+        "Tính đúng vì nhớ được một từ",
+        "Đổi sang ôn một danh từ mới"
+      ],
+      "answer": 0,
+      "explain": "Mục tiêu là nói được cả cụm với động từ phù hợp."
+    },
+    {
+      "prompt": "Bước nào kiểm tra được bạn dùng cụm ngoài câu mẫu?",
+      "options": [
+        "Đọc câu mẫu thêm một lần",
+        "Đặt một câu mới với cùng cụm",
+        "Đổi cả cụm sang một từ khác"
+      ],
+      "answer": 1,
+      "explain": "Câu mới cho thấy bạn có thể dùng cùng cụm trong tình huống khác."
+    }
+  ],
+  "related": []
+}

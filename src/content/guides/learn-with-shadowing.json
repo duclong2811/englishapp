@@ -1,0 +1,104 @@
+{
+  "id": "learn-with-shadowing",
+  "category": "study",
+  "title": "Luyện shadowing trong 8 phút mỗi buổi",
+  "summary": "Tập nói bám theo một đoạn nghe ngắn, nhận ra chỗ hay hụt nhịp và so hai lượt đọc để biết mình đã sửa được gì.",
+  "levels": [
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Chuẩn bị",
+      "body": [
+        "Chọn đoạn có giọng rõ, dài **10–15 giây**, có lời chép và phần lớn từ đã biết. Có thể lấy một câu có nút nghe trong mục **Từ vựng**. *Shadowing* là nói bám theo giọng mẫu, bắt đầu hơi sau người nói. Nếu chưa theo được, tập nhắc lại từng cụm khi đã dừng âm thanh trước."
+      ],
+      "examples": [
+        {
+          "en": "After work, I go straight home.",
+          "vi": "Tan làm, tôi về thẳng nhà."
+        }
+      ]
+    },
+    {
+      "heading": "Thử ngay trong một buổi",
+      "table": {
+        "head": [
+          "Thời gian",
+          "Việc làm"
+        ],
+        "rows": [
+          [
+            "2 phút",
+            "Nghe để hiểu ý. Mở lời chép và đánh dấu một chỗ ngắt."
+          ],
+          [
+            "2 phút",
+            "Dừng sau từng cụm rồi nói lại. Ghép hai cụm khi đã nói rõ từng phần."
+          ],
+          [
+            "3 phút",
+            "Phát đoạn ngắn và nói bám theo sau giọng mẫu một chút. Làm ba lượt, mỗi lượt tập trung vào đúng một chỗ khó."
+          ],
+          [
+            "1 phút",
+            "Tắt mẫu, thu âm một lượt và đánh dấu chỗ còn ngập ngừng."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Đo tiến bộ trên chính đoạn đã tập",
+      "body": [
+        "Trước khi tập, thu một lượt đọc theo lời chép. Sau buổi, so với bản đọc cuối trong cùng điều kiện. Đếm số chỗ dừng giữa các từ trong cụm đã chọn. Buổi sau, thử một câu mới có chỗ ngắt tương tự để xem bạn có dùng được cùng cách đọc không."
+      ],
+      "tip": "Nếu phải bỏ nhiều từ cho kịp, rút ngắn đoạn còn một câu và quay lại bước nghe rồi nhắc từng cụm."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Đoạn nào phù hợp nhất cho buổi đầu?",
+      "options": [
+        "Một đoạn 10–15 giây có lời chép và nhiều từ đã biết",
+        "Một cuộc nói chuyện dài ba phút chưa hiểu",
+        "Một đoạn nhanh có nhiều người nói chồng nhau"
+      ],
+      "answer": 0,
+      "explain": "Đoạn ngắn và dễ hiểu giúp bạn tập trung vào cách nói."
+    },
+    {
+      "prompt": "Shadowing khác nhắc lại sau khi dừng ở điểm nào?",
+      "options": [
+        "Bạn chỉ nhìn lời chép và đọc thầm.",
+        "Bạn nói bám theo ngay sau giọng mẫu.",
+        "Bạn đợi hết cả đoạn rồi dịch."
+      ],
+      "answer": 1,
+      "explain": "Khi shadowing, giọng mẫu vẫn tiếp tục trong lúc bạn bắt đầu nói theo."
+    },
+    {
+      "prompt": "Bạn bỏ nhiều từ vì không theo kịp, nên làm gì?",
+      "options": [
+        "Chọn đoạn dài hơn",
+        "Chỉ tăng tốc đọc",
+        "Rút còn một câu và tập nhắc lại từng cụm"
+      ],
+      "answer": 2,
+      "explain": "Chia đoạn ngắn giúp bạn nói rõ từng cụm trước khi ghép."
+    },
+    {
+      "prompt": "Muốn xem mình đã bớt ngắt giữa cụm chưa, nên so gì?",
+      "options": [
+        "Hai bản thu của cùng đoạn ở đầu và cuối buổi",
+        "Hai đoạn khác nhau về chủ đề và độ dài",
+        "Số lần đã mở lời chép"
+      ],
+      "answer": 0,
+      "explain": "Hai bản cùng đoạn giúp bạn đối chiếu đúng chỗ hay ngắt."
+    }
+  ],
+  "related": []
+}

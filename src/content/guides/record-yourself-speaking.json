@@ -1,0 +1,104 @@
+{
+  "id": "record-yourself-speaking",
+  "category": "study",
+  "title": "Tự thu âm để sửa một điểm khi nói",
+  "summary": "Thu hai lượt nói ngắn, dùng một tiêu chí để nghe lại và đối chiếu xem lần sửa có dễ hiểu hơn không.",
+  "levels": [
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Chuẩn bị",
+      "body": [
+        "Chọn một đề quen như kể đường đi làm hoặc việc đã làm cuối tuần. Mở ứng dụng ghi âm trên điện thoại. Bạn có thể vào **Luyện nói → Nói tự do** để luyện phát triển ý, rồi tự thu trên điện thoại để giữ hai bản cùng đề."
+      ],
+      "examples": [
+        {
+          "en": "Last weekend, I stayed home and cooked dinner.",
+          "vi": "Cuối tuần trước tôi ở nhà nấu bữa tối."
+        }
+      ]
+    },
+    {
+      "heading": "Thử ngay trong một buổi",
+      "table": {
+        "head": [
+          "Thời gian",
+          "Việc làm"
+        ],
+        "rows": [
+          [
+            "1 phút",
+            "Viết ba từ khóa, không viết cả bài."
+          ],
+          [
+            "1 phút",
+            "Thu lượt đầu khoảng 30–45 giây rồi lưu lại."
+          ],
+          [
+            "2 phút",
+            "Nghe và ghi đúng một chỗ: câu khó nghe, chỗ dừng lâu hoặc một ý nói chưa rõ."
+          ],
+          [
+            "2 phút",
+            "Nói lại cùng đề, sửa chỗ đã chọn, rồi nghe hai bản ở chỗ đó."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Chấm một điểm có thể nghe được",
+      "body": [
+        "Nếu luyện mạch kể, chọn một tiêu chí như **người nghe có biết việc nào xảy ra trước không**. Với phát âm, chọn một từ dễ nghe nhầm và kiểm tra lại đúng từ đó trong hai bản. Hôm sau, thử nói một đề khác và dùng lại cùng tiêu chí."
+      ],
+      "tip": "Nếu nhờ người khác nghe, hỏi đúng một câu cụ thể, chẳng hạn họ nghe ra bạn nấu món gì, thay vì hỏi chung «mình nói có hay không?»"
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Nên chuẩn bị gì trước bản thu đầu?",
+      "options": [
+        "Viết và học thuộc cả bài",
+        "Chỉ ghi vài từ khóa",
+        "Tìm thật nhiều từ khó để chèn vào"
+      ],
+      "answer": 1,
+      "explain": "Từ khóa cho bạn ý để nói mà không biến buổi tập thành đọc bài."
+    },
+    {
+      "prompt": "Sau khi nghe lượt đầu, bạn nên chọn gì để sửa?",
+      "options": [
+        "Một chỗ có thể chỉ ra trong bản thu",
+        "Tất cả lỗi cùng lúc",
+        "Chỉ âm lượng của điện thoại dù câu đã rõ"
+      ],
+      "answer": 0,
+      "explain": "Một điểm cụ thể giúp bạn sửa và đối chiếu được trong lượt sau."
+    },
+    {
+      "prompt": "Muốn so mức rõ giữa hai lượt, dùng cách nào?",
+      "options": [
+        "Đổi sang đề dài hơn ở lượt hai",
+        "Chỉ giữ bản thu cuối",
+        "Giữ cùng đề và nghe lại cùng một đoạn ý"
+      ],
+      "answer": 2,
+      "explain": "Cùng một đề và điểm nghe giúp bạn đối chiếu hai lượt."
+    },
+    {
+      "prompt": "Hôm sau nên làm gì để xem cách sửa có dùng được tiếp không?",
+      "options": [
+        "Thử đề khác và giữ cùng tiêu chí",
+        "Chỉ mở lại bản đã sửa",
+        "Đổi đề và đổi tất cả tiêu chí"
+      ],
+      "answer": 0,
+      "explain": "Đề khác kiểm tra khả năng áp dụng lại kỹ năng vừa sửa."
+    }
+  ],
+  "related": []
+}
