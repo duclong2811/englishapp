@@ -1,0 +1,112 @@
+{
+  "id": "passive-when-to-use",
+  "category": "grammar",
+  "title": "Khi nào nên dùng câu bị động?",
+  "summary": "Chọn câu chủ động hay bị động theo điều cần nhấn, giữ đúng thì và chỉ nêu người thực hiện khi thông tin đó có ích.",
+  "levels": [
+    "B1",
+    "B2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Chọn điều bạn muốn đưa lên đầu câu",
+      "body": [
+        "Câu **chủ động** thường đặt người hoặc vật thực hiện hành động làm chủ ngữ. Câu **bị động** có thể đưa đối tượng nhận hành động lên đầu câu, chẳng hạn khi bạn đang nói về đồ vật đó hoặc chưa biết ai đã làm."
+      ],
+      "examples": [
+        {
+          "en": "Someone broke the window last night.",
+          "vi": "Ai đó làm vỡ cửa sổ đêm qua."
+        },
+        {
+          "en": "The window was broken last night.",
+          "vi": "Cửa sổ bị làm vỡ đêm qua."
+        }
+      ]
+    },
+    {
+      "heading": "Đổi dạng be để giữ đúng thời điểm",
+      "body": [
+        "Mẫu cơ bản của câu bị động là **be + dạng quá khứ phân từ**. Dạng của **be** cho biết thì và hòa hợp với chủ ngữ. Với động từ khuyết thiếu, dùng dạng như **can be + dạng quá khứ phân từ**."
+      ],
+      "examples": [
+        {
+          "en": "The gates are locked at six every evening.",
+          "vi": "Cổng được khóa lúc sáu giờ mỗi tối."
+        },
+        {
+          "en": "The gates were locked at six yesterday.",
+          "vi": "Cổng được khóa lúc sáu giờ hôm qua."
+        },
+        {
+          "en": "The door can be opened from inside.",
+          "vi": "Cửa có thể được mở từ bên trong."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B2) — khi nào nêu người làm?",
+      "body": [
+        "Dùng **by** khi người thực hiện là thông tin đáng nêu. Nếu câu vốn nhằm kể ai làm gì và người ấy là trọng tâm, chủ động thường gọn hơn. Không cần đưa một cụm như *by someone* vào câu chỉ để lấp chỗ."
+      ],
+      "examples": [
+        {
+          "en": "The picture was painted by my sister.",
+          "vi": "Bức tranh do chị tôi vẽ."
+        },
+        {
+          "en": "My sister painted three pictures last week.",
+          "vi": "Tuần trước chị tôi vẽ ba bức tranh."
+        }
+      ],
+      "tip": "Khi đọc lại, xem chủ ngữ có đúng là người hoặc vật bạn muốn người nghe chú ý trước không."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Bạn đang kể về cửa sổ và chưa biết ai làm vỡ, chọn câu nào?",
+      "options": [
+        "The window broke someone's phone.",
+        "The window was broken last night.",
+        "Someone was broken by the window."
+      ],
+      "answer": 1,
+      "explain": "Câu bị động đưa cửa sổ lên làm chủ ngữ và không cần nêu người làm."
+    },
+    {
+      "prompt": "Chọn dạng trong *The gates ___ at six yesterday.*",
+      "options": [
+        "are locked",
+        "was locked",
+        "were locked"
+      ],
+      "answer": 2,
+      "explain": "Yesterday chỉ quá khứ và gates là số nhiều, nên dùng were locked."
+    },
+    {
+      "prompt": "Chọn câu bị động đúng với *can*.",
+      "options": [
+        "The door can be opened from inside.",
+        "The door can opened from inside.",
+        "The door can is opened from inside."
+      ],
+      "answer": 0,
+      "explain": "Sau can dùng be rồi đến dạng quá khứ phân từ opened."
+    },
+    {
+      "prompt": "Trong *The picture was painted by my sister*, cụm *by my sister* cho biết gì?",
+      "options": [
+        "Vị trí của bức tranh",
+        "Người vẽ bức tranh",
+        "Người nhận bức tranh"
+      ],
+      "answer": 1,
+      "explain": "By my sister chỉ người thực hiện việc vẽ."
+    }
+  ],
+  "related": [
+    "passive-basics",
+    "passive-more"
+  ]
+}

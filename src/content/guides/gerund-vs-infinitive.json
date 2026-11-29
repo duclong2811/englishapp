@@ -1,0 +1,115 @@
+{
+  "id": "gerund-vs-infinitive",
+  "category": "grammar",
+  "title": "Sau động từ, chọn V-ing hay to V?",
+  "summary": "Học theo cụm động từ và nhận ra những trường hợp đổi dạng sẽ đổi nghĩa, như stop doing và stop to do.",
+  "levels": [
+    "B1",
+    "B2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Học cả động từ và dạng theo sau",
+      "body": [
+        "Sau những động từ như **enjoy** và **finish**, thường dùng **V-ing**. Sau **decide** và **hope**, thường dùng **to + động từ gốc**. Hãy học từng cụm thay vì đoán dạng chỉ từ bản dịch tiếng Việt."
+      ],
+      "examples": [
+        {
+          "en": "I enjoy reading on the bus.",
+          "vi": "Tôi thích đọc sách trên xe buýt."
+        },
+        {
+          "en": "We decided to take the bus.",
+          "vi": "Chúng tôi quyết định đi xe buýt."
+        }
+      ]
+    },
+    {
+      "heading": "Có lúc dùng được cả hai dạng",
+      "body": [
+        "Sau **start**, bạn thường có thể dùng cả *V-ing* lẫn *to V* với nghĩa bắt đầu. Việc một động từ chấp nhận hai dạng không có nghĩa là động từ khác cũng vậy."
+      ],
+      "examples": [
+        {
+          "en": "It started raining.",
+          "vi": "Trời bắt đầu mưa."
+        },
+        {
+          "en": "It started to rain.",
+          "vi": "Trời bắt đầu mưa."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B2) — đổi dạng sau stop và remember",
+      "body": [
+        "**Stop + V-ing** nói bạn ngừng chính việc đó. Với **stop + to V**, bạn dừng một việc khác để làm việc mới. **Remember + V-ing** nói nhớ lại việc đã làm, còn **remember + to V** nói nhớ việc cần làm."
+      ],
+      "examples": [
+        {
+          "en": "He stopped talking.",
+          "vi": "Anh ấy ngừng nói."
+        },
+        {
+          "en": "He stopped to talk to Mai.",
+          "vi": "Anh ấy dừng lại để nói chuyện với Mai."
+        },
+        {
+          "en": "I remember locking the door.",
+          "vi": "Tôi nhớ là mình đã khóa cửa."
+        },
+        {
+          "en": "Remember to lock the door.",
+          "vi": "Nhớ khóa cửa nhé."
+        }
+      ],
+      "tip": "Khi thấy *stop*, thử hỏi «dừng việc gì?» hay «dừng lại để làm gì?»."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Chọn dạng trong *I enjoy ___ on the bus.*",
+      "options": [
+        "to read",
+        "reading",
+        "read"
+      ],
+      "answer": 1,
+      "explain": "Sau enjoy dùng dạng V-ing."
+    },
+    {
+      "prompt": "Chọn dạng trong *We decided ___ the bus.*",
+      "options": [
+        "taking",
+        "take",
+        "to take"
+      ],
+      "answer": 2,
+      "explain": "Decide thường đi với to và động từ gốc."
+    },
+    {
+      "prompt": "Câu nào nói «Anh ấy ngừng nói»?",
+      "options": [
+        "He stopped talking.",
+        "He stopped to talk.",
+        "He decided to talk."
+      ],
+      "answer": 0,
+      "explain": "Talking chỉ chính việc anh ấy đã ngừng làm."
+    },
+    {
+      "prompt": "Câu nào nhắc người nghe nhớ thực hiện việc khóa cửa?",
+      "options": [
+        "I remember locking the door.",
+        "Remember to lock the door.",
+        "I stopped locking the door."
+      ],
+      "answer": 1,
+      "explain": "Remember to lock nhắc người nghe làm việc cần làm."
+    }
+  ],
+  "related": [
+    "verb-ing-to"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "past-simple-vs-continuous",
+  "category": "grammar",
+  "title": "Quá khứ đơn hay quá khứ tiếp diễn?",
+  "summary": "Chọn cách kể một sự việc đã xảy ra hoặc mô tả việc đang diễn ra tại một thời điểm trong quá khứ.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Kể sự việc bằng quá khứ đơn",
+      "body": [
+        "Dùng **quá khứ đơn** khi kể việc đã xảy ra trong quá khứ. Khi kể một chuỗi sự việc, bạn có thể dùng quá khứ đơn cho từng việc theo thứ tự."
+      ],
+      "examples": [
+        {
+          "en": "Mai opened the door and turned on the light.",
+          "vi": "Mai mở cửa và bật đèn."
+        }
+      ]
+    },
+    {
+      "heading": "Nhìn vào lúc việc đang diễn ra",
+      "body": [
+        "Dùng **was/were + động từ đuôi -ing** để nhìn vào một việc đang diễn ra ở thời điểm quá khứ được nhắc đến. Câu không nhất thiết cho biết việc đó bắt đầu hoặc kết thúc khi nào."
+      ],
+      "examples": [
+        {
+          "en": "At eight, I was washing the dishes.",
+          "vi": "Lúc tám giờ, tôi đang rửa bát."
+        },
+        {
+          "en": "I was washing the dishes when Lan called.",
+          "vi": "Tôi đang rửa bát thì Lan gọi."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B1) — chọn theo ý, không theo when hay while",
+      "body": [
+        "Hai việc có thể cùng đang diễn ra, hoặc một việc xảy ra trong lúc việc kia đang diễn ra. **When** và **while** giúp nối thời điểm, còn thì cho thấy bạn muốn nhìn từng việc theo cách nào."
+      ],
+      "examples": [
+        {
+          "en": "While I was reading, Dad was making tea.",
+          "vi": "Trong lúc tôi đang đọc sách, bố đang pha trà."
+        },
+        {
+          "en": "When Mai arrived, I opened the door.",
+          "vi": "Khi Mai đến, tôi mở cửa."
+        }
+      ],
+      "tip": "Trước khi chọn thì, thử nói lại bằng tiếng Việt xem bạn muốn kể «đã làm» hay «đang làm lúc đó»."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Chọn câu nói bạn đang đọc vào lúc tám giờ.",
+      "options": [
+        "At eight, I opened my book.",
+        "At eight, I was reading.",
+        "I read every day."
+      ],
+      "answer": 1,
+      "explain": "Was reading cho thấy việc đọc đang diễn ra tại mốc tám giờ."
+    },
+    {
+      "prompt": "Chọn dạng trong *I was cooking when the phone ___.*",
+      "options": [
+        "ring",
+        "was ring",
+        "rang"
+      ],
+      "answer": 2,
+      "explain": "Rang kể sự kiện điện thoại reo trong lúc việc nấu đang diễn ra."
+    },
+    {
+      "prompt": "Câu nào kể hai việc lần lượt xảy ra?",
+      "options": [
+        "Mai opened the door and turned on the light.",
+        "Mai was opening the door at eight.",
+        "Mai was cooking while I was reading."
+      ],
+      "answer": 0,
+      "explain": "Hai động từ quá khứ đơn kể việc mở cửa rồi bật đèn."
+    },
+    {
+      "prompt": "Trong câu *While I was reading, Dad was making tea*, hai việc có quan hệ gì?",
+      "options": [
+        "Việc đọc kết thúc trước khi bố pha trà.",
+        "Bố pha trà xong trước khi tôi đọc.",
+        "Hai việc cùng đang diễn ra trong một khoảng thời gian."
+      ],
+      "answer": 2,
+      "explain": "Hai dạng tiếp diễn cho thấy hai việc diễn ra chồng lên nhau."
+    }
+  ],
+  "related": [
+    "past-simple-regular",
+    "past-continuous",
+    "past-simple-vs-continuous"
+  ]
+}
