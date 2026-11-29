@@ -21,7 +21,7 @@ describe("vocabulary practice", () => {
   });
 
   it("builds questions with four distinct options and a valid answer", () => {
-    for (let run = 0; run < 300; run++) {
+    for (let run = 0; run < 100; run++) {
       const session = buildSession(words, words, true);
       expect(session).toHaveLength(10);
       for (const q of session) {
@@ -30,8 +30,8 @@ describe("vocabulary practice", () => {
         expect(q.answer).toBeGreaterThanOrEqual(0);
       }
     }
-    // 300 sessions over the whole A1+A2 word pool: a few seconds.
-  }, 30_000);
+    // 100 sessions over every study word (A1 to C2, ~9,000 words): about 10 seconds.
+  }, 60_000);
 });
 
 describe("distractors", () => {
