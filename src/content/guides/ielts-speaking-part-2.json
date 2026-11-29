@@ -14,7 +14,7 @@
     {
       "heading": "Phần thi diễn ra thế nào",
       "body": [
-        "Giám khảo đưa bạn một **thẻ đề** (ví dụ: *Describe a place you like to visit*) với 3–4 gợi ý. Bạn có **1 phút** ghi chú rồi nói **1–2 phút**. Sau đó giám khảo có thể hỏi thêm 1–2 câu ngắn."
+        "Giám khảo đưa bạn một **thẻ đề** nêu chủ đề và các ý gợi ý (ví dụ chủ đề *Describe a place you like to visit*). Bạn có **1 phút** ghi chú rồi nói **1–2 phút**. Sau đó giám khảo có thể hỏi thêm 1–2 câu ngắn."
       ]
     },
     {
@@ -33,7 +33,7 @@
         {
           "en": "What I love most about it is the quiet atmosphere.",
           "vi": "Điều tôi thích nhất là không khí yên tĩnh.",
-          "note": "Câu chẻ (C1) để nhấn mạnh."
+          "note": "Câu chẻ với what để nhấn mạnh."
         },
         {
           "en": "I've been going there since I was a student.",

@@ -71,24 +71,24 @@
       "explain": "Câu khẳng định nói có một số quả trứng, nên dùng some."
     },
     {
-      "prompt": "Bạn chưa biết trong cốc có sữa không. Chọn *Is there ___ milk in the cup?*",
+      "prompt": "Bạn hỏi trung tính, không nghiêng về câu trả lời có hay không. Từ nào thường dùng trong *Is there ___ milk in the cup?*",
       "options": [
         "some",
         "a",
         "any"
       ],
       "answer": 2,
-      "explain": "Câu hỏi chỉ để biết có sữa hay không, nên dùng any."
+      "explain": "Any thường dùng trong câu hỏi trung tính về việc có sữa hay không."
     },
     {
-      "prompt": "Bạn đang mời khách ăn bánh mì. Chọn *Would you like ___ bread?*",
+      "prompt": "Bạn đang mời khách ăn bánh mì. Từ nào thường dùng trong lời mời *Would you like ___ bread?*",
       "options": [
         "some",
         "any",
         "an"
       ],
       "answer": 0,
-      "explain": "Lời mời một ít bánh mì thường dùng some."
+      "explain": "Some là cách thường dùng khi mời ai đó ăn một ít bánh mì."
     },
     {
       "prompt": "Chọn câu có nghĩa «Chúng ta không có táo».",

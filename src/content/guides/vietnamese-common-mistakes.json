@@ -79,7 +79,7 @@
   ],
   "quiz": [
     {
-      "prompt": "Câu nào đúng?",
+      "prompt": "Câu nào nói đúng «Tôi đồng ý với bạn»?",
       "options": [
         "I agree with you.",
         "I am agree with you."
@@ -88,7 +88,7 @@
       "explain": "Agree là động từ."
     },
     {
-      "prompt": "Câu nào đúng?",
+      "prompt": "Câu nào nói đúng «Anh tôi 25 tuổi»?",
       "options": [
         "My brother has 25 years old.",
         "My brother is 25 years old."
