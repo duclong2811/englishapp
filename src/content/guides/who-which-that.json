@@ -1,0 +1,105 @@
+{
+  "id": "who-which-that",
+  "category": "grammar",
+  "title": "Who, which hay that trong mệnh đề quan hệ?",
+  "summary": "Chọn từ nối theo người hoặc vật, rồi phân biệt thông tin để nhận ra đối tượng với thông tin thêm có dấu phẩy.",
+  "levels": [
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Thêm thông tin để biết đang nói đến ai hoặc cái gì",
+      "body": [
+        "Trong mệnh đề giúp nhận ra đối tượng, dùng **who** cho người, **which** cho vật. **That** cũng thường dùng cho cả người và vật trong kiểu mệnh đề này."
+      ],
+      "examples": [
+        {
+          "en": "The woman who lives next door is a nurse.",
+          "vi": "Người phụ nữ sống ở nhà bên là y tá."
+        },
+        {
+          "en": "The bag that is on the chair is mine.",
+          "vi": "Cái túi trên ghế là của tôi."
+        }
+      ]
+    },
+    {
+      "heading": "Có thể bỏ từ nối khi nó là tân ngữ",
+      "body": [
+        "Trong mệnh đề giúp nhận ra đối tượng, nếu sau từ nối đã có chủ ngữ riêng và từ nối làm tân ngữ, bạn thường có thể bỏ từ nối. Khi từ nối là **chủ ngữ**, hãy giữ nó."
+      ],
+      "examples": [
+        {
+          "en": "The book I bought is on the table.",
+          "vi": "Quyển sách tôi mua ở trên bàn.",
+          "note": "Có thể thêm that hoặc which trước I bought."
+        },
+        {
+          "en": "The bus that stops here goes to town.",
+          "vi": "Xe buýt dừng ở đây đi vào thị trấn.",
+          "note": "That là chủ ngữ của stops."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B1) — thông tin thêm có dấu phẩy",
+      "body": [
+        "Khi người nghe đã biết bạn nói đến đối tượng nào và mệnh đề chỉ bổ sung thông tin, dùng **who** hoặc **which**, giữ từ nối và dùng dấu phẩy để tách phần thêm. Kiểu này không dùng **that**."
+      ],
+      "examples": [
+        {
+          "en": "My sister Lan, who lives next door, is a nurse.",
+          "vi": "Chị Lan của tôi là y tá, chị ấy sống ở nhà bên."
+        }
+      ],
+      "tip": "Tự hỏi phần sau danh từ giúp nhận ra ai hoặc cái gì, hay chỉ kể thêm về đối tượng đã rõ."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Trong *The man ___ lives upstairs is a nurse*, từ nào phù hợp trong ba lựa chọn?",
+      "options": [
+        "which",
+        "who",
+        "where"
+      ],
+      "answer": 1,
+      "explain": "Who thay cho người và làm chủ ngữ của lives."
+    },
+    {
+      "prompt": "Câu nào có thể bỏ that mà câu vẫn đúng?",
+      "options": [
+        "The bus that stops here goes to town.",
+        "The woman that lives here is a nurse.",
+        "The book that I bought is on the table."
+      ],
+      "answer": 2,
+      "explain": "That là tân ngữ của bought, còn I là chủ ngữ của mệnh đề."
+    },
+    {
+      "prompt": "Chọn từ trong *My sister Lan, ___ lives next door, is a nurse.*",
+      "options": [
+        "who",
+        "that",
+        "which"
+      ],
+      "answer": 0,
+      "explain": "Thông tin thêm có dấu phẩy dùng who cho người."
+    },
+    {
+      "prompt": "Chọn từ thích hợp cho *The bag ___ is on the chair is mine.*",
+      "options": [
+        "who",
+        "which",
+        "where"
+      ],
+      "answer": 1,
+      "explain": "Which có thể làm chủ ngữ của mệnh đề xác định nói về cái túi."
+    }
+  ],
+  "related": [
+    "relative-clauses",
+    "relative-clauses-more"
+  ]
+}

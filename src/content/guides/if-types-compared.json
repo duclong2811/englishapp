@@ -1,0 +1,117 @@
+{
+  "id": "if-types-compared",
+  "category": "grammar",
+  "title": "Chọn câu điều kiện theo điều bạn muốn nói",
+  "summary": "Phân biệt điều thường đúng, khả năng tương lai, giả định hiện tại và tình huống trái với quá khứ.",
+  "levels": [
+    "B1",
+    "B2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Điều thường đúng hay khả năng sắp tới?",
+      "body": [
+        "Với **loại 0**, một mẫu thường gặp là *if* + hiện tại đơn và kết quả cũng ở hiện tại đơn. Với **loại 1**, một mẫu thường gặp là *if* + hiện tại đơn và kết quả dùng *will* + động từ gốc."
+      ],
+      "examples": [
+        {
+          "en": "If you mix red and blue, you get purple.",
+          "vi": "Nếu trộn đỏ và xanh dương, bạn được màu tím.",
+          "note": "Dùng khi nói về pha màu sơn."
+        },
+        {
+          "en": "If it rains tomorrow, we'll stay home.",
+          "vi": "Nếu ngày mai trời mưa, chúng tôi sẽ ở nhà."
+        }
+      ]
+    },
+    {
+      "heading": "Giả sử hiện tại hoặc tương lai khác đi",
+      "body": [
+        "Với **loại 2**, thường dùng *if* + quá khứ đơn và *would* + động từ gốc. Dạng quá khứ ở đây giúp đặt tình huống vào giả định, chẳng hạn tưởng tượng mình có thứ hiện chưa có."
+      ],
+      "examples": [
+        {
+          "en": "If I had a bike, I would ride to work.",
+          "vi": "Nếu có xe đạp, tôi sẽ đạp xe đi làm.",
+          "note": "Người nói đang hình dung một tình huống khác với hiện tại."
+        }
+      ]
+    },
+    {
+      "heading": "Đổi một việc đã qua trong tưởng tượng",
+      "body": [
+        "Với **loại 3**, một mẫu thường gặp là *if* + *had* + dạng quá khứ phân từ, rồi *would have* + dạng quá khứ phân từ. Bạn dùng mẫu này để hình dung kết quả khác trong quá khứ."
+      ],
+      "examples": [
+        {
+          "en": "If we had left earlier, we would have caught the bus.",
+          "vi": "Nếu đi sớm hơn, chúng ta đã kịp xe buýt."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B2) — điều kiện quá khứ, kết quả hiện tại",
+      "body": [
+        "Hai vế có thể nói về hai thời điểm khác nhau. Xác định riêng **lúc có điều kiện** và **lúc có kết quả** rồi chọn dạng cho mỗi vế."
+      ],
+      "examples": [
+        {
+          "en": "If I had saved more money, I could buy a bike now.",
+          "vi": "Nếu trước đây tôi để dành nhiều tiền hơn, giờ tôi đã có thể mua xe đạp."
+        }
+      ],
+      "tip": "Tìm các dấu hiệu như *earlier* (sớm hơn) và *now* (bây giờ) để xác định thời điểm của từng vế."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Câu về trộn sơn đỏ và xanh dương diễn đạt điều gì?",
+      "options": [
+        "Một khả năng chỉ xảy ra ngày mai.",
+        "Một kết quả thường đúng khi pha hai màu sơn.",
+        "Một việc đã không xảy ra hôm qua."
+      ],
+      "answer": 1,
+      "explain": "Câu hiện tại đơn nói về kết quả thông thường của việc trộn sơn."
+    },
+    {
+      "prompt": "Chọn câu cho một khả năng trời mưa thật sự vào ngày mai.",
+      "options": [
+        "If it rains tomorrow, we'll stay home.",
+        "If it had rained yesterday, we would have stayed home.",
+        "If I had a bike, I would ride to work."
+      ],
+      "answer": 0,
+      "explain": "Câu dùng hiện tại đơn trong vế if và will cho kết quả tương lai."
+    },
+    {
+      "prompt": "Người nói hiện không có xe đạp và đang hình dung việc đi làm, nên chọn câu nào?",
+      "options": [
+        "If I have a bike, I will ride to work tomorrow.",
+        "If I had bought a bike, I would have ridden to work yesterday.",
+        "If I had a bike, I would ride to work."
+      ],
+      "answer": 2,
+      "explain": "Had và would ride đặt điều kiện và kết quả vào tình huống giả định ở hiện tại."
+    },
+    {
+      "prompt": "Chọn phần kết cho *If we had left earlier yesterday, we ___ the bus.*",
+      "options": [
+        "will catch",
+        "would have caught",
+        "would catch"
+      ],
+      "answer": 1,
+      "explain": "Would have caught diễn đạt kết quả quá khứ được hình dung khác đi."
+    }
+  ],
+  "related": [
+    "zero-conditional",
+    "first-conditional",
+    "second-conditional",
+    "third-conditional",
+    "mixed-conditionals"
+  ]
+}

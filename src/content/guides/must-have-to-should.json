@@ -1,0 +1,108 @@
+{
+  "id": "must-have-to-should",
+  "category": "grammar",
+  "title": "Must, have to hay should khi nói «phải»?",
+  "summary": "Phân biệt yêu cầu bắt buộc với lời khuyên, và nhận ra sự khác nhau giữa điều bị cấm với điều không bắt buộc.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Yêu cầu hay lời khuyên?",
+      "body": [
+        "**Must** và **have to** đều có thể nói về điều bắt buộc. *Must* thường nghe dứt khoát, chẳng hạn trong quy định hoặc lời nhắc mạnh. *Have to* thường dùng khi kể về một việc cần làm. Hai cách có thể dùng trong cùng một tình huống. **Should** thường dùng để khuyên."
+      ],
+      "examples": [
+        {
+          "en": "You must show your ticket.",
+          "vi": "Bạn phải xuất trình vé."
+        },
+        {
+          "en": "I have to show my ticket.",
+          "vi": "Tôi phải xuất trình vé."
+        },
+        {
+          "en": "You should get some rest.",
+          "vi": "Bạn nên nghỉ ngơi một chút."
+        }
+      ]
+    },
+    {
+      "heading": "Mustn't và don't have to khác nghĩa",
+      "body": [
+        "**Mustn't** nghĩa là không được làm. **Don't have to** nghĩa là không cần làm. Với **don't have to**, bạn vẫn có thể làm nếu muốn hoặc nếu thấy có ích."
+      ],
+      "examples": [
+        {
+          "en": "You mustn't park here.",
+          "vi": "Bạn không được đỗ xe ở đây."
+        },
+        {
+          "en": "You don't have to pay today.",
+          "vi": "Bạn không cần trả tiền hôm nay."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B1) — nói việc bắt buộc trong quá khứ",
+      "body": [
+        "Khi kể một việc đã bắt buộc trong quá khứ, dùng **had to**. Sau *must*, *should* và *had to*, dùng động từ gốc."
+      ],
+      "examples": [
+        {
+          "en": "We had to leave early yesterday.",
+          "vi": "Hôm qua chúng tôi phải về sớm."
+        }
+      ],
+      "tip": "Với câu phủ định, thử thay bằng «bị cấm» hoặc «có thể bỏ qua» để chọn đúng cụm."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Chọn câu diễn đạt «Bạn không được đỗ xe ở đây».",
+      "options": [
+        "You don't have to park here.",
+        "You mustn't park here.",
+        "You should park here."
+      ],
+      "answer": 1,
+      "explain": "Mustn't diễn đạt điều bị cấm."
+    },
+    {
+      "prompt": "Chọn câu diễn đạt «Bạn không cần trả tiền hôm nay».",
+      "options": [
+        "You mustn't pay today.",
+        "You should pay today.",
+        "You don't have to pay today."
+      ],
+      "answer": 2,
+      "explain": "Don't have to cho biết việc trả tiền hôm nay không bắt buộc."
+    },
+    {
+      "prompt": "Bạn chỉ muốn khuyên một người nghỉ ngơi, nên nói gì?",
+      "options": [
+        "You should get some rest.",
+        "You mustn't get any rest.",
+        "You have to get some rest."
+      ],
+      "answer": 0,
+      "explain": "Should phù hợp khi bạn muốn khuyên mà không đặt ra yêu cầu."
+    },
+    {
+      "prompt": "Chọn dạng điền vào *Yesterday, I ___ work late.* để nói «đã phải».",
+      "options": [
+        "must",
+        "had to",
+        "have to"
+      ],
+      "answer": 1,
+      "explain": "Had to diễn đạt việc bắt buộc đã xảy ra trong quá khứ."
+    }
+  ],
+  "related": [
+    "must-have-to",
+    "should"
+  ]
+}
