@@ -2,9 +2,19 @@
   "about": "Hình minh họa cho từ vựng cụ thể (A1–A2). Mỗi mục: id của từ, tên hình trong public/word-images, và nghĩa đầu tiên của từ (chép đúng từ file nghĩa) để chắc hình khớp nghĩa đang dạy. Xem docs/word-image-brief.md.",
   "images": [
     {
+      "id": "alarm-clock",
+      "image": "alarm-clock",
+      "meaning": "đồng hồ báo thức"
+    },
+    {
       "id": "apple",
       "image": "red-apple",
       "meaning": "quả táo"
+    },
+    {
+      "id": "astronaut",
+      "image": "astronaut",
+      "meaning": "phi hành gia"
     },
     {
       "id": "baby",
@@ -17,9 +27,19 @@
       "meaning": "quả chuối"
     },
     {
+      "id": "basket",
+      "image": "basket",
+      "meaning": "cái giỏ, rổ"
+    },
+    {
       "id": "bat",
       "image": "bat",
       "meaning": "con dơi; gậy (bóng chày)"
+    },
+    {
+      "id": "battery",
+      "image": "battery",
+      "meaning": "pin, ắc quy"
     },
     {
       "id": "bear",
@@ -37,6 +57,11 @@
       "meaning": "con ong"
     },
     {
+      "id": "beer",
+      "image": "beer-mug",
+      "meaning": "bia"
+    },
+    {
       "id": "bird",
       "image": "bird",
       "meaning": "con chim"
@@ -45,6 +70,11 @@
       "id": "black",
       "image": "black-large-square",
       "meaning": "đen"
+    },
+    {
+      "id": "blood",
+      "image": "drop-of-blood",
+      "meaning": "máu"
     },
     {
       "id": "blue",
@@ -77,6 +107,11 @@
       "meaning": "cái xô"
     },
     {
+      "id": "bulb",
+      "image": "light-bulb",
+      "meaning": "bóng đèn"
+    },
+    {
       "id": "butter",
       "image": "butter",
       "meaning": "bơ (làm từ sữa)"
@@ -85,6 +120,16 @@
       "id": "butterfly",
       "image": "butterfly",
       "meaning": "con bướm"
+    },
+    {
+      "id": "cab",
+      "image": "taxi",
+      "meaning": "xe taxi"
+    },
+    {
+      "id": "camping",
+      "image": "camping",
+      "meaning": "việc cắm trại"
     },
     {
       "id": "candy",
@@ -97,9 +142,19 @@
       "meaning": "mũ lưỡi trai; nắp"
     },
     {
+      "id": "carrot",
+      "image": "carrot",
+      "meaning": "cà rốt"
+    },
+    {
       "id": "cat",
       "image": "cat",
       "meaning": "con mèo"
+    },
+    {
+      "id": "chain",
+      "image": "chains",
+      "meaning": "dây xích; chuỗi"
     },
     {
       "id": "chair",
@@ -112,14 +167,29 @@
       "meaning": "phô mai"
     },
     {
+      "id": "chef",
+      "image": "cook",
+      "meaning": "đầu bếp"
+    },
+    {
       "id": "chicken",
       "image": "chicken",
       "meaning": "con gà; thịt gà"
     },
     {
+      "id": "chili",
+      "image": "hot-pepper",
+      "meaning": "ớt"
+    },
+    {
       "id": "chocolate",
       "image": "chocolate-bar",
       "meaning": "sô-cô-la"
+    },
+    {
+      "id": "cigarette",
+      "image": "cigarette",
+      "meaning": "điếu thuốc lá"
     },
     {
       "id": "coat",
@@ -142,6 +212,16 @@
       "meaning": "con bò (cái)"
     },
     {
+      "id": "desert",
+      "image": "desert",
+      "meaning": "sa mạc"
+    },
+    {
+      "id": "dinosaur",
+      "image": "sauropod",
+      "meaning": "khủng long"
+    },
+    {
       "id": "dog",
       "image": "dog",
       "meaning": "con chó"
@@ -157,9 +237,19 @@
       "meaning": "váy liền"
     },
     {
+      "id": "duck",
+      "image": "duck",
+      "meaning": "con vịt"
+    },
+    {
       "id": "ear",
       "image": "ear",
       "meaning": "tai"
+    },
+    {
+      "id": "earth",
+      "image": "globe-showing-asia-australia",
+      "meaning": "trái đất; đất"
     },
     {
       "id": "egg",
@@ -167,9 +257,29 @@
       "meaning": "quả trứng"
     },
     {
+      "id": "elephant",
+      "image": "elephant",
+      "meaning": "con voi"
+    },
+    {
+      "id": "elevator",
+      "image": "elevator",
+      "meaning": "thang máy"
+    },
+    {
+      "id": "envelope",
+      "image": "envelope",
+      "meaning": "phong bì"
+    },
+    {
       "id": "eye",
       "image": "eye",
       "meaning": "mắt"
+    },
+    {
+      "id": "feather",
+      "image": "feather",
+      "meaning": "lông vũ"
     },
     {
       "id": "fish",
@@ -180,6 +290,16 @@
       "id": "frog",
       "image": "frog",
       "meaning": "con ếch"
+    },
+    {
+      "id": "fry",
+      "image": "french-fries",
+      "meaning": "khoai tây chiên (thanh)"
+    },
+    {
+      "id": "garlic",
+      "image": "garlic",
+      "meaning": "tỏi"
     },
     {
       "id": "glasses",
@@ -212,9 +332,24 @@
       "meaning": "bàn tay"
     },
     {
+      "id": "handbag",
+      "image": "handbag",
+      "meaning": "túi xách (nữ)"
+    },
+    {
       "id": "heart",
       "image": "anatomical-heart",
       "meaning": "tim; trái tim, tấm lòng"
+    },
+    {
+      "id": "highway",
+      "image": "motorway",
+      "meaning": "đường cao tốc, quốc lộ"
+    },
+    {
+      "id": "honey",
+      "image": "honey-pot",
+      "meaning": "mật ong; cưng, anh/em yêu"
     },
     {
       "id": "horse",
@@ -257,14 +392,34 @@
       "meaning": "chân (cả cẳng chân)"
     },
     {
+      "id": "lemon",
+      "image": "lemon",
+      "meaning": "quả chanh (vàng)"
+    },
+    {
       "id": "lion",
       "image": "lion",
       "meaning": "sư tử"
     },
     {
+      "id": "lock",
+      "image": "locked",
+      "meaning": "ổ khóa"
+    },
+    {
+      "id": "melon",
+      "image": "melon",
+      "meaning": "dưa (dưa lưới, dưa vàng)"
+    },
+    {
       "id": "milk",
       "image": "glass-of-milk",
       "meaning": "sữa"
+    },
+    {
+      "id": "mirror",
+      "image": "mirror",
+      "meaning": "gương"
     },
     {
       "id": "monkey",
@@ -277,6 +432,11 @@
       "meaning": "con chuột; chuột máy tính"
     },
     {
+      "id": "mushroom",
+      "image": "mushroom",
+      "meaning": "nấm"
+    },
+    {
       "id": "night",
       "image": "night-with-stars",
       "meaning": "đêm, buổi tối"
@@ -287,9 +447,19 @@
       "meaning": "mũi"
     },
     {
+      "id": "onion",
+      "image": "onion",
+      "meaning": "hành tây"
+    },
+    {
       "id": "orange",
       "image": "tangerine",
       "meaning": "quả cam"
+    },
+    {
+      "id": "pear",
+      "image": "pear",
+      "meaning": "quả lê"
     },
     {
       "id": "pig",
@@ -297,9 +467,24 @@
       "meaning": "con lợn, con heo"
     },
     {
+      "id": "pill",
+      "image": "pill",
+      "meaning": "viên thuốc"
+    },
+    {
+      "id": "pilot",
+      "image": "pilot",
+      "meaning": "phi công"
+    },
+    {
       "id": "pizza",
       "image": "pizza",
       "meaning": "bánh pizza"
+    },
+    {
+      "id": "plant",
+      "image": "potted-plant",
+      "meaning": "cây (trồng), thực vật"
     },
     {
       "id": "potato",
@@ -322,6 +507,11 @@
       "meaning": "đỏ"
     },
     {
+      "id": "rock",
+      "image": "rock",
+      "meaning": "đá, tảng đá; nhạc rock"
+    },
+    {
       "id": "run",
       "image": "person-running",
       "meaning": "chạy; điều hành, vận hành"
@@ -335,6 +525,16 @@
       "id": "sandwich",
       "image": "sandwich",
       "meaning": "bánh mì kẹp, sandwich"
+    },
+    {
+      "id": "scarf",
+      "image": "scarf",
+      "meaning": "khăn quàng cổ"
+    },
+    {
+      "id": "scissors",
+      "image": "scissors",
+      "meaning": "cái kéo"
     },
     {
       "id": "sheep",
@@ -357,9 +557,49 @@
       "meaning": "con rắn"
     },
     {
+      "id": "soap",
+      "image": "soap",
+      "meaning": "xà phòng"
+    },
+    {
+      "id": "sock",
+      "image": "socks",
+      "meaning": "chiếc tất"
+    },
+    {
       "id": "sofa",
       "image": "couch-and-lamp",
       "meaning": "ghế sofa"
+    },
+    {
+      "id": "spaghetti",
+      "image": "spaghetti",
+      "meaning": "mì Ý sợi dài"
+    },
+    {
+      "id": "spoon",
+      "image": "spoon",
+      "meaning": "cái thìa"
+    },
+    {
+      "id": "suitcase",
+      "image": "luggage",
+      "meaning": "va li"
+    },
+    {
+      "id": "sunflower",
+      "image": "sunflower",
+      "meaning": "hoa hướng dương"
+    },
+    {
+      "id": "sunglasses",
+      "image": "sunglasses",
+      "meaning": "kính râm"
+    },
+    {
+      "id": "swimsuit",
+      "image": "one-piece-swimsuit",
+      "meaning": "đồ bơi"
     },
     {
       "id": "t-shirt",
@@ -367,9 +607,19 @@
       "meaning": "áo phông, áo thun"
     },
     {
+      "id": "thunderstorm",
+      "image": "cloud-with-lightning-and-rain",
+      "meaning": "cơn giông (có sấm sét)"
+    },
+    {
       "id": "ticket",
       "image": "ticket",
       "meaning": "vé"
+    },
+    {
+      "id": "tie",
+      "image": "necktie",
+      "meaning": "cà vạt"
     },
     {
       "id": "tiger",
@@ -387,6 +637,21 @@
       "meaning": "răng"
     },
     {
+      "id": "toothbrush",
+      "image": "toothbrush",
+      "meaning": "bàn chải đánh răng"
+    },
+    {
+      "id": "traffic-light",
+      "image": "vertical-traffic-light",
+      "meaning": "đèn giao thông"
+    },
+    {
+      "id": "tram",
+      "image": "tram",
+      "meaning": "tàu điện (chạy trên phố)"
+    },
+    {
       "id": "turkey",
       "image": "turkey",
       "meaning": "gà tây"
@@ -402,6 +667,16 @@
       "meaning": "đi bộ; dắt (chó) đi dạo"
     },
     {
+      "id": "wave",
+      "image": "water-wave",
+      "meaning": "sóng"
+    },
+    {
+      "id": "wheelchair",
+      "image": "manual-wheelchair",
+      "meaning": "xe lăn"
+    },
+    {
       "id": "white",
       "image": "white-large-square",
       "meaning": "trắng"
@@ -410,6 +685,11 @@
       "id": "window",
       "image": "window",
       "meaning": "cửa sổ"
+    },
+    {
+      "id": "wine",
+      "image": "wine-glass",
+      "meaning": "rượu vang"
     },
     {
       "id": "yellow",
@@ -423,6 +703,10 @@
       "reason": "Mặt trời hoặc đồng hồ không xác định được buổi chiều nếu thiếu ngữ cảnh."
     },
     {
+      "id": "alarm",
+      "reason": "Đồng hồ báo thức chỉ nghĩa sau; hình dành cho alarm-clock."
+    },
+    {
       "id": "animal",
       "reason": "Hình một con vật cụ thể không bao quát nhóm động vật."
     },
@@ -431,12 +715,28 @@
       "reason": "Cánh tay máy không biểu thị cánh tay người thông thường."
     },
     {
+      "id": "armchair",
+      "reason": "Hình ghế đơn trong bộ dễ lẫn với chair, hình ghế dài đã dành cho sofa."
+    },
+    {
+      "id": "asleep",
+      "reason": "Hình người nhắm mắt dưới chăn đã dùng cho sleep; không có hình riêng phân biệt trạng thái với hành động."
+    },
+    {
+      "id": "atom",
+      "reason": "Sơ đồ quỹ đạo có thể được đọc là biểu tượng vật lý, khó nhận là một nguyên tử nếu thiếu ngữ cảnh."
+    },
+    {
       "id": "autumn",
       "reason": "Bánh trung thu là món ăn; lá rụng đơn lẻ có thể được hiểu là lá cây."
     },
     {
       "id": "bag",
       "reason": "Các hình là các loại riêng như ba lô, túi xách hoặc túi mua sắm."
+    },
+    {
+      "id": "barbecue",
+      "reason": "Hình vỉ nướng chỉ nghĩa thứ hai, nghĩa đầu là bữa tiệc nướng ngoài trời."
     },
     {
       "id": "bath",
@@ -451,12 +751,20 @@
       "reason": "Miếng thịt đỏ khó phân biệt là thịt bò hay loại thịt khác."
     },
     {
+      "id": "belly",
+      "reason": "Nhân vật mang thai nhấn trạng thái mang thai hơn là bộ phận bụng."
+    },
+    {
       "id": "birthday",
       "reason": "Nến trên bánh gợi đúng dịp nhưng người xem vẫn có thể gọi là bánh sinh nhật, tức đồ vật."
     },
     {
       "id": "biscuit",
       "reason": "Cùng hình ảnh bánh quy với cookie; ưu tiên cookie theo Anh-Mỹ."
+    },
+    {
+      "id": "blonde",
+      "reason": "Hình chân dung chủ yếu được đọc là người. Ô vàng chỉ màu, không thấy tóc."
     },
     {
       "id": "body",
@@ -487,6 +795,10 @@
       "reason": "Hình bàn chải đánh răng là một loại bàn chải cụ thể."
     },
     {
+      "id": "bug",
+      "reason": "Hình bọ quá cụ thể hoặc có thể được gọi là sâu; chưa chọn hình đủ rõ."
+    },
+    {
       "id": "burger",
       "reason": "Hai mục dùng cùng hình bánh hamburger; giữ hình cho hamburger."
     },
@@ -497,6 +809,10 @@
     {
       "id": "cake",
       "reason": "Bánh có nến dễ được gọi là bánh sinh nhật; bánh lát cụ thể dễ bị gọi theo loại bánh."
+    },
+    {
+      "id": "cereal",
+      "reason": "Tô có thìa không cho biết món bên trong là ngũ cốc."
     },
     {
       "id": "child",
@@ -531,8 +847,16 @@
       "reason": "Dạng lon hoặc cốc không nhãn không phân biệt được Coca-Cola với nước ngọt khác."
     },
     {
+      "id": "comb",
+      "reason": "Hình lược răng thưa kiểu chải tóc xoăn dễ bị đọc là loại lược chuyên dụng."
+    },
+    {
       "id": "cook",
       "reason": "Hình chảo trứng dễ được gọi là trứng chiên, không thấy người đang nấu."
+    },
+    {
+      "id": "cooking",
+      "reason": "Chảo trứng cũng có thể được gọi là trứng chiên, chưa thấy hành động nấu."
     },
     {
       "id": "couch",
@@ -543,12 +867,20 @@
       "reason": "Hình kem que hoặc kem ốc quế chỉ món tráng miệng đông lạnh."
     },
     {
+      "id": "creature",
+      "reason": "Hình người ngoài hành tinh chỉ một kiểu nhân vật hư cấu."
+    },
+    {
       "id": "credit-card",
       "reason": "Thẻ có dải từ cũng có thể là thẻ ghi nợ; hình không phân biệt được tín dụng."
     },
     {
       "id": "cup",
       "reason": "Các hình có thể bị gọi là trà, ly nước hoặc ly có ống hút."
+    },
+    {
+      "id": "curry",
+      "reason": "Hình có cả cơm và phần nước sốt; khó gọi riêng phần nước sốt là cà ri nếu không có tên."
     },
     {
       "id": "dark",
@@ -567,8 +899,24 @@
       "reason": "Khuôn mặt liếm môi có thể gợi thèm ăn, không khẳng định đồ ăn ngon."
     },
     {
+      "id": "dentist",
+      "reason": "Hình răng chỉ bộ phận cơ thể, không thể hiện nghề nha sĩ."
+    },
+    {
+      "id": "dessert",
+      "reason": "Bánh hoặc kẹo là từng món riêng, không bao quát món tráng miệng."
+    },
+    {
+      "id": "diamond",
+      "reason": "Một viên đá quý cách điệu không cho biết chắc là kim cương."
+    },
+    {
       "id": "dish",
       "reason": "Đĩa petri là dụng cụ thí nghiệm, không phải đĩa ăn."
+    },
+    {
+      "id": "dizzy",
+      "reason": "Vòng xoáy hay mặt mắt xoắn dễ bị đọc là choáng hoặc biểu cảm cách điệu."
     },
     {
       "id": "doctor",
@@ -583,8 +931,20 @@
       "reason": "Cốc hay chai gợi tên đồ uống hoặc vật đựng, không thể hiện rõ động tác uống."
     },
     {
+      "id": "drug",
+      "reason": "Một viên thuốc chỉ một dạng thuốc; hình viên đơn đã dành cho pill."
+    },
+    {
+      "id": "earthquake",
+      "reason": "Mặt rung có thể chỉ choáng hay chấn động, không thể hiện mặt đất rung."
+    },
+    {
       "id": "eat",
       "reason": "Dao nĩa hoặc món ăn không mô tả người đang ăn."
+    },
+    {
+      "id": "empty",
+      "reason": "Biểu tượng lọ hoặc tổ rỗng thường được gọi bằng tên đồ vật."
     },
     {
       "id": "evening",
@@ -607,8 +967,28 @@
       "reason": "Nhiệt kế riêng dễ được gọi là nhiệt kế; khuôn mặt ngậm nhiệt kế cũng có thể được đọc là ốm."
     },
     {
+      "id": "flight",
+      "reason": "Cái lông hoặc chiếc máy bay không biểu thị riêng một chuyến bay."
+    },
+    {
+      "id": "flour",
+      "reason": "Hình bột trắng khó phân biệt với đường, muối hay bột khác."
+    },
+    {
+      "id": "fog",
+      "reason": "Cảnh thành phố bị che có thể đọc thành mây thấp hoặc cảnh đêm; sương mù không đủ nổi bật."
+    },
+    {
       "id": "food",
       "reason": "Hình một món cụ thể không biểu thị đầy đủ thức ăn."
+    },
+    {
+      "id": "fork",
+      "reason": "Các hình có cả dao hoặc đĩa, nên không xác định riêng chiếc nĩa."
+    },
+    {
+      "id": "fried",
+      "reason": "Hình tôm chiên chỉ một món; người xem có thể gọi tên món thay vì cách chế biến."
     },
     {
       "id": "friend",
@@ -619,8 +999,16 @@
       "reason": "Hình một loại quả không bao quát trái cây."
     },
     {
+      "id": "furniture",
+      "reason": "Một chiếc ghế hay bàn không bao quát đồ đạc trong nhà."
+    },
+    {
       "id": "garden",
       "reason": "Hình ngôi nhà có cây vẫn dễ được gọi là nhà."
+    },
+    {
+      "id": "gas",
+      "reason": "Trụ bơm xăng gợi nghĩa xăng; nghĩa đầu là khí ga."
     },
     {
       "id": "girl",
@@ -631,8 +1019,20 @@
       "reason": "Hình ly cho thấy vật đựng, trong khi nghĩa đầu là vật liệu thủy tinh."
     },
     {
+      "id": "globe",
+      "reason": "Hình hành tinh nhìn từ ngoài không có giá đỡ quả địa cầu; chỉ hợp earth."
+    },
+    {
+      "id": "glove",
+      "reason": "Găng đấm bốc chỉ một loại găng tay chuyên dụng."
+    },
+    {
       "id": "gold",
       "reason": "Huy chương hoặc đồng xu có thể chỉ màu vàng kim, không thể hiện chắc chất liệu vàng."
+    },
+    {
+      "id": "golden",
+      "reason": "Ô vàng không biểu thị chất liệu vàng hay ánh kim trong nghĩa đầu."
     },
     {
       "id": "grandfather",
@@ -667,8 +1067,24 @@
       "reason": "Người vẫy tay có thể đang chào lúc gặp hoặc lúc chia tay."
     },
     {
+      "id": "hike",
+      "reason": "Hình người đi bộ thông thường đã dùng cho walk; không thấy chuyến đi bộ đường dài."
+    },
+    {
+      "id": "hiking",
+      "reason": "Hình giày leo núi là dụng cụ, không thể hiện hành động."
+    },
+    {
       "id": "home",
       "reason": "Biểu tượng ngôi nhà thể hiện công trình, đã dùng cho house; không diễn đạt rõ tổ ấm."
+    },
+    {
+      "id": "ill",
+      "reason": "Mặt ngậm nhiệt kế gợi bị sốt, một triệu chứng cụ thể."
+    },
+    {
+      "id": "insect",
+      "reason": "Một con kiến hay bọ cánh cứng chỉ một loài, không bao quát côn trùng."
     },
     {
       "id": "introduce",
@@ -677,6 +1093,14 @@
     {
       "id": "jacket",
       "reason": "Hình coat không cho thấy rõ độ ngắn để phân biệt áo khoác ngắn."
+    },
+    {
+      "id": "jam",
+      "reason": "Một lọ không nhãn không cho biết chứa mứt."
+    },
+    {
+      "id": "jelly",
+      "reason": "Hình sứa được gọi là con sứa, không phải món thạch."
     },
     {
       "id": "juice",
@@ -691,8 +1115,20 @@
       "reason": "Trùng nghĩa hình ảnh với child; hình trẻ em dành cho child."
     },
     {
+      "id": "lamp",
+      "reason": "Hình ghế và đèn đã dùng cho sofa, còn các hình đèn khác không phải đèn bàn hoặc đèn ngủ."
+    },
+    {
+      "id": "landscape",
+      "reason": "Một cảnh thành phố lúc chạng vạng chỉ một kiểu phong cảnh rất cụ thể."
+    },
+    {
       "id": "light",
       "reason": "Bóng đèn là nguồn sáng, trong khi nghĩa đầu là ánh sáng."
+    },
+    {
+      "id": "lip",
+      "reason": "Hình cắn môi nhấn cử chỉ cụ thể và có thể mang sắc thái khác."
     },
     {
       "id": "man",
@@ -711,6 +1147,10 @@
       "reason": "Hai người đứng cạnh nhau hoặc bắt tay không đủ thể hiện việc gặp hay làm quen."
     },
     {
+      "id": "metal",
+      "reason": "Một đồng xu không cho biết chắc vật liệu và chỉ một đồ vật."
+    },
+    {
       "id": "money",
       "reason": "Ở cỡ nhỏ dễ nhận thành đồng xu hoặc tờ tiền thuộc một loại cụ thể."
     },
@@ -723,12 +1163,20 @@
       "reason": "Một phụ nữ hoặc người chăm em bé không đủ cho biết quan hệ mẹ con."
     },
     {
+      "id": "motorway",
+      "reason": "Dùng cùng hình với highway để dạy nghĩa tương đương, ưu tiên highway."
+    },
+    {
       "id": "mouth",
       "reason": "Hình mặt há miệng nhấn biểu cảm; cạnh các hình bộ phận cơ thể dễ đọc thành khuôn mặt."
     },
     {
       "id": "name",
       "reason": "Thẻ tên là một đồ vật, không thể hiện bản thân cái tên nếu không có chữ."
+    },
+    {
+      "id": "nature",
+      "reason": "Một cây hoặc con vật không thể hiện cả thiên nhiên."
     },
     {
       "id": "nurse",
@@ -747,8 +1195,24 @@
       "reason": "Hình người lớn cạnh trẻ không xác định quan hệ cha hoặc mẹ."
     },
     {
+      "id": "passenger",
+      "reason": "Hình tàu chỉ phương tiện, không thể hiện người đi trên phương tiện."
+    },
+    {
+      "id": "pasta",
+      "reason": "Hình đĩa sợi dài đã dành cho spaghetti; pasta gồm nhiều dạng mì."
+    },
+    {
+      "id": "pea",
+      "reason": "Hình có cả vỏ quả đậu; người xem có thể gọi theo quả, trong khi nghĩa dạy là hạt đậu."
+    },
+    {
       "id": "people",
       "reason": "Hình một đôi đang ôm dễ được hiểu là cái ôm hoặc một cặp."
+    },
+    {
+      "id": "pepper",
+      "reason": "Hình ớt chuông hoặc ớt đỏ chỉ nghĩa sau hoặc một từ khác; nghĩa đầu là hạt tiêu."
     },
     {
       "id": "person",
@@ -759,8 +1223,24 @@
       "reason": "Hình một con chó, mèo hoặc thỏ không thể hiện quan hệ thú cưng."
     },
     {
+      "id": "petrol",
+      "reason": "Trụ bơm chỉ thiết bị, không thấy bản thân xăng."
+    },
+    {
+      "id": "petrol-station",
+      "reason": "Chỉ có trụ bơm; hình không cho thấy cả trạm xăng."
+    },
+    {
       "id": "pink",
       "reason": "Hình trái tim hồng có thể được gọi là trái tim, và khác hình vuông của bộ màu."
+    },
+    {
+      "id": "planet",
+      "reason": "Hình hành tinh có vành dễ được gọi là Sao Thổ thay vì một hành tinh chung."
+    },
+    {
+      "id": "plate",
+      "reason": "Hình đĩa đi cùng dao nĩa, người xem có thể gọi là bộ đồ ăn."
     },
     {
       "id": "push",
@@ -775,12 +1255,60 @@
       "reason": "Hình nhìn ở cỡ thẻ dễ lẫn với mouse; dáng vóc không đủ cho biết là chuột cống."
     },
     {
+      "id": "recycle",
+      "reason": "Biểu tượng ba mũi tên gợi tái chế nhưng không cho thấy hành động đang diễn ra."
+    },
+    {
       "id": "ribbon",
       "reason": "Hình nơ đã thắt dễ được gọi là cái nơ thay vì dải ruy băng."
     },
     {
       "id": "rice",
       "reason": "Bát cơm chỉ nghĩa sau; nghĩa đầu là gạo. Bông lúa cũng chỉ nghĩa sau."
+    },
+    {
+      "id": "road",
+      "reason": "Hình cao tốc chỉ một loại đường cụ thể."
+    },
+    {
+      "id": "roof",
+      "reason": "Biểu tượng cả căn nhà dễ được gọi là nhà thay vì phần mái."
+    },
+    {
+      "id": "root",
+      "reason": "Củ gừng là một bộ phận cụ thể và dễ được nhận là gừng, không phải rễ nói chung."
+    },
+    {
+      "id": "rope",
+      "reason": "Hình nút thắt nhấn nút buộc; dây cũng có thể bị đọc thành dây nhỏ."
+    },
+    {
+      "id": "salt",
+      "reason": "Lọ rắc thể hiện dụng cụ; hạt trắng bên trong không đủ để phân biệt muối."
+    },
+    {
+      "id": "sauce",
+      "reason": "Một cái lọ không cho biết bên trong có nước sốt."
+    },
+    {
+      "id": "sausage",
+      "reason": "Hình hot dog có bánh mì; nghĩa đầu chỉ xúc xích."
+    },
+    {
+      "id": "screw",
+      "reason": "Hình tua vít chỉ dụng cụ để vặn vít, không phải đinh vít."
+    },
+    {
+      "id": "seafood",
+      "reason": "Một con tôm hùm không bao quát các loại hải sản."
+    },
+    {
+      "id": "shampoo",
+      "reason": "Chai không nhãn có thể đựng nhiều loại dung dịch."
+    },
+    {
+      "id": "shell",
+      "reason": "Hình chỉ vỏ ốc xoắn, hẹp hơn nhóm vỏ trong nghĩa đầu."
     },
     {
       "id": "shirt",
@@ -807,12 +1335,20 @@
       "reason": "Ghế trống chỉ đồ vật và không thể hiện người đang ngồi."
     },
     {
+      "id": "sleepy",
+      "reason": "Khuôn mặt dễ bị đọc thành mệt hoặc đang ngủ, tùy hình."
+    },
+    {
       "id": "smoke",
       "reason": "Điếu thuốc thể hiện vật đang cháy hoặc hút thuốc, không phải bản thân khói."
     },
     {
       "id": "smoking",
       "reason": "Hình điếu thuốc đang cháy không cho thấy người đang hút."
+    },
+    {
+      "id": "soda",
+      "reason": "Cốc có ống hút có thể chứa nhiều đồ uống khác và không cho thấy có ga."
     },
     {
       "id": "son",
@@ -827,6 +1363,18 @@
       "reason": "Tô bốc hơi cũng có thể chứa mì hoặc món nóng khác."
     },
     {
+      "id": "space",
+      "reason": "Hình vũ trụ chỉ nghĩa sau, còn nghĩa đầu là chỗ trống."
+    },
+    {
+      "id": "spaceship",
+      "reason": "Tên lửa phóng không xác định rõ là tàu vũ trụ."
+    },
+    {
+      "id": "speed",
+      "reason": "Tàu cao tốc cho thấy loại tàu, không cho biết tốc độ."
+    },
+    {
       "id": "spring",
       "reason": "Mầm cây có thể được gọi là cây non, không xác định mùa xuân."
     },
@@ -839,6 +1387,10 @@
       "reason": "Các hình thể hiện cửa hàng tiện lợi hoặc trung tâm bách hóa, hẹp hơn nghĩa đầu."
     },
     {
+      "id": "storm",
+      "reason": "Đám mây có sét và mưa chỉ cơn giông cụ thể, ưu tiên thunderstorm."
+    },
+    {
       "id": "sugar",
       "reason": "Hình kẹo là sản phẩm có đường, không phải đường để ăn hay nấu."
     },
@@ -847,8 +1399,24 @@
       "reason": "Mặt trời xuất hiện ở nhiều mùa, không riêng mùa hè."
     },
     {
+      "id": "swimming-costume",
+      "reason": "Cùng nghĩa hình ảnh với swimsuit; giữ một mục thông dụng theo Anh-Mỹ nếu có hình phù hợp."
+    },
+    {
+      "id": "tablespoon",
+      "reason": "Hình thìa không biểu thị được đơn vị đo, đã dành cho spoon."
+    },
+    {
+      "id": "tape",
+      "reason": "Băng ghi hình chỉ nghĩa sau, nghĩa đầu là băng dính."
+    },
+    {
       "id": "tea",
       "reason": "Ấm hay tách không cho biết bên trong là trà; màu sắc cũng không đủ rõ."
+    },
+    {
+      "id": "temperature",
+      "reason": "Hình nhiệt kế chỉ dụng cụ để đo, không phải nhiệt độ."
     },
     {
       "id": "thanks",
@@ -857,6 +1425,10 @@
     {
       "id": "toilet",
       "reason": "Hình bồn cầu chỉ đồ vật; nghĩa đầu ưu tiên nhà vệ sinh."
+    },
+    {
+      "id": "traffic",
+      "reason": "Hình đèn giao thông chỉ một thiết bị, không thể hiện xe cộ đang lưu thông."
     },
     {
       "id": "trousers",
@@ -889,6 +1461,18 @@
     {
       "id": "woman",
       "reason": "Chân dung cách điệu dễ lẫn với girl, không thể hiện rõ tuổi trưởng thành."
+    },
+    {
+      "id": "wood",
+      "reason": "Hình là một khúc gỗ; dễ đọc theo đồ vật cụ thể thay vì chất liệu."
+    },
+    {
+      "id": "wooden",
+      "reason": "Hình khúc gỗ thể hiện vật liệu gỗ; không cho thấy một đồ vật làm bằng gỗ."
+    },
+    {
+      "id": "wool",
+      "reason": "Con vật có lông không biểu thị trực tiếp chất liệu len."
     },
     {
       "id": "zoo",
