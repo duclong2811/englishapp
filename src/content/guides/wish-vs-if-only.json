@@ -1,0 +1,119 @@
+{
+  "id": "wish-vs-if-only",
+  "category": "grammar",
+  "title": "Wish hay if only khi mong điều khác đi?",
+  "summary": "Chọn dạng động từ khi ước hiện tại khác đi, tiếc một việc đã qua hoặc mong một việc thay đổi.",
+  "levels": [
+    "B2",
+    "C1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Cùng nói về điều khác với thực tế",
+      "body": [
+        "**Wish** diễn đạt một điều ước hoặc điều tiếc. **If only** thường bộc lộ cảm xúc mạnh hơn trong các mẫu dưới đây. Sau *wish* và *if only*, chọn dạng động từ theo **thời điểm của điều bạn muốn khác đi**."
+      ],
+      "table": {
+        "head": [
+          "Muốn nói gì?",
+          "Mẫu thường dùng"
+        ],
+        "rows": [
+          [
+            "Hiện tại khác đi",
+            "*wish / if only* + quá khứ đơn"
+          ],
+          [
+            "Tiếc một việc đã qua",
+            "*wish / if only* + quá khứ hoàn thành"
+          ],
+          [
+            "Mong một hành vi hay tình hình thay đổi",
+            "*wish / if only* + *would* + động từ gốc"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Đổi hiện tại hay tiếc quá khứ?",
+      "examples": [
+        {
+          "en": "I wish I lived closer to work.",
+          "vi": "Ước gì tôi sống gần chỗ làm hơn."
+        },
+        {
+          "en": "If only I had checked the address.",
+          "vi": "Giá mà tôi đã kiểm tra địa chỉ."
+        }
+      ],
+      "body": [
+        "*Lived* mang dạng quá khứ nhưng ví dụ đầu nói về hiện tại. *Had checked* nhìn lại một việc mà người nói đã không làm."
+      ]
+    },
+    {
+      "heading": "Nâng cao (C1) — phân biệt would và hope",
+      "body": [
+        "**Wish + would** thường dùng khi mong một hành vi hoặc tình hình thay đổi, đôi khi có ý sốt ruột hay phàn nàn. Với một khả năng tương lai mà bạn chỉ đơn giản mong thành hiện thực, **hope** thường tự nhiên hơn."
+      ],
+      "examples": [
+        {
+          "en": "I wish the neighbors would turn the music down.",
+          "vi": "Ước gì hàng xóm vặn nhỏ nhạc lại."
+        },
+        {
+          "en": "I hope the bus comes soon.",
+          "vi": "Tôi hy vọng xe buýt sẽ sớm đến."
+        }
+      ],
+      "tip": "Trước khi chọn dạng, hãy thử viết một câu ngắn nêu thực tế, chẳng hạn bạn đang sống xa chỗ làm."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Bạn đang sống xa chỗ làm và ước hiện tại khác đi. Chọn câu phù hợp.",
+      "options": [
+        "I wish I live closer to work.",
+        "I wish I lived closer to work.",
+        "I wish I had lived closer to work."
+      ],
+      "answer": 1,
+      "explain": "Lived đặt nơi ở hiện tại vào tình huống giả định."
+    },
+    {
+      "prompt": "Hôm qua bạn không kiểm tra địa chỉ và giờ thấy tiếc. Chọn câu.",
+      "options": [
+        "If only I check the address.",
+        "If only I checked the address every day.",
+        "If only I had checked the address."
+      ],
+      "answer": 2,
+      "explain": "Had checked diễn đạt điều bạn tiếc vì đã không làm trong quá khứ."
+    },
+    {
+      "prompt": "Bạn phàn nàn vì nhạc bên cạnh vẫn quá to. Chọn lời mong họ thay đổi.",
+      "options": [
+        "I wish the neighbors would turn the music down.",
+        "I wish the neighbors had turned the music down yesterday.",
+        "I wish the neighbors turn the music down."
+      ],
+      "answer": 0,
+      "explain": "Would turn diễn đạt mong muốn người khác thay đổi hành vi đang gây phiền."
+    },
+    {
+      "prompt": "Bạn chỉ hy vọng chuyến xe sắp đến. Câu nào tự nhiên nhất?",
+      "options": [
+        "I wish the bus came yesterday.",
+        "I hope the bus comes soon.",
+        "If only the bus had come yesterday."
+      ],
+      "answer": 1,
+      "explain": "Hope phù hợp khi bạn mong một khả năng tương lai thành hiện thực."
+    }
+  ],
+  "related": [
+    "wish",
+    "would-rather",
+    "third-conditional"
+  ]
+}

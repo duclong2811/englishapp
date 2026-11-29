@@ -1,0 +1,114 @@
+{
+  "id": "ielts-common-vietnamese-mistakes",
+  "category": "ielts",
+  "title": "IELTS: sửa ba lỗi có thể tự rà trước khi thi",
+  "summary": "Tự rà đuôi số nhiều, thông tin đã được sửa trong bài Nghe và cấu trúc dịch sát tiếng Việt trong bài Nói hoặc Viết.",
+  "levels": [
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "band": "5.0–7.0",
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Nghe đến thông tin được xác nhận",
+      "body": [
+        "Với bài Nghe, một số hoặc địa điểm dễ nhận ra có thể là thông tin cũ. Nghe tiếp quanh *sorry* hoặc *actually* để biết người nói có sửa không. Cách luyện này xử lý thói quen chốt đáp án ngay khi nghe được từ quen."
+      ],
+      "examples": [
+        {
+          "en": "Use room twelve. Sorry, room twenty is free today, so use that one.",
+          "vi": "Hãy dùng phòng mười hai. Xin lỗi, hôm nay phòng hai mươi còn trống, nên dùng phòng đó nhé."
+        }
+      ]
+    },
+    {
+      "heading": "Rà hai lỗi khi chuyển ý từ tiếng Việt",
+      "table": {
+        "head": [
+          "Dễ viết hoặc nói",
+          "Cách sửa",
+          "Vì sao dễ nhầm?"
+        ],
+        "rows": [
+          [
+            "*two ticket*",
+            "*two tickets* (hai vé)",
+            "Trong tiếng Việt, «vé» không đổi hình thức sau «hai»."
+          ],
+          [
+            "*I am agree with you.*",
+            "*I agree with you.* (Tôi đồng ý với bạn.)",
+            "Người học có thể thêm *am* theo thói quen dùng mẫu *I am …* để nói về mình."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "We need two tickets for Friday.",
+          "vi": "Chúng tôi cần hai vé cho thứ Sáu."
+        },
+        {
+          "en": "I agree with you about the meeting time.",
+          "vi": "Tôi đồng ý với bạn về giờ họp."
+        }
+      ]
+    },
+    {
+      "heading": "Tập sáu phút rồi kiểm tra lại",
+      "points": [
+        "**2 phút:** nhờ bạn đọc câu đổi số phòng, che câu và ghi số được xác nhận.",
+        "**2 phút:** viết hai câu về việc mua vé, dùng hai số lớn hơn một và tự rà đuôi danh từ.",
+        "**2 phút:** nói một lần đồng ý và một lần không đồng ý về giờ hẹn, sau đó nghe xem có thêm *am* trước *agree* không."
+      ],
+      "tip": "Ngày hôm sau dùng số phòng và giờ hẹn khác, rồi ghi xem mình còn mắc lỗi nào trong ba lỗi đã tập."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Theo lời thoại, cuối cùng dùng phòng nào?",
+      "options": [
+        "Phòng 12",
+        "Phòng 20",
+        "Cả phòng 12 và 20"
+      ],
+      "answer": 1,
+      "explain": "Người nói sửa từ phòng 12 sang phòng 20."
+    },
+    {
+      "prompt": "Chọn cụm đúng khi điền «hai vé».",
+      "options": [
+        "two ticket",
+        "a two ticket",
+        "two tickets"
+      ],
+      "answer": 2,
+      "explain": "Ticket là danh từ đếm được nên dùng số nhiều sau two."
+    },
+    {
+      "prompt": "Chọn câu đúng để nói «Tôi đồng ý với bạn».",
+      "options": [
+        "I agree with you.",
+        "I am agree with you.",
+        "I am agree you."
+      ],
+      "answer": 0,
+      "explain": "Agree là động từ chính trong câu này và đi với with trước người."
+    },
+    {
+      "prompt": "Khi tự kiểm tra lại lỗi nghe số phòng, nên làm gì?",
+      "options": [
+        "Chép lại đúng đáp án cũ.",
+        "Thử lời thoại mới có lần sửa số.",
+        "Chỉ nhớ cách viết số 20."
+      ],
+      "answer": 1,
+      "explain": "Lời thoại mới kiểm tra cách theo dõi lời sửa thay vì nhớ đáp án."
+    }
+  ],
+  "related": [
+    "articles-plurals",
+    "present-simple"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "ielts-reading-time-management",
+  "category": "ielts",
+  "title": "IELTS Reading: chia 60 phút và biết lúc nào đi tiếp",
+  "summary": "Thử cách chia thời gian, đặt điểm dừng cho câu khó và dành một lượt kiểm tra có mục tiêu ở cuối.",
+  "levels": [
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "band": "5.0–7.0",
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Đặt mốc giờ để tự điều chỉnh",
+      "body": [
+        "Phần Reading có **60 phút**. Thử dùng khung **18 phút, 19 phút, 20 phút**, rồi để **3 phút cuối** kiểm tra. Đây là lịch tự luyện, bạn có thể điều chỉnh theo dạng bài. Nếu cách làm bài của bạn cần chép đáp án sang phiếu, phải tính cả bước đó trong 60 phút."
+      ],
+      "table": {
+        "head": [
+          "Mốc từ lúc bắt đầu",
+          "Việc làm mẫu"
+        ],
+        "rows": [
+          [
+            "0–18 phút",
+            "Làm phần đầu."
+          ],
+          [
+            "18–37 phút",
+            "Làm phần thứ hai."
+          ],
+          [
+            "37–57 phút",
+            "Làm phần cuối."
+          ],
+          [
+            "57–60 phút",
+            "Kiểm tra ô trống, số thứ tự và các câu đã đánh dấu."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Đặt điểm dừng cho câu khó",
+      "body": [
+        "Khi tự luyện, thử dành khoảng **một phút** cho một câu mà bạn vẫn chưa tìm được chỗ chứa bằng chứng. Nếu chưa có hướng mới, đánh dấu, ghi từ khóa đang dò và chuyển câu. Nếu quay lại, bắt đầu từ từ khóa đó thay vì đọc lại cả bài."
+      ],
+      "examples": [
+        {
+          "en": "Check the paragraph about weekend opening hours.",
+          "vi": "Kiểm tra đoạn nói về giờ mở cửa cuối tuần."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (C1) — đổi lịch theo lỗi thực tế",
+      "body": [
+        "Sau hai bài luyện cùng dạng, ghi **số câu để trắng** và **chỗ bạn mất nhiều thời gian nhất**. Nếu một phần cứ vượt mốc nhưng bạn vẫn sai vì đọc lướt qua điều kiện, thử đổi bước đọc quanh bằng chứng trước khi tăng thời lượng."
+      ],
+      "tip": "Ba phút cuối, kiểm tra câu bỏ trống và lệnh đề như số từ cho phép trước khi đọc lại những câu bạn đã chắc."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Theo lịch mẫu, phần cuối bắt đầu ở phút nào?",
+      "options": [
+        "Phút 37",
+        "Phút 18",
+        "Phút 57"
+      ],
+      "answer": 0,
+      "explain": "Hai mốc đầu cộng lại là 37 phút."
+    },
+    {
+      "prompt": "Bạn đã dò một lúc mà không có hướng mới, nên làm gì?",
+      "options": [
+        "Đọc lại cả đoạn từ đầu ngay",
+        "Đánh dấu, ghi từ khóa và chuyển câu",
+        "Đợi đến cuối giờ mới làm câu còn lại"
+      ],
+      "answer": 1,
+      "explain": "Ghi từ khóa giúp quay lại nhanh mà vẫn dành thời gian cho các câu khác."
+    },
+    {
+      "prompt": "Khi dùng phiếu trả lời, cần tính thời gian chép đáp án thế nào?",
+      "options": [
+        "Tính thêm sau 60 phút",
+        "Chỉ chép nếu biết chắc mọi câu",
+        "Tính trong 60 phút làm Reading"
+      ],
+      "answer": 2,
+      "explain": "Phần Reading không dành thời gian chép riêng sau giờ làm bài."
+    },
+    {
+      "prompt": "Nếu hai bài đều chậm vì bỏ sót điều kiện, đổi gì trước?",
+      "options": [
+        "Đọc kỹ câu chứa bằng chứng và câu bên cạnh",
+        "Đổi toàn bộ lịch ngay",
+        "Chỉ luyện bài ngắn hơn"
+      ],
+      "answer": 0,
+      "explain": "Đọc quanh bằng chứng xử lý đúng lỗi khiến bạn phải dò lại."
+    }
+  ],
+  "related": []
+}
