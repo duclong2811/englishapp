@@ -103,7 +103,7 @@ Mỗi mục trong `entries` viết **trên một dòng** như các file C1.
 
 **Không** viết ghi chú sáo rỗng ("Đây là từ phổ biến", "Từ này rất hữu ích"), và không lặp lại nghĩa.
 
-**Lỗi của danh sách gốc** (từ viết sai, từ không có thật): không soạn. Các mục đã biết nằm trong `SKIP` của `tools/vocab/next-batch.mjs` (`chauffer`, `unscathing`); gặp mục mới như vậy thì ghi vào mô tả PR để người duyệt thêm vào danh sách.
+**Lỗi của danh sách gốc** (từ viết sai, từ không có thật): không soạn. Các mục đã biết nằm trong `SKIP` của `tools/vocab/next-batch.mjs` (`chauffer`, `unscathing`, `bereftly`, `evokingly`, `flatout`, `porten`, `indiscrete`); gặp mục mới như vậy thì ghi vào mô tả PR để người duyệt thêm vào danh sách.
 
 **Mục lạ trong danh sách gốc** (từ ghép, trạng từ hiếm, từ văn chương, từ có thể gây khó chịu): vẫn soạn bình thường như B2 và C1 đã làm (`unto`, `fiendishly`, `unenviably`). Từ rất hiếm thì ghi trong `note` cách nói thông dụng hơn.
 - Chọn nghĩa và ví dụ hữu ích nhất cho người học.

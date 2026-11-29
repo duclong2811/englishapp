@@ -21,7 +21,9 @@ for (const f of readdirSync(viDir)) {
 
 // Errors in the source word list: not taught, not counted as missing.
 // chauffer = misspelling of chauffeur; unscathing = not a real word (the word is unscathed).
-const SKIP = new Set(["chauffer", "unscathing"]);
+// C2: bereftly, evokingly = not in use; flatout = flat-out; porten = not a word (portend);
+// indiscrete = usually a misspelling of indiscreet.
+const SKIP = new Set(["chauffer", "unscathing", "bereftly", "evokingly", "flatout", "porten", "indiscrete"]);
 
 const todo = words.filter((w) => w.level === level && !done.has(w.id) && !SKIP.has(w.id));
 const batch = todo.slice(0, count).map((w) => ({
