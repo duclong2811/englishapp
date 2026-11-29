@@ -1,0 +1,99 @@
+{
+  "id": "ielts-paraphrasing",
+  "category": "ielts",
+  "title": "IELTS: diễn đạt lại mà vẫn giữ đúng ý",
+  "summary": "Nhận ra các cách nói tương đương và viết lại câu mà không đổi người, thời gian, số lượng hoặc mức độ chắc chắn.",
+  "levels": [
+    "B2",
+    "C1"
+  ],
+  "band": "6.0–7.5",
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Giữ phần không được đổi",
+      "body": [
+        "*Paraphrase* là nói lại **cùng một ý** bằng cách khác. Gạch dưới ai làm gì, lúc nào, số lượng và mức độ chắc chắn trước khi đổi từ. Có thể đổi dạng câu hoặc dùng cụm gần nghĩa, miễn là phần cốt lõi vẫn giữ nguyên."
+      ]
+    },
+    {
+      "heading": "Đổi cấu trúc chứ không ép đổi mọi từ",
+      "examples": [
+        {
+          "en": "The library added two study rooms in May.",
+          "vi": "Thư viện bổ sung hai phòng học vào tháng Năm."
+        },
+        {
+          "en": "Two study rooms were added by the library in May.",
+          "vi": "Hai phòng học được thư viện bổ sung vào tháng Năm."
+        }
+      ],
+      "body": [
+        "Đổi sang **bị động** giúp đưa hai phòng lên đầu câu. Con số và mốc tháng Năm giữ nguyên. Trong bài Đọc, nhận ra cấu trúc tương đương có thể giúp bạn tìm đúng bằng chứng."
+      ]
+    },
+    {
+      "heading": "Nâng cao (C1) — kiểm tra mức độ chắc chắn",
+      "examples": [
+        {
+          "en": "Some residents may borrow tools at weekends.",
+          "vi": "Một số cư dân có thể sẽ mượn dụng cụ vào cuối tuần."
+        },
+        {
+          "en": "It is possible that some residents will borrow tools at weekends.",
+          "vi": "Có khả năng một số cư dân sẽ mượn dụng cụ vào cuối tuần."
+        }
+      ],
+      "body": [
+        "Đọc câu thứ nhất theo nghĩa dự đoán. **Some** không có nghĩa là tất cả, và *may* chỉ khả năng. Khi viết lại, đừng đổi một dự đoán thành khẳng định chắc chắn."
+      ],
+      "tip": "Đọc câu mới một lần mà không nhìn câu cũ rồi tự hỏi hai câu có thể đúng và sai trong cùng tình huống không."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Câu nào giữ nguyên số phòng và thời điểm của câu về thư viện?",
+      "options": [
+        "The library added rooms every May.",
+        "Two study rooms were added by the library in May.",
+        "The library added two rooms before May."
+      ],
+      "answer": 1,
+      "explain": "Câu bị động giữ chi tiết hai phòng học và đúng mốc tháng Năm."
+    },
+    {
+      "prompt": "Cặp từ nào không thể thay ngang trong ví dụ dự đoán về cư dân?",
+      "options": [
+        "some → all",
+        "may → it is possible that",
+        "at weekends → on weekends"
+      ],
+      "answer": 0,
+      "explain": "All mở rộng phạm vi từ một số người thành tất cả."
+    },
+    {
+      "prompt": "Câu viết lại biến *may borrow* thành «chắc chắn sẽ mượn» đã đổi điều gì?",
+      "options": [
+        "Số lượng người",
+        "Ngày trong tuần",
+        "Mức độ chắc chắn"
+      ],
+      "answer": 2,
+      "explain": "May chỉ khả năng chứ không khẳng định chắc chắn."
+    },
+    {
+      "prompt": "Nếu một từ đồng nghĩa làm ý kém chính xác, nên làm gì?",
+      "options": [
+        "Dùng từ đó vì bài yêu cầu đổi mọi chữ.",
+        "Giữ từ gốc hoặc đổi cấu trúc câu.",
+        "Bỏ luôn chi tiết đó."
+      ],
+      "answer": 1,
+      "explain": "Giữ từ quan trọng giúp bạn bảo toàn nội dung trong khi đổi cách diễn đạt."
+    }
+  ],
+  "related": [
+    "passive-basics",
+    "might-may"
+  ]
+}

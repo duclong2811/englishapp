@@ -1,0 +1,120 @@
+{
+  "id": "ielts-listening-maps-diagrams",
+  "category": "ielts",
+  "title": "IELTS Listening: dò đường trên bản đồ và sơ đồ",
+  "summary": "Xác định điểm xuất phát, bám theo hướng di chuyển và phân biệt vị trí hoặc các bộ phận gần nhau khi nghe.",
+  "levels": [
+    "B1",
+    "B2"
+  ],
+  "band": "5.0–6.5",
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Chọn điểm bám trước khi nghe",
+      "body": [
+        "Dạng nghe điền nhãn có thể dùng bản đồ, mặt bằng hoặc sơ đồ. Đọc yêu cầu và danh sách đáp án. Trên bản đồ, tìm **điểm xuất phát** và các mốc cố định. Trên sơ đồ, nhìn hướng của mũi tên và tên các bộ phận đã biết."
+      ]
+    },
+    {
+      "heading": "Bản đồ thử của một nhà văn hóa",
+      "body": [
+        "Bạn đứng ở lối vào và nhìn dọc hành lang. Bảng dưới là mặt bằng nhìn từ trên xuống. Mỗi hàng là một đoạn của hành lang, với đoạn gần lối vào ở hàng cuối."
+      ],
+      "table": {
+        "head": [
+          "Bên trái",
+          "Hành lang",
+          "Bên phải"
+        ],
+        "rows": [
+          [
+            "C",
+            "Cuối hành lang",
+            "D"
+          ],
+          [
+            "A",
+            "Qua cửa thứ nhất",
+            "B"
+          ],
+          [
+            "Cửa thứ nhất",
+            "Lối vào ↑",
+            "Bàn thông tin"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "From the entrance, walk past the first door. The art room is on your left, before the end of the hall.",
+          "vi": "Từ lối vào, đi qua cửa thứ nhất. Phòng mỹ thuật nằm bên tay trái bạn, trước cuối hành lang."
+        },
+        {
+          "en": "The music room is opposite the art room.",
+          "vi": "Phòng nhạc đối diện phòng mỹ thuật."
+        }
+      ]
+    },
+    {
+      "heading": "Sơ đồ thử và cách lấy lại vị trí",
+      "body": [
+        "Sơ đồ giả định của một hộp đựng đồ có ba vị trí xếp thẳng đứng: **1 ở trên**, **2 ở giữa**, **3 ở dưới**. Khi nghe đồ nào ở trên hay dưới đồ nào, rà vị trí trên sơ đồ trước khi chọn nhãn."
+      ],
+      "examples": [
+        {
+          "en": "The spare key is directly above the blue tray. The tray is in the middle.",
+          "vi": "Chìa khóa dự phòng nằm ngay phía trên khay xanh. Cái khay ở giữa."
+        }
+      ],
+      "tip": "Nhờ bạn đọc câu tiếng Anh một lần khi bạn che lời thoại. Nếu lạc hướng, tìm lại một mốc có tên rồi mới tiếp tục."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Phòng mỹ thuật ứng với chữ nào trên bản đồ?",
+      "options": [
+        "B",
+        "C",
+        "A",
+        "D"
+      ],
+      "answer": 2,
+      "explain": "Phòng nằm bên trái sau cửa thứ nhất nhưng trước cuối hành lang."
+    },
+    {
+      "prompt": "Phòng nhạc nằm ở chữ nào?",
+      "options": [
+        "B",
+        "A",
+        "D",
+        "C"
+      ],
+      "answer": 0,
+      "explain": "B đối diện vị trí A của phòng mỹ thuật qua hành lang."
+    },
+    {
+      "prompt": "Chìa khóa dự phòng nằm ở vị trí nào trên sơ đồ hộp?",
+      "options": [
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "Khay ở vị trí 2 và chìa ở ngay trên khay nên nằm tại vị trí 1."
+    },
+    {
+      "prompt": "Nếu lỡ nghe mất một hướng rẽ, bước nào hữu ích nhất?",
+      "options": [
+        "Đảo ngay trái thành phải",
+        "Tiếp tục tìm câu cũ cho đến khi chắc",
+        "Tìm lại một mốc có tên rồi mới tiếp tục"
+      ],
+      "answer": 2,
+      "explain": "Mốc chắc chắn giúp bạn định vị lại thay vì đoán từ một vị trí đã mất."
+    }
+  ],
+  "related": [
+    "prepositions-place"
+  ]
+}

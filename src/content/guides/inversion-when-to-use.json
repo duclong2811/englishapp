@@ -1,0 +1,123 @@
+{
+  "id": "inversion-when-to-use",
+  "category": "grammar",
+  "title": "Đảo ngữ trang trọng nên dùng khi nào?",
+  "summary": "Nhận ra đảo ngữ để đọc hiểu, chọn đúng vị trí trợ động từ và biết khi nào trật tự thông thường phù hợp hơn.",
+  "levels": [
+    "C1",
+    "C2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Đảo để nhấn trong văn trang trọng",
+      "body": [
+        "Đảo ngữ trong bài này đưa **trợ động từ** lên trước chủ ngữ. Mẫu này có thể tạo điểm nhấn trong văn trang trọng hoặc lời phát biểu được chuẩn bị. Trong hội thoại thường ngày, dùng trật tự thông thường nếu bạn chỉ cần nói rõ ý. Đảo ngữ không phải điều cần chèn vào câu trả lời Nói để gây ấn tượng."
+      ],
+      "examples": [
+        {
+          "en": "I had never seen such a long queue.",
+          "vi": "Tôi chưa từng thấy hàng người chờ dài như thế."
+        },
+        {
+          "en": "Never had I seen such a long queue.",
+          "vi": "Chưa bao giờ tôi thấy hàng người chờ dài đến vậy."
+        }
+      ]
+    },
+    {
+      "heading": "Đặt đúng vị trí trợ động từ",
+      "table": {
+        "head": [
+          "Cụm đưa lên đầu",
+          "Cách xử lý"
+        ],
+        "rows": [
+          [
+            "*Never*, *rarely*",
+            "Đảo trợ động từ của vế đi sau, thêm *do/does/did* nếu cần."
+          ],
+          [
+            "*Not until …*, *Only after …*",
+            "Đảo ở mệnh đề chính. Giữ trật tự thường trong phần chỉ mốc."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Rarely does this shop close early.",
+          "vi": "Hiếm khi cửa hàng này đóng cửa sớm."
+        },
+        {
+          "en": "Only after I checked the date did I see my mistake.",
+          "vi": "Chỉ sau khi kiểm tra ngày tháng, tôi mới nhận ra mình nhầm."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (C2) — đảo trong điều kiện trang trọng",
+      "body": [
+        "Có thể dùng **were + chủ ngữ + to V** để mở một giả định trang trọng. Mẫu này thay cho vế *if* tương ứng. Nó không phải mẫu đảo tự do cho mọi câu điều kiện."
+      ],
+      "examples": [
+        {
+          "en": "Were the plans to change, we would tell everyone.",
+          "vi": "Nếu kế hoạch thay đổi, chúng tôi sẽ báo cho mọi người."
+        },
+        {
+          "en": "If the plans changed, we would tell everyone.",
+          "vi": "Nếu kế hoạch thay đổi, chúng tôi sẽ báo cho mọi người."
+        }
+      ],
+      "tip": "Trước khi dùng đảo ngữ, đọc phiên bản trật tự thường trước. Nếu ngữ cảnh không cần nhấn hay không trang trọng, giữ phiên bản thường."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Chọn câu có đảo ngữ đúng khi đưa never lên đầu.",
+      "options": [
+        "Never I had seen such a long queue.",
+        "Never had I seen such a long queue.",
+        "Never did I had seen such a long queue."
+      ],
+      "answer": 1,
+      "explain": "Sau never ở đầu câu, trợ động từ had đứng trước chủ ngữ I."
+    },
+    {
+      "prompt": "Với câu *Only after I checked the date did I see my mistake*, phần nào đảo?",
+      "options": [
+        "Mệnh đề chính với did",
+        "Phần after với checked",
+        "Cả hai mệnh đề"
+      ],
+      "answer": 0,
+      "explain": "Only after mở mốc thời gian nhưng phép đảo diễn ra trong mệnh đề chính."
+    },
+    {
+      "prompt": "Bạn kể chuyện thường ngày với một người bạn, chỉ muốn nói chưa từng thấy hàng dài như vậy. Chọn cách mặc định tự nhiên.",
+      "options": [
+        "Never I had seen such a long queue.",
+        "Rarely had I seen such a long queue.",
+        "I had never seen such a long queue."
+      ],
+      "answer": 2,
+      "explain": "Trật tự thông thường truyền đúng ý mà không tạo thêm sắc thái trang trọng."
+    },
+    {
+      "prompt": "Chọn cách hiểu đúng của *Were the plans to change*.",
+      "options": [
+        "Because the plans changed",
+        "If the plans changed",
+        "When the plans definitely change"
+      ],
+      "answer": 1,
+      "explain": "Were the plans to change mở một điều kiện giả định."
+    }
+  ],
+  "related": [
+    "inversion-emphasis",
+    "inversion-advanced",
+    "conditional-inversion",
+    "inversion-formal"
+  ]
+}
