@@ -24,7 +24,7 @@ export function GuideQuiz({ questions }: { questions: Q[] }) {
         {questions.map((q, i) => {
           const p = picked[i];
           return (
-            <li key={q.prompt}>
+            <li key={i}>
               <p className="font-medium text-pretty">
                 <span className="mr-1 text-ink-soft tabular-nums">{i + 1}.</span>
                 <Explain text={q.prompt} />
