@@ -1,0 +1,128 @@
+{
+  "id": "reported-speech-tenses",
+  "category": "grammar",
+  "title": "Khi nào cần lùi thì trong câu tường thuật?",
+  "summary": "Biết các cách lùi thì thường gặp và chọn giữ thì gốc khi điều được kể vẫn đúng hoặc lời nói vẫn còn mới.",
+  "levels": [
+    "B1",
+    "B2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "So sánh nhanh",
+      "table": {
+        "head": [
+          "Dạng",
+          "Cách dùng",
+          "Cụm thường gặp"
+        ],
+        "rows": [
+          [
+            "Hiện tại đơn → quá khứ đơn",
+            "Thường gặp khi động từ tường thuật ở quá khứ và bạn đặt lời nói tại mốc lúc đó.",
+            "*is tired → was tired* (mệt vào lúc nói)"
+          ],
+          [
+            "Hiện tại hoàn thành → quá khứ hoàn thành",
+            "Thường gặp khi nhìn việc đã xong từ mốc lời nói trong quá khứ.",
+            "*has finished → had finished* (đã làm xong)"
+          ],
+          [
+            "*will* → *would*",
+            "Thường gặp khi nhìn việc sẽ xảy ra từ mốc lời nói trong quá khứ.",
+            "*will call → would call* (sẽ gọi)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ví dụ trong đời sống",
+      "examples": [
+        {
+          "en": "Lan said, “I'm tired.”",
+          "vi": "Lan nói: “Tôi mệt.”"
+        },
+        {
+          "en": "Lan said she was tired.",
+          "vi": "Lan nói cô ấy mệt lúc đó."
+        },
+        {
+          "en": "Mai said, “I'll call you.”",
+          "vi": "Mai nói: “Tôi sẽ gọi cho bạn.”"
+        },
+        {
+          "en": "Mai told me she would call me.",
+          "vi": "Mai bảo tôi cô ấy sẽ gọi cho tôi."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B2) — giữ thì khi thông tin vẫn còn đúng",
+      "body": [
+        "Sau **said**, bạn có thể giữ thì gốc nếu điều được kể vẫn đúng hoặc dự định vẫn còn hiệu lực. Khi vừa nghe ai nói và kể lại ngay, giữ thì thường tự nhiên nếu tình huống vẫn như lúc nói. Lời nói mới không buộc bạn phải giữ thì, và lùi thì không tự chứng minh thông tin đã hết đúng. Chọn đại từ và cụm thời gian theo góc nhìn của người kể."
+      ],
+      "examples": [
+        {
+          "en": "Phuong said the shop opens at nine, and that's still true.",
+          "vi": "Phương nói cửa hàng mở lúc chín giờ, và giờ mở cửa vẫn như vậy."
+        },
+        {
+          "en": "Nam just said he's waiting outside.",
+          "vi": "Nam vừa nói là anh ấy đang đợi bên ngoài."
+        },
+        {
+          "en": "Last Tuesday, Minh said he would call the next day.",
+          "vi": "Thứ Ba tuần trước, Minh nói hôm sau anh ấy sẽ gọi."
+        }
+      ],
+      "tip": "Trước khi đổi thì hoặc đổi tomorrow, xác định cả lúc lời nói ban đầu được nói ra và lúc bạn kể lại."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Lan nói *I'm tired*. Hôm sau, bạn muốn kể về lúc Lan nói. Chọn câu phù hợp.",
+      "options": [
+        "Lan said I am tired.",
+        "Lan said she was tired.",
+        "Lan said she would be tired."
+      ],
+      "answer": 1,
+      "explain": "Was tired đặt trạng thái mệt tại lúc Lan nói và she chỉ Lan."
+    },
+    {
+      "prompt": "Nam vừa nói anh ấy đang đợi và hiện vẫn đợi bên ngoài. Câu nào giữ thì gốc để cho thấy điều đó?",
+      "options": [
+        "Nam just said he would wait outside.",
+        "Nam just said he had waited outside.",
+        "Nam just said he's waiting outside."
+      ],
+      "answer": 2,
+      "explain": "Có thể giữ is waiting vì việc đợi đang tiếp tục lúc bạn kể."
+    },
+    {
+      "prompt": "Mai nói *I'll call you*. Chọn cách kể theo mốc quá khứ bằng would.",
+      "options": [
+        "Mai told me she would call me.",
+        "Mai told me I would call her.",
+        "Mai told me she had called me."
+      ],
+      "answer": 0,
+      "explain": "Would call giữ ý sẽ gọi nhìn từ mốc quá khứ, còn me chỉ người nhận cuộc gọi."
+    },
+    {
+      "prompt": "Cửa hàng hiện vẫn mở lúc chín giờ. Cách nào đúng về câu *Phuong said the shop opens at nine*?",
+      "options": [
+        "Phải đổi opens thành opened trong mọi trường hợp.",
+        "Opens có thể giữ nguyên vì giờ mở cửa vẫn đúng.",
+        "Opens phải đổi thành will open vì said ở quá khứ."
+      ],
+      "answer": 1,
+      "explain": "Có thể giữ hiện tại đơn khi thông tin vẫn đúng tại lúc kể lại."
+    }
+  ],
+  "related": [
+    "reported-statements",
+    "reported-questions"
+  ]
+}

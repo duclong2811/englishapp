@@ -1,0 +1,108 @@
+{
+  "id": "sensitive-vs-sensible",
+  "category": "words",
+  "title": "Sensitive hay sensible trong lời nhận xét?",
+  "summary": "Phân biệt sự nhạy cảm với cách suy nghĩ hợp lý, rồi chọn từ khi nói về làn da, phản ứng hoặc một quyết định.",
+  "levels": [
+    "B1",
+    "B2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "So sánh nhanh",
+      "table": {
+        "head": [
+          "Dạng",
+          "Cách dùng",
+          "Cụm thường gặp"
+        ],
+        "rows": [
+          [
+            "*sensitive*",
+            "Dễ bị tác động hoặc nhạy với một điều gì.",
+            "*sensitive skin* (da nhạy cảm)"
+          ],
+          [
+            "*sensible*",
+            "Hợp lý và thực tế.",
+            "*a sensible choice* (một lựa chọn hợp lý)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ví dụ trong đời sống",
+      "examples": [
+        {
+          "en": "I have sensitive skin, so I use this soap.",
+          "vi": "Da tôi nhạy cảm nên tôi dùng loại xà phòng này."
+        },
+        {
+          "en": "Taking the bus was a sensible choice.",
+          "vi": "Đi xe buýt là một lựa chọn hợp lý."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B2) — sensitive cũng có thể là biết để ý",
+      "body": [
+        "**Sensitive to** có thể nói về phản ứng với ánh sáng, âm thanh hoặc một tác động khác. Khi nói về người biết để ý đến cảm xúc của người khác, **sensitive** có thể là một lời khen."
+      ],
+      "examples": [
+        {
+          "en": "My eyes are sensitive to bright light.",
+          "vi": "Mắt tôi nhạy với ánh sáng mạnh."
+        },
+        {
+          "en": "She is sensitive to other people's feelings.",
+          "vi": "Cô ấy tinh tế, biết để ý đến cảm xúc của người khác."
+        }
+      ],
+      "tip": "Nếu bạn khen ai chọn cách làm thực tế, dùng sensible. Nếu bạn nói họ dễ nhận ra hoặc dễ bị ảnh hưởng bởi điều gì, cân nhắc sensitive."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Xà phòng mạnh làm da bạn khó chịu. Điền *I have ___ skin.*",
+      "options": [
+        "sensible",
+        "sensitive",
+        "sense"
+      ],
+      "answer": 1,
+      "explain": "Sensitive skin là làn da dễ phản ứng trước tác động."
+    },
+    {
+      "prompt": "Trời có thể mưa, nên mang ô là hợp lý. Điền *Bringing an umbrella is a ___ idea.*",
+      "options": [
+        "sensitive",
+        "sensitively",
+        "sensible"
+      ],
+      "answer": 2,
+      "explain": "Sensible mô tả một ý hợp lý và thực tế."
+    },
+    {
+      "prompt": "Chọn giới từ trong *My eyes are sensitive ___ bright light.*",
+      "options": [
+        "to",
+        "at",
+        "with"
+      ],
+      "answer": 0,
+      "explain": "Sensitive to nêu tác động mà mắt nhạy với."
+    },
+    {
+      "prompt": "Câu nào khen một người biết để ý cảm xúc của người khác?",
+      "options": [
+        "She made a sensible plan.",
+        "She is sensitive to other people's feelings.",
+        "Her eyes are sensitive to light."
+      ],
+      "answer": 1,
+      "explain": "Sensitive to other people's feelings mô tả sự tinh tế khi để ý cảm xúc."
+    }
+  ],
+  "related": []
+}

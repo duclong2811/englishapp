@@ -1,0 +1,112 @@
+{
+  "id": "rise-vs-raise",
+  "category": "words",
+  "title": "Rise hay raise khi nói «tăng, nâng»?",
+  "summary": "Nhìn xem chính thứ gì tăng lên hay có người làm nó tăng, rồi dùng đúng các dạng quá khứ của rise và raise.",
+  "levels": [
+    "B1",
+    "B2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "So sánh nhanh",
+      "table": {
+        "head": [
+          "Dạng",
+          "Cách dùng",
+          "Cụm thường gặp"
+        ],
+        "rows": [
+          [
+            "*rise*",
+            "Chủ ngữ tăng lên hoặc đi lên, động từ không có tân ngữ trực tiếp.",
+            "*prices rise* (giá tăng)"
+          ],
+          [
+            "*raise*",
+            "Chủ ngữ làm một thứ khác tăng lên hoặc nâng thứ đó lên.",
+            "*raise prices* (tăng giá)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ví dụ trong đời sống",
+      "examples": [
+        {
+          "en": "Prices rose last month.",
+          "vi": "Giá cả đã tăng trong tháng trước."
+        },
+        {
+          "en": "The shop raised its prices last month.",
+          "vi": "Cửa hàng đã tăng giá vào tháng trước."
+        },
+        {
+          "en": "Raise your hand if you need help.",
+          "vi": "Hãy giơ tay nếu bạn cần giúp."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (B2) — đừng đổi nhầm rose và raised",
+      "body": [
+        "**Rise** có các dạng *rise, rose, risen*. **Raise** có các dạng *raise, raised, raised*. Câu dùng *rise* không có tân ngữ trực tiếp, nhưng điều đó không có nghĩa là bên ngoài không có nguyên nhân làm cho giá tăng."
+      ],
+      "examples": [
+        {
+          "en": "Bus fares have risen again.",
+          "vi": "Giá vé xe buýt lại tăng rồi."
+        },
+        {
+          "en": "The company has raised bus fares again.",
+          "vi": "Công ty lại tăng giá vé xe buýt."
+        }
+      ],
+      "tip": "Đặt chủ ngữ cạnh động từ và hỏi chính chủ ngữ đi lên hay chủ ngữ nâng một thứ khác lên."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền từ để nói giá đã tăng *Prices ___ last month.*",
+      "options": [
+        "raised",
+        "rise",
+        "rose"
+      ],
+      "answer": 2,
+      "explain": "Prices là thứ tăng lên và rose là quá khứ của rise."
+    },
+    {
+      "prompt": "Điền từ trong *The shop ___ its prices yesterday.*",
+      "options": [
+        "raised",
+        "rose",
+        "risen"
+      ],
+      "answer": 0,
+      "explain": "Cửa hàng làm giá tăng nên dùng raised với tân ngữ its prices."
+    },
+    {
+      "prompt": "Chọn lời nhắc người nghe giơ tay.",
+      "options": [
+        "Rise your hand.",
+        "Raise your hand.",
+        "Rose your hand."
+      ],
+      "answer": 1,
+      "explain": "Raise nhận tân ngữ your hand vì tay là thứ được nâng lên."
+    },
+    {
+      "prompt": "Chọn dạng trong *Bus fares have ___ again.*",
+      "options": [
+        "rose",
+        "raised",
+        "risen"
+      ],
+      "answer": 2,
+      "explain": "Sau have, dùng risen để nói giá vé đã tăng."
+    }
+  ],
+  "related": []
+}

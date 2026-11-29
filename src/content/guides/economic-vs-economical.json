@@ -1,0 +1,108 @@
+{
+  "id": "economic-vs-economical",
+  "category": "words",
+  "title": "Economic hay economical trong đời sống?",
+  "summary": "Chọn economic khi nói về nền kinh tế và economical khi nói một cách làm tiết kiệm tiền hoặc nguồn lực.",
+  "levels": [
+    "B2",
+    "C1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "So sánh nhanh",
+      "table": {
+        "head": [
+          "Dạng",
+          "Cách dùng",
+          "Cụm thường gặp"
+        ],
+        "rows": [
+          [
+            "*economic*",
+            "Thuộc về nền kinh tế, việc làm hoặc hoạt động sản xuất và mua bán.",
+            "*economic growth* (tăng trưởng kinh tế)"
+          ],
+          [
+            "*economical*",
+            "Tiết kiệm tiền, nhiên liệu hoặc nguồn lực khác.",
+            "*an economical car* (xe tiết kiệm nhiên liệu)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ví dụ trong đời sống",
+      "examples": [
+        {
+          "en": "The town has an economic plan to create more jobs.",
+          "vi": "Thị trấn có kế hoạch phát triển kinh tế để tạo thêm việc làm."
+        },
+        {
+          "en": "This car is economical because it uses less fuel.",
+          "vi": "Chiếc xe này tiết kiệm vì tốn ít nhiên liệu hơn."
+        }
+      ]
+    },
+    {
+      "heading": "Nâng cao (C1) — nhìn cụm từ quanh tính từ",
+      "body": [
+        "**Economic** có thể đi với *cost* khi nói về chi phí nhìn từ góc độ kinh tế. **Economical** thường mô tả một cách dùng ít tiền hoặc ít nguồn lực hơn để đạt mục đích. Hai cách nhìn có thể xuất hiện trong cùng một chủ đề."
+      ],
+      "examples": [
+        {
+          "en": "The report looks at the economic cost of traffic jams.",
+          "vi": "Báo cáo xem xét chi phí kinh tế do tắc đường."
+        },
+        {
+          "en": "For us, taking the bus is more economical than driving.",
+          "vi": "Với chúng tôi, đi xe buýt tiết kiệm hơn lái xe."
+        }
+      ],
+      "tip": "Nếu thay được bằng «thuộc về nền kinh tế», thử economic. Nếu ý là «tốn ít hơn», thử economical."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền từ trong *The report compares ___ growth in two towns.*",
+      "options": [
+        "economical",
+        "economic",
+        "economically"
+      ],
+      "answer": 1,
+      "explain": "Economic growth nói đến sự tăng trưởng của nền kinh tế."
+    },
+    {
+      "prompt": "Bạn chọn xe vì nó tốn ít xăng. Điền *It is an ___ car.*",
+      "options": [
+        "economic",
+        "economically",
+        "economical"
+      ],
+      "answer": 2,
+      "explain": "Economical mô tả chiếc xe dùng ít nhiên liệu."
+    },
+    {
+      "prompt": "Chọn cụm nói về chi phí của tắc đường đối với nền kinh tế.",
+      "options": [
+        "the economic cost of traffic jams",
+        "the economical cost of traffic jams",
+        "the economical way to travel"
+      ],
+      "answer": 0,
+      "explain": "Economic cost chỉ chi phí xét dưới góc độ kinh tế."
+    },
+    {
+      "prompt": "Chọn từ khi nói đi xe buýt tốn ít tiền hơn lái xe.",
+      "options": [
+        "economic",
+        "economical",
+        "economy"
+      ],
+      "answer": 1,
+      "explain": "Economical phù hợp khi so mức tiết kiệm giữa hai cách đi."
+    }
+  ],
+  "related": []
+}
