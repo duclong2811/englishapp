@@ -1,0 +1,5 @@
+{
+  "about": "Hình minh họa cho từ vựng cụ thể (A1–A2). Mỗi mục: id của từ, tên hình trong public/word-images, và nghĩa đầu tiên của từ (chép đúng từ file nghĩa) để chắc hình khớp nghĩa đang dạy. Xem docs/word-image-brief.md.",
+  "images": [],
+  "skipped": []
+}

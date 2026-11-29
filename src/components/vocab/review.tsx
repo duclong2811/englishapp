@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { Grade } from "ts-fsrs";
 import { SpeakButton } from "@/components/speak-button";
+import { WordImage } from "@/components/vocab/word-image";
 import {
   dueIds,
   getServerSnapshot,
@@ -154,6 +155,7 @@ export function Review({ cards }: { cards: ReviewCard[] }) {
 
       {revealed ? (
         <div className="mt-6" aria-live="polite">
+          <WordImage id={current.id} size={72} className="float-right ml-3" />
           <dl className="flex flex-col gap-2">
             {current.meanings.map((m) => (
               <div key={m.pos}>

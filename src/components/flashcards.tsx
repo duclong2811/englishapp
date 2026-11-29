@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Explain, Marked, plain } from "@/components/grammar/rich-text";
 import { SpeakButton } from "@/components/speak-button";
+import { WordImage } from "@/components/vocab/word-image";
 import type { Flashcard } from "@/lib/flashcards";
 
 const primary =
@@ -63,6 +64,7 @@ function Front({ card, direction }: { card: Flashcard; direction: Direction }) {
     return (
       <>
         <p className="text-sm text-ink-soft">Từ tiếng Anh là gì?</p>
+        <WordImage id={card.id} size={80} className="mt-3" />
         <p className="mt-3 text-2xl font-semibold text-balance">{card.meaning}</p>
       </>
     );
@@ -157,6 +159,7 @@ function Back({ card }: { card: Flashcard }) {
   }
   return (
     <>
+      <WordImage id={card.id} size={72} className="float-right ml-3" />
       <p className="flex items-center gap-3">
         <span className="en text-3xl" lang="en">
           {card.headword}

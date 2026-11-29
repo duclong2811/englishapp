@@ -63,6 +63,10 @@ export function AdminPage() {
             <Link href="/admin/audio" className="font-medium text-accent hover:underline">
               Kiểm tra âm thanh giọng đọc →
             </Link>
+            <span className="mx-3 text-ink-soft">·</span>
+            <Link href="/admin/word-images" className="font-medium text-accent hover:underline">
+              Duyệt hình từ vựng →
+            </Link>
           </p>
           <StatsPanel />
           <UsersPanel selfId={selfId} />

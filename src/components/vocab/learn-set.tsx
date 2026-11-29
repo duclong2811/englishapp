@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { SpeakButton } from "@/components/speak-button";
+import { WordImage } from "@/components/vocab/word-image";
 import { recordResults } from "@/lib/vocab/srs-store";
 import { MissedWords, secondaryButton } from "./practice";
 import { buildSession, type PracticeWord, type Question } from "./quiz";
@@ -141,7 +142,8 @@ export function LearnSet({
         ))}
       </div>
 
-      <section className="oli rounded-2xl border border-line p-6 sm:p-8" aria-labelledby="learn-word">
+      <section className="oli relative rounded-2xl border border-line p-6 sm:p-8" aria-labelledby="learn-word">
+        <WordImage id={w.id} size={88} className="float-right ml-4" />
         <h1 id="learn-word" ref={headingRef} tabIndex={-1} lang="en" className="en text-5xl leading-tight outline-none sm:text-6xl">
           {w.headword}
         </h1>
