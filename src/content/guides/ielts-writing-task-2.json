@@ -1,0 +1,135 @@
+{
+  "id": "ielts-writing-task-2",
+  "category": "ielts",
+  "title": "IELTS Writing Task 2: dàn ý bốn đoạn",
+  "summary": "Cách đọc đề, lập dàn ý bốn đoạn và viết đủ 250 từ trong 40 phút cho bài nghị luận; kèm các cấu trúc nâng band đã học trong app.",
+  "levels": [
+    "B2",
+    "C1"
+  ],
+  "band": "5.5–7.5",
+  "minutes": 7,
+  "sections": [
+    {
+      "heading": "Phân bổ 40 phút",
+      "table": {
+        "head": [
+          "Thời gian",
+          "Việc"
+        ],
+        "rows": [
+          [
+            "5 phút",
+            "Đọc đề, gạch chân từ khóa, xác định dạng đề, lập dàn ý"
+          ],
+          [
+            "30 phút",
+            "Viết bốn đoạn"
+          ],
+          [
+            "5 phút",
+            "Đọc lại: lỗi chia động từ, số nhiều, mạo từ, chính tả"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Dàn ý bốn đoạn",
+      "points": [
+        "**Mở bài** (2–3 câu): viết lại đề bằng từ của bạn + nêu rõ quan điểm.",
+        "**Thân bài 1**: luận điểm thứ nhất + giải thích + ví dụ.",
+        "**Thân bài 2**: luận điểm thứ hai (hoặc mặt ngược lại) + giải thích + ví dụ.",
+        "**Kết bài** (2 câu): nhắc lại quan điểm, không thêm ý mới."
+      ],
+      "examples": [
+        {
+          "en": "While some argue that…, I firmly believe that…",
+          "vi": "Dù một số người cho rằng…, tôi tin chắc rằng…",
+          "note": "Mở bài nêu hai phía và quan điểm."
+        },
+        {
+          "en": "It could be argued that…",
+          "vi": "Có thể lập luận rằng…",
+          "note": "Rào đón (bài Hedging, C1)."
+        },
+        {
+          "en": "Admittedly, …. That said, …",
+          "vi": "Phải thừa nhận… Dù vậy…",
+          "note": "Từ dẫn dắt (C1)."
+        }
+      ]
+    },
+    {
+      "heading": "Điều giám khảo chấm",
+      "table": {
+        "head": [
+          "Tiêu chí",
+          "Nghĩa là"
+        ],
+        "rows": [
+          [
+            "Task response",
+            "Trả lời đúng và đủ mọi phần của đề"
+          ],
+          [
+            "Coherence and cohesion",
+            "Bố cục rõ, từ nối tự nhiên"
+          ],
+          [
+            "Lexical resource",
+            "Từ vựng đa dạng, đúng collocation"
+          ],
+          [
+            "Grammatical range and accuracy",
+            "Câu phức đa dạng và ít lỗi"
+          ]
+        ]
+      },
+      "tip": "Đừng học thuộc cả bài mẫu. Giám khảo nhận ra ngay. Hãy học cấu trúc và collocation rồi áp vào đề của bạn."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Task 2 cần tối thiểu bao nhiêu từ?",
+      "options": [
+        "150",
+        "400",
+        "250"
+      ],
+      "answer": 2,
+      "explain": "Tối thiểu 250 từ."
+    },
+    {
+      "prompt": "Kết bài nên làm gì?",
+      "options": [
+        "Thêm luận điểm mới",
+        "Nhắc lại quan điểm"
+      ],
+      "answer": 1,
+      "explain": "Không thêm ý mới."
+    },
+    {
+      "prompt": "Nên dành bao nhiêu phút cho Task 2?",
+      "options": [
+        "Khoảng 40 phút",
+        "Khoảng 20 phút"
+      ],
+      "answer": 0,
+      "explain": "Task 2 chiếm nhiều điểm hơn Task 1."
+    },
+    {
+      "prompt": "Có nên học thuộc bài mẫu?",
+      "options": [
+        "Có, càng nhiều càng tốt",
+        "Không, học cấu trúc và collocation"
+      ],
+      "answer": 1,
+      "explain": "Bài học thuộc dễ bị phát hiện."
+    }
+  ],
+  "related": [
+    "hedging",
+    "discourse-markers",
+    "linking-contrast"
+  ]
+}

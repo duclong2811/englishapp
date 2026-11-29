@@ -1,0 +1,104 @@
+{
+  "id": "used-to-vs-be-used-to",
+  "category": "grammar",
+  "title": "Used to, be used to hay get used to?",
+  "summary": "Ba cấu trúc trông giống nhau nhưng nghĩa khác hẳn: used to + V là thói quen cũ; be used to + V-ing là đã quen; get used to + V-ing là dần quen.",
+  "levels": [
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Ba cấu trúc, ba nghĩa",
+      "table": {
+        "head": [
+          "Cấu trúc",
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "used to + V",
+            "ngày xưa thường (giờ không còn)",
+            "*I used to smoke.*"
+          ],
+          [
+            "be used to + V-ing / danh từ",
+            "đã quen với",
+            "*I'm used to getting up early.*"
+          ],
+          [
+            "get used to + V-ing / danh từ",
+            "dần quen với",
+            "*I'm getting used to the traffic.*"
+          ]
+        ]
+      },
+      "body": [
+        "Điểm mấu chốt: trong *be/get used to*, **to là giới từ**, nên theo sau là **V-ing** hoặc danh từ, không phải động từ nguyên mẫu."
+      ]
+    },
+    {
+      "heading": "Ví dụ",
+      "examples": [
+        {
+          "en": "I used to live in Hue.",
+          "vi": "Tôi từng sống ở Huế (giờ không còn).",
+          "note": "Thói quen / tình trạng cũ."
+        },
+        {
+          "en": "She's used to working at night.",
+          "vi": "Cô ấy quen làm việc ban đêm rồi.",
+          "note": "Đã quen."
+        },
+        {
+          "en": "You'll get used to the food.",
+          "vi": "Rồi bạn sẽ quen với đồ ăn.",
+          "note": "Dần quen."
+        }
+      ],
+      "tip": "Câu hỏi và phủ định của *used to*: *Did you use to…? / I didn't use to…* (không có d)."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "I ___ play football every day when I was a kid.",
+      "options": [
+        "am used to",
+        "used to"
+      ],
+      "answer": 1,
+      "explain": "Thói quen cũ → used to + V."
+    },
+    {
+      "prompt": "He's used to ___ on the left.",
+      "options": [
+        "driving",
+        "drive"
+      ],
+      "answer": 0,
+      "explain": "Be used to + V-ing."
+    },
+    {
+      "prompt": "It took me a year to get used ___ the cold.",
+      "options": [
+        "with",
+        "to"
+      ],
+      "answer": 1,
+      "explain": "Get used to + danh từ."
+    },
+    {
+      "prompt": "Did you ___ live here?",
+      "options": [
+        "use to",
+        "used to"
+      ],
+      "answer": 0,
+      "explain": "Câu hỏi: Did you use to…?"
+    }
+  ],
+  "related": [
+    "would-used-to"
+  ]
+}

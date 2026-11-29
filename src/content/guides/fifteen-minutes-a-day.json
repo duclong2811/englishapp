@@ -1,0 +1,80 @@
+{
+  "id": "fifteen-minutes-a-day",
+  "category": "study",
+  "title": "Mỗi ngày 15 phút: học gì cho hiệu quả?",
+  "summary": "Một lịch học ngắn cho người bận rộn: 5 phút ôn từ, 5 phút ngữ pháp hoặc từ mới, 5 phút nghe và nói to. Đều đặn quan trọng hơn học nhiều.",
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "Lịch 15 phút",
+      "table": {
+        "head": [
+          "Phút",
+          "Việc",
+          "Trong app"
+        ],
+        "rows": [
+          [
+            "0–5",
+            "Ôn từ đến hạn",
+            "Ôn tập → Ôn ngay"
+          ],
+          [
+            "5–10",
+            "Một phần bài ngữ pháp hoặc một bộ từ mới",
+            "Hôm nay → Kế hoạch"
+          ],
+          [
+            "10–15",
+            "Nghe và nói to câu ví dụ",
+            "Luyện nói → Bài nói theo chủ đề"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Giữ thói quen",
+      "points": [
+        "Gắn với một việc cố định: sau bữa sáng, trên xe buýt, trước khi ngủ.",
+        "Đặt mục tiêu nhỏ đến mức không thể bỏ: một bộ từ hoặc một phần bài.",
+        "Thêm app ra màn hình chính điện thoại để mở bằng một chạm."
+      ],
+      "tip": "Ngày bận quá thì chỉ ôn 5 phút. Giữ chuỗi ngày học quan trọng hơn học dài."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Nên làm gì trong 5 phút đầu?",
+      "options": [
+        "Học bài ngữ pháp mới",
+        "Ôn từ đến hạn"
+      ],
+      "answer": 1,
+      "explain": "Ôn trước kẻo quên."
+    },
+    {
+      "prompt": "Ngày rất bận thì nên?",
+      "options": [
+        "Ôn 5 phút",
+        "Nghỉ hẳn"
+      ],
+      "answer": 0,
+      "explain": "Giữ thói quen."
+    },
+    {
+      "prompt": "Cách giữ thói quen tốt?",
+      "options": [
+        "Chờ khi có hứng",
+        "Gắn với một việc cố định mỗi ngày"
+      ],
+      "answer": 1,
+      "explain": "Gắn thói quen."
+    }
+  ]
+}

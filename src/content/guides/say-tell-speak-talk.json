@@ -1,0 +1,112 @@
+{
+  "id": "say-tell-speak-talk",
+  "category": "words",
+  "title": "Say, tell, speak hay talk?",
+  "summary": "Cùng nghĩa 'nói' nhưng khác cấu trúc: say something, tell someone something, speak a language, talk to/with someone about something.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 5,
+  "sections": [
+    {
+      "heading": "Cấu trúc của từng từ",
+      "table": {
+        "head": [
+          "Từ",
+          "Cấu trúc",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "say",
+            "say + điều gì (to sb)",
+            "*She said hello to me.*"
+          ],
+          [
+            "tell",
+            "tell + người + điều gì",
+            "*She told me the news.*"
+          ],
+          [
+            "speak",
+            "ngôn ngữ, phát biểu, trang trọng",
+            "*Do you speak English?*"
+          ],
+          [
+            "talk",
+            "trò chuyện (to/with sb, about sth)",
+            "*We talked about the trip.*"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cụm cố định với tell",
+      "points": [
+        "*tell the truth*, *tell a lie*, *tell a story*, *tell a joke*",
+        "*tell the difference*, *tell the time*"
+      ],
+      "examples": [
+        {
+          "en": "He told me that he was tired.",
+          "vi": "Anh ấy bảo tôi là anh ấy mệt.",
+          "note": "Tell + người."
+        },
+        {
+          "en": "He said that he was tired.",
+          "vi": "Anh ấy nói là anh ấy mệt.",
+          "note": "Say không cần người."
+        },
+        {
+          "en": "Can I talk to you for a minute?",
+          "vi": "Mình nói chuyện với bạn một chút được không?",
+          "note": "Talk to sb."
+        }
+      ],
+      "tip": "Không nói *say me*. Muốn nêu người nghe với say thì thêm to: *say something to me*."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "She ___ me a funny story.",
+      "options": [
+        "said",
+        "told",
+        "talked"
+      ],
+      "answer": 1,
+      "explain": "Tell + người + điều gì."
+    },
+    {
+      "prompt": "What did he ___ ?",
+      "options": [
+        "tell",
+        "talk",
+        "say"
+      ],
+      "answer": 2,
+      "explain": "Say + điều gì (không có người)."
+    },
+    {
+      "prompt": "How many languages do you ___ ?",
+      "options": [
+        "speak",
+        "talk",
+        "say"
+      ],
+      "answer": 0,
+      "explain": "Speak a language."
+    },
+    {
+      "prompt": "We ___ about our plans for hours.",
+      "options": [
+        "said",
+        "talked",
+        "told"
+      ],
+      "answer": 1,
+      "explain": "Talk about."
+    }
+  ]
+}

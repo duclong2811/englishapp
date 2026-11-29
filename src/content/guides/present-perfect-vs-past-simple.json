@@ -1,0 +1,124 @@
+{
+  "id": "present-perfect-vs-past-simple",
+  "category": "grammar",
+  "title": "Hiện tại hoàn thành hay quá khứ đơn?",
+  "summary": "Cặp thì người Việt nhầm nhiều nhất. Mẹo: có thời điểm cụ thể trong quá khứ thì dùng quá khứ đơn; còn liên quan đến bây giờ thì dùng hiện tại hoàn thành.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 5,
+  "sections": [
+    {
+      "heading": "Khác nhau ở đâu?",
+      "body": [
+        "Tiếng Việt chỉ cần nói *đã*. Tiếng Anh phải chọn: việc đó **gắn với một lúc đã qua** (quá khứ đơn) hay **còn liên quan đến bây giờ** (hiện tại hoàn thành)."
+      ],
+      "table": {
+        "head": [
+          "Quá khứ đơn",
+          "Hiện tại hoàn thành"
+        ],
+        "rows": [
+          [
+            "Thời điểm cụ thể: yesterday, last year, in 2020, ago",
+            "Không nói lúc nào: ever, never, already, yet, just"
+          ],
+          [
+            "Việc đã xong, chuyện cũ",
+            "Kết quả còn đến bây giờ"
+          ],
+          [
+            "*I lost my keys yesterday.*",
+            "*I've lost my keys.* (giờ vẫn chưa thấy)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ba câu hỏi để chọn đúng",
+      "points": [
+        "Câu có thời điểm quá khứ cụ thể không (yesterday, last week, ago, when I was young)? Có thì dùng **quá khứ đơn**.",
+        "Câu nói về **kinh nghiệm đến nay** (ever, never, three times)? Dùng **hiện tại hoàn thành**.",
+        "Câu có **for / since** và việc **vẫn đang tiếp diễn**? Dùng **hiện tại hoàn thành**."
+      ],
+      "examples": [
+        {
+          "en": "I visited Hue in 2019.",
+          "vi": "Tôi đã đến Huế năm 2019.",
+          "note": "Có năm cụ thể → quá khứ đơn."
+        },
+        {
+          "en": "I've been to Hue twice.",
+          "vi": "Tôi đã đến Huế hai lần.",
+          "note": "Kinh nghiệm đến nay → hiện tại hoàn thành."
+        },
+        {
+          "en": "She has worked here since 2020.",
+          "vi": "Cô ấy làm ở đây từ năm 2020.",
+          "note": "Đến giờ vẫn làm → hiện tại hoàn thành."
+        }
+      ]
+    },
+    {
+      "heading": "Lỗi hay gặp",
+      "examples": [
+        {
+          "en": "I have seen him yesterday. → I saw him yesterday.",
+          "vi": "Hôm qua tôi gặp anh ấy.",
+          "note": "Có yesterday thì không dùng have seen."
+        },
+        {
+          "en": "I live here for five years. → I have lived here for five years.",
+          "vi": "Tôi sống ở đây năm năm rồi.",
+          "note": "For + vẫn đang sống → have lived."
+        }
+      ],
+      "tip": "Hỏi *When…?* thì trả lời bằng quá khứ đơn: *When did you arrive? — I arrived at nine.* Không dùng *When have you arrived?*"
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "I ___ to Japan three times.",
+      "options": [
+        "have been",
+        "went",
+        "was"
+      ],
+      "answer": 0,
+      "explain": "Kinh nghiệm đến nay, không nói lúc nào → have been."
+    },
+    {
+      "prompt": "We ___ the film last night.",
+      "options": [
+        "have watched",
+        "watched"
+      ],
+      "answer": 1,
+      "explain": "Last night là thời điểm cụ thể → quá khứ đơn."
+    },
+    {
+      "prompt": "She ___ here since March.",
+      "options": [
+        "worked",
+        "works",
+        "has worked"
+      ],
+      "answer": 2,
+      "explain": "Since + vẫn đang làm → has worked."
+    },
+    {
+      "prompt": "When ___ you buy that phone?",
+      "options": [
+        "have",
+        "did"
+      ],
+      "answer": 1,
+      "explain": "When…? → quá khứ đơn."
+    }
+  ],
+  "related": [
+    "present-perfect-vs-past",
+    "present-perfect-experience"
+  ]
+}

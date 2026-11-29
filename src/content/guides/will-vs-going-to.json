@@ -1,0 +1,102 @@
+{
+  "id": "will-vs-going-to",
+  "category": "grammar",
+  "title": "Will hay be going to?",
+  "summary": "Cả hai đều nói tương lai nhưng khác lúc quyết định: be going to cho kế hoạch đã có, will cho quyết định ngay lúc nói, lời hứa và dự đoán.",
+  "levels": [
+    "A2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Quyết định từ trước hay ngay bây giờ?",
+      "table": {
+        "head": [
+          "be going to",
+          "will"
+        ],
+        "rows": [
+          [
+            "Kế hoạch đã quyết từ trước",
+            "Quyết định ngay lúc nói"
+          ],
+          [
+            "*I'm going to visit my parents this weekend.*",
+            "*The phone's ringing. I'll get it!*"
+          ],
+          [
+            "Dự đoán có dấu hiệu trước mắt",
+            "Dự đoán theo ý kiến"
+          ],
+          [
+            "*Look at the clouds. It's going to rain.*",
+            "*I think it will rain tomorrow.*"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Will còn dùng cho",
+      "points": [
+        "Lời hứa: *I'll call you tonight.*",
+        "Đề nghị giúp: *I'll carry that for you.*",
+        "Từ chối mạnh: *He won't listen to me.*"
+      ],
+      "examples": [
+        {
+          "en": "I'll help you with your homework.",
+          "vi": "Mình sẽ giúp bạn làm bài tập.",
+          "note": "Đề nghị giúp ngay lúc nói."
+        },
+        {
+          "en": "We're going to move to Da Nang next year.",
+          "vi": "Năm sau chúng tôi sẽ chuyển vào Đà Nẵng.",
+          "note": "Kế hoạch đã có."
+        }
+      ],
+      "tip": "Nếu bạn đã chuẩn bị (mua vé, xin nghỉ, hẹn trước) thì dùng *be going to* hoặc hiện tại tiếp diễn: *I'm flying to Hanoi on Friday.*"
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "A: We're out of milk. B: OK, I ___ buy some.",
+      "options": [
+        "'ll",
+        "'m going to"
+      ],
+      "answer": 0,
+      "explain": "Quyết định ngay lúc nói → will."
+    },
+    {
+      "prompt": "I've bought the tickets. We ___ see the concert on Friday.",
+      "options": [
+        "will",
+        "are going to"
+      ],
+      "answer": 1,
+      "explain": "Kế hoạch đã chuẩn bị → be going to."
+    },
+    {
+      "prompt": "Watch out! You ___ fall!",
+      "options": [
+        "are going to",
+        "will"
+      ],
+      "answer": 0,
+      "explain": "Dấu hiệu trước mắt → be going to."
+    },
+    {
+      "prompt": "I promise I ___ tell anyone.",
+      "options": [
+        "am not going to",
+        "won't"
+      ],
+      "answer": 1,
+      "explain": "Lời hứa → will / won't."
+    }
+  ],
+  "related": [
+    "will-vs-going-to",
+    "will-future"
+  ]
+}

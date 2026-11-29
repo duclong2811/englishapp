@@ -1,0 +1,110 @@
+{
+  "id": "in-on-at-time",
+  "category": "words",
+  "title": "In, on, at với thời gian",
+  "summary": "Mẹo hình tháp: at cho thời điểm nhỏ (giờ), on cho ngày, in cho khoảng lớn (tháng, năm, mùa, buổi).",
+  "levels": [
+    "A1",
+    "A2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "Từ nhỏ đến lớn",
+      "table": {
+        "head": [
+          "Giới từ",
+          "Dùng với",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "at",
+            "giờ, thời điểm",
+            "*at 7 o'clock, at noon, at night, at the weekend*"
+          ],
+          [
+            "on",
+            "ngày, thứ, ngày lễ cụ thể",
+            "*on Monday, on 2 September, on my birthday*"
+          ],
+          [
+            "in",
+            "tháng, năm, mùa, buổi, thế kỷ",
+            "*in May, in 2025, in summer, in the morning*"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Trường hợp đặc biệt",
+      "points": [
+        "*in the morning* nhưng *on Monday morning* (có thứ thì dùng on)",
+        "*at night* nhưng *in the evening*",
+        "Không dùng giới từ trước *this, next, last, every*: *next week, last year*"
+      ],
+      "examples": [
+        {
+          "en": "The class starts at eight.",
+          "vi": "Lớp bắt đầu lúc tám giờ.",
+          "note": "Giờ → at."
+        },
+        {
+          "en": "I was born on 12 May.",
+          "vi": "Tôi sinh ngày 12 tháng Năm.",
+          "note": "Ngày cụ thể → on."
+        },
+        {
+          "en": "We met in 2019.",
+          "vi": "Chúng tôi gặp nhau năm 2019.",
+          "note": "Năm → in."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "See you ___ Friday!",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer": 1,
+      "explain": "Thứ → on."
+    },
+    {
+      "prompt": "I usually study ___ the evening.",
+      "options": [
+        "on",
+        "at",
+        "in"
+      ],
+      "answer": 2,
+      "explain": "Buổi → in."
+    },
+    {
+      "prompt": "The shop closes ___ 9 p.m.",
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "answer": 0,
+      "explain": "Giờ → at."
+    },
+    {
+      "prompt": "We're going to Hue ___ next week.",
+      "options": [
+        "in",
+        "(không cần giới từ)",
+        "on"
+      ],
+      "answer": 1,
+      "explain": "Trước next không dùng giới từ."
+    }
+  ],
+  "related": [
+    "prepositions-time"
+  ]
+}

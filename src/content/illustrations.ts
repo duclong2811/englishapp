@@ -438,4 +438,10 @@ export const ILLUSTRATIONS: Partial<Record<string, string>> = {
   "concession": "handshake",
   "reporting-stance": "left-speech-bubble",
   "intensifiers": "fire",
+  // Cẩm nang categories
+  "guide-grammar": "balance-scale",
+  "guide-words": "input-latin-letters",
+  "guide-mistakes": "adhesive-bandage",
+  "guide-study": "light-bulb",
+  "guide-ielts": "graduation-cap",
 };

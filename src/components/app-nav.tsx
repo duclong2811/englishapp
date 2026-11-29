@@ -5,7 +5,15 @@ import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
 import { AccountLink } from "@/components/account/account-link";
 
-type NavItem = { href: string; label: string; icon: ReactNode; /** Other paths that belong to this item. */ also?: string[] };
+type NavItem = {
+  href: string;
+  label: string;
+  icon: ReactNode;
+  /** Other paths that belong to this item. */
+  also?: string[];
+  /** Sidebar only; on phones it sits in the top bar so the tab bar keeps five items. */
+  sidebarOnly?: boolean;
+};
 
 const iconProps = {
   width: 24,
@@ -73,6 +81,17 @@ export const NAV_ITEMS: NavItem[] = [
       </svg>
     ),
   },
+  {
+    href: "/guides",
+    label: "Cẩm nang",
+    sidebarOnly: true,
+    icon: (
+      <svg {...iconProps}>
+        <path d="M12 6.5C10 5 7 4.5 4 5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z" />
+        <path d="M12 6.5v14" />
+      </svg>
+    ),
+  },
 ];
 
 function isActive(pathname: string, item: NavItem) {
@@ -124,7 +143,22 @@ export function AppNav() {
         <Link href="/" className="inline-flex min-h-11 items-center text-lg font-semibold tracking-tight">
           Vở <span className="en ml-1.5 italic">tiếng Anh</span>
         </Link>
-        <AccountLink variant="topbar" />
+        <div className="flex items-center gap-1">
+          {NAV_ITEMS.filter((i) => i.sidebarOnly).map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              aria-label={item.label}
+              aria-current={isActive(pathname, item) ? "page" : undefined}
+              className={`inline-flex size-11 items-center justify-center rounded-full transition-colors focus-visible:outline-2 focus-visible:outline-accent ${
+                isActive(pathname, item) ? "bg-accent/10 text-accent" : "text-ink-soft hover:text-ink"
+              }`}
+            >
+              {item.icon}
+            </Link>
+          ))}
+          <AccountLink variant="topbar" />
+        </div>
       </header>
 
       {/* Mobile bottom tab bar */}
@@ -133,7 +167,7 @@ export function AppNav() {
         className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-sheet/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
       >
         <ul className="mx-auto grid max-w-md grid-cols-5">
-          {NAV_ITEMS.map((item) => {
+          {NAV_ITEMS.filter((i) => !i.sidebarOnly).map((item) => {
             const active = isActive(pathname, item);
             return (
               <li key={item.href}>

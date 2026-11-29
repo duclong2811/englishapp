@@ -1,0 +1,118 @@
+{
+  "id": "vietnamese-common-mistakes",
+  "category": "mistakes",
+  "title": "10 lỗi người Việt hay mắc khi nói tiếng Anh",
+  "summary": "Những lỗi xuất phát từ thói quen tiếng Việt: bỏ âm cuối, quên s số nhiều, I am agree, thiếu động từ to be, dùng sai 'very like'… và cách sửa.",
+  "levels": [
+    "A1",
+    "A2",
+    "B1"
+  ],
+  "minutes": 6,
+  "sections": [
+    {
+      "heading": "Lỗi phát âm",
+      "points": [
+        "**Bỏ âm cuối**: *five* nghe thành *fi*, *rice* thành *rai*. Tiếng Việt ít âm cuối nên ta hay nuốt. Tập đọc chậm, bật rõ âm cuối /s/ /t/ /k/ /v/.",
+        "**Quên s số nhiều và s của ngôi thứ ba**: *two book*, *she like*. Khi nói, cố ý kéo dài âm /s/ một chút.",
+        "**Không nối âm**: đọc rời từng chữ như tiếng Việt. Tiếng Anh nối: *an apple* → /ə‿næpəl/."
+      ]
+    },
+    {
+      "heading": "Lỗi ngữ pháp",
+      "table": {
+        "head": [
+          "Sai",
+          "Đúng",
+          "Vì sao"
+        ],
+        "rows": [
+          [
+            "I am agree.",
+            "I agree.",
+            "Agree là động từ, không cần am."
+          ],
+          [
+            "She very beautiful.",
+            "She is very beautiful.",
+            "Tiếng Anh cần động từ to be."
+          ],
+          [
+            "I very like it.",
+            "I really like it. / I like it very much.",
+            "Very không đứng trước động từ."
+          ],
+          [
+            "He has 20 years old.",
+            "He is 20 years old.",
+            "Tuổi dùng be, không dùng have."
+          ],
+          [
+            "I'm boring.",
+            "I'm bored.",
+            "Boring = gây chán; bored = thấy chán."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Lỗi cách nói",
+      "examples": [
+        {
+          "en": "Did you eat yet? → Have you eaten yet?",
+          "vi": "Bạn ăn chưa?",
+          "note": "Yet thường đi với hiện tại hoàn thành."
+        },
+        {
+          "en": "Open the light. → Turn on the light.",
+          "vi": "Bật đèn lên.",
+          "note": "Dịch từng chữ 'mở đèn' là sai."
+        },
+        {
+          "en": "I go to school by foot. → I go to school on foot.",
+          "vi": "Tôi đi bộ đến trường.",
+          "note": "On foot là cụm cố định."
+        }
+      ],
+      "tip": "Ghi âm mình nói 1 phút mỗi ngày rồi nghe lại. Bạn sẽ tự nhận ra mình nuốt âm cuối ở đâu."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Câu nào đúng?",
+      "options": [
+        "I agree with you.",
+        "I am agree with you."
+      ],
+      "answer": 0,
+      "explain": "Agree là động từ."
+    },
+    {
+      "prompt": "Câu nào đúng?",
+      "options": [
+        "My brother has 25 years old.",
+        "My brother is 25 years old."
+      ],
+      "answer": 1,
+      "explain": "Tuổi dùng be."
+    },
+    {
+      "prompt": "The film was so long. I was very ___.",
+      "options": [
+        "bored",
+        "boring"
+      ],
+      "answer": 0,
+      "explain": "Cảm thấy chán → bored."
+    },
+    {
+      "prompt": "Please ___ the TV.",
+      "options": [
+        "open",
+        "turn on"
+      ],
+      "answer": 1,
+      "explain": "Turn on the TV."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "make-vs-do",
+  "category": "words",
+  "title": "Make hay do?",
+  "summary": "Cả hai đều là 'làm'. Quy tắc nhanh: make là tạo ra cái gì đó, do là thực hiện công việc, hoạt động; còn lại học theo cụm.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Quy tắc nhanh",
+      "table": {
+        "head": [
+          "make: tạo ra",
+          "do: thực hiện"
+        ],
+        "rows": [
+          [
+            "make a cake, make coffee",
+            "do the dishes, do the laundry"
+          ],
+          [
+            "make a mistake, make a decision",
+            "do homework, do exercise"
+          ],
+          [
+            "make a plan, make money",
+            "do your best, do business"
+          ],
+          [
+            "make a phone call, make noise",
+            "do a favor, do research"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cụm phải học thuộc",
+      "points": [
+        "*make friends* (kết bạn), *make progress* (tiến bộ), *make an effort* (cố gắng)",
+        "*do someone a favor* (giúp ai), *do damage* (gây hại), *do well* (làm tốt)"
+      ],
+      "examples": [
+        {
+          "en": "I made a lot of mistakes in the test.",
+          "vi": "Tôi mắc nhiều lỗi trong bài kiểm tra.",
+          "note": "Make a mistake, không nói do a mistake."
+        },
+        {
+          "en": "Could you do me a favor?",
+          "vi": "Bạn giúp mình một việc được không?",
+          "note": "Do a favor."
+        }
+      ],
+      "tip": "Không chắc thì nghĩ: sau khi làm xong, có **vật mới xuất hiện** không? Có → make. Không → do."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Don't worry, everyone ___ mistakes.",
+      "options": [
+        "makes",
+        "does"
+      ],
+      "answer": 0,
+      "explain": "Make a mistake."
+    },
+    {
+      "prompt": "I need to ___ my homework.",
+      "options": [
+        "make",
+        "do"
+      ],
+      "answer": 1,
+      "explain": "Do homework."
+    },
+    {
+      "prompt": "She ___ a big decision last week.",
+      "options": [
+        "made",
+        "did"
+      ],
+      "answer": 0,
+      "explain": "Make a decision."
+    },
+    {
+      "prompt": "Can you ___ me a favor?",
+      "options": [
+        "make",
+        "do"
+      ],
+      "answer": 1,
+      "explain": "Do someone a favor."
+    }
+  ]
+}

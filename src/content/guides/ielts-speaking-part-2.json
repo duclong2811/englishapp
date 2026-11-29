@@ -1,0 +1,89 @@
+{
+  "id": "ielts-speaking-part-2",
+  "category": "ielts",
+  "title": "IELTS Speaking Part 2: nói 2 phút không bí",
+  "summary": "Cách dùng 1 phút chuẩn bị, ghi chú theo khung và nói đủ 2 phút về một chủ đề trên thẻ đề; kèm câu mở đầu và cách kéo dài ý tự nhiên.",
+  "levels": [
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "band": "5.0–7.5",
+  "minutes": 6,
+  "sections": [
+    {
+      "heading": "Phần thi diễn ra thế nào",
+      "body": [
+        "Giám khảo đưa bạn một **thẻ đề** (ví dụ: *Describe a place you like to visit*) với 3–4 gợi ý. Bạn có **1 phút** ghi chú rồi nói **1–2 phút**. Sau đó giám khảo có thể hỏi thêm 1–2 câu ngắn."
+      ]
+    },
+    {
+      "heading": "Ghi chú trong 1 phút",
+      "points": [
+        "Ghi **từ khóa**, không viết câu.",
+        "Theo khung: **What / Where / When / Who / Why** + **cảm xúc**.",
+        "Ghi sẵn 2–3 từ vựng hay bạn muốn dùng."
+      ],
+      "examples": [
+        {
+          "en": "I'd like to talk about a small café near my house.",
+          "vi": "Tôi muốn kể về một quán cà phê nhỏ gần nhà.",
+          "note": "Câu mở đầu đơn giản, rõ ràng."
+        },
+        {
+          "en": "What I love most about it is the quiet atmosphere.",
+          "vi": "Điều tôi thích nhất là không khí yên tĩnh.",
+          "note": "Câu chẻ (C1) để nhấn mạnh."
+        },
+        {
+          "en": "I've been going there since I was a student.",
+          "vi": "Tôi đến đó từ hồi còn là sinh viên.",
+          "note": "Hiện tại hoàn thành tiếp diễn."
+        }
+      ]
+    },
+    {
+      "heading": "Nói đủ 2 phút",
+      "points": [
+        "Với mỗi gợi ý: nói **ý chính + lý do + ví dụ hoặc kỷ niệm**.",
+        "Dùng câu nối: *Another thing is…*, *On top of that…*, *What's more…*.",
+        "Kết bằng cảm xúc: *That's why it means so much to me.*"
+      ],
+      "tip": "Luyện bằng điện thoại: bấm giờ 2 phút, ghi âm, nghe lại và đếm số lần ngập ngừng. Trong app, dùng mục Nói tự do để luyện phản xạ."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Bạn có bao lâu để chuẩn bị Part 2?",
+      "options": [
+        "1 phút",
+        "5 phút",
+        "Không có"
+      ],
+      "answer": 0,
+      "explain": "1 phút ghi chú."
+    },
+    {
+      "prompt": "Nên ghi chú thế nào?",
+      "options": [
+        "Từ khóa theo khung",
+        "Viết cả câu hoàn chỉnh"
+      ],
+      "answer": 0,
+      "explain": "Từ khóa giúp nói tự nhiên."
+    },
+    {
+      "prompt": "Hết ý trước 2 phút thì nên?",
+      "options": [
+        "Dừng lại và im lặng",
+        "Kể thêm ví dụ, kỷ niệm, cảm xúc"
+      ],
+      "answer": 1,
+      "explain": "Ý + lý do + ví dụ."
+    }
+  ],
+  "related": [
+    "present-perfect-continuous",
+    "cleft-sentences"
+  ]
+}

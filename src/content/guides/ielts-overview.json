@@ -1,0 +1,121 @@
+{
+  "id": "ielts-overview",
+  "category": "ielts",
+  "title": "IELTS gồm những gì? Cấp độ nào đạt band mấy?",
+  "summary": "Tổng quan bốn phần thi Nghe, Đọc, Viết, Nói; thời gian, số câu và cách quy đổi tương đối giữa cấp độ CEFR trong app và band IELTS.",
+  "levels": [
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "band": "4.0–8.0",
+  "minutes": 6,
+  "sections": [
+    {
+      "heading": "Bốn phần thi",
+      "table": {
+        "head": [
+          "Phần",
+          "Thời gian",
+          "Nội dung"
+        ],
+        "rows": [
+          [
+            "Listening",
+            "khoảng 30 phút",
+            "4 phần, 40 câu, nghe một lần"
+          ],
+          [
+            "Reading",
+            "60 phút",
+            "3 bài đọc, 40 câu (Academic hoặc General Training)"
+          ],
+          [
+            "Writing",
+            "60 phút",
+            "Task 1 (150 từ) và Task 2 (250 từ)"
+          ],
+          [
+            "Speaking",
+            "11–14 phút",
+            "3 phần, nói trực tiếp với giám khảo"
+          ]
+        ]
+      },
+      "body": [
+        "Bài viết này do app tự soạn để định hướng, **không phải tài liệu chính thức**. Hãy kiểm tra thông tin mới nhất trên trang của đơn vị tổ chức thi trước khi đăng ký."
+      ]
+    },
+    {
+      "heading": "Cấp độ trong app và band IELTS",
+      "body": [
+        "Quy đổi dưới đây chỉ mang tính tương đối, để bạn biết nên học cấp nào cho mục tiêu của mình."
+      ],
+      "table": {
+        "head": [
+          "Cấp độ",
+          "Band IELTS tương đối"
+        ],
+        "rows": [
+          [
+            "B1",
+            "4.0–5.0"
+          ],
+          [
+            "B2",
+            "5.5–6.5"
+          ],
+          [
+            "C1",
+            "7.0–8.0"
+          ],
+          [
+            "C2",
+            "8.5–9.0"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Lộ trình gợi ý",
+      "points": [
+        "Mục tiêu **5.5–6.5**: học hết B1 và B2 trong app (ngữ pháp, từ vựng, viết, nói).",
+        "Mục tiêu **7.0+**: thêm C1, đặc biệt các bài văn phong và lập luận.",
+        "Từ 2–3 tháng trước khi thi: luyện đề và kỹ năng làm bài trong mục này."
+      ],
+      "tip": "Band được tính trung bình bốn kỹ năng. Kỹ năng yếu nhất thường kéo điểm xuống, hãy dành thêm thời gian cho nó."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Phần Writing có mấy task?",
+      "options": [
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Task 1 và Task 2."
+    },
+    {
+      "prompt": "Listening có bao nhiêu câu?",
+      "options": [
+        "40",
+        "60",
+        "20"
+      ],
+      "answer": 0,
+      "explain": "4 phần, 40 câu."
+    },
+    {
+      "prompt": "Mục tiêu 6.5 nên học đến cấp nào trong app?",
+      "options": [
+        "A2",
+        "B2",
+        "C2"
+      ],
+      "answer": 1,
+      "explain": "B2 tương đối 5.5–6.5."
+    }
+  ]
+}

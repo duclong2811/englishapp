@@ -17,3 +17,5 @@ Any change that calls an AI model (new feature, model, prompt or limit) must fol
 When asked to write vocabulary (B1 and above), follow `docs/vocab-brief.md` exactly: one batch of 100 words per file from `npm run vocab:next -- <LEVEL> 100`, register the file in `src/content/vocab/vi/index.ts`, keep `npm test` green, work on your own branch and open a pull request into `ccr-2f80a8be-hdts76`. Do not edit A1/A2 content, `words.json`, tests or app code.
 
 When asked to add pictures to vocabulary words, follow `docs/word-image-brief.md` exactly: edit only `src/content/vocab/word-images.json` and add SVGs to `public/word-images/` with `npm run images -- fetch`.
+
+When asked to write Cẩm nang guides (tips, grammar comparisons, IELTS skills), follow `docs/guide-brief.md` exactly: edit only `src/content/guides/<id>.json` and `src/content/guides/index.ts`.
