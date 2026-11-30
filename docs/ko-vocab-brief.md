@@ -65,6 +65,8 @@ Do not edit `base.json`, `hanja.json`, the tests, the tools or app code. Do not 
 5. Spacing (띄어쓰기) must be correct. End with `.`, `?` or `!`.
 6. The Vietnamese translation is natural Vietnamese, not word for word, and ends with punctuation.
 7. Particles must be right: 은/는, 이/가, 을/를 change with the final consonant.
+8. **Match the register of the word.** Words that are informal by nature (나, 너, 걔, 얘, 야) take a casual 반말 sentence (나는 먼저 갈게.), never 해요체: "나는 … 가요" mixes two levels and sounds wrong. Honorific words (계시다, 드시다, 어머니) take an honorific sentence.
+9. **Conjunctions and linking adverbs** (그리고, 그래서, 그러나, 하지만, 그런데) need the sentence they link from: write two short sentences (비가 와요. 그래서 집에 있어요.).
 
 ## Quality
 
