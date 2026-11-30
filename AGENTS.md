@@ -21,3 +21,5 @@ When asked to add pictures to vocabulary words, follow `docs/word-image-brief.md
 When asked to write Cẩm nang guides (tips, grammar comparisons, IELTS skills), follow `docs/guide-brief.md` exactly: edit only `src/content/guides/<id>.json` and `src/content/guides/index.ts`.
 
 When asked to write Korean vocabulary, follow `docs/ko-vocab-brief.md` exactly: one batch of 100 words per file from `npm run ko:vocab:next -- <A|B|C> 100`, register it in `src/content/ko/vocab/vi/index.ts`, keep `npm test` green, work on your own branch and open a pull request into `ccr-2f80a8be-hdts76`. Do not edit `base.json`, `hanja.json`, tests, tools or app code.
+
+When asked to rewrite Korean grammar lessons, follow `docs/ko-grammar-brief.md` exactly: one unit per pull request in `src/content/ko/grammar/full/unit<N>.ts`, registered in `src/content/ko/grammar/full/index.ts`; keep `npm test` green and do not edit the short lessons, tests or app code.
