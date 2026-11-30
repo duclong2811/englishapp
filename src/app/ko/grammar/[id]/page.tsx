@@ -5,6 +5,8 @@ import { Explain, Marked, plain } from "@/components/grammar/rich-text";
 import { KoGrammarPractice } from "@/components/ko/ko-grammar-practice";
 import { KoreanVoiceNote, KoSpeakButton } from "@/components/ko/ko-speak";
 import { getKoGrammarLesson, KO_GRAMMAR_LESSONS } from "@/content/ko/grammar/beginner";
+import { getKoFullLesson } from "@/content/ko/grammar/full";
+import { KoLessonView } from "@/components/ko/ko-lesson-view";
 
 export function generateStaticParams() {
   return KO_GRAMMAR_LESSONS.map((l) => ({ id: l.id }));
@@ -21,6 +23,22 @@ export default async function KoGrammarLessonPage({ params }: PageProps<"/ko/gra
   const i = KO_GRAMMAR_LESSONS.indexOf(lesson);
   const nextLesson = KO_GRAMMAR_LESSONS[i + 1];
   const next = nextLesson ? { href: `/ko/grammar/${nextLesson.id}`, title: nextLesson.title } : null;
+
+  const full = getKoFullLesson(lesson.id);
+  if (full) {
+    const level = i < 16 ? "Sơ cấp 1" : "Sơ cấp 2";
+    return (
+      <div className="mx-auto max-w-[42rem]">
+        <Link href="/ko/grammar" className="back-link">
+          Ngữ pháp
+        </Link>
+        <div className="mt-3">
+          <KoreanVoiceNote />
+        </div>
+        <KoLessonView lesson={full} kicker={`${level} · Bài ${i + 1}`} next={nextLesson ? { id: nextLesson.id, title: nextLesson.title } : null} />
+      </div>
+    );
+  }
 
   return (
     <article className="mx-auto max-w-[42rem]">

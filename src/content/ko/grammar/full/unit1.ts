@@ -1,0 +1,233 @@
+// Korean grammar in the English lesson format (src/lib/grammar/schema.ts): the `en` fields hold
+// Korean text. [[…]] marks the grammar point. Level "A1" stands for Sơ cấp 1 (TOPIK 1).
+
+import type { GrammarLesson } from "@/lib/grammar/schema";
+
+export const UNIT_1: GrammarLesson[] = [
+  {
+    id: "imnida",
+    level: "A1",
+    title: "N입니다: là (trang trọng)",
+    summary: "Nói \"tôi là…\", \"đây là…\" theo cách trang trọng, và hỏi lại bằng 입니까?",
+    dialogue: [
+      { who: "A", en: "안녕하세요. 저는 김민수[[입니다]].", vi: "Xin chào. Tôi là Kim Minsu." },
+      { who: "B", en: "안녕하세요. 저는 응우옌 란[[입니다]].", vi: "Xin chào. Tôi là Nguyễn Lan." },
+      { who: "A", en: "란 씨는 학생[[입니까]]?", vi: "Chị Lan là sinh viên phải không?" },
+      { who: "B", en: "아니요, 회사원[[입니다]].", vi: "Không, tôi là nhân viên công ty." },
+      { who: "B", en: "민수 씨는 선생님[[입니까]]?", vi: "Anh Minsu là giáo viên phải không?" },
+      { who: "A", en: "네, 한국어 선생님[[입니다]].", vi: "Vâng, tôi là giáo viên tiếng Hàn." },
+    ],
+    sections: [
+      {
+        part: "입니다",
+        heading: "N + 입니다: là",
+        rule: "**Danh từ + 입니다** nghĩa là \"là\". Viết **liền** với danh từ, đọc là **[임니다]**.",
+        formula: [{ label: "Khẳng định", text: "N + 입니다" }],
+        signals: [],
+        body: ["Dùng khi giới thiệu **trang trọng**: phỏng vấn, phát biểu, nói với người lạ."],
+        examples: [
+          { en: "저는 [[학생입니다]].", vi: "Tôi là học sinh.", why: "Giới thiệu nghề nghiệp một cách trang trọng." },
+          { en: "이것은 [[책입니다]].", vi: "Đây là quyển sách.", why: "Giới thiệu đồ vật: 이것은 = cái này." },
+          { en: "김민수[[입니다]].", vi: "Tôi là Kim Minsu.", why: "Tự giới thiệu chỉ cần tên + 입니다." },
+        ],
+        check: { prompt: "저는 베트남 사람___.", options: ["입니다", "입니까"], answer: 0, explain: "Câu khẳng định: 입니다." },
+      },
+      {
+        part: "입니까?",
+        heading: "N + 입니까?: có phải là… không?",
+        rule: "Đổi 입니다 thành **입니까?** để hỏi. Trả lời bằng **네** (vâng) hoặc **아니요** (không).",
+        formula: [
+          { label: "Câu hỏi", text: "N + 입니까?" },
+          { label: "Trả lời", text: "네 / 아니요, N + 입니다" },
+        ],
+        signals: ["네", "아니요"],
+        body: [],
+        examples: [
+          { en: "선생님[[입니까]]?", vi: "Anh là giáo viên phải không ạ?", why: "Hỏi trang trọng: đổi đuôi thành 입니까." },
+          { en: "네, 선생님[[입니다]].", vi: "Vâng, tôi là giáo viên.", why: "Trả lời đồng ý: 네 + 입니다." },
+        ],
+        check: { prompt: "학생___?", options: ["입니다", "입니까"], answer: 1, explain: "Câu hỏi trang trọng: 입니까?" },
+      },
+      {
+        part: "Khi nào dùng",
+        heading: "입니다 dùng ở đâu?",
+        rule: "**입니다** nghe trang trọng. Đời thường người Hàn hay nói **이에요/예요** (bài 3).",
+        formula: [],
+        signals: ["phỏng vấn", "phát biểu", "tin tức"],
+        body: [],
+        examples: [
+          { en: "저는 하노이에서 온 마이[[입니다]].", vi: "Tôi là Mai, đến từ Hà Nội.", why: "Câu mở đầu khi giới thiệu trước lớp." },
+          { en: "오늘 발표자는 저[[입니다]].", vi: "Người thuyết trình hôm nay là tôi.", why: "Phát biểu, thuyết trình: dùng 입니다." },
+        ],
+        check: {
+          prompt: "Phỏng vấn xin việc, bạn tự giới thiệu. Câu nào hợp nhất?",
+          options: ["저는 투안입니다.", "나는 투안이야.", "투안이에요?"],
+          answer: 0,
+          explain: "Tình huống trang trọng: 입니다.",
+        },
+      },
+    ],
+    mistakes: [
+      { wrong: "베트남 사람입니다? (câu hỏi)", right: "베트남 사람입니까?", why: "Câu hỏi trang trọng phải đổi đuôi thành 입니까, không chỉ lên giọng." },
+      { wrong: "저는 학생 입니다.", right: "저는 학생입니다.", why: "입니다 viết liền với danh từ." },
+      { wrong: "학생입니까.", right: "학생입니까?", why: "입니까 là câu hỏi, kết thúc bằng dấu hỏi." },
+    ],
+    exercises: [
+      { type: "choice", prompt: "저는 베트남 사람___.", options: ["입니다", "입니까"], answer: 0, explain: "Câu khẳng định: 입니다." },
+      { type: "choice", prompt: "학생___?", options: ["입니다", "입니까"], answer: 1, explain: "Câu hỏi trang trọng: 입니까?" },
+      { type: "choice", prompt: "이것은 가방___.", options: ["입니까", "입니다"], answer: 1, explain: "Giới thiệu đồ vật: 가방입니다." },
+      { type: "choice", prompt: "입니다 đọc thế nào?", options: ["[임니다]", "[입니다]", "[인니다]"], answer: 0, explain: "ㅂ trước ㄴ đọc thành ㅁ: [임니다].", optionsLang: "vi" },
+      { type: "choice", prompt: "Người ta hỏi 의사입니까? Bạn là bác sĩ. Trả lời thế nào?", options: ["아니요, 의사입니다.", "네, 의사입니다.", "네, 의사입니까?"], answer: 1, explain: "네 = vâng; câu trả lời dùng 입니다." },
+      { type: "fill", prompt: "저는 회사원___.", hint: "là (trang trọng)", answers: ["입니다"], explain: "Danh từ + 입니다." },
+      { type: "fill", prompt: "선생님___?", hint: "phải không (trang trọng)", answers: ["입니까"], explain: "Câu hỏi: 입니까?" },
+      { type: "order", vi: "Tôi là người Việt Nam.", words: ["저는", "베트남", "사람입니다."], alternatives: [], explain: "저는 + danh từ + 입니다." },
+      { type: "order", vi: "Đây là quyển sách tiếng Hàn.", words: ["이것은", "한국어", "책입니다."], alternatives: [] },
+      { type: "fix", sentence: "란 씨는 학생입니다? (câu hỏi)", answers: ["란 씨는 학생입니까?"], explain: "Câu hỏi trang trọng: 입니까." },
+      { type: "translate", vi: "Tôi là nhân viên công ty.", answers: ["저는 회사원입니다.", "회사원입니다."], explain: "회사원 = nhân viên công ty." },
+    ],
+  },
+  {
+    id: "topic-eun-neun",
+    level: "A1",
+    title: "은/는: trợ từ chủ đề",
+    summary: "Đánh dấu \"nói về ai, về cái gì\": 저는, 이름은. Chọn 은 hay 는 theo phụ âm cuối.",
+    dialogue: [
+      { who: "A", en: "제 이름[[은]] 마이입니다.", vi: "Tên tôi là Mai." },
+      { who: "B", en: "제 이름[[은]] 준호입니다.", vi: "Tên tôi là Junho." },
+      { who: "A", en: "저[[는]] 베트남 사람입니다.", vi: "Tôi là người Việt Nam." },
+      { who: "B", en: "저[[는]] 한국 사람입니다.", vi: "Tôi là người Hàn Quốc." },
+      { who: "A", en: "이 사람[[은]] 누구입니까?", vi: "Người này là ai vậy?" },
+      { who: "B", en: "제 동생입니다. 동생[[은]] 대학생입니다.", vi: "Em tôi đấy. Em tôi là sinh viên." },
+    ],
+    sections: [
+      {
+        part: "은 hay 는",
+        heading: "Danh từ + 은/는",
+        rule: "Chữ cuối **có phụ âm cuối** (batchim) → **은**. **Không có** → **는**.",
+        formula: [
+          { label: "Có phụ âm cuối", text: "N + 은" },
+          { label: "Không có", text: "N + 는" },
+        ],
+        signals: [],
+        body: ["**은/는** nêu **chủ đề** của câu: \"còn về…, thì…\". Tiếng Việt không có từ tương ứng, thường không dịch."],
+        table: {
+          head: ["Chữ cuối", "Trợ từ", "Ví dụ"],
+          rows: [
+            ["Có phụ âm cuối", "은", "이름은, 선생님은, 동생은"],
+            ["Không có", "는", "저는, 친구는, 아버지는"],
+          ],
+        },
+        examples: [
+          { en: "제 이름[[은]] 마이입니다.", vi: "Tên tôi là Mai.", why: "이름 kết thúc bằng ㅁ → 은." },
+          { en: "제 친구[[는]] 의사입니다.", vi: "Bạn tôi là bác sĩ.", why: "친구 kết thúc bằng nguyên âm → 는." },
+        ],
+        check: { prompt: "제 이름___ 투안입니다.", options: ["은", "는"], answer: 0, explain: "이름 có phụ âm cuối → 은." },
+      },
+      {
+        part: "Đối chiếu",
+        heading: "Tôi thì…, còn em tôi thì…",
+        rule: "은/는 còn dùng để **đối chiếu** hai người, hai vật.",
+        formula: [{ text: "A은/는 …. B은/는 …." }],
+        signals: [],
+        body: [],
+        examples: [
+          { en: "저[[는]] 회사원입니다. 동생[[은]] 대학생입니다.", vi: "Tôi là nhân viên công ty, còn em tôi là sinh viên.", why: "Hai người được đặt cạnh nhau để so sánh." },
+          { en: "이것[[은]] 제 책입니다. 저것[[은]] 친구 책입니다.", vi: "Cái này là sách của tôi, còn cái kia là sách của bạn.", why: "Đối chiếu hai vật." },
+        ],
+        check: { prompt: "저___ 학생입니다.", options: ["은", "는"], answer: 1, explain: "저 không có phụ âm cuối → 는." },
+      },
+    ],
+    mistakes: [
+      { wrong: "제 이름는 마이입니다.", right: "제 이름은 마이입니다.", why: "이름 kết thúc bằng ㅁ (có phụ âm cuối) nên dùng 은." },
+      { wrong: "저은 학생입니다.", right: "저는 학생입니다.", why: "저 không có phụ âm cuối nên dùng 는." },
+      { wrong: "선생님는 한국 사람입니다.", right: "선생님은 한국 사람입니다.", why: "님 có phụ âm cuối nên dùng 은." },
+    ],
+    exercises: [
+      { type: "choice", prompt: "제 친구___ 의사입니다.", options: ["은", "는"], answer: 1, explain: "친구 không có phụ âm cuối → 는." },
+      { type: "choice", prompt: "선생님___ 한국 사람입니다.", options: ["은", "는"], answer: 0, explain: "님 có phụ âm cuối → 은." },
+      { type: "choice", prompt: "이것___ 볼펜입니다.", options: ["는", "은"], answer: 1, explain: "것 có phụ âm cuối → 은." },
+      { type: "choice", prompt: "아버지___ 선생님입니다.", options: ["는", "은"], answer: 0, explain: "지 không có phụ âm cuối → 는." },
+      { type: "choice", prompt: "Câu nào có nghĩa \"Tôi là nhân viên, còn em tôi là sinh viên\"?", options: ["저는 대학생입니다. 동생은 회사원입니다.", "저는 회사원입니다. 동생은 대학생입니다."], answer: 1, explain: "저는 → tôi thì; 동생은 → còn em tôi thì." },
+      { type: "fill", prompt: "동생___ 대학생입니다.", hint: "trợ từ chủ đề", answers: ["은"], explain: "생 có phụ âm cuối → 은." },
+      { type: "fill", prompt: "제 친구___ 한국 사람입니다.", hint: "trợ từ chủ đề", answers: ["는"], explain: "구 không có phụ âm cuối → 는." },
+      { type: "order", vi: "Bạn tôi là người Hàn Quốc.", words: ["제 친구는", "한국", "사람입니다."], alternatives: [] },
+      { type: "order", vi: "Tên tôi là Lan.", words: ["제", "이름은", "란입니다."], alternatives: [] },
+      { type: "fix", sentence: "제 이름는 투안입니다.", answers: ["제 이름은 투안입니다."], explain: "이름 có phụ âm cuối → 은." },
+      { type: "translate", vi: "Tôi là học sinh.", answers: ["저는 학생입니다.", "저는 학생이에요."], explain: "저 + 는, 학생 + 입니다." },
+    ],
+  },
+  {
+    id: "ieyo-yeyo",
+    level: "A1",
+    title: "이에요/예요 và 이/가 아니에요",
+    summary: "Cách nói \"là\" và \"không phải là\" lịch sự, dùng hằng ngày.",
+    dialogue: [
+      { who: "A", en: "이거 커피[[예요]]?", vi: "Cái này là cà phê à?" },
+      { who: "B", en: "아니요, 커피[[가 아니에요]]. 녹차[[예요]].", vi: "Không, không phải cà phê. Là trà xanh." },
+      { who: "A", en: "아, 그래요? 이 가방은 누구 거[[예요]]?", vi: "À, vậy à? Cái túi này của ai thế?" },
+      { who: "B", en: "제 가방[[이에요]].", vi: "Túi của tôi đấy." },
+      { who: "A", en: "민수 씨는 학생[[이에요]]?", vi: "Anh Minsu là sinh viên à?" },
+      { who: "B", en: "아니요, 학생[[이 아니에요]]. 회사원[[이에요]].", vi: "Không, anh ấy không phải sinh viên. Anh ấy là nhân viên công ty." },
+    ],
+    sections: [
+      {
+        part: "이에요/예요",
+        heading: "N + 이에요/예요: là (lịch sự)",
+        rule: "Có phụ âm cuối → **이에요**. Không có → **예요**. Câu hỏi giữ nguyên, chỉ lên giọng.",
+        formula: [
+          { label: "Có phụ âm cuối", text: "N + 이에요" },
+          { label: "Không có", text: "N + 예요" },
+        ],
+        signals: [],
+        body: ["**이에요/예요** cũng nghĩa là \"là\" nhưng **mềm hơn** 입니다, dùng nhiều nhất trong đời sống."],
+        examples: [
+          { en: "저는 [[학생이에요]].", vi: "Tôi là học sinh.", why: "생 có phụ âm cuối → 이에요." },
+          { en: "제 이름은 [[민수예요]].", vi: "Tên tôi là Minsu.", why: "수 không có phụ âm cuối → 예요." },
+          { en: "이거 [[커피예요]]?", vi: "Cái này là cà phê à?", why: "Câu hỏi: giữ nguyên đuôi, thêm dấu hỏi." },
+        ],
+        check: { prompt: "저는 학생___.", options: ["이에요", "예요"], answer: 0, explain: "생 có phụ âm cuối → 이에요." },
+      },
+      {
+        part: "아니에요",
+        heading: "N + 이/가 아니에요: không phải là",
+        rule: "Phủ định của \"là\": **N이 아니에요** (có phụ âm cuối), **N가 아니에요** (không có).",
+        formula: [
+          { label: "Có phụ âm cuối", text: "N + 이 아니에요" },
+          { label: "Không có", text: "N + 가 아니에요" },
+        ],
+        signals: [],
+        body: [],
+        table: {
+          head: ["", "Có phụ âm cuối", "Không có"],
+          rows: [
+            ["Là", "학생이에요", "의사예요"],
+            ["Không phải là", "학생이 아니에요", "의사가 아니에요"],
+          ],
+        },
+        examples: [
+          { en: "저는 [[의사가 아니에요]].", vi: "Tôi không phải là bác sĩ.", why: "사 không có phụ âm cuối → 가 아니에요." },
+          { en: "이건 제 [[책이 아니에요]].", vi: "Cái này không phải sách của tôi.", why: "책 có phụ âm cuối → 이 아니에요." },
+        ],
+        check: { prompt: "저는 의사___ 아니에요.", options: ["이", "가"], answer: 1, explain: "사 không có phụ âm cuối → 가 아니에요." },
+      },
+    ],
+    mistakes: [
+      { wrong: "저는 학생예요.", right: "저는 학생이에요.", why: "생 có phụ âm cuối nên dùng 이에요." },
+      { wrong: "저는 의사이 아니에요.", right: "저는 의사가 아니에요.", why: "사 không có phụ âm cuối nên dùng 가." },
+      { wrong: "저는 한국 사람이 없어요.", right: "저는 한국 사람이 아니에요.", why: "\"Không phải là\" dùng 아니에요; 없어요 là \"không có\"." },
+    ],
+    exercises: [
+      { type: "choice", prompt: "제 이름은 민수___.", options: ["이에요", "예요"], answer: 1, explain: "수 không có phụ âm cuối → 예요." },
+      { type: "choice", prompt: "이것은 사과___.", options: ["이에요", "예요"], answer: 1, explain: "과 không có phụ âm cuối → 예요." },
+      { type: "choice", prompt: "저 사람은 선생님___.", options: ["이에요", "예요"], answer: 0, explain: "님 có phụ âm cuối → 이에요." },
+      { type: "choice", prompt: "이것은 제 책___ 아니에요.", options: ["가", "이"], answer: 1, explain: "책 có phụ âm cuối → 이 아니에요." },
+      { type: "choice", prompt: "Câu nào lịch sự, dùng hằng ngày?", options: ["학생입니다.", "학생이에요.", "학생이야."], answer: 1, explain: "이에요/예요 lịch sự hằng ngày; 입니다 trang trọng; 이야 thân mật." },
+      { type: "fill", prompt: "여기는 학교___.", hint: "là (lịch sự)", answers: ["예요"], explain: "교 không có phụ âm cuối → 예요." },
+      { type: "fill", prompt: "저는 회사원___.", hint: "là (lịch sự)", answers: ["이에요"], explain: "원 có phụ âm cuối → 이에요." },
+      { type: "order", vi: "Tôi không phải là bác sĩ.", words: ["저는", "의사가", "아니에요."], alternatives: [] },
+      { type: "order", vi: "Đây là cà phê của tôi.", words: ["이건", "제", "커피예요."], alternatives: [], explain: "이건 = 이것은 (cái này); 커피 + 예요 viết liền." },
+      { type: "fix", sentence: "저는 한국 사람이 없어요. (không phải là)", answers: ["저는 한국 사람이 아니에요."], explain: "Không phải là: 이/가 아니에요." },
+      { type: "translate", vi: "Tên tôi là Lan.", answers: ["제 이름은 란이에요.", "제 이름은 란입니다."], explain: "란 có phụ âm cuối → 이에요." },
+    ],
+  },
+];

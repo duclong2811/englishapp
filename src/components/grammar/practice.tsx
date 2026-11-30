@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { SpeakButton } from "@/components/speak-button";
-import { closest, isRight } from "@/lib/grammar/check";
+import { useStudyLang } from "@/components/study-lang";
 import type { Exercise } from "@/lib/grammar/schema";
 import { SkillCard } from "@/components/tests/skill-card";
 import { isSkill, type TestExercise } from "@/lib/tests/skills";
@@ -14,9 +13,9 @@ export type Outcome = { index: number; right: boolean; /** What the learner gave
 const primary =
   "inline-flex min-h-12 items-center justify-center rounded-full bg-accent px-6 font-semibold text-accent-ink transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-50";
 const chip =
-  "en inline-flex min-h-11 items-center rounded-xl border border-line bg-sheet px-3 text-lg transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
+  "inline-flex min-h-11 items-center rounded-xl border border-line bg-sheet px-3 text-lg transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 const field =
-  "en w-full min-h-12 rounded-xl border border-line bg-sheet px-4 text-lg placeholder:font-sans placeholder:text-base placeholder:text-ink-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
+  "w-full min-h-12 rounded-xl border border-line bg-sheet px-4 text-lg placeholder:font-sans placeholder:text-base placeholder:text-ink-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 
 const TITLE: Record<Exercise["type"], string> = {
   choice: "Chọn đáp án đúng",
@@ -111,6 +110,7 @@ function Card({
   onChecked: (right: boolean, detail?: string) => void;
   onNext: () => void;
 }) {
+  const L = useStudyLang();
   const [checked, setChecked] = useState<null | { right: boolean; given: string }>(null);
   const [choice, setChoice] = useState<number | null>(null);
   const [text, setText] = useState(ex.type === "fix" ? ex.sentence : "");
@@ -118,7 +118,7 @@ function Card({
   const nextRef = useRef<HTMLButtonElement>(null);
   const titleRef = useRef<HTMLHeadingElement>(null);
   /** Gap questions are typed (writing the form helps it stick); the options are shown as hints. */
-  const typedGap = ex.type === "choice" && ex.prompt.includes("___");
+  const typedGap = ex.type === "choice" && ex.prompt.includes("___") && L.typeGaps;
 
   const pool = useMemo(() => {
     if (ex.type !== "order") return [];
@@ -155,7 +155,7 @@ function Card({
 
   function check() {
     if (!ready || checked) return;
-    const right = ex.type === "choice" && !typedGap ? choice === ex.answer : isRight(given, answersOf(ex));
+    const right = ex.type === "choice" && !typedGap ? choice === ex.answer : L.isRight(given, answersOf(ex));
     setChecked({ right, given });
     onChecked(right);
   }
@@ -174,16 +174,16 @@ function Card({
         e.preventDefault();
         if (k.checked) k.next();
         else k.check();
-      } else if (ex.type === "choice" && !ex.prompt.includes("___") && !k.checked && /^[1-4]$/.test(e.key) && !(e.target instanceof HTMLInputElement)) {
+      } else if (ex.type === "choice" && !typedGap && !k.checked && /^[1-4]$/.test(e.key) && !(e.target instanceof HTMLInputElement)) {
         const i = Number(e.key) - 1;
         if (i < ex.options.length) setChoice(i);
       }
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [ex]);
+  }, [ex, typedGap]);
 
-  const best = checked && !checked.right && (ex.type !== "choice" || typedGap) ? closest(checked.given, answersOf(ex)) : null;
+  const best = checked && !checked.right && (ex.type !== "choice" || typedGap) ? L.closest(checked.given, answersOf(ex)) : null;
   const rightAnswer = ex.type === "choice" ? ex.options[ex.answer] : answersOf(ex)[0];
   const explain = "explain" in ex ? ex.explain : undefined;
 
@@ -212,7 +212,7 @@ function Card({
 
         {"audio" in ex && ex.audio ? (
           <div className="mt-4">
-            <SpeakButton text={ex.audio} label="Nghe" />
+            <L.Speak text={ex.audio} label="Nghe" />
           </div>
         ) : null}
 
@@ -224,7 +224,7 @@ function Card({
               {ex.options.map((o, i) => (
                 <span key={o}>
                   {i > 0 ? " / " : ""}
-                  <span className="en text-base text-ink">{o}</span>
+                  <span className={`${L.cls} text-base text-ink`}>{o}</span>
                 </span>
               ))}
             </p>
@@ -233,7 +233,7 @@ function Card({
 
         {ex.type === "choice" && !typedGap ? (
           <>
-            <p className="mt-3 text-xl font-medium text-pretty">{ex.prompt}</p>
+            <p className={`mt-3 text-pretty ${ex.prompt.includes("___") ? `${L.cls} text-2xl` : "text-xl font-medium"}`}>{ex.prompt}</p>
             <ul className="mt-5 grid gap-2">
               {ex.options.map((o, i) => {
                 const state = checked ? (i === ex.answer ? "right" : i === choice ? "wrong" : "") : "";
@@ -244,7 +244,7 @@ function Card({
                       disabled={!!checked}
                       aria-pressed={choice === i}
                       onClick={() => setChoice(i)}
-                      className={`${ex.optionsLang === "vi" ? "" : "en "}flex min-h-12 w-full items-center gap-3 rounded-xl border px-4 py-2 text-left text-lg transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
+                      className={`${ex.optionsLang === "vi" ? "" : `${L.cls} `}flex min-h-12 w-full items-center gap-3 rounded-xl border px-4 py-2 text-left text-lg transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
                         state === "right"
                           ? "border-correct bg-correct/10"
                           : state === "wrong"
@@ -284,7 +284,7 @@ function Card({
                   type="button"
                   disabled={!!checked}
                   onClick={() => setPicked((p) => p.filter((x) => x !== i))}
-                  className={`${chip} border-accent`}
+                  className={`${chip} ${L.cls} border-accent`}
                   aria-label={`Bỏ từ ${ex.words[i]}`}
                 >
                   {ex.words[i]}
@@ -294,11 +294,11 @@ function Card({
             <div className="mt-4 flex flex-wrap gap-2">
               {pool.map(({ w, i }) =>
                 picked.includes(i) ? (
-                  <span key={i} className={`${chip} invisible`} aria-hidden>
+                  <span key={i} className={`${chip} ${L.cls} invisible`} aria-hidden>
                     {w}
                   </span>
                 ) : (
-                  <button key={i} type="button" disabled={!!checked} onClick={() => setPicked((p) => [...p, i])} className={chip}>
+                  <button key={i} type="button" disabled={!!checked} onClick={() => setPicked((p) => [...p, i])} className={`${chip} ${L.cls}`}>
                     {w}
                   </button>
                 ),
@@ -310,7 +310,7 @@ function Card({
         {ex.type === "fix" || ex.type === "translate" ? (
           <>
             {ex.type === "fix" ? (
-              <p className="en mt-3 text-2xl text-mistake line-through decoration-2">{ex.sentence}</p>
+              <p className={`${L.cls} mt-3 text-2xl text-mistake line-through decoration-2`}>{ex.sentence}</p>
             ) : (
               <p className="mt-3 text-xl font-medium text-pretty">{ex.vi}</p>
             )}
@@ -328,9 +328,9 @@ function Card({
                 spellCheck={false}
                 enterKeyHint="done"
                 placeholder={ex.type === "translate" ? "Gõ hoặc bấm micro để nói" : undefined}
-                className={field}
+                className={`${field} ${L.cls}`}
               />
-              {ex.type === "translate" ? <MicButton disabled={!!checked} onText={setText} /> : null}
+              {ex.type === "translate" && L.mic ? <MicButton disabled={!!checked} onText={setText} /> : null}
             </div>
           </>
         ) : null}
@@ -353,7 +353,7 @@ function Card({
             {!checked.right ? (
               <p className="mt-1 flex flex-wrap items-center gap-2">
                 <span className="text-sm text-ink-soft">Đáp án:</span>
-                <span className={`${ex.type === "choice" && ex.optionsLang === "vi" ? "" : "en "}text-lg`}>
+                <span className={`${ex.type === "choice" && ex.optionsLang === "vi" ? "" : `${L.cls} `}text-lg`}>
                   {best
                     ? best.result.words.map((w, k) => (
                         <span key={k}>
@@ -363,7 +363,7 @@ function Card({
                       ))
                     : rightAnswer}
                 </span>
-                {ex.type === "choice" && ex.optionsLang === "vi" ? null : <SpeakButton text={plain(best ? best.answer : rightAnswer)} compact />}
+                {ex.type === "choice" && ex.optionsLang === "vi" ? null : <L.Speak text={plain(best ? best.answer : rightAnswer)} compact />}
               </p>
             ) : null}
             {explain ? <p className="mt-2 text-pretty">{explain}</p> : null}
@@ -395,9 +395,10 @@ function Gap({
   onChange: (v: string) => void;
   disabled: boolean;
 }) {
+  const L = useStudyLang();
   const [before, after] = prompt.split("___");
   return (
-    <p className="en mt-4 text-2xl leading-loose text-pretty">
+    <p className={`${L.cls} mt-4 text-2xl leading-loose text-pretty`}>
       {before}
       <label className="sr-only" htmlFor="gap">
         Từ cần điền
@@ -412,7 +413,7 @@ function Gap({
         autoCorrect="off"
         spellCheck={false}
         enterKeyHint="done"
-        className="en mx-1 inline-block min-h-11 w-[8.5ch] rounded-lg border-b-2 border-accent bg-sheet px-2 text-center text-2xl focus-visible:outline-2 focus-visible:outline-accent"
+        className={`${L.cls} mx-1 inline-block min-h-11 w-[8.5ch] rounded-lg border-b-2 border-accent bg-sheet px-2 text-center text-2xl focus-visible:outline-2 focus-visible:outline-accent`}
       />
       {after}
       {hint ? <span className="ml-2 font-sans text-base text-ink-soft">({hint})</span> : null}

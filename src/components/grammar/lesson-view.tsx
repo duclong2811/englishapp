@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { SpeakButton } from "@/components/speak-button";
+import { useStudyLang } from "@/components/study-lang";
 import { grammarScores } from "@/lib/grammar/progress";
 import type { GrammarLesson } from "@/lib/grammar/schema";
 import { Practice, type Outcome } from "./practice";
@@ -19,10 +19,13 @@ export function LessonView({
   lesson,
   kicker,
   next,
+  scores = grammarScores,
 }: {
   lesson: GrammarLesson;
   kicker: string;
   next: { id: string; title: string } | null;
+  /** Where the best score is saved (one store per language). */
+  scores?: { save: (id: string, score: number) => void };
 }) {
   const [mode, setMode] = useState<Mode>({ kind: "learn" });
   const [page, setPage] = useState(0);
@@ -37,7 +40,7 @@ export function LessonView({
   function finish(order: number[], outcomes: Outcome[], firstRound: boolean) {
     if (firstRound) {
       const right = outcomes.filter((o) => o.right).length;
-      grammarScores.save(lesson.id, Math.round((right / outcomes.length) * 100));
+      scores.save(lesson.id, Math.round((right / outcomes.length) * 100));
     }
     go({ kind: "done", outcomes, order });
   }
@@ -235,6 +238,7 @@ function Steps({
 }
 
 function Dialogue({ lesson }: { lesson: GrammarLesson }) {
+  const L = useStudyLang();
   return (
     <section aria-labelledby="dialogue-heading" className="oli rounded-2xl border border-line p-5 sm:p-8">
       <h2 id="dialogue-heading" className="text-sm font-medium text-ink-soft">
@@ -252,12 +256,12 @@ function Dialogue({ lesson }: { lesson: GrammarLesson }) {
               {d.who}
             </span>
             <div className="min-w-0 flex-1">
-              <p className="en text-lg leading-relaxed text-pretty sm:text-xl" lang="en">
+              <p className={`${L.cls} text-lg leading-relaxed text-pretty sm:text-xl`} lang={L.lang}>
                 <Marked text={d.en} />
               </p>
               <p className="text-sm text-ink-soft text-pretty">{d.vi}</p>
             </div>
-            <SpeakButton text={plain(d.en)} compact />
+            <L.Speak text={plain(d.en)} compact />
           </li>
         ))}
       </ol>
@@ -266,6 +270,7 @@ function Dialogue({ lesson }: { lesson: GrammarLesson }) {
 }
 
 function SectionView({ section: s }: { section: GrammarLesson["sections"][number] }) {
+  const L = useStudyLang();
   return (
     <section aria-labelledby="section-heading">
       <h2 id="section-heading" className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
@@ -286,7 +291,7 @@ function SectionView({ section: s }: { section: GrammarLesson["sections"][number
           <p className="text-sm font-medium text-ink-soft">Dấu hiệu nhận biết</p>
           <ul className="mt-2 flex flex-wrap gap-2">
             {s.signals.map((w) => (
-              <li key={w} lang="en" className="en rounded-full border border-accent/30 bg-accent/5 px-3 py-1 text-base">
+              <li key={w} lang={L.lang} className={`${L.cls} rounded-full border border-accent/30 bg-accent/5 px-3 py-1 text-base`}>
                 {w}
               </li>
             ))}
@@ -331,7 +336,7 @@ function SectionView({ section: s }: { section: GrammarLesson["sections"][number
             {s.examples.map((e, k) => (
               <li key={k} className="flex items-start gap-3 p-4">
                 <div className="min-w-0 flex-1">
-                  <p className="en text-xl leading-snug text-pretty" lang="en">
+                  <p className={`${L.cls} text-xl leading-snug text-pretty`} lang={L.lang}>
                     <Marked text={e.en} />
                   </p>
                   <p className="mt-0.5 text-ink-soft text-pretty">{e.vi}</p>
@@ -342,7 +347,7 @@ function SectionView({ section: s }: { section: GrammarLesson["sections"][number
                     </p>
                   ) : null}
                 </div>
-                <SpeakButton text={plain(e.en)} compact />
+                <L.Speak text={plain(e.en)} compact />
               </li>
             ))}
           </ul>
@@ -417,13 +422,14 @@ function Formula({ lines }: { lines: { label?: string; text: string }[] }) {
 }
 
 function QuickCheck({ check }: { check: { prompt: string; options: string[]; answer: number; explain: string } }) {
+  const L = useStudyLang();
   const [picked, setPicked] = useState<number | null>(null);
   const done = picked !== null;
   const right = picked === check.answer;
   return (
     <div className="mt-8 rounded-2xl border-2 border-dashed border-accent/40 p-4 sm:p-5">
       <p className="text-sm font-semibold text-accent">Thử ngay</p>
-      <p className={`mt-1 text-pretty ${check.prompt.includes("___") ? "en text-xl" : "text-lg font-medium"}`}>{check.prompt}</p>
+      <p className={`mt-1 text-pretty ${check.prompt.includes("___") ? `${L.cls} text-xl` : "text-lg font-medium"}`}>{check.prompt}</p>
       <div className="mt-3 flex flex-col gap-2 sm:flex-row sm:flex-wrap">
         {check.options.map((o, i) => (
           <button
@@ -431,7 +437,7 @@ function QuickCheck({ check }: { check: { prompt: string; options: string[]; ans
             type="button"
             disabled={done}
             onClick={() => setPicked(i)}
-            className={`en min-h-11 rounded-xl border px-4 text-left text-lg transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
+            className={`${L.cls} min-h-11 rounded-xl border px-4 text-left text-lg transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
               done && i === check.answer
                 ? "border-correct bg-correct/10"
                 : done && i === picked
@@ -456,6 +462,7 @@ function QuickCheck({ check }: { check: { prompt: string; options: string[]; ans
 }
 
 function Summary({ lesson }: { lesson: GrammarLesson }) {
+  const L = useStudyLang();
   const rules = lesson.sections.filter((s) => s.rule);
   return (
     <section aria-labelledby="summary-heading">
@@ -478,8 +485,9 @@ function Summary({ lesson }: { lesson: GrammarLesson }) {
           </li>
         ))}
       </ol>
+      {L.cards ? (
       <Link
-        href={`/lessons/${lesson.id}/cards`}
+        href={`${L.lessonsPath}/${lesson.id}/cards`}
         className="mt-4 flex min-h-14 items-center justify-between gap-3 rounded-xl border border-line bg-sheet px-4 py-3 font-medium transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
       >
         <span>
@@ -488,11 +496,13 @@ function Summary({ lesson }: { lesson: GrammarLesson }) {
         </span>
         <span aria-hidden="true" className="text-accent">→</span>
       </Link>
+      ) : null}
     </section>
   );
 }
 
 function Mistakes({ lesson }: { lesson: GrammarLesson }) {
+  const L = useStudyLang();
   return (
     <section aria-labelledby="mistakes-heading">
       <h2 id="mistakes-heading" className="text-2xl font-semibold">
@@ -501,11 +511,11 @@ function Mistakes({ lesson }: { lesson: GrammarLesson }) {
       <ul className="mt-4 space-y-3">
         {lesson.mistakes.map((m, i) => (
           <li key={i} className="rounded-xl border border-line bg-sheet p-4">
-            <p className="en text-lg text-mistake line-through decoration-2" lang="en">
+            <p className={`${L.cls} text-lg text-mistake line-through decoration-2`} lang={L.lang}>
               <span className="sr-only">Sai: </span>
               {m.wrong}
             </p>
-            <p className="en text-lg font-medium text-correct" lang="en">
+            <p className={`${L.cls} text-lg font-medium text-correct`} lang={L.lang}>
               <span className="sr-only">Đúng: </span>
               {m.right}
             </p>
@@ -532,6 +542,7 @@ function Results({
   onRestart: () => void;
   onReview: () => void;
 }) {
+  const L = useStudyLang();
   const right = outcomes.filter((o) => o.right).length;
   const wrong = outcomes.filter((o) => !o.right).map((o) => o.index);
   const pct = Math.round((right / outcomes.length) * 100);
@@ -557,7 +568,7 @@ function Results({
               Làm lại {wrong.length} câu sai
             </button>
           ) : next ? (
-            <Link href={`/lessons/${next.id}`} className={primary}>
+            <Link href={`${L.lessonsPath}/${next.id}`} className={primary}>
               Bài tiếp theo
             </Link>
           ) : null}
@@ -585,7 +596,7 @@ function Results({
               return (
                 <li key={i} className="rounded-xl border border-line bg-sheet p-4">
                   <p className="text-sm text-ink-soft text-pretty">{q}</p>
-                  <p className="en mt-1 text-lg text-correct" lang="en">
+                  <p className={`${L.cls} mt-1 text-lg text-correct`} lang={L.lang}>
                     {a}
                   </p>
                 </li>
@@ -596,7 +607,7 @@ function Results({
       ) : null}
       {next && wrong.length ? (
         <p className="mt-6">
-          <Link href={`/lessons/${next.id}`} className="font-medium text-accent underline-offset-4 hover:underline">
+          <Link href={`${L.lessonsPath}/${next.id}`} className="font-medium text-accent underline-offset-4 hover:underline">
             Sang bài tiếp theo: {next.title}
           </Link>
         </p>
