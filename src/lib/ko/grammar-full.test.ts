@@ -83,3 +83,18 @@ function pairFor(answer: string): string[] {
   const pairs = [["은", "는"], ["이", "가"], ["을", "를"], ["과", "와"], ["이에요", "예요"], ["이었어요", "였어요"], ["이고", "고"], ["이지만", "지만"]];
   return pairs.find((p) => p.includes(answer)) ?? [];
 }
+
+describe("Korean grammar illustrations", () => {
+  it("has a picture for every unit and lesson, and the file exists", async () => {
+    const { ILLUSTRATIONS } = await import("@/content/illustrations");
+    const { KO_GRAMMAR_UNITS } = await import("@/content/ko/grammar/beginner");
+    const { existsSync } = await import("node:fs");
+    for (const u of KO_GRAMMAR_UNITS) {
+      for (const key of [`ko-unit-${u.id}`, ...u.lessons.map((l) => `ko-${l.id}`)]) {
+        const name = ILLUSTRATIONS[key];
+        expect(name, key).toBeTruthy();
+        expect(existsSync(`public/illustrations/${name}.svg`), key).toBe(true);
+      }
+    }
+  });
+});
