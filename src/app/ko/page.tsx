@@ -13,7 +13,7 @@ const SINO = [
 ];
 
 const STEPS = [
-  { title: "Từ vựng và ngữ pháp TOPIK I", body: "Từ cấp 1–2 kèm âm Hán Việt khi có, trợ từ, đuôi câu lịch sự 해요, ôn tập ngắt quãng như phần tiếng Anh." },
+  { title: "Từ vựng sơ cấp", body: "925 từ kèm âm Hán Việt khi có, cách đọc thực tế và câu ví dụ, đang được soạn theo từng đợt. Sau đó có ôn tập ngắt quãng như phần tiếng Anh." },
   { title: "Nghe, nói và kiểm tra", body: "Câu mẫu có cách đọc thực tế, luyện nói, bài kiểm tra theo cấp và Cẩm nang cho người Việt." },
 ];
 
@@ -22,7 +22,7 @@ export default function KoreanHome() {
     <>
       <PageHeading
         title="Tiếng Hàn"
-        intro="Bắt đầu với bảng chữ Hangul. Từ vựng và ngữ pháp TOPIK đang được soạn. Tiến độ học tiếng Hàn được lưu riêng, không ảnh hưởng phần tiếng Anh."
+        intro="Bắt đầu với bảng chữ Hangul, rồi học ngữ pháp sơ cấp. Từ vựng đang được soạn. Tiến độ học tiếng Hàn được lưu riêng, không ảnh hưởng phần tiếng Anh."
       />
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
@@ -53,6 +53,13 @@ export default function KoreanHome() {
           >
             <span className="font-semibold text-accent">Bắt đầu: bảng chữ Hangul →</span>
             <span className="text-sm text-ink-soft">7 bài ngắn, học vài buổi là đọc được.</span>
+          </Link>
+          <Link
+            href="/ko/grammar"
+            className="flex flex-col gap-1 rounded-xl border border-line bg-sheet px-4 py-4 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
+            <span className="font-semibold">Ngữ pháp sơ cấp →</span>
+            <span className="text-sm text-ink-soft">16 bài: trợ từ, đuôi câu, quá khứ, phủ định, số đếm.</span>
           </Link>
           <div className="rounded-xl border border-line bg-sheet px-4 py-3">
             <p className="text-sm font-semibold">Cấp độ</p>
