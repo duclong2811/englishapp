@@ -4,6 +4,8 @@ import type { HangulLesson } from "@/content/ko/hangul";
 import { compose, decompose } from "./hangul";
 
 export type HangulQuestion = {
+  /** Word id the question is about (vocabulary practice), to record what was missed. */
+  id?: string;
   /** Vietnamese instruction. */
   prompt: string;
   /** What to look at (Korean or letters), shown large. */
