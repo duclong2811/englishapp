@@ -1,12 +1,31 @@
 // How learning progress from two devices is combined. Used by the browser and
 // by the server, so a sync never loses what either side learned.
 
+import { DEFAULT_LANG, LANG_CODES, storageKey } from "@/lib/langs";
+
+/** Learning stores, one set per language (English keys as is, others prefixed "<lang>:"). */
+const LEARNING_KEYS = ["vocab:srs:v1", "grammar:a1:v1", "speak:lessons:v1", "tests:scores:v1", "tests:seen:v1"] as const;
+/** Settings shared by every language. */
+const SHARED_KEYS = ["prefs:v1"] as const;
+type BaseKey = (typeof LEARNING_KEYS)[number] | (typeof SHARED_KEYS)[number];
+
 /** localStorage keys that follow the learner's account. */
-export const SYNC_KEYS = ["vocab:srs:v1", "grammar:a1:v1", "speak:lessons:v1", "tests:scores:v1", "tests:seen:v1", "prefs:v1"] as const;
-export type SyncKey = (typeof SYNC_KEYS)[number];
+export const SYNC_KEYS: readonly string[] = [
+  ...LEARNING_KEYS,
+  ...SHARED_KEYS,
+  ...LANG_CODES.filter((l) => l !== DEFAULT_LANG).flatMap((l) => LEARNING_KEYS.map((k) => storageKey(l, k))),
+];
+export type SyncKey = string;
 
 export function isSyncKey(key: string): key is SyncKey {
-  return (SYNC_KEYS as readonly string[]).includes(key);
+  return SYNC_KEYS.includes(key);
+}
+
+/** "ko:vocab:srs:v1" → "vocab:srs:v1". */
+function baseKey(key: string): BaseKey {
+  const i = key.indexOf(":");
+  const prefix = key.slice(0, i);
+  return ((LANG_CODES as string[]).includes(prefix) ? key.slice(i + 1) : key) as BaseKey;
 }
 
 type Obj = Record<string, unknown>;
@@ -78,12 +97,13 @@ function latest(a: Obj, b: Obj) {
 export function mergeValues(key: SyncKey, a: string | null | undefined, b: string | null | undefined): string {
   const pa = parse(a);
   const pb = parse(b);
+  const base = baseKey(key);
   const merged =
-    key === "vocab:srs:v1"
+    base === "vocab:srs:v1"
       ? mergeSrs(pa, pb)
-      : key === "tests:seen:v1"
+      : base === "tests:seen:v1"
         ? mergeSeen(pa, pb)
-        : key === "prefs:v1"
+        : base === "prefs:v1"
           ? latest(pa, pb)
           : mergeScores(pa, pb);
   return JSON.stringify(merged);

@@ -4,6 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
 import { AccountLink } from "@/components/account/account-link";
+import { LanguageSwitcher } from "@/components/language-switcher";
+import { LANGS, langFromPath, type LangCode } from "@/lib/langs";
 
 type NavItem = {
   href: string;
@@ -94,27 +96,58 @@ export const NAV_ITEMS: NavItem[] = [
   },
 ];
 
+/** Korean is being built: only its overview page exists so far. */
+const KO_NAV: NavItem[] = [
+  {
+    href: "/ko",
+    label: "Tổng quan",
+    icon: (
+      <svg {...iconProps}>
+        <path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z" />
+      </svg>
+    ),
+  },
+];
+
+const NAV_BY_LANG: Record<LangCode, NavItem[]> = { en: NAV_ITEMS, ko: KO_NAV };
+
+function Brand({ lang }: { lang: LangCode }) {
+  const name = LANGS[lang].name;
+  return (
+    <>
+      <span>Vở</span>
+      <span className="en ml-[0.3em] italic">{name[0].toLowerCase() + name.slice(1)}</span>
+    </>
+  );
+}
+
 function isActive(pathname: string, item: NavItem) {
-  if (item.href === "/") return pathname === "/";
+  if (item.href === "/" || item.href === "/ko") return pathname === item.href;
   return [item.href, ...(item.also ?? [])].some((p) => pathname.startsWith(p));
 }
 
 export function AppNav() {
   const pathname = usePathname();
+  const lang = langFromPath(pathname);
+  const items = NAV_BY_LANG[lang];
+  const home = LANGS[lang].home;
 
   return (
     <>
       {/* Desktop sidebar */}
       <aside className="hidden border-r border-line bg-sheet lg:sticky lg:top-0 lg:flex lg:h-dvh lg:flex-col lg:px-4 lg:py-8">
         <Link
-          href="/"
-          className="mb-10 rounded-md px-3 text-xl font-semibold tracking-tight focus-visible:outline-2 focus-visible:outline-accent"
+          href={home}
+          className="mb-4 rounded-md px-3 text-xl font-semibold tracking-tight focus-visible:outline-2 focus-visible:outline-accent"
         >
-          Vở <span className="en italic">tiếng Anh</span>
+          <Brand lang={lang} />
         </Link>
+        <div className="mb-8">
+          <LanguageSwitcher />
+        </div>
         <nav aria-label="Điều hướng chính">
           <ul className="flex flex-col gap-1">
-            {NAV_ITEMS.map((item) => {
+            {items.map((item) => {
               const active = isActive(pathname, item);
               return (
                 <li key={item.href}>
@@ -140,11 +173,12 @@ export function AppNav() {
 
       {/* Mobile top bar */}
       <header className="sticky top-0 z-30 flex items-center justify-between gap-3 border-b border-line bg-paper/90 px-4 pb-1.5 pt-[calc(0.375rem+env(safe-area-inset-top))] backdrop-blur lg:hidden">
-        <Link href="/" className="inline-flex min-h-11 items-center text-lg font-semibold tracking-tight">
-          Vở <span className="en ml-1.5 italic">tiếng Anh</span>
+        <Link href={home} className="inline-flex min-h-11 items-center text-lg font-semibold tracking-tight">
+          <Brand lang={lang} />
         </Link>
         <div className="flex items-center gap-1">
-          {NAV_ITEMS.filter((i) => i.sidebarOnly).map((item) => (
+          <LanguageSwitcher compact />
+          {items.filter((i) => i.sidebarOnly).map((item) => (
             <Link
               key={item.href}
               href={item.href}
@@ -161,13 +195,14 @@ export function AppNav() {
         </div>
       </header>
 
-      {/* Mobile bottom tab bar */}
+      {/* Mobile bottom tab bar (hidden while a language has a single page) */}
       <nav
+        hidden={items.length < 2}
         aria-label="Điều hướng chính"
         className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-sheet/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
       >
         <ul className="mx-auto grid max-w-md grid-cols-5">
-          {NAV_ITEMS.filter((i) => !i.sidebarOnly).map((item) => {
+          {items.filter((i) => !i.sidebarOnly).map((item) => {
             const active = isActive(pathname, item);
             return (
               <li key={item.href}>

@@ -28,7 +28,7 @@ Dùng lại được gần như nguyên vẹn: tài khoản, đồng bộ tiến
 
 | Giai đoạn | Việc |
 |---|---|
-| 0. Khung | Chọn ngôn ngữ, đường dẫn theo ngôn ngữ, tách tiến độ học theo ngôn ngữ, font, link cũ tự chuyển sang link mới |
+| 0. Khung (**xong**) | Chọn ngôn ngữ, tiếng Hàn ở `/ko`, tách tiến độ theo ngôn ngữ, font chữ Hàn. Tiếng Anh giữ nguyên đường dẫn. Chi tiết và nguồn dữ liệu: `docs/multilingual.md` |
 | 1. Hangul | Nguyên âm, phụ âm, ghép chữ, batchim, quy tắc biến âm, luyện nghe và nhìn |
 | 2. TOPIK I | Từ vựng và ngữ pháp cấp 1–2, GPT soạn theo brief, Claude duyệt |
 | 3. Kỹ năng | Nghe, nói, kiểm tra, Cẩm nang tiếng Hàn |

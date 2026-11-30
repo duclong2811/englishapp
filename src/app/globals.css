@@ -68,6 +68,12 @@ body {
   font-optical-sizing: auto;
 }
 
+/* Korean study material: a Hangul face (loaded on Korean pages only), UI face as fallback. */
+.ko {
+  font-family: var(--font-noto-kr), var(--font-sans);
+  word-break: keep-all;
+}
+
 /* Vở ô li: fine 4-line grid with a stronger line every big square.
    Used once per screen, for the current task. */
 .oli {
