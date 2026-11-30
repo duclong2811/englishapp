@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { checkKoBatch, syllableKey } from "./vocab-check";
-import { hanjaReadings, hanVietExtra, koBaseById, koBase, koBatches } from "./vocab";
+import { hanjaReadings, hanVietExtra, KO_SET_SIZE, koBaseById, koBase, koBatches, koSets, koWords } from "./vocab";
 import type { KoBatch } from "./vocab-schema";
 
 describe("Korean base list", () => {
@@ -82,5 +82,14 @@ describe("the batch checker", () => {
     expect(syllableKey("hoà")).toBe(syllableKey("hòa"));
     expect(syllableKey("Quốc")).toBe(syllableKey("quốc"));
     expect(syllableKey("học")).not.toBe(syllableKey("hộc"));
+  });
+});
+
+describe("Korean learning sets", () => {
+  it.each(["A", "B", "C"] as const)("split grade %s into sets of ten covering every written word once", (grade) => {
+    const sets = koSets(grade);
+    const ids = sets.flat().map((w) => w.id);
+    expect(ids).toEqual(koWords(grade).map((w) => w.id));
+    for (const set of sets.slice(0, -1)) expect(set).toHaveLength(KO_SET_SIZE);
   });
 });

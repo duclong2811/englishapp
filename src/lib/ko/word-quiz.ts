@@ -20,7 +20,8 @@ function choice(answer: string, pool: string[]) {
   return { options, answer: options.indexOf(answer) };
 }
 
-export function buildWordQuiz(words: QuizWord[], canListen: boolean, size = 10): HangulQuestion[] {
+/** `words`: the words to ask about; `pool`: words to take wrong options from (defaults to `words`). */
+export function buildWordQuiz(words: QuizWord[], canListen: boolean, size = 10, pool: QuizWord[] = words): HangulQuestion[] {
   const picked = shuffle(words).slice(0, size);
   const kinds = canListen ? ["meaning", "word", "listen"] : ["meaning", "word"];
   const out: HangulQuestion[] = [];
@@ -28,13 +29,13 @@ export function buildWordQuiz(words: QuizWord[], canListen: boolean, size = 10):
     const kind = kinds[i % kinds.length];
     const read = w.spoken ? ` [${w.spoken}]` : "";
     if (kind === "meaning") {
-      const c = choice(w.meaning, words.map((x) => x.meaning));
-      if (c) out.push({ prompt: "Từ này nghĩa là gì?", show: w.word, ...c, optionsKorean: false, explain: `${w.word}${read}: ${w.meaning}.` });
+      const c = choice(w.meaning, pool.map((x) => x.meaning));
+      if (c) out.push({ id: w.id, prompt: "Từ này nghĩa là gì?", show: w.word, ...c, optionsKorean: false, explain: `${w.word}${read}: ${w.meaning}.` });
     } else {
-      const c = choice(w.word, words.map((x) => x.word));
+      const c = choice(w.word, pool.map((x) => x.word));
       if (!c) return;
-      if (kind === "word") out.push({ prompt: `Từ nào nghĩa là "${w.meaning}"?`, say: w.word, ...c, optionsKorean: true, explain: `${w.word}${read}: ${w.meaning}.` });
-      else out.push({ prompt: "Nghe và chọn từ đúng", listen: w.word, ...c, optionsKorean: true, explain: `${w.word}${read}: ${w.meaning}.` });
+      if (kind === "word") out.push({ id: w.id, prompt: `Từ nào nghĩa là "${w.meaning}"?`, say: w.word, ...c, optionsKorean: true, explain: `${w.word}${read}: ${w.meaning}.` });
+      else out.push({ id: w.id, prompt: "Nghe và chọn từ đúng", listen: w.word, ...c, optionsKorean: true, explain: `${w.word}${read}: ${w.meaning}.` });
     }
   });
   return out;

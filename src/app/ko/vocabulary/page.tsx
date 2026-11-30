@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeading } from "@/components/empty-state";
-import { koCounts } from "@/lib/ko/vocab";
+import { KoReviewLink } from "@/components/ko/ko-review-link";
+import { koCounts, koWords } from "@/lib/ko/vocab";
 import { KO_GRADES } from "@/lib/ko/vocab-schema";
 
 export const metadata: Metadata = { title: "Từ vựng" };
@@ -16,6 +17,9 @@ export default function KoVocabularyPage() {
         title="Từ vựng tiếng Hàn"
         intro="Danh sách từ cho người học của Viện Quốc ngữ Hàn Quốc, chia ba cấp. Mỗi từ có nghĩa tiếng Việt, âm Hán Việt khi có, cách đọc thực tế và câu ví dụ."
       />
+      <div className="mb-4 max-w-xl">
+        <KoReviewLink ids={koWords().map((w) => w.id)} />
+      </div>
       <ul className="grid gap-3 sm:grid-cols-3">
         {koCounts().map((c) => {
           const pct = Math.round((c.written / c.total) * 100);

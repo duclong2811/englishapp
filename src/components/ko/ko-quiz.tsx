@@ -22,7 +22,7 @@ export function KoQuiz({
 }: {
   build: (canListen: boolean) => KoQuestion[];
   intro: string;
-  onFinish?: (percent: number) => void;
+  onFinish?: (percent: number, missedIds: string[]) => void;
   next?: { href: string; title: string } | null;
 }) {
   const canListen = useKoreanVoice();
@@ -30,6 +30,7 @@ export function KoQuiz({
   const [index, setIndex] = useState(0);
   const [chosen, setChosen] = useState<number | null>(null);
   const [right, setRight] = useState(0);
+  const [missed, setMissed] = useState<string[]>([]);
   const [done, setDone] = useState(false);
   const promptRef = useRef<HTMLHeadingElement>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
@@ -40,6 +41,7 @@ export function KoQuiz({
     setIndex(0);
     setChosen(null);
     setRight(0);
+    setMissed([]);
     setDone(false);
   }
 
@@ -47,12 +49,13 @@ export function KoQuiz({
     if (!q || chosen !== null) return;
     setChosen(i);
     if (i === q.answer) setRight((r) => r + 1);
+    else if (q.id) setMissed((m) => [...m, q.id!]);
   }
 
   function nextQuestion() {
     if (!quiz) return;
     if (index + 1 >= quiz.length) {
-      onFinish?.(Math.round((right / quiz.length) * 100));
+      onFinish?.(Math.round((right / quiz.length) * 100), missed);
       setDone(true);
       return;
     }
