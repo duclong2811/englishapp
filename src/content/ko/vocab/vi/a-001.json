@@ -91,7 +91,7 @@
       ],
       "examples": [
         {
-          "ko": "나는 먼저 집에 가요.",
+          "ko": "나 먼저 집에 갈게.",
           "vi": "Mình về nhà trước nhé."
         }
       ],
@@ -401,8 +401,8 @@
       ],
       "examples": [
         {
-          "ko": "그러나 이 의자는 편해요.",
-          "vi": "Tuy vậy, chiếc ghế này ngồi thoải mái."
+          "ko": "이 의자는 좀 비싸요. 그러나 아주 편해요.",
+          "vi": "Chiếc ghế này hơi đắt nhưng ngồi rất thoải mái."
         }
       ],
       "note": "Trong hội thoại, 하지만 hoặc 그런데 thường tự nhiên hơn."
@@ -650,8 +650,8 @@
       ],
       "examples": [
         {
-          "ko": "그리고 우유도 사요.",
-          "vi": "Rồi tôi mua cả sữa nữa."
+          "ko": "빵을 사요. 그리고 우유도 사요.",
+          "vi": "Tôi mua bánh mì rồi mua cả sữa nữa."
         }
       ]
     },
@@ -1179,8 +1179,8 @@
       ],
       "examples": [
         {
-          "ko": "이건 너에게 주는 선물이에요.",
-          "vi": "Đây là quà tôi tặng bạn."
+          "ko": "이건 너한테 주는 선물이야.",
+          "vi": "Đây là quà tớ tặng cậu."
         }
       ],
       "note": "Chỉ nên dùng 너 với người rất thân hoặc người nhỏ tuổi hơn trong ngữ cảnh phù hợp."
@@ -1534,8 +1534,8 @@
       ],
       "examples": [
         {
-          "ko": "그래서 오늘은 집에 있어요.",
-          "vi": "Vì vậy hôm nay tôi ở nhà."
+          "ko": "비가 와요. 그래서 오늘은 집에 있어요.",
+          "vi": "Trời mưa nên hôm nay tôi ở nhà."
         }
       ],
       "note": "그래서 là dạng rút gọn của 그리하여서, dùng để nối nguyên nhân với kết quả."
