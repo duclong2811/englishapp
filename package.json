@@ -19,7 +19,8 @@
     "vocab:next": "node tools/vocab/next-batch.mjs",
     "images": "node tools/vocab/images.mjs",
     "ko:vocab:next": "node tools/ko/next-batch.mjs",
-    "ko:vocab:base": "node tools/ko/build-base.mjs"
+    "ko:vocab:base": "node tools/ko/build-base.mjs",
+    "ko:topics:left": "node tools/ko/topic-words.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",
