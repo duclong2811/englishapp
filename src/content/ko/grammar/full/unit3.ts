@@ -245,7 +245,7 @@ export const UNIT_3: GrammarLesson[] = [
       { wrong: "내일에 만나요.", right: "내일 만나요.", why: "Không thêm 에 trực tiếp sau 내일 trong mẫu này." },
       { wrong: "오늘에 바빠요.", right: "오늘 바빠요.", why: "오늘 đứng riêng khi chỉ ngày hôm nay." },
       { wrong: "세 시에서 만나요.", right: "세 시에 만나요.", why: "Khi nói gặp vào một giờ cụ thể, dùng 에." },
-      { wrong: "월요일 학교에 가요. (câu viết đầy đủ)", right: "월요일에 학교에 가요.", why: "Khi luyện viết câu đầy đủ, thêm 에 sau 월요일; trong lời nói có thể lược." },
+      { wrong: "어제에 영화를 봤어요.", right: "어제 영화를 봤어요.", why: "어제 đứng riêng, không thêm 에." },
     ],
     exercises: [
       { type: "choice", prompt: "금요일___ 친구를 만나요.", options: ["에서", "에", "를"], answer: 1, explain: "Gắn 에 sau tên ngày để chỉ thời gian." },
