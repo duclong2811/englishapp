@@ -118,6 +118,16 @@ const KO_NAV: NavItem[] = [
     ),
   },
   {
+    href: "/ko/grammar",
+    label: "Ngữ pháp",
+    icon: (
+      <svg {...iconProps}>
+        <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z" />
+        <path d="M4 5.5v16M9 8h7M9 12h5" />
+      </svg>
+    ),
+  },
+  {
     href: "/ko/vocabulary",
     label: "Từ vựng",
     icon: (
