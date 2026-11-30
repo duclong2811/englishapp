@@ -1,0 +1,1560 @@
+{
+  "grade": "A",
+  "batch": 3,
+  "entries": [
+    {
+      "id": "곧",
+      "meanings": [
+        {
+          "pos": "adverb",
+          "vi": "sắp, chẳng bao lâu"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "버스가 곧 와요.",
+          "vi": "Xe buýt sắp đến rồi."
+        }
+      ]
+    },
+    {
+      "id": "오늘",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "hôm nay, ngày hôm nay"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "오늘은 집에서 쉬어요.",
+          "vi": "Hôm nay tôi nghỉ ở nhà."
+        }
+      ]
+    },
+    {
+      "id": "서로",
+      "meanings": [
+        {
+          "pos": "adverb",
+          "vi": "nhau, lẫn nhau"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "우리는 서로 도와요.",
+          "vi": "Chúng tôi giúp đỡ nhau."
+        }
+      ]
+    },
+    {
+      "id": "이거",
+      "meanings": [
+        {
+          "pos": "pronoun",
+          "vi": "cái này, điều này"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "이거 네 책이야?",
+          "vi": "Đây là sách của cậu à?"
+        }
+      ],
+      "note": "이거 là dạng rút gọn của 이것, thường dùng khi nói."
+    },
+    {
+      "id": "방",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "phòng, căn phòng"
+        }
+      ],
+      "hanViet": "phòng",
+      "examples": [
+        {
+          "ko": "제 방에는 창문이 두 개 있어요.",
+          "vi": "Phòng tôi có hai cửa sổ."
+        }
+      ]
+    },
+    {
+      "id": "아침",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "buổi sáng, bữa sáng"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "아침에 커피를 마셔요.",
+          "vi": "Buổi sáng tôi uống cà phê."
+        }
+      ]
+    },
+    {
+      "id": "웃다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "cười"
+        }
+      ],
+      "spoken": "욷따",
+      "examples": [
+        {
+          "ko": "아기가 잘 웃어요.",
+          "vi": "Em bé hay cười."
+        }
+      ]
+    },
+    {
+      "id": "떠나다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "rời đi, khởi hành"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "기차가 곧 떠나요.",
+          "vi": "Tàu sắp khởi hành rồi."
+        }
+      ]
+    },
+    {
+      "id": "그래-01",
+      "meanings": [
+        {
+          "pos": "interjection",
+          "vi": "ừ, được, vậy à"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "그래, 같이 가자.",
+          "vi": "Ừ, đi cùng nhau nhé."
+        }
+      ],
+      "note": "Đây là lời đáp thân mật, thường dùng để đồng ý hoặc xác nhận."
+    },
+    {
+      "id": "아름답다",
+      "meanings": [
+        {
+          "pos": "adjective",
+          "vi": "đẹp, đẹp đẽ"
+        }
+      ],
+      "spoken": "아름답따",
+      "examples": [
+        {
+          "ko": "저 산이 참 아름다워요.",
+          "vi": "Ngọn núi kia đẹp thật."
+        }
+      ]
+    },
+    {
+      "id": "끝",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "cuối, chỗ tận cùng"
+        }
+      ],
+      "spoken": "끋",
+      "examples": [
+        {
+          "ko": "길 끝에 작은 가게가 있어요.",
+          "vi": "Cuối đường có một cửa hàng nhỏ."
+        }
+      ]
+    },
+    {
+      "id": "입",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "miệng"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "입을 크게 벌려요.",
+          "vi": "Bạn há miệng to nhé."
+        }
+      ]
+    },
+    {
+      "id": "영화",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "phim, phim điện ảnh"
+        }
+      ],
+      "hanViet": "ánh họa",
+      "examples": [
+        {
+          "ko": "주말에 영화를 봐요.",
+          "vi": "Cuối tuần tôi xem phim."
+        }
+      ]
+    },
+    {
+      "id": "필요",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "sự cần thiết, nhu cầu"
+        }
+      ],
+      "hanViet": "tất yếu",
+      "examples": [
+        {
+          "ko": "지금 갈 필요는 없어요.",
+          "vi": "Bây giờ chưa cần đi."
+        }
+      ]
+    },
+    {
+      "id": "하늘",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "bầu trời"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "오늘은 하늘이 맑아요.",
+          "vi": "Hôm nay trời trong."
+        }
+      ]
+    },
+    {
+      "id": "정말",
+      "meanings": [
+        {
+          "pos": "adverb",
+          "vi": "thật sự, thực sự"
+        }
+      ],
+      "hanViet": "chính",
+      "examples": [
+        {
+          "ko": "이 빵은 정말 맛있어요.",
+          "vi": "Bánh mì này ngon thật."
+        }
+      ]
+    },
+    {
+      "id": "밥",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "cơm, bữa ăn"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "저녁에 집에서 밥을 먹어요.",
+          "vi": "Tối tôi ăn cơm ở nhà."
+        }
+      ]
+    },
+    {
+      "id": "입다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "mặc quần áo, mặc"
+        }
+      ],
+      "spoken": "입따",
+      "examples": [
+        {
+          "ko": "오늘은 파란 옷을 입어요.",
+          "vi": "Hôm nay tôi mặc đồ màu xanh."
+        }
+      ]
+    },
+    {
+      "id": "네-03",
+      "meanings": [
+        {
+          "pos": "interjection",
+          "vi": "vâng, dạ"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "네, 지금 갈게요.",
+          "vi": "Vâng, tôi đi ngay đây."
+        }
+      ]
+    },
+    {
+      "id": "그림",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "bức tranh, hình vẽ"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "벽에 그림이 있어요.",
+          "vi": "Trên tường có một bức tranh."
+        }
+      ]
+    },
+    {
+      "id": "마시다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "uống"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "운동한 뒤에 물을 마셔요.",
+          "vi": "Tôi uống nước sau khi tập thể dục."
+        }
+      ]
+    },
+    {
+      "id": "치다-02",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "đánh, đập"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "친구의 얼굴을 치면 안 돼요.",
+          "vi": "Không được đánh vào mặt bạn."
+        }
+      ]
+    },
+    {
+      "id": "혼자",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "một mình"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "오늘은 혼자 밥을 먹어요.",
+          "vi": "Hôm nay tôi ăn cơm một mình."
+        }
+      ]
+    },
+    {
+      "id": "교수",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "giáo sư, giảng viên"
+        }
+      ],
+      "hanViet": "giáo thụ",
+      "examples": [
+        {
+          "ko": "제 언니는 대학 교수예요.",
+          "vi": "Chị tôi là giảng viên đại học."
+        }
+      ]
+    },
+    {
+      "id": "술-01",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "rượu, đồ uống có cồn"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "저는 술을 안 마셔요.",
+          "vi": "Tôi không uống rượu."
+        }
+      ]
+    },
+    {
+      "id": "사랑",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "tình yêu, tình thương"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "가족의 사랑이 큰 힘이 돼요.",
+          "vi": "Tình thương của gia đình tiếp thêm rất nhiều sức mạnh."
+        }
+      ]
+    },
+    {
+      "id": "전화",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "điện thoại, cuộc gọi"
+        }
+      ],
+      "hanViet": "điện thoại",
+      "examples": [
+        {
+          "ko": "집에 가서 전화를 해요.",
+          "vi": "Tôi về nhà rồi gọi điện."
+        }
+      ]
+    },
+    {
+      "id": "끝나다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "kết thúc, xong"
+        }
+      ],
+      "spoken": "끈나다",
+      "examples": [
+        {
+          "ko": "수업이 네 시에 끝나요.",
+          "vi": "Buổi học kết thúc lúc bốn giờ."
+        }
+      ]
+    },
+    {
+      "id": "돌아오다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "trở về, quay về"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "언제 집에 돌아와요?",
+          "vi": "Khi nào bạn về nhà?"
+        }
+      ]
+    },
+    {
+      "id": "아빠",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "bố, ba"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "아빠, 같이 밥 먹자.",
+          "vi": "Bố ơi, mình ăn cơm đi."
+        }
+      ],
+      "note": "아빠 là cách gọi thân mật, còn 아버지 trang trọng hơn."
+    },
+    {
+      "id": "한번",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "có một lần, có lần"
+        }
+      ],
+      "hanViet": "phiên",
+      "examples": [
+        {
+          "ko": "한번은 길을 잃었어요.",
+          "vi": "Có lần tôi bị lạc đường."
+        }
+      ],
+      "note": "한번은 thường mở đầu một chuyện đã qua, còn 한 번 viết cách khi đếm đúng một lần."
+    },
+    {
+      "id": "커피",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "cà phê"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "아침에 커피를 한 잔 마셔요.",
+          "vi": "Buổi sáng tôi uống một tách cà phê."
+        }
+      ]
+    },
+    {
+      "id": "가슴",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "ngực, lồng ngực"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "가슴이 조금 아파요.",
+          "vi": "Tôi hơi đau ngực."
+        }
+      ]
+    },
+    {
+      "id": "길다",
+      "meanings": [
+        {
+          "pos": "adjective",
+          "vi": "dài, lâu"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "겨울에는 밤이 길어요.",
+          "vi": "Mùa đông đêm dài."
+        }
+      ]
+    },
+    {
+      "id": "회사",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "công ty"
+        }
+      ],
+      "hanViet": "hội xã",
+      "examples": [
+        {
+          "ko": "저는 작은 회사에서 일해요.",
+          "vi": "Tôi làm việc ở một công ty nhỏ."
+        }
+      ]
+    },
+    {
+      "id": "맛",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "vị, hương vị"
+        }
+      ],
+      "spoken": "맏",
+      "examples": [
+        {
+          "ko": "이 두 사과는 맛이 달라요.",
+          "vi": "Hai quả táo này có vị khác nhau."
+        }
+      ]
+    },
+    {
+      "id": "매우",
+      "meanings": [
+        {
+          "pos": "adverb",
+          "vi": "rất, hết sức"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "이 방은 매우 조용해요.",
+          "vi": "Căn phòng này rất yên tĩnh."
+        }
+      ]
+    },
+    {
+      "id": "오르다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "lên, leo lên"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "주말에 산에 올라요.",
+          "vi": "Cuối tuần tôi leo núi."
+        }
+      ]
+    },
+    {
+      "id": "음식",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "đồ ăn, món ăn"
+        }
+      ],
+      "hanViet": "ẩm thực",
+      "examples": [
+        {
+          "ko": "이 식당은 음식이 맛있어요.",
+          "vi": "Quán này có đồ ăn ngon."
+        }
+      ]
+    },
+    {
+      "id": "꼭-03",
+      "meanings": [
+        {
+          "pos": "adverb",
+          "vi": "nhất định, nhớ phải"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "내일 꼭 와요.",
+          "vi": "Ngày mai nhất định đến nhé."
+        }
+      ]
+    },
+    {
+      "id": "요즘",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "dạo này, gần đây"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "요즘 운동을 자주 해요.",
+          "vi": "Dạo này tôi hay tập thể dục."
+        }
+      ]
+    },
+    {
+      "id": "계획",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "kế hoạch, dự định"
+        }
+      ],
+      "hanViet": "kế hoạch",
+      "examples": [
+        {
+          "ko": "주말 계획이 있어요?",
+          "vi": "Bạn có kế hoạch gì cho cuối tuần không?"
+        }
+      ]
+    },
+    {
+      "id": "얼마",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "bao nhiêu"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "이 가방은 얼마예요?",
+          "vi": "Cái túi này giá bao nhiêu?"
+        }
+      ]
+    },
+    {
+      "id": "계속",
+      "meanings": [
+        {
+          "pos": "adverb",
+          "vi": "tiếp tục, liên tục"
+        }
+      ],
+      "hanViet": "kế tục",
+      "examples": [
+        {
+          "ko": "비가 계속 와요.",
+          "vi": "Mưa cứ rơi mãi."
+        }
+      ]
+    },
+    {
+      "id": "아내",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "vợ"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "아내는 오늘 집에서 일해요.",
+          "vi": "Hôm nay vợ tôi làm việc ở nhà."
+        }
+      ]
+    },
+    {
+      "id": "가족",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "gia đình"
+        }
+      ],
+      "hanViet": "gia tộc",
+      "examples": [
+        {
+          "ko": "저녁에 가족과 같이 밥을 먹어요.",
+          "vi": "Tối tôi ăn cơm cùng gia đình."
+        }
+      ]
+    },
+    {
+      "id": "세-01",
+      "meanings": [
+        {
+          "pos": "determiner",
+          "vi": "ba"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "책 세 권을 샀어요.",
+          "vi": "Tôi mua ba quyển sách."
+        }
+      ],
+      "note": "세 là dạng của 셋 đứng trước danh từ hay đơn vị đếm."
+    },
+    {
+      "id": "차-06",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "xe, ô tô"
+        }
+      ],
+      "hanViet": "xa",
+      "examples": [
+        {
+          "ko": "차로 학교에 가요.",
+          "vi": "Tôi đi ô tô đến trường."
+        }
+      ]
+    },
+    {
+      "id": "놀다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "chơi, vui chơi"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "아이들이 밖에서 놀아요.",
+          "vi": "Các em nhỏ đang chơi bên ngoài."
+        }
+      ]
+    },
+    {
+      "id": "도시",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "thành phố, đô thị"
+        }
+      ],
+      "hanViet": "đô thị",
+      "examples": [
+        {
+          "ko": "이 도시는 밤에도 밝아요.",
+          "vi": "Thành phố này sáng cả về đêm."
+        }
+      ]
+    },
+    {
+      "id": "나이",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "tuổi"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "두 사람은 나이가 같아요.",
+          "vi": "Hai người bằng tuổi nhau."
+        }
+      ]
+    },
+    {
+      "id": "바꾸다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "đổi, thay"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "이 옷을 큰 옷으로 바꿔요.",
+          "vi": "Tôi đổi bộ đồ này lấy bộ lớn hơn."
+        }
+      ]
+    },
+    {
+      "id": "좋아하다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "thích"
+        }
+      ],
+      "spoken": "조아하다",
+      "examples": [
+        {
+          "ko": "저는 고양이를 좋아해요.",
+          "vi": "Tôi thích mèo."
+        }
+      ]
+    },
+    {
+      "id": "그리다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "vẽ"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "아이가 나무를 그려요.",
+          "vi": "Đứa bé vẽ một cái cây."
+        }
+      ]
+    },
+    {
+      "id": "배우다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "học"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "친구와 한국어를 배워요.",
+          "vi": "Tôi học tiếng Hàn cùng bạn."
+        }
+      ]
+    },
+    {
+      "id": "옆",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "bên cạnh"
+        }
+      ],
+      "spoken": "엽",
+      "examples": [
+        {
+          "ko": "침대 옆에 책이 있어요.",
+          "vi": "Cạnh giường có một quyển sách."
+        }
+      ]
+    },
+    {
+      "id": "어",
+      "meanings": [
+        {
+          "pos": "interjection",
+          "vi": "ừ, ơ"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "어, 나도 갈게.",
+          "vi": "Ừ, mình cũng đi."
+        }
+      ],
+      "note": "어 có thể là lời đáp thân mật hoặc tiếng thốt khi ngạc nhiên."
+    },
+    {
+      "id": "아래",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "phía dưới, bên dưới"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "책상 아래에 가방이 있어요.",
+          "vi": "Dưới bàn có một cái túi."
+        }
+      ]
+    },
+    {
+      "id": "그럼-01",
+      "meanings": [
+        {
+          "pos": "adverb",
+          "vi": "vậy thì, thế thì"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "오늘은 바빠요. 그럼 내일 만나요.",
+          "vi": "Hôm nay bận rồi. Vậy mai gặp nhé."
+        }
+      ],
+      "note": "그럼 là dạng rút gọn của 그러면, nghĩa là «vậy thì»."
+    },
+    {
+      "id": "저-04",
+      "meanings": [
+        {
+          "pos": "determiner",
+          "vi": "kia, đằng kia"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "저 집에는 누가 살아요?",
+          "vi": "Ai sống trong ngôi nhà kia?"
+        }
+      ],
+      "note": "Dùng 저 để chỉ người hoặc vật ở xa cả người nói lẫn người nghe."
+    },
+    {
+      "id": "배-02",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "thuyền, tàu"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "배를 타고 섬에 가요.",
+          "vi": "Tôi đi thuyền ra đảo."
+        }
+      ]
+    },
+    {
+      "id": "산",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "núi, ngọn núi"
+        }
+      ],
+      "hanViet": "sơn",
+      "examples": [
+        {
+          "ko": "집 뒤에 산이 있어요.",
+          "vi": "Sau nhà có một ngọn núi."
+        }
+      ]
+    },
+    {
+      "id": "새-06",
+      "meanings": [
+        {
+          "pos": "determiner",
+          "vi": "mới"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "새 신발을 샀어요.",
+          "vi": "Tôi mua một đôi giày mới."
+        }
+      ]
+    },
+    {
+      "id": "하지만",
+      "meanings": [
+        {
+          "pos": "adverb",
+          "vi": "nhưng, tuy vậy"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "가방이 작아요. 하지만 편해요.",
+          "vi": "Cái túi nhỏ nhưng dùng rất tiện."
+        }
+      ]
+    },
+    {
+      "id": "문",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "cửa, cánh cửa"
+        }
+      ],
+      "hanViet": "môn",
+      "examples": [
+        {
+          "ko": "문을 살짝 열어요.",
+          "vi": "Tôi mở hé cửa."
+        }
+      ]
+    },
+    {
+      "id": "꽃",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "hoa, bông hoa"
+        }
+      ],
+      "spoken": "꼳",
+      "examples": [
+        {
+          "ko": "마당에 꽃이 피어요.",
+          "vi": "Ngoài sân có hoa nở."
+        }
+      ]
+    },
+    {
+      "id": "그동안",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "trong thời gian qua"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "그동안 잘 지냈어요?",
+          "vi": "Dạo vừa rồi bạn vẫn khỏe chứ?"
+        }
+      ]
+    },
+    {
+      "id": "갑자기",
+      "meanings": [
+        {
+          "pos": "adverb",
+          "vi": "bỗng, đột nhiên"
+        }
+      ],
+      "spoken": "갑짜기",
+      "examples": [
+        {
+          "ko": "갑자기 문이 열렸어요.",
+          "vi": "Bỗng nhiên cửa mở ra."
+        }
+      ]
+    },
+    {
+      "id": "바람-01",
+      "meanings": [
+        {
+          "pos": "bound-noun",
+          "vi": "vì, do, tại"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "눈이 오는 바람에 버스가 늦었어요.",
+          "vi": "Vì tuyết rơi nên xe buýt đến muộn."
+        }
+      ],
+      "note": "Mẫu -는 바람에 thường nêu nguyên nhân của một kết quả không mong muốn."
+    },
+    {
+      "id": "잘하다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "làm giỏi, làm tốt"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "제 동생은 수영을 잘해요.",
+          "vi": "Em tôi bơi giỏi."
+        }
+      ]
+    },
+    {
+      "id": "노래",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "bài hát, ca khúc"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "이 노래를 자주 들어요.",
+          "vi": "Tôi hay nghe bài hát này."
+        }
+      ]
+    },
+    {
+      "id": "바다",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "biển"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "내일 바다에 가요.",
+          "vi": "Mai tôi đi biển."
+        }
+      ]
+    },
+    {
+      "id": "힘들다",
+      "meanings": [
+        {
+          "pos": "adjective",
+          "vi": "vất vả, mệt"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "요즘 일이 좀 힘들어요.",
+          "vi": "Dạo này công việc hơi vất vả."
+        }
+      ]
+    },
+    {
+      "id": "공부",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "việc học, học hành"
+        }
+      ],
+      "hanViet": "công phu",
+      "examples": [
+        {
+          "ko": "도서관에서 공부를 해요.",
+          "vi": "Tôi học ở thư viện."
+        }
+      ]
+    },
+    {
+      "id": "언니",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "chị, chị gái"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "언니가 저녁을 준비해요.",
+          "vi": "Chị tôi đang chuẩn bị bữa tối."
+        }
+      ],
+      "note": "Con gái dùng 언니 để gọi chị hoặc một phụ nữ thân quen lớn tuổi hơn."
+    },
+    {
+      "id": "분-01",
+      "meanings": [
+        {
+          "pos": "bound-noun",
+          "vi": "vị, đơn vị đếm người"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "손님이 두 분 오셨어요.",
+          "vi": "Có hai vị khách đã đến."
+        }
+      ],
+      "note": "분 là cách đếm người lịch sự hơn 명."
+    },
+    {
+      "id": "불",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "lửa, ngọn lửa"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "불 가까이에 가지 마세요.",
+          "vi": "Đừng đến gần lửa."
+        }
+      ]
+    },
+    {
+      "id": "학년",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "lớp, năm học"
+        }
+      ],
+      "spoken": "항년",
+      "hanViet": "học niên",
+      "examples": [
+        {
+          "ko": "동생은 삼 학년이에요.",
+          "vi": "Em tôi học lớp ba."
+        }
+      ]
+    },
+    {
+      "id": "신문",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "báo, tờ báo"
+        }
+      ],
+      "hanViet": "tân văn",
+      "examples": [
+        {
+          "ko": "아침마다 신문을 읽어요.",
+          "vi": "Sáng nào tôi cũng đọc báo."
+        }
+      ]
+    },
+    {
+      "id": "이해하다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "hiểu, hiểu được"
+        }
+      ],
+      "hanViet": "lý giải",
+      "examples": [
+        {
+          "ko": "이 말을 이해해요?",
+          "vi": "Bạn hiểu câu này không?"
+        }
+      ]
+    },
+    {
+      "id": "선생",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "giáo viên, thầy cô"
+        }
+      ],
+      "hanViet": "tiên sinh",
+      "examples": [
+        {
+          "ko": "제 꿈은 선생이 되는 거예요.",
+          "vi": "Ước mơ của tôi là trở thành giáo viên."
+        }
+      ],
+      "note": "Khi gọi trực tiếp thầy cô, nên dùng 선생님."
+    },
+    {
+      "id": "돌아가다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "trở về, quay về"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "이제 집에 돌아가요.",
+          "vi": "Bây giờ tôi về nhà."
+        }
+      ]
+    },
+    {
+      "id": "기분",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "tâm trạng, cảm giác"
+        }
+      ],
+      "hanViet": "khí phân",
+      "examples": [
+        {
+          "ko": "오늘은 기분이 좋아요.",
+          "vi": "Hôm nay tôi thấy vui."
+        }
+      ]
+    },
+    {
+      "id": "옷",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "quần áo, đồ mặc"
+        }
+      ],
+      "spoken": "옫",
+      "examples": [
+        {
+          "ko": "옷을 빨아서 말려요.",
+          "vi": "Tôi giặt rồi phơi quần áo."
+        }
+      ]
+    },
+    {
+      "id": "꿈",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "giấc mơ, ước mơ"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "어젯밤에 좋은 꿈을 꿨어요.",
+          "vi": "Đêm qua tôi có một giấc mơ đẹp."
+        }
+      ]
+    },
+    {
+      "id": "할머니",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "bà, bà nội ngoại"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "할머니는 부산에 사세요.",
+          "vi": "Bà tôi sống ở Busan."
+        }
+      ]
+    },
+    {
+      "id": "회의-04",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "cuộc họp, buổi họp"
+        }
+      ],
+      "hanViet": "hội nghị",
+      "examples": [
+        {
+          "ko": "두 시에 회의가 있어요.",
+          "vi": "Có cuộc họp lúc hai giờ."
+        }
+      ]
+    },
+    {
+      "id": "이야기하다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "nói chuyện, kể chuyện"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "친구와 학교에 대해 이야기해요.",
+          "vi": "Tôi nói chuyện với bạn về trường học."
+        }
+      ]
+    },
+    {
+      "id": "나무",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "cây, cây cối"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "학교 앞에 큰 나무가 있어요.",
+          "vi": "Trước trường có một cây lớn."
+        }
+      ]
+    },
+    {
+      "id": "자다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "ngủ"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "오늘은 일찍 자요.",
+          "vi": "Hôm nay tôi đi ngủ sớm."
+        }
+      ]
+    },
+    {
+      "id": "걷다-02",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "đi bộ, bước đi"
+        }
+      ],
+      "spoken": "걷따",
+      "examples": [
+        {
+          "ko": "저녁에는 공원에서 걸어요.",
+          "vi": "Buổi tối tôi đi bộ trong công viên."
+        }
+      ]
+    },
+    {
+      "id": "이때",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "lúc này, khi này"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "이때 문을 열어요.",
+          "vi": "Mở cửa vào lúc này nhé."
+        }
+      ]
+    },
+    {
+      "id": "물건",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "đồ vật, món đồ"
+        }
+      ],
+      "hanViet": "vật kiện",
+      "examples": [
+        {
+          "ko": "이 물건은 어디에 놓아요?",
+          "vi": "Để món đồ này ở đâu?"
+        }
+      ]
+    },
+    {
+      "id": "발",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "bàn chân, chân"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "오래 걸어서 발이 아파요.",
+          "vi": "Tôi đi lâu nên đau bàn chân."
+        }
+      ]
+    },
+    {
+      "id": "빨리",
+      "meanings": [
+        {
+          "pos": "adverb",
+          "vi": "nhanh, mau"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "빨리 집에 가요.",
+          "vi": "Mình nhanh về nhà nhé."
+        }
+      ]
+    },
+    {
+      "id": "시작되다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "bắt đầu, được bắt đầu"
+        }
+      ],
+      "hanViet": "thủy tác",
+      "examples": [
+        {
+          "ko": "영화가 곧 시작돼요.",
+          "vi": "Phim sắp bắt đầu rồi."
+        }
+      ]
+    },
+    {
+      "id": "둘",
+      "meanings": [
+        {
+          "pos": "numeral",
+          "vi": "hai, số hai"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "남은 사과는 둘이에요.",
+          "vi": "Còn lại hai quả táo."
+        }
+      ],
+      "note": "Trước danh từ hoặc đơn vị đếm, 둘 đổi thành 두."
+    },
+    {
+      "id": "설명하다",
+      "meanings": [
+        {
+          "pos": "verb",
+          "vi": "giải thích, trình bày"
+        }
+      ],
+      "hanViet": "thuyết minh",
+      "examples": [
+        {
+          "ko": "제가 먼저 설명해요.",
+          "vi": "Để tôi giải thích trước nhé."
+        }
+      ]
+    },
+    {
+      "id": "살-04",
+      "meanings": [
+        {
+          "pos": "bound-noun",
+          "vi": "tuổi, đơn vị đếm tuổi"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "제 동생은 여섯 살이에요.",
+          "vi": "Em tôi sáu tuổi."
+        }
+      ]
+    },
+    {
+      "id": "음악",
+      "meanings": [
+        {
+          "pos": "noun",
+          "vi": "âm nhạc, nhạc"
+        }
+      ],
+      "spoken": "으막",
+      "hanViet": "âm nhạc",
+      "examples": [
+        {
+          "ko": "집에 가는 길에 음악을 들어요.",
+          "vi": "Trên đường về nhà tôi nghe nhạc."
+        }
+      ]
+    }
+  ]
+}
