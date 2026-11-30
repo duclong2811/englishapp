@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PageHeading } from "@/components/empty-state";
 import { KoSyllabus } from "@/components/ko/ko-syllabus";
-import { KO_GRAMMAR_UNITS } from "@/content/ko/grammar/beginner";
+import { KO_GRAMMAR_UNITS } from "@/content/ko/grammar";
 
 export const metadata: Metadata = { title: "Ngữ pháp" };
 
@@ -10,7 +10,7 @@ export default function KoGrammarPage() {
   const units = KO_GRAMMAR_UNITS.map((u) => ({
     id: u.id,
     title: u.title,
-    level: u.level ?? 1,
+    level: u.level,
     items: u.lessons.map(({ id, title, summary }) => ({ id, title, summary, number: ++n })),
   }));
   return (

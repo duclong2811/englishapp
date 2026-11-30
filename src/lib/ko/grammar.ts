@@ -1,48 +1,6 @@
-// Korean beginner grammar: lesson format and helpers.
-// In Korean examples, [[…]] marks the grammar point. In Vietnamese text, **…** is emphasis.
+// Korean grammar helpers: final consonants, particle pairs and word order.
 
 import { decompose } from "./hangul";
-
-export type KoExample = { ko: string; vi: string; note?: string };
-
-export type KoGrammarSection = {
-  heading: string;
-  body: string[];
-  table?: { head: string[]; rows: string[][] };
-  examples: KoExample[];
-};
-
-export type KoExercise =
-  | {
-      type: "choice";
-      /** Vietnamese instruction. */
-      prompt: string;
-      /** Korean sentence with ___ for the gap, when the question is about a sentence. */
-      sentence?: string;
-      options: string[];
-      answer: number;
-      explain: string;
-    }
-  | {
-      type: "order";
-      /** Vietnamese sentence to build. */
-      vi: string;
-      /** The Korean sentence in its most natural order, one phrase per item. The last item is the predicate. */
-      words: string[];
-      explain?: string;
-    };
-
-export type KoGrammarLesson = {
-  id: string;
-  title: string;
-  summary: string;
-  sections: KoGrammarSection[];
-  mistakes: { wrong: string; right: string; why: string }[];
-  exercises: KoExercise[];
-};
-
-/** `level`: 1 = Sơ cấp 1 (TOPIK 1), 2 = Sơ cấp 2 (TOPIK 2). */
-export type KoGrammarUnit = { id: string; title: string; level?: 1 | 2; lessons: KoGrammarLesson[] };
 
 /** True when the syllable ends in a final consonant (받침). */
 export function hasFinal(syllable: string) {

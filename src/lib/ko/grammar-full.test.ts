@@ -1,6 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { KO_GRAMMAR_LESSONS } from "@/content/ko/grammar/beginner";
-import { KO_FULL_LESSONS } from "@/content/ko/grammar/full";
+import { KO_GRAMMAR_LESSONS as KO_FULL_LESSONS, KO_GRAMMAR_UNITS } from "@/content/ko/grammar";
 import { grammarLessonSchema } from "@/lib/grammar/schema";
 import { koIsRight } from "./check";
 import { expectedParticle } from "./grammar";
@@ -18,9 +17,10 @@ describe("Korean answer checking", () => {
 });
 
 describe("Korean lessons in the full format", () => {
-  it("replace lessons that exist in the syllabus", () => {
-    const ids = new Set(KO_GRAMMAR_LESSONS.map((l) => l.id));
-    for (const l of KO_FULL_LESSONS) expect(ids.has(l.id), l.id).toBe(true);
+  it("has 32 lessons with unique ids and the right level", () => {
+    expect(KO_FULL_LESSONS.length).toBeGreaterThanOrEqual(32);
+    expect(new Set(KO_FULL_LESSONS.map((l) => l.id)).size).toBe(KO_FULL_LESSONS.length);
+    for (const u of KO_GRAMMAR_UNITS) for (const l of u.lessons) expect(l.level, l.id).toBe(u.level === 1 ? "A1" : "A2");
   });
 
   it.each(KO_FULL_LESSONS.map((l) => [l.id, l] as const))("%s follows the lesson format", (_, l) => {
@@ -87,7 +87,6 @@ function pairFor(answer: string): string[] {
 describe("Korean grammar illustrations", () => {
   it("has a picture for every unit and lesson, and the file exists", async () => {
     const { ILLUSTRATIONS } = await import("@/content/illustrations");
-    const { KO_GRAMMAR_UNITS } = await import("@/content/ko/grammar/beginner");
     const { existsSync } = await import("node:fs");
     for (const u of KO_GRAMMAR_UNITS) {
       for (const key of [`ko-unit-${u.id}`, ...u.lessons.map((l) => `ko-${l.id}`)]) {

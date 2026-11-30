@@ -1,27 +1,27 @@
 # Brief: Korean grammar lessons in the full lesson format
 
-Korean grammar has 32 lessons in 8 units. The first unit is already in the **full format**, the same screens as the English lessons: dialogue, steps, rules, formulas, quick checks, summary and five exercise types. The other 29 lessons still use a **short format**. Your job is to rewrite them in the full format, one unit per pull request.
+Korean beginner grammar has 32 lessons in 8 units, all in the **full format**: the same screens as the English lessons (dialogue, steps, rules, formulas, quick checks, summary and five exercise types). Use this brief to fix a lesson or to add a new unit, one unit per pull request.
 
-- Short lessons, the content to rewrite: `src/content/ko/grammar/beginner.ts` (units 1–4) and `src/content/ko/grammar/beginner2.ts` (units 5–8).
+- Units and their order: `src/content/ko/grammar/index.ts` (`KO_GRAMMAR_UNITS`: id, Vietnamese title, level 1 = Sơ cấp 1, 2 = Sơ cấp 2).
+- Lessons: `src/content/ko/grammar/full/unit<N>.ts`.
 - **The model to copy:** `src/content/ko/grammar/full/unit1.ts`. Read it fully before writing.
 - Format: `GrammarLesson` in `src/lib/grammar/schema.ts`. The fields named `en` hold **Korean** text.
 - Tests: `src/lib/ko/grammar-full.test.ts`.
 
 ## Workflow
 
-1. Take the next unit (2, 3, … 8). Create `src/content/ko/grammar/full/unit<N>.ts` exporting `UNIT_<N>: GrammarLesson[]`. Keep the lessons of the unit in the same order.
-2. Register it in `src/content/ko/grammar/full/index.ts`.
-3. Run `npm test`. The test checks every lesson in the full format.
+1. For a new unit, create `src/content/ko/grammar/full/unit<N>.ts` exporting `UNIT_<N>: GrammarLesson[]`, and add the unit to `KO_GRAMMAR_UNITS` in `src/content/ko/grammar/index.ts`. Each new lesson also needs an illustration key (`ko-<lessonId>`, and `ko-unit-<unitId>` for the unit); ask the owner to add them.
+2. Run `npm test`. It type-checks the code (a field the format does not have fails here) and checks every lesson.
 4. Work on your own branch `ko-grammar-unit-<N>`, open one pull request per unit into `ccr-2f80a8be-hdts76`, and list anything you are unsure of. Do not merge.
 
 ## Allowed files
 
-`src/content/ko/grammar/full/unit<N>.ts` and `src/content/ko/grammar/full/index.ts` only. Do not edit `beginner.ts`, `beginner2.ts`, the tests, app code or English content.
+`src/content/ko/grammar/full/unit<N>.ts` and `src/content/ko/grammar/index.ts` only. Do not edit the tests, app code or English content.
 
 ## Lesson content
 
-- Keep the lesson's `id` and `title`, and keep every rule and fact of the short lesson. You may add examples and explanations, but never change a rule without saying so in the pull request.
-- `level`: `"A1"` for units 1–4 (Sơ cấp 1), `"A2"` for units 5–8 (Sơ cấp 2).
+- When fixing a lesson, keep its `id` and `title`; never change a rule without saying so in the pull request.
+- `level`: `"A1"` in Sơ cấp 1 units, `"A2"` in Sơ cấp 2 units.
 - `summary`: one Vietnamese sentence, 40–160 characters.
 - **Dialogue:** 4–8 lines between A and B. At least half the lines mark the grammar point with `[[…]]`. At most 16 words per line. The dialogue is a real everyday situation that uses the lesson's grammar naturally.
 - **Sections:** at least two `part`s (steps). Each section has:

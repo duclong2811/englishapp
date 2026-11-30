@@ -29,7 +29,14 @@ const section = z.object({
   examples: z.array(example).default([]),
   /** A quick question at the end of the screen ("Thử ngay"). */
   check: z
-    .object({ prompt: z.string(), options: z.array(z.string()).min(2).max(4), answer: z.number().int().min(0), explain: z.string() })
+    .object({
+      prompt: z.string(),
+      options: z.array(z.string()).min(2).max(4),
+      answer: z.number().int().min(0),
+      explain: z.string(),
+      /** "vi" when the options are Vietnamese, so they are not set in the studied language's font. */
+      optionsLang: z.enum(["en", "vi"]).optional(),
+    })
     .optional(),
 });
 

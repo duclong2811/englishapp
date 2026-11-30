@@ -421,7 +421,7 @@ function Formula({ lines }: { lines: { label?: string; text: string }[] }) {
   );
 }
 
-function QuickCheck({ check }: { check: { prompt: string; options: string[]; answer: number; explain: string } }) {
+function QuickCheck({ check }: { check: { prompt: string; options: string[]; answer: number; explain: string; optionsLang?: "en" | "vi" } }) {
   const L = useStudyLang();
   const [picked, setPicked] = useState<number | null>(null);
   const done = picked !== null;
@@ -437,7 +437,7 @@ function QuickCheck({ check }: { check: { prompt: string; options: string[]; ans
             type="button"
             disabled={done}
             onClick={() => setPicked(i)}
-            className={`${L.cls} min-h-11 rounded-xl border px-4 text-left text-lg transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
+            className={`${check.optionsLang === "vi" ? "" : `${L.cls} `}min-h-11 rounded-xl border px-4 text-left text-lg transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
               done && i === check.answer
                 ? "border-correct bg-correct/10"
                 : done && i === picked
