@@ -59,7 +59,7 @@ export default function KoreanHome() {
             className="flex flex-col gap-1 rounded-xl border border-line bg-sheet px-4 py-4 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
             <span className="font-semibold">Ngữ pháp sơ cấp →</span>
-            <span className="text-sm text-ink-soft">16 bài: trợ từ, đuôi câu, quá khứ, phủ định, số đếm.</span>
+            <span className="text-sm text-ink-soft">32 bài sơ cấp 1 và 2: trợ từ, đuôi câu, nối câu, kính ngữ.</span>
           </Link>
           <div className="rounded-xl border border-line bg-sheet px-4 py-3">
             <p className="text-sm font-semibold">Cấp độ</p>

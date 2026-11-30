@@ -30,7 +30,7 @@ Dùng lại được gần như nguyên vẹn: tài khoản, đồng bộ tiến
 |---|---|
 | 0. Khung (**xong**) | Chọn ngôn ngữ, tiếng Hàn ở `/ko`, tách tiến độ theo ngôn ngữ, font chữ Hàn. Tiếng Anh giữ nguyên đường dẫn. Chi tiết và nguồn dữ liệu: `docs/multilingual.md` |
 | 1. Hangul (**xong**) | 7 bài ở `/ko/hangul`: nguyên âm, phụ âm, ghép chữ, phụ âm căng và bật hơi, nguyên âm ghép, batchim, quy tắc đọc nối; mỗi bài 10 câu luyện. Âm thanh dùng giọng tiếng Hàn của máy |
-| 2. Từ vựng và ngữ pháp | **Khung từ vựng xong:** danh sách 2003 của Viện Quốc ngữ (5.858 từ, A/B/C) ở `src/content/ko/vocab/base.json`, GPT soạn theo `docs/ko-vocab-brief.md`, test kiểm tra Hán Việt bằng Unihan. Trang `/ko/vocabulary`. **Ngữ pháp sơ cấp xong:** 16 bài ở `/ko/grammar` (nội dung `src/content/ko/grammar/beginner.ts`), test tự kiểm tra trợ từ theo phụ âm cuối. Còn: ôn tập ngắt quãng cho từ tiếng Hàn, ngữ pháp sơ cấp 2 |
+| 2. Từ vựng và ngữ pháp | **Khung từ vựng xong:** danh sách 2003 của Viện Quốc ngữ (5.858 từ, A/B/C) ở `src/content/ko/vocab/base.json`, GPT soạn theo `docs/ko-vocab-brief.md`, test kiểm tra Hán Việt bằng Unihan. Trang `/ko/vocabulary`. **Ngữ pháp sơ cấp xong:** 32 bài (sơ cấp 1 và 2, nội dung `beginner.ts` và `beginner2.ts`) ở `/ko/grammar` ; test tự kiểm tra trợ từ theo phụ âm cuối. Còn: ôn tập ngắt quãng cho từ tiếng Hàn, ngữ pháp trung cấp |
 | 3. Kỹ năng | Nghe, nói, kiểm tra, Cẩm nang tiếng Hàn |
 
 ## Việc còn treo

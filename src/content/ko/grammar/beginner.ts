@@ -1,19 +1,12 @@
 // Korean grammar for beginners (TOPIK 1–2), written for Vietnamese learners.
 // Format and conventions: src/lib/ko/grammar.ts.
 
-import type { KoExercise, KoGrammarUnit } from "@/lib/ko/grammar";
+import type { KoGrammarUnit } from "@/lib/ko/grammar";
+import { BEGINNER_2 } from "./beginner2";
+import { c, o } from "./helpers";
 
-const c = (prompt: string, sentence: string | undefined, options: string[], answer: number, explain: string): KoExercise => ({
-  type: "choice",
-  prompt,
-  ...(sentence ? { sentence } : {}),
-  options,
-  answer,
-  explain,
-});
-const o = (vi: string, words: string[], explain?: string): KoExercise => ({ type: "order", vi, words, ...(explain ? { explain } : {}) });
-
-export const KO_GRAMMAR_UNITS: KoGrammarUnit[] = [
+/** Sơ cấp 1 (TOPIK 1). */
+const BEGINNER_1: KoGrammarUnit[] = [
   {
     id: "intro",
     title: "Giới thiệu bản thân",
@@ -793,6 +786,8 @@ export const KO_GRAMMAR_UNITS: KoGrammarUnit[] = [
     ],
   },
 ];
+
+export const KO_GRAMMAR_UNITS: KoGrammarUnit[] = [...BEGINNER_1.map((u) => ({ ...u, level: 1 as const })), ...BEGINNER_2.map((u) => ({ ...u, level: 2 as const }))];
 
 export const KO_GRAMMAR_LESSONS = KO_GRAMMAR_UNITS.flatMap((u) => u.lessons.map((l) => ({ ...l, unit: u.id })));
 export const getKoGrammarLesson = (id: string) => KO_GRAMMAR_LESSONS.find((l) => l.id === id);

@@ -29,7 +29,7 @@ describe("Korean grammar helpers", () => {
 describe("Korean beginner grammar lessons", () => {
   it("have unique ids", () => {
     expect(new Set(KO_GRAMMAR_LESSONS.map((l) => l.id)).size).toBe(KO_GRAMMAR_LESSONS.length);
-    expect(KO_GRAMMAR_LESSONS.length).toBeGreaterThanOrEqual(16);
+    expect(KO_GRAMMAR_LESSONS.length).toBeGreaterThanOrEqual(32);
   });
 
   it.each(KO_GRAMMAR_LESSONS.map((l) => [l.id, l] as const))("%s is well formed", (_, lesson) => {
@@ -67,7 +67,7 @@ describe("Korean beginner grammar lessons", () => {
   });
 
   it("checks at least one particle choice in each particle lesson", () => {
-    for (const id of ["topic-eun-neun", "ieyo-yeyo", "itda-eopda", "object-eul-reul", "and-too"]) {
+    for (const id of ["topic-eun-neun", "ieyo-yeyo", "itda-eopda", "object-eul-reul", "and-too", "go-and", "jiman"]) {
       const lesson = KO_GRAMMAR_LESSONS.find((l) => l.id === id)!;
       expect(lesson.exercises.some((e) => e.type === "choice" && e.sentence && expectedParticle(e.sentence, e.options)), id).toBe(true);
     }

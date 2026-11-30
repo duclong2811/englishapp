@@ -41,7 +41,8 @@ export type KoGrammarLesson = {
   exercises: KoExercise[];
 };
 
-export type KoGrammarUnit = { id: string; title: string; lessons: KoGrammarLesson[] };
+/** `level`: 1 = Sơ cấp 1 (TOPIK 1), 2 = Sơ cấp 2 (TOPIK 2). */
+export type KoGrammarUnit = { id: string; title: string; level?: 1 | 2; lessons: KoGrammarLesson[] };
 
 /** True when the syllable ends in a final consonant (받침). */
 export function hasFinal(syllable: string) {
@@ -57,6 +58,8 @@ export const PARTICLE_PAIRS: [string, string][] = [
   ["과", "와"],
   ["이에요", "예요"],
   ["이었어요", "였어요"],
+  ["이고", "고"],
+  ["이지만", "지만"],
 ];
 
 /** The right particle for the word just before ___ in a sentence, if the options are one of the pairs. */

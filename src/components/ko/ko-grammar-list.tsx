@@ -4,7 +4,9 @@ import Link from "next/link";
 import { useSyncExternalStore } from "react";
 import { koGrammarScores } from "@/lib/ko/grammar-progress";
 
-type Unit = { id: string; title: string; lessons: { id: string; title: string; summary: string }[] };
+type Unit = { id: string; title: string; level?: 1 | 2; lessons: { id: string; title: string; summary: string }[] };
+
+const LEVEL_TITLE = { 1: "Sơ cấp 1 · TOPIK 1", 2: "Sơ cấp 2 · TOPIK 2" } as const;
 
 /** Units and lessons with the best score of each. */
 export function KoGrammarList({ units }: { units: Unit[] }) {
@@ -15,6 +17,9 @@ export function KoGrammarList({ units }: { units: Unit[] }) {
     <div className="flex flex-col gap-10">
       {units.map((u, ui) => (
         <section key={u.id} aria-labelledby={`unit-${u.id}`}>
+          {u.level && u.level !== units[ui - 1]?.level ? (
+            <p className="mb-4 border-b border-line pb-2 text-sm font-semibold text-accent">{LEVEL_TITLE[u.level]}</p>
+          ) : null}
           <h2 id={`unit-${u.id}`} className="text-lg font-semibold">
             Chương {ui + 1}: {u.title}
           </h2>
