@@ -136,8 +136,8 @@
       "hanViet": "tầng",
       "examples": [
         {
-          "ko": "우리 집은 이 층에 있어요.",
-          "vi": "Nhà tôi ở tầng hai."
+          "ko": "우리 집은 삼 층에 있어요.",
+          "vi": "Nhà tôi ở tầng ba."
         }
       ]
     },
@@ -533,8 +533,8 @@
       "hanViet": "khóa",
       "examples": [
         {
-          "ko": "오늘은 이 과를 공부해요.",
-          "vi": "Hôm nay mình học bài hai nhé."
+          "ko": "오늘은 삼 과를 공부해요.",
+          "vi": "Hôm nay mình học bài 3."
         },
         {
           "ko": "동생은 어느 과에 다녀요?",
