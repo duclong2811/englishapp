@@ -26,7 +26,8 @@ for (const r of rows) {
     if (!e.pos.includes(r.pos)) e.pos.push(r.pos);
     if (r.grade < e.grade) e.grade = r.grade;
     if (r.rank < e.rank) e.rank = r.rank;
-    if (!e.gloss && r.gloss) e.gloss = r.gloss;
+    // Keep the note of every part of speech (바람: "눈이 오는 ~에" and "~이 불다").
+    if (r.gloss && r.gloss !== e.gloss) e.gloss = e.gloss ? `${e.gloss} / ${r.gloss}` : r.gloss;
   }
 }
 
