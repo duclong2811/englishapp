@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { KoreanVoiceNote, KoSpeakButton } from "@/components/ko/ko-speak";
 import { KoSets } from "@/components/ko/ko-sets";
+import { KoTopics } from "@/components/ko/ko-topics";
+import { koTopics } from "@/lib/ko/topics";
 import { KoWordPractice } from "@/components/ko/ko-word-practice";
 import { koBase, koSets, koWords } from "@/lib/ko/vocab";
 import { KO_GRADES, type KoGrade } from "@/lib/ko/vocab-schema";
@@ -39,6 +41,7 @@ export default async function KoGradePage({ params }: PageProps<"/ko/vocabulary/
   const grade = slug.toUpperCase() as KoGrade;
   const words = koWords(grade);
   const total = koBase.filter((e) => e.grade === grade).length;
+  const topics = koTopics(grade);
 
   return (
     <div className="mx-auto max-w-[42rem]">
@@ -63,7 +66,11 @@ export default async function KoGradePage({ params }: PageProps<"/ko/vocabulary/
           <div className="mt-6">
             <KoreanVoiceNote />
           </div>
-          <KoSets grade={slug} sets={koSets(grade).map((set) => ({ first: set[0].word, last: set.at(-1)!.word, ids: set.map((w) => w.id) }))} />
+          {topics.length ? (
+            <KoTopics topics={topics.map(({ id, title, description, sets }) => ({ id, title, description, sets }))} />
+          ) : (
+            <KoSets grade={slug} sets={koSets(grade).map((set) => ({ first: set[0].word, last: set.at(-1)!.word, ids: set.map((w) => w.id) }))} />
+          )}
           <h2 className="mt-12 text-lg font-semibold">Tất cả từ đã soạn</h2>
           <KoWordPractice words={words.map((w) => ({ id: w.id, word: w.word, meaning: w.meanings[0].vi, spoken: w.spoken }))} />
           <ul className="mt-8 flex flex-col gap-2">

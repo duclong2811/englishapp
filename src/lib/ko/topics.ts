@@ -30,3 +30,10 @@ export function koTopics(grade: KoGrade): KoTopic[] {
   if (!file) return [];
   return koTopicsFileSchema.parse(file).topics.map((t) => ({ ...t, grade, sets: splitKoSets(t.words) }));
 }
+
+/** Every topic of every grade that has topics. */
+export function allKoTopics(): KoTopic[] {
+  return (["A", "B", "C"] as const).flatMap((g) => koTopics(g));
+}
+
+export const getKoTopic = (id: string) => allKoTopics().find((t) => t.id === id);
