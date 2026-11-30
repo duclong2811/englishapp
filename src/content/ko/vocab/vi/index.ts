@@ -2,5 +2,6 @@
 // Add the import and the list entry when adding a batch.
 
 import a001 from "./a-001.json";
+import a002 from "./a-002.json";
 
-export const koVocabFiles: unknown[] = [a001];
+export const koVocabFiles: unknown[] = [a001, a002];
