@@ -5,5 +5,7 @@ import a001 from "./a-001.json";
 import a002 from "./a-002.json";
 import a003 from "./a-003.json";
 import a004 from "./a-004.json";
+import a005 from "./a-005.json";
+import a006 from "./a-006.json";
 
-export const koVocabFiles: unknown[] = [a001, a002, a003, a004];
+export const koVocabFiles: unknown[] = [a001, a002, a003, a004, a005, a006];
