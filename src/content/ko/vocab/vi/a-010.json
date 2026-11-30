@@ -1,0 +1,406 @@
+{
+  "grade": "A",
+  "batch": 10,
+  "entries": [
+    {
+      "id": "아흔",
+      "meanings": [
+        {
+          "pos": "numeral",
+          "vi": "chín mươi (số thuần Hàn)"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "할머니께서는 올해 아흔이세요.",
+          "vi": "Bà tôi năm nay chín mươi tuổi."
+        }
+      ]
+    },
+    {
+      "id": "이십",
+      "meanings": [
+        {
+          "pos": "numeral",
+          "vi": "hai mươi (số Hán-Hàn)"
+        }
+      ],
+      "hanViet": "nhị thập",
+      "examples": [
+        {
+          "ko": "여기서 역까지 이십 분 걸려요.",
+          "vi": "Từ đây đến ga mất hai mươi phút."
+        }
+      ]
+    },
+    {
+      "id": "저곳",
+      "meanings": [
+        {
+          "pos": "pronoun",
+          "vi": "nơi kia, chỗ kia"
+        }
+      ],
+      "spoken": "저곧",
+      "examples": [
+        {
+          "ko": "저곳에 작은 식당이 있어요.",
+          "vi": "Chỗ kia có một quán ăn nhỏ."
+        }
+      ]
+    },
+    {
+      "id": "경복궁",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "cung Gyeongbok (Cảnh Phúc)"
+        }
+      ],
+      "hanViet": "cảnh phúc cung",
+      "spoken": "경복꿍",
+      "examples": [
+        {
+          "ko": "친구와 경복궁에서 사진을 찍었어요.",
+          "vi": "Tôi chụp ảnh cùng bạn ở cung Gyeongbok."
+        }
+      ]
+    },
+    {
+      "id": "경주",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "thành phố Gyeongju"
+        }
+      ],
+      "hanViet": "khánh châu",
+      "examples": [
+        {
+          "ko": "지난주에 가족과 경주에 갔어요.",
+          "vi": "Tuần trước tôi đi Gyeongju cùng gia đình."
+        }
+      ]
+    },
+    {
+      "id": "구십",
+      "meanings": [
+        {
+          "pos": "numeral",
+          "vi": "chín mươi (số Hán-Hàn)"
+        }
+      ],
+      "hanViet": "cửu thập",
+      "examples": [
+        {
+          "ko": "수업은 구십 분 동안 계속돼요.",
+          "vi": "Buổi học kéo dài chín mươi phút."
+        }
+      ]
+    },
+    {
+      "id": "남대문",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "cổng Namdaemun (Nam Đại Môn)"
+        }
+      ],
+      "hanViet": "nam đại môn",
+      "examples": [
+        {
+          "ko": "남대문 앞에서 친구를 만났어요.",
+          "vi": "Tôi gặp bạn trước cổng Namdaemun."
+        }
+      ],
+      "note": "남대문 còn có tên chính thức là 숭례문."
+    },
+    {
+      "id": "남대문시장",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "chợ Namdaemun"
+        }
+      ],
+      "hanViet": "nam đại môn thị trường",
+      "examples": [
+        {
+          "ko": "남대문시장에서 모자를 샀어요.",
+          "vi": "Tôi mua mũ ở chợ Namdaemun."
+        }
+      ]
+    },
+    {
+      "id": "독일",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "Đức (nước Đức)"
+        }
+      ],
+      "hanViet": "độc dật",
+      "spoken": "도길",
+      "examples": [
+        {
+          "ko": "제 친구는 독일에서 왔어요.",
+          "vi": "Bạn tôi đến từ Đức."
+        }
+      ]
+    },
+    {
+      "id": "러시아",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "Nga (nước Nga)"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "언니는 러시아에서 일해요.",
+          "vi": "Chị tôi làm việc ở Nga."
+        }
+      ]
+    },
+    {
+      "id": "미국",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "Mỹ, Hoa Kỳ"
+        }
+      ],
+      "hanViet": "mĩ quốc",
+      "examples": [
+        {
+          "ko": "제 사촌은 미국에 살아요.",
+          "vi": "Anh họ tôi sống ở Mỹ."
+        }
+      ]
+    },
+    {
+      "id": "부산",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "thành phố Busan"
+        }
+      ],
+      "hanViet": "phủ sơn",
+      "examples": [
+        {
+          "ko": "주말에 기차로 부산에 갔어요.",
+          "vi": "Cuối tuần tôi đi tàu đến Busan."
+        }
+      ]
+    },
+    {
+      "id": "서울",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "Seoul, thủ đô Hàn Quốc"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "저는 지금 서울에 살아요.",
+          "vi": "Hiện giờ tôi sống ở Seoul."
+        }
+      ]
+    },
+    {
+      "id": "서울역",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "ga Seoul"
+        }
+      ],
+      "hanViet": "dịch",
+      "spoken": "서울력",
+      "examples": [
+        {
+          "ko": "서울역에서 표를 샀어요.",
+          "vi": "Tôi mua vé ở ga Seoul."
+        }
+      ]
+    },
+    {
+      "id": "설악산",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "núi Seoraksan"
+        }
+      ],
+      "hanViet": "tuyết nhạc sơn",
+      "spoken": "서락싼",
+      "examples": [
+        {
+          "ko": "가을에 설악산에 가요.",
+          "vi": "Mùa thu tôi đi núi Seoraksan."
+        }
+      ]
+    },
+    {
+      "id": "영국",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "Vương quốc Anh"
+        }
+      ],
+      "hanViet": "anh quốc",
+      "examples": [
+        {
+          "ko": "동생은 영국에서 공부해요.",
+          "vi": "Em tôi đang học ở Vương quốc Anh."
+        }
+      ]
+    },
+    {
+      "id": "인천",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "thành phố Incheon"
+        }
+      ],
+      "hanViet": "nhân xuyên",
+      "examples": [
+        {
+          "ko": "부모님께서는 인천에 사세요.",
+          "vi": "Bố mẹ tôi sống ở Incheon."
+        }
+      ]
+    },
+    {
+      "id": "일본",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "Nhật Bản"
+        }
+      ],
+      "hanViet": "nhật bản",
+      "examples": [
+        {
+          "ko": "내년에 일본에 여행을 가요.",
+          "vi": "Năm sau tôi đi du lịch Nhật Bản."
+        }
+      ]
+    },
+    {
+      "id": "제주도",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "đảo Jeju"
+        }
+      ],
+      "hanViet": "tế châu đảo",
+      "examples": [
+        {
+          "ko": "비행기를 타고 제주도에 갔어요.",
+          "vi": "Tôi đi máy bay đến đảo Jeju."
+        }
+      ]
+    },
+    {
+      "id": "중국",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "Trung Quốc"
+        }
+      ],
+      "hanViet": "trung quốc",
+      "examples": [
+        {
+          "ko": "친구는 중국에서 한국어를 배워요.",
+          "vi": "Bạn tôi học tiếng Hàn ở Trung Quốc."
+        }
+      ]
+    },
+    {
+      "id": "캐나다",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "Canada"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "친구가 캐나다로 이사했어요.",
+          "vi": "Bạn tôi chuyển đến Canada."
+        }
+      ]
+    },
+    {
+      "id": "프랑스",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "Pháp (nước Pháp)"
+        }
+      ],
+      "examples": [
+        {
+          "ko": "언니는 프랑스에서 공부해요.",
+          "vi": "Chị tôi đang học ở Pháp."
+        }
+      ]
+    },
+    {
+      "id": "한강",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "sông Hàn (ở Seoul)"
+        }
+      ],
+      "hanViet": "hán giang",
+      "examples": [
+        {
+          "ko": "저녁에 한강 옆을 걸었어요.",
+          "vi": "Buổi tối tôi đi bộ dọc bờ sông Hàn."
+        }
+      ]
+    },
+    {
+      "id": "한국",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "Hàn Quốc"
+        }
+      ],
+      "hanViet": "hàn quốc",
+      "examples": [
+        {
+          "ko": "친구는 한국에서 일해요.",
+          "vi": "Bạn tôi làm việc ở Hàn Quốc."
+        }
+      ]
+    },
+    {
+      "id": "호주",
+      "meanings": [
+        {
+          "pos": "proper-noun",
+          "vi": "Úc (nước Úc)"
+        }
+      ],
+      "hanViet": "hào châu",
+      "examples": [
+        {
+          "ko": "겨울에 호주에 갈 거예요.",
+          "vi": "Mùa đông tôi sẽ đi Úc."
+        }
+      ]
+    }
+  ]
+}
