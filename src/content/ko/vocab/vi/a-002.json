@@ -358,11 +358,23 @@
       "id": "내다",
       "meanings": [
         {
+          "pos": "verb",
+          "vi": "trả (tiền), nộp (bài)"
+        },
+        {
+          "pos": "verb",
+          "vi": "mở, tạo (lối đi)"
+        },
+        {
           "pos": "auxiliary",
           "vi": "làm được, làm cho xong"
         }
       ],
       "examples": [
+        {
+          "ko": "숙제를 선생님께 냈어요.",
+          "vi": "Tôi đã nộp bài tập cho thầy."
+        },
         {
           "ko": "힘든 일을 끝까지 참아 냈어요.",
           "vi": "Tôi đã cố chịu đựng việc khó đến cùng."
@@ -1030,6 +1042,10 @@
         {
           "pos": "verb",
           "vi": "chết"
+        },
+        {
+          "pos": "auxiliary",
+          "vi": "đến phát điên, chết đi được"
         }
       ],
       "spoken": "죽따",
@@ -1037,6 +1053,10 @@
         {
           "ko": "물을 안 줘서 꽃이 죽었어요.",
           "vi": "Vì không được tưới nước nên hoa đã chết."
+        },
+        {
+          "ko": "집에 혼자 있으니 심심해 죽겠어요.",
+          "vi": "Ở nhà một mình, tôi chán chết đi được."
         }
       ]
     },
