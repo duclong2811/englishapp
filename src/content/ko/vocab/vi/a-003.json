@@ -333,12 +333,16 @@
         {
           "pos": "verb",
           "vi": "đánh, đập"
+        },
+        {
+          "pos": "verb",
+          "vi": "chơi (đàn, quần vợt)"
         }
       ],
       "examples": [
         {
-          "ko": "친구의 얼굴을 치면 안 돼요.",
-          "vi": "Không được đánh vào mặt bạn."
+          "ko": "주말에 테니스를 쳐요.",
+          "vi": "Cuối tuần tôi chơi quần vợt."
         }
       ]
     },
@@ -1060,11 +1064,19 @@
       "id": "바람-01",
       "meanings": [
         {
+          "pos": "noun",
+          "vi": "gió"
+        },
+        {
           "pos": "bound-noun",
-          "vi": "vì, do, tại"
+          "vi": "vì, do"
         }
       ],
       "examples": [
+        {
+          "ko": "오늘은 바람이 많이 불어요.",
+          "vi": "Hôm nay gió to."
+        },
         {
           "ko": "눈이 오는 바람에 버스가 늦었어요.",
           "vi": "Vì tuyết rơi nên xe buýt đến muộn."
