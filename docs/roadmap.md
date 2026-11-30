@@ -1,0 +1,41 @@
+# Ghi nhớ và lộ trình
+
+Những gợi ý đã bàn với chủ repo, để nhắc lại khi tới lúc. Cập nhật file này khi có quyết định mới.
+
+## Tên thương hiệu (chưa chốt)
+
+- Đề xuất "Vở Ô Li": hợp giao diện vở ô li, không gắn với một ngôn ngữ, mỗi ngôn ngữ là một "cuốn vở" (Vở Ô Li · Tiếng Anh, · Tiếng Hàn…).
+- Tránh "Mực Tím": trùng tên báo Mực Tím.
+- Chủ repo đang nghĩ tới "mynobook" (my notebook). Lưu ý: viết liền dễ đọc thành "my no book". Nếu dùng, viết **MyNoBook** kèm dòng phụ "my notebook", hoặc dùng hẳn "mynotebook".
+- Trước khi chốt: kiểm tra tên miền (.com, .app, .vn), App Store, tra cứu nhãn hiệu của Cục Sở hữu trí tuệ.
+- Khi chốt: đổi logo chữ, tiêu đề trang, tên ứng dụng khi thêm vào màn hình chính (manifest), biểu tượng.
+
+## Những chỗ đang dành riêng cho tiếng Anh
+
+Phải tách hoặc làm lại cho mỗi ngôn ngữ mới:
+
+- cấp độ CEFR (tiếng Hàn dùng TOPIK 1–6);
+- phiên âm IPA (tiếng Hàn cần cách đọc thực tế [발음] và romanization chỉ để làm quen);
+- giọng đọc tiếng Anh (Aura-2 chỉ có tiếng Anh; cần giọng đọc tiếng Hàn, dự phòng bằng giọng có sẵn trên máy);
+- bộ chấm câu trả lời (`isRight`) xử lý viết tắt và chữ hoa kiểu tiếng Anh;
+- font chữ (Be Vietnam Pro và Literata không có chữ Hàn);
+- prompt và giới hạn AI (chấm viết, chấm nói, nói tự do) viết cho tiếng Anh;
+- nội dung: từ vựng, ngữ pháp, chủ đề nói, đề kiểm tra, Cẩm nang, các brief cho GPT.
+
+Dùng lại được gần như nguyên vẹn: tài khoản, đồng bộ tiến độ, ôn tập ngắt quãng, trang Hôm nay, khung kiểm tra, Cẩm nang, trang quản trị, kho hình (nếu gắn hình theo khái niệm thay vì theo từ tiếng Anh).
+
+## Lộ trình đa ngôn ngữ
+
+| Giai đoạn | Việc |
+|---|---|
+| 0. Khung | Chọn ngôn ngữ, đường dẫn theo ngôn ngữ, tách tiến độ học theo ngôn ngữ, font, link cũ tự chuyển sang link mới |
+| 1. Hangul | Nguyên âm, phụ âm, ghép chữ, batchim, quy tắc biến âm, luyện nghe và nhìn |
+| 2. TOPIK I | Từ vựng và ngữ pháp cấp 1–2, GPT soạn theo brief, Claude duyệt |
+| 3. Kỹ năng | Nghe, nói, kiểm tra, Cẩm nang tiếng Hàn |
+
+## Việc còn treo
+
+- Âm thanh bị cụt: chủ repo chạy `/admin/audio` trên web và gửi kết quả.
+- Lỗi chạy lẫn code cũ và mới ngay sau khi web cập nhật: có thể bật cơ chế tự tải lại trang khi có bản mới.
+- Cẩm nang `will-vs-going-to`: câu hỏi đang kiểm tra cấu trúc nhiều hơn sắc thái; có thể viết lại thành câu chọn sắc thái có ngữ cảnh rõ.
+- GPT tiếp tục gắn hình từ vựng (A2 đợt 2, rồi B1); dạng bài "Nhìn hình chọn từ" tự dùng hình mới.
