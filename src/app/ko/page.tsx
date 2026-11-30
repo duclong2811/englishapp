@@ -13,7 +13,6 @@ const SINO = [
 ];
 
 const STEPS = [
-  { title: "Bảng chữ Hangul", body: "Nguyên âm, phụ âm, cách ghép chữ, phụ âm cuối (batchim) và các quy tắc đọc nối. Học vài buổi là đọc được." },
   { title: "Từ vựng và ngữ pháp TOPIK I", body: "Từ cấp 1–2 kèm âm Hán Việt khi có, trợ từ, đuôi câu lịch sự 해요, ôn tập ngắt quãng như phần tiếng Anh." },
   { title: "Nghe, nói và kiểm tra", body: "Câu mẫu có cách đọc thực tế, luyện nói, bài kiểm tra theo cấp và Cẩm nang cho người Việt." },
 ];
@@ -23,7 +22,7 @@ export default function KoreanHome() {
     <>
       <PageHeading
         title="Tiếng Hàn"
-        intro="Phần tiếng Hàn đang được xây dựng. Tiến độ học tiếng Hàn được lưu riêng, không ảnh hưởng phần tiếng Anh."
+        intro="Bắt đầu với bảng chữ Hangul. Từ vựng và ngữ pháp TOPIK đang được soạn. Tiến độ học tiếng Hàn được lưu riêng, không ảnh hưởng phần tiếng Anh."
       />
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
@@ -48,6 +47,13 @@ export default function KoreanHome() {
         </section>
 
         <aside className="flex flex-col gap-3">
+          <Link
+            href="/ko/hangul"
+            className="flex flex-col gap-1 rounded-xl border-2 border-accent bg-sheet px-4 py-4 transition-colors hover:bg-accent/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
+            <span className="font-semibold text-accent">Bắt đầu: bảng chữ Hangul →</span>
+            <span className="text-sm text-ink-soft">7 bài ngắn, học vài buổi là đọc được.</span>
+          </Link>
           <div className="rounded-xl border border-line bg-sheet px-4 py-3">
             <p className="text-sm font-semibold">Cấp độ</p>
             <p className="mt-1 text-sm text-ink-soft text-pretty">Theo TOPIK: cấp 1–2 (TOPIK I) cho người mới, cấp 3–6 (TOPIK II) cho trung cấp và cao cấp.</p>

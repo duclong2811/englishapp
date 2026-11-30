@@ -4,7 +4,7 @@
 import { DEFAULT_LANG, LANG_CODES, storageKey } from "@/lib/langs";
 
 /** Learning stores, one set per language (English keys as is, others prefixed "<lang>:"). */
-const LEARNING_KEYS = ["vocab:srs:v1", "grammar:a1:v1", "speak:lessons:v1", "tests:scores:v1", "tests:seen:v1"] as const;
+const LEARNING_KEYS = ["vocab:srs:v1", "grammar:a1:v1", "speak:lessons:v1", "tests:scores:v1", "tests:seen:v1", "hangul:v1"] as const;
 /** Settings shared by every language. */
 const SHARED_KEYS = ["prefs:v1"] as const;
 type BaseKey = (typeof LEARNING_KEYS)[number] | (typeof SHARED_KEYS)[number];

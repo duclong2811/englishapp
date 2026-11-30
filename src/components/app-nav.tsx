@@ -107,6 +107,16 @@ const KO_NAV: NavItem[] = [
       </svg>
     ),
   },
+  {
+    href: "/ko/hangul",
+    label: "Bảng chữ",
+    icon: (
+      <svg {...iconProps}>
+        <rect x="4" y="4" width="16" height="16" rx="2" />
+        <path d="M8 8h4v4M8 16h8M15 8v5" />
+      </svg>
+    ),
+  },
 ];
 
 const NAV_BY_LANG: Record<LangCode, NavItem[]> = { en: NAV_ITEMS, ko: KO_NAV };
@@ -201,7 +211,7 @@ export function AppNav() {
         aria-label="Điều hướng chính"
         className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-sheet/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
       >
-        <ul className="mx-auto grid max-w-md grid-cols-5">
+        <ul className="mx-auto grid max-w-md" style={{ gridTemplateColumns: `repeat(${items.filter((i) => !i.sidebarOnly).length}, minmax(0, 1fr))` }}>
           {items.filter((i) => !i.sidebarOnly).map((item) => {
             const active = isActive(pathname, item);
             return (

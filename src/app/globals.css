@@ -74,6 +74,11 @@ body {
   word-break: keep-all;
 }
 
+/* Korean pages: Vietnamese UI face first, Hangul falls back to the Korean face. */
+.ko-page {
+  font-family: var(--font-be-vietnam), var(--font-noto-kr), system-ui, sans-serif;
+}
+
 /* Vở ô li: fine 4-line grid with a stronger line every big square.
    Used once per screen, for the current task. */
 .oli {

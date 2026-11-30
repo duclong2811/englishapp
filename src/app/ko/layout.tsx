@@ -16,5 +16,5 @@ export const metadata: Metadata = {
 };
 
 export default function KoreanLayout({ children }: LayoutProps<"/ko">) {
-  return <div className={notoKr.variable}>{children}</div>;
+  return <div className={`${notoKr.variable} ko-page`}>{children}</div>;
 }

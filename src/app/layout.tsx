@@ -46,7 +46,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Bỏ qua đến nội dung chính
         </a>
         <div className="lg:grid lg:min-h-dvh lg:grid-cols-[240px_1fr]">
-          <Suspense fallback={null}>
+          {/* Holds the sidebar column while the nav loads, so the page does not jump. */}
+          <Suspense fallback={<div aria-hidden="true" className="hidden border-r border-line bg-sheet lg:block" />}>
             <AppNav />
           </Suspense>
           <SyncProvider />
