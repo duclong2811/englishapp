@@ -845,12 +845,20 @@
       "id": "먹다-02",
       "meanings": [
         {
+          "pos": "verb",
+          "vi": "ăn, uống (thuốc)"
+        },
+        {
           "pos": "auxiliary",
           "vi": "nhấn mạnh việc đã làm"
         }
       ],
       "spoken": "먹따",
       "examples": [
+        {
+          "ko": "저는 아침에 빵을 먹어요.",
+          "vi": "Buổi sáng tôi ăn bánh mì."
+        },
         {
           "ko": "또 제 이름을 잊어 먹었어요?",
           "vi": "Bạn lại quên mất tên tôi rồi à?"
@@ -1063,17 +1071,25 @@
       "id": "들다-01",
       "meanings": [
         {
+          "pos": "verb",
+          "vi": "vào; tốn (tiền, thời gian); vừa ý"
+        },
+        {
           "pos": "auxiliary",
           "vi": "cứ cố làm, nhất quyết làm"
         }
       ],
       "examples": [
         {
+          "ko": "이 옷이 마음에 들어요.",
+          "vi": "Tôi thích bộ đồ này."
+        },
+        {
           "ko": "아이는 자꾸 문을 열려고 들어요.",
           "vi": "Đứa bé cứ cố mở cửa."
         }
       ],
-      "note": "Trong mẫu -려고 들다, 들다 nhấn mạnh việc cứ cố làm cho bằng được."
+      "note": "마음에 들다 là thấy vừa ý; trong mẫu -려고 들다, từ này nhấn mạnh việc cứ cố làm cho bằng được."
     },
     {
       "id": "싶다",
