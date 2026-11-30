@@ -17,7 +17,9 @@
     "cf:preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "cf:deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
     "vocab:next": "node tools/vocab/next-batch.mjs",
-    "images": "node tools/vocab/images.mjs"
+    "images": "node tools/vocab/images.mjs",
+    "ko:vocab:next": "node tools/ko/next-batch.mjs",
+    "ko:vocab:base": "node tools/ko/build-base.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",

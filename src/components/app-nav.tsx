@@ -117,6 +117,16 @@ const KO_NAV: NavItem[] = [
       </svg>
     ),
   },
+  {
+    href: "/ko/vocabulary",
+    label: "Từ vựng",
+    icon: (
+      <svg {...iconProps}>
+        <rect x="3" y="7" width="13" height="14" rx="2" />
+        <path d="M8 3h11a2 2 0 0 1 2 2v12" />
+      </svg>
+    ),
+  },
 ];
 
 const NAV_BY_LANG: Record<LangCode, NavItem[]> = { en: NAV_ITEMS, ko: KO_NAV };
