@@ -303,8 +303,8 @@
       ],
       "examples": [
         {
-          "ko": "여기에서 뛰지 말아요.",
-          "vi": "Đừng chạy ở đây nhé."
+          "ko": "여기에서 뛰지 마세요.",
+          "vi": "Đừng chạy ở đây."
         }
       ],
       "note": "Dùng sau dạng -지 để khuyên hoặc yêu cầu đừng làm gì."
@@ -364,8 +364,8 @@
       ],
       "examples": [
         {
-          "ko": "동생은 아픈 것도 참아 냈어요.",
-          "vi": "Em tôi đã chịu đựng được cả cơn đau."
+          "ko": "힘든 일을 끝까지 참아 냈어요.",
+          "vi": "Tôi đã cố chịu đựng việc khó đến cùng."
         }
       ],
       "note": "Sau dạng -아/-어, 내다 cho thấy đã làm được việc dù có khó khăn."
@@ -1124,10 +1124,18 @@
       "meanings": [
         {
           "pos": "verb",
+          "vi": "xuống (xe, tàu)"
+        },
+        {
+          "pos": "verb",
           "vi": "rơi, đổ xuống"
         }
       ],
       "examples": [
+        {
+          "ko": "다음 역에서 내려요.",
+          "vi": "Tôi xuống ở ga tiếp theo."
+        },
         {
           "ko": "오늘 아침에 눈이 내렸어요.",
           "vi": "Sáng nay tuyết đã rơi."
