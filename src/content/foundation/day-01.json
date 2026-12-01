@@ -8,27 +8,33 @@
       "heading": "Nghe hết 26 tên chữ cái",
       "body": [
         "Chữ cái là thứ mắt thấy. **Tên chữ** là thứ bạn nói khi đánh vần. **Âm trong từ** là thứ bạn nghe khi đọc cả từ.",
-        "Nghe từng hàng dưới đây, rồi nhắc lại từng chữ. Ở Mỹ, Z thường đọc `/zi/`."
+        "Nghe từng hàng dưới đây, rồi nhắc lại từng chữ. Ở Mỹ, Z thường đọc `/zi/`.",
+        "Khi đọc tên chữ A đứng riêng, hãy đọc `/eɪ/`, đừng đọc thành “ơ”; nếu giọng máy đọc chưa chuẩn, hãy nhìn phiên âm."
       ],
       "examples": [
         {
           "en": "A, B, C, D, E",
+          "ipa": "/eɪ bi si di i/",
           "vi": "Từ A đến E"
         },
         {
           "en": "F, G, H, I, J",
+          "ipa": "/ɛf dʒi eɪtʃ aɪ dʒeɪ/",
           "vi": "Từ F đến J"
         },
         {
           "en": "K, L, M, N, O",
+          "ipa": "/keɪ ɛl ɛm ɛn oʊ/",
           "vi": "Từ K đến O"
         },
         {
           "en": "P, Q, R, S, T",
+          "ipa": "/pi kju ɑr ɛs ti/",
           "vi": "Từ P đến T"
         },
         {
           "en": "U, V, W, X, Y, Z",
+          "ipa": "/ju vi ˈdʌbəlju ɛks waɪ zi/",
           "vi": "Từ U đến Z"
         }
       ]
