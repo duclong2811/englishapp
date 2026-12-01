@@ -1,0 +1,143 @@
+{
+  "day": 4,
+  "title": "Nguyên âm đôi và cách lướt âm",
+  "goal": "Bạn sẽ nghe và lướt hai vị trí miệng trong cùng một tiếng.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Lướt âm trong một tiếng",
+      "body": [
+        "**Nguyên âm đôi** là một âm có hai vị trí miệng nối liền. Bạn chỉ nhịp một lần, giống khi nói các vần ai, ao trong tiếng Việt.",
+        "`/eɪ/`: bắt đầu gần ê, lướt về i. `/aɪ/`: gần ai, mở hàm rồi nâng lưỡi về phía trước. `/ɔɪ/`: gần oi, bắt đầu với môi tròn rồi bớt tròn khi lướt về i."
+      ],
+      "examples": [
+        {
+          "en": "cake",
+          "ipa": "/keɪk/",
+          "vi": "Bánh ngọt."
+        },
+        {
+          "en": "bike",
+          "ipa": "/baɪk/",
+          "vi": "Xe đạp."
+        },
+        {
+          "en": "boy",
+          "ipa": "/bɔɪ/",
+          "vi": "Bé trai."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Tròn môi và nghe âm r cuối",
+      "body": [
+        "`/oʊ/` (một số bảng Anh-Anh ghi `/əʊ/`): bắt đầu gần ô, lướt về phía u. `/aʊ/`: gần ao, mở hàm trước rồi hơi tròn môi khi lướt.",
+        "Một số bảng Anh-Anh ghi `/ɪə/` và `/eə/` cho near và hair. Mẫu Mỹ của Vở ghi `/nɪr/`, `/hɛr/`. Nghe mẫu Mỹ và giữ âm r ở cuối, đừng tách thành hai tiếng. Tiếng Việt không có vần kết thúc bằng âm r kiểu Mỹ."
+      ],
+      "examples": [
+        {
+          "en": "go",
+          "ipa": "/ɡoʊ/",
+          "vi": "Đi."
+        },
+        {
+          "en": "house",
+          "ipa": "/haʊs/",
+          "vi": "Ngôi nhà."
+        },
+        {
+          "en": "near",
+          "ipa": "/nɪr/",
+          "vi": "Gần."
+        },
+        {
+          "en": "hair",
+          "ipa": "/hɛr/",
+          "vi": "Tóc."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "cake",
+        "day",
+        "bike",
+        "time",
+        "boy",
+        "toy",
+        "go",
+        "home",
+        "house",
+        "now"
+      ]
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Một nguyên âm đôi trong một từ như boy chiếm mấy tiếng?",
+          "options": [
+            "Một",
+            "Hai",
+            "Ba"
+          ],
+          "answer": 0,
+          "explain": "Hai vị trí miệng lướt trong một tiếng.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Nghe và chọn từ có /aɪ/.",
+          "options": [
+            "cake",
+            "bike",
+            "boy"
+          ],
+          "answer": 1,
+          "explain": "Bike được ghi /baɪk/.",
+          "optionsLang": "en",
+          "audio": "bike"
+        },
+        {
+          "type": "choice",
+          "prompt": "Khi đọc /ɔɪ/, môi thay đổi thế nào?",
+          "options": [
+            "Giữ môi tròn suốt",
+            "Tròn dần về cuối",
+            "Tròn lúc đầu, rồi bớt tròn"
+          ],
+          "answer": 2,
+          "explain": "Bắt đầu gần o rồi lướt về phía i.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn từ có /aʊ/.",
+          "options": [
+            "house",
+            "go",
+            "near"
+          ],
+          "answer": 0,
+          "explain": "House bắt đầu gần a rồi lướt về vị trí môi tròn.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Phiên âm Mỹ /hɛr/ có âm gì ở cuối?",
+          "options": [
+            "/a/",
+            "/r/",
+            "/ə/"
+          ],
+          "answer": 1,
+          "explain": "Mẫu Mỹ giữ âm r ở cuối hair.",
+          "optionsLang": "vi"
+        }
+      ]
+    }
+  ]
+}

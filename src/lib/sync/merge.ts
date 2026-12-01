@@ -3,9 +3,10 @@
 
 import { mergeSaved, readSaved, SAVED_KEY } from "@/lib/saved-decks";
 import { DEFAULT_LANG, LANG_CODES, storageKey } from "@/lib/langs";
+import { FOUNDATION_KEY } from "@/lib/foundation/key";
 
 /** Learning stores, one set per language (English keys as is, others prefixed "<lang>:"). */
-const LEARNING_KEYS = ["vocab:srs:v1", "grammar:a1:v1", "speak:lessons:v1", "tests:scores:v1", "tests:seen:v1", "hangul:v1", SAVED_KEY] as const;
+const LEARNING_KEYS = ["vocab:srs:v1", "grammar:a1:v1", "speak:lessons:v1", "tests:scores:v1", "tests:seen:v1", "hangul:v1", SAVED_KEY, FOUNDATION_KEY] as const;
 /** Settings shared by every language. */
 const SHARED_KEYS = ["prefs:v1"] as const;
 type BaseKey = (typeof LEARNING_KEYS)[number] | (typeof SHARED_KEYS)[number];
@@ -14,7 +15,8 @@ type BaseKey = (typeof LEARNING_KEYS)[number] | (typeof SHARED_KEYS)[number];
 export const SYNC_KEYS: readonly string[] = [
   ...LEARNING_KEYS,
   ...SHARED_KEYS,
-  ...LANG_CODES.filter((l) => l !== DEFAULT_LANG).flatMap((l) => LEARNING_KEYS.map((k) => storageKey(l, k))),
+  ...LANG_CODES.filter((l) => l !== DEFAULT_LANG).flatMap((l) =>
+    LEARNING_KEYS.filter((k) => k !== FOUNDATION_KEY).map((k) => storageKey(l, k))),
 ];
 export type SyncKey = string;
 

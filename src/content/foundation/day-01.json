@@ -1,0 +1,150 @@
+{
+  "day": 1,
+  "title": "Tên chữ cái và cách đánh vần",
+  "goal": "Bạn sẽ nghe tên các chữ cái và đánh vần tên mình.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Nghe hết 26 tên chữ cái",
+      "body": [
+        "Chữ cái là thứ mắt thấy. **Tên chữ** là thứ bạn nói khi đánh vần. **Âm trong từ** là thứ bạn nghe khi đọc cả từ.",
+        "Nghe từng hàng dưới đây, rồi nhắc lại từng chữ. Ở Mỹ, Z thường đọc `/zi/`.",
+        "Khi đọc tên chữ A đứng riêng, hãy đọc `/eɪ/`, đừng đọc thành “ơ”; nếu giọng máy đọc chưa chuẩn, hãy nhìn phiên âm."
+      ],
+      "examples": [
+        {
+          "en": "A, B, C, D, E",
+          "ipa": "/eɪ bi si di i/",
+          "vi": "Từ A đến E"
+        },
+        {
+          "en": "F, G, H, I, J",
+          "ipa": "/ɛf dʒi eɪtʃ aɪ dʒeɪ/",
+          "vi": "Từ F đến J"
+        },
+        {
+          "en": "K, L, M, N, O",
+          "ipa": "/keɪ ɛl ɛm ɛn oʊ/",
+          "vi": "Từ K đến O"
+        },
+        {
+          "en": "P, Q, R, S, T",
+          "ipa": "/pi kju ɑr ɛs ti/",
+          "vi": "Từ P đến T"
+        },
+        {
+          "en": "U, V, W, X, Y, Z",
+          "ipa": "/ju vi ˈdʌbəlju ɛks waɪ zi/",
+          "vi": "Từ U đến Z"
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Đánh vần tên của bạn",
+      "body": [
+        "Ví dụ tên **Lan** có ba chữ L, A, N. Khi đánh vần, đọc lần lượt ba tên chữ. Khi nói tên, đọc liền cả tiếng.",
+        "Trong từ bên dưới, chữ viết A vẫn là A, nhưng âm bạn nghe là `/æ/`, khác với tên chữ A `/eɪ/`. Bấm nghe từng hàng để so sánh.",
+        "Đến lượt bạn: viết tên mình không dấu, chừa một khoảng giữa các chữ, rồi đọc tên từng chữ."
+      ],
+      "examples": [
+        {
+          "en": "L, A, N",
+          "vi": "Ba chữ cái trong tên Lan."
+        },
+        {
+          "en": "A",
+          "ipa": "/eɪ/",
+          "vi": "Tên của chữ A."
+        },
+        {
+          "en": "cat",
+          "ipa": "/kæt/",
+          "vi": "Con mèo."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "name",
+        "spell",
+        "letter",
+        "hello",
+        "hi",
+        "bye",
+        "yes",
+        "no",
+        "please",
+        "thanks"
+      ]
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Khi đánh vần tên mình, bạn nói gì?",
+          "options": [
+            "Tên từng chữ cái",
+            "Tên cả từ thật nhanh",
+            "Nghĩa của tên"
+          ],
+          "answer": 0,
+          "explain": "Đánh vần là nói lần lượt tên từng chữ.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn thứ tự chữ cái trong tên Lan.",
+          "options": [
+            "A – L – N",
+            "L – A – N",
+            "L – N – A"
+          ],
+          "answer": 1,
+          "explain": "Lan được viết lần lượt bằng L, A và N.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Âm của A trong từ cat có giống tên chữ A không?",
+          "options": [
+            "Có, giống hệt",
+            "Chỉ giống khi đọc chậm",
+            "Khác: /æ/ và /eɪ/"
+          ],
+          "answer": 2,
+          "explain": "Trong cat là /æ/. Tên chữ A là /eɪ/.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Nghe rồi chọn hai chữ được đánh vần.",
+          "options": [
+            "L, A",
+            "B, D",
+            "D, B"
+          ],
+          "answer": 1,
+          "explain": "Bạn vừa nghe B rồi D.",
+          "optionsLang": "en",
+          "audio": "B, D"
+        },
+        {
+          "type": "choice",
+          "prompt": "Ở Mỹ, nghe tên chữ nào ở đây?",
+          "options": [
+            "C",
+            "G",
+            "Z"
+          ],
+          "answer": 2,
+          "explain": "Z thường được gọi là /zi/ ở Mỹ.",
+          "optionsLang": "en",
+          "audio": "Z"
+        }
+      ]
+    }
+  ]
+}

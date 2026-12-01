@@ -1,0 +1,144 @@
+{
+  "day": 2,
+  "title": "Đọc phiên âm và nghe nguyên âm ngắn",
+  "goal": "Bạn sẽ dùng phiên âm để tìm âm giữa của vài từ quen thuộc.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Đọc các âm giữa từ",
+      "body": [
+        "**IPA** là cách ghi âm bạn nghe. Trong `/sɪt/`, hai dấu gạch bao quanh phiên âm. Ba ký hiệu bên trong chỉ ba âm bạn đọc liền.",
+        "`/ɪ/`: gần i nhưng lưỡi thấp và lùi hơn một chút. `/ɛ/` (có nơi ghi `/e/`): gần e tiếng Việt. `/æ/`: hạ hàm sâu hơn khi đọc e, giữ lưỡi về trước. Tiếng Việt không có âm `/æ/` tương ứng.",
+        "`/ʌ/`: miệng mở vừa, lưỡi thả ở giữa, gần â nhưng thường mở hơn. `/ɑ/`: hạ hàm, lưỡi lùi, môi không tròn. Nó gợi a tiếng Việt nhưng lưỡi lùi hơn. Một số bảng Anh-Anh dùng `/ɒ/` trong nhóm từ như hot, với môi tròn hơn."
+      ],
+      "examples": [
+        {
+          "en": "sit",
+          "ipa": "/sɪt/",
+          "vi": "Ngồi."
+        },
+        {
+          "en": "pen",
+          "ipa": "/pɛn/",
+          "vi": "Bút."
+        },
+        {
+          "en": "cat",
+          "ipa": "/kæt/",
+          "vi": "Con mèo."
+        },
+        {
+          "en": "cup",
+          "ipa": "/kʌp/",
+          "vi": "Cái cốc."
+        },
+        {
+          "en": "hot",
+          "ipa": "/hɑt/",
+          "vi": "Nóng."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Thả lỏng môi và hàm",
+      "body": [
+        "`/ʊ/`: hơi tròn môi, lưỡi nâng ở phía sau nhưng thấp hơn u tiếng Việt. Nghe từ đầu tiên rồi nhắc lại.",
+        "`/ə/`: gần ơ, nhưng rất nhẹ và thoáng. Thả hàm và lưỡi, đừng kéo dài. Nghe âm đầu của từ thứ hai."
+      ],
+      "examples": [
+        {
+          "en": "book",
+          "ipa": "/bʊk/",
+          "vi": "Quyển sách."
+        },
+        {
+          "en": "about",
+          "ipa": "/əˈbaʊt/",
+          "vi": "Về, khoảng."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "sit",
+        "pen",
+        "bed",
+        "cat",
+        "bag",
+        "cup",
+        "bus",
+        "hot",
+        "book",
+        "good"
+      ]
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Nghe và chọn từ bạn nghe được.",
+          "options": [
+            "set",
+            "sit",
+            "sat"
+          ],
+          "answer": 1,
+          "explain": "Âm giữa là /ɪ/, như trong /sɪt/.",
+          "optionsLang": "en",
+          "audio": "sit"
+        },
+        {
+          "type": "choice",
+          "prompt": "Ký hiệu nào là âm giữa của pen?",
+          "options": [
+            "/æ/",
+            "/ʌ/",
+            "/ɛ/"
+          ],
+          "answer": 2,
+          "explain": "Pen được ghi /pɛn/, với /ɛ/ gần e tiếng Việt.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Khi đọc /æ/ trong cat, bạn làm gì?",
+          "options": [
+            "Hạ hàm, giữ lưỡi về trước",
+            "Chúm tròn môi",
+            "Khép hàm và đọc i"
+          ],
+          "answer": 0,
+          "explain": "Hạ hàm sâu hơn lúc đọc e và giữ lưỡi về trước.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Âm đầu /ə/ trong about nên đọc thế nào?",
+          "options": [
+            "Nhấn dài và rõ",
+            "Nhẹ và nhanh",
+            "Siết chặt hàm"
+          ],
+          "answer": 1,
+          "explain": "/ə/ ở đây nằm trong tiếng không được nhấn.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Từ nào có /ʊ/?",
+          "options": [
+            "hot",
+            "cup",
+            "book"
+          ],
+          "answer": 2,
+          "explain": "Book được ghi /bʊk/.",
+          "optionsLang": "en"
+        }
+      ]
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import { signedIn, useViewer } from "@/lib/account/viewer";
 import { allowNaturalVoice } from "@/lib/speaking/speaker";
 import { isSavedOwner } from "@/lib/saved-account";
 import { SAVED_KEY } from "@/lib/saved-decks";
+import { FOUNDATION_KEY } from "@/lib/foundation/key";
 import { mergeValues, SYNC_KEYS } from "@/lib/sync/merge";
 
 const EVERY_MS = 60_000;
@@ -28,7 +29,7 @@ function writeLocal(values: Record<string, string>, userId: number) {
     try {
       const saved = key.endsWith(SAVED_KEY);
       if (saved && !isSavedOwner(userId)) continue;
-      const value = saved ? mergeValues(key, localStorage.getItem(key), remote) : remote;
+      const value = saved || key === FOUNDATION_KEY ? mergeValues(key, localStorage.getItem(key), remote) : remote;
       if (localStorage.getItem(key) === value) continue;
       localStorage.setItem(key, value);
       window.dispatchEvent(new StorageEvent("storage", { key, newValue: value }));
@@ -112,6 +113,7 @@ export function SyncProvider() {
       debounce = window.setTimeout(() => void sync(), 350);
     };
     window.addEventListener("saved-decks-change", onSave);
+    window.addEventListener("foundation-progress-change", onSave);
     const onVisibility = () => {
       if (document.visibilityState === "visible") void sync({ refresh: true });
       else void sync({ keepalive: true });
@@ -122,6 +124,7 @@ export function SyncProvider() {
       window.clearInterval(timer);
       window.clearTimeout(debounce);
       window.removeEventListener("saved-decks-change", onSave);
+      window.removeEventListener("foundation-progress-change", onSave);
       document.removeEventListener("visibilitychange", onVisibility);
     };
   }, [userId]);

@@ -1,0 +1,173 @@
+{
+  "day": 5,
+  "title": "Phụ âm dễ nhầm",
+  "goal": "Bạn sẽ đặt lưỡi đúng để đọc th và phân biệt thêm vài phụ âm quen thuộc.",
+  "steps": [
+    {
+      "type": "sound",
+      "symbol": "/θ/",
+      "howTo": "Để đầu lưỡi chạm nhẹ mép răng trên hoặc hé giữa hai hàm. Thổi một luồng hơi qua khe. Đặt tay lên cổ để kiểm tra cổ không rung.",
+      "likeVi": "Tiếng Việt không có /θ/. Chữ th trong “thơ” chỉ giúp bạn nhớ bật hơi, nhưng khi đọc /θ/ hơi phải đi qua khe liên tục, không chặn rồi bật.",
+      "words": [
+        {
+          "en": "think",
+          "ipa": "/θɪŋk/",
+          "vi": "Nghĩ."
+        },
+        {
+          "en": "three",
+          "ipa": "/θri/",
+          "vi": "Số ba."
+        },
+        {
+          "en": "thin",
+          "ipa": "/θɪn/",
+          "vi": "Mỏng, gầy."
+        },
+        {
+          "en": "mouth",
+          "ipa": "/maʊθ/",
+          "vi": "Miệng."
+        }
+      ],
+      "pairs": [
+        [
+          "thin",
+          "tin"
+        ],
+        [
+          "three",
+          "tree"
+        ]
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Rung cổ, xì hơi và đổi vị trí lưỡi",
+      "body": [
+        "`/ð/`: đặt lưỡi như `/θ/` rồi thêm tiếng rung ở cổ. Tiếng Việt không có âm này. Đừng chặn hơi như khi đọc đ.",
+        "`/ʃ/` và `/ʒ/`: nâng phần trước lưỡi gần vòm ngay sau lợi, hơi tròn môi và để hơi đi đều. `/ʒ/` có rung cổ. Một số giọng Việt có âm s nghe gần `/ʃ/`; `/ʒ/` không có âm tương ứng phổ biến.",
+        "`/tʃ/` và `/dʒ/`: đặt lưỡi gần chỗ vừa tập, chặn hơi rồi thả thành tiếng xì. Đọc `/dʒ/` có rung cổ. Ch tiếng Việt gợi vị trí của `/tʃ/` nhưng thường ít tiếng xì hơn; tiếng Việt không có `/dʒ/` tương ứng.",
+        "`/r/` (thường ký hiệu hẹp là `/ɹ/`): lưỡi nhấc lên nhưng không chạm nóc miệng; cách đọc r tiếng Việt thay đổi theo vùng và thường khác. `/l/`: đầu lưỡi chạm lợi ngay sau răng trên, gần l trong “lan”."
+      ],
+      "examples": [
+        {
+          "en": "this",
+          "ipa": "/ðɪs/",
+          "vi": "Cái này."
+        },
+        {
+          "en": "she",
+          "ipa": "/ʃi/",
+          "vi": "Cô ấy."
+        },
+        {
+          "en": "television",
+          "ipa": "/ˈtɛləˌvɪʒən/",
+          "vi": "Ti vi."
+        },
+        {
+          "en": "chair",
+          "ipa": "/tʃɛr/",
+          "vi": "Ghế."
+        },
+        {
+          "en": "job",
+          "ipa": "/dʒɑb/",
+          "vi": "Công việc."
+        },
+        {
+          "en": "right",
+          "ipa": "/raɪt/",
+          "vi": "Bên phải."
+        },
+        {
+          "en": "light",
+          "ipa": "/laɪt/",
+          "vi": "Ánh sáng."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "think",
+        "three",
+        "thin",
+        "mouth",
+        "she",
+        "fish",
+        "chair",
+        "cheese",
+        "job",
+        "right"
+      ]
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Đầu lưỡi đặt ở đâu khi đọc /θ/?",
+          "options": [
+            "Giữa hai hàm hoặc sát mép răng trên",
+            "Sau răng dưới",
+            "Ép chặt vào vòm mềm"
+          ],
+          "answer": 0,
+          "explain": "Hé một khe nhỏ ở gần răng để hơi thoát liên tục.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Điều gì đổi khi chuyển từ /θ/ sang /ð/?",
+          "options": [
+            "Đổi sang tròn môi",
+            "Cổ rung",
+            "Hơi dừng hẳn"
+          ],
+          "answer": 1,
+          "explain": "Giữ nguyên vị trí lưỡi, thêm tiếng rung.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Nghe và chọn từ bắt đầu bằng /tʃ/.",
+          "options": [
+            "she",
+            "job",
+            "chair"
+          ],
+          "answer": 2,
+          "explain": "Chair bắt đầu bằng /tʃ/.",
+          "optionsLang": "en",
+          "audio": "chair"
+        },
+        {
+          "type": "choice",
+          "prompt": "Khi đọc /l/ ở đầu light, đầu lưỡi làm gì?",
+          "options": [
+            "Chạm lợi sau răng trên",
+            "Đưa ra giữa hai hàm",
+            "Không chạm chỗ nào"
+          ],
+          "answer": 0,
+          "explain": "Đầu lưỡi chạm lợi phía sau răng trên.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Nghe rồi chọn từ bắt đầu bằng /r/.",
+          "options": [
+            "light",
+            "right"
+          ],
+          "answer": 1,
+          "explain": "Right bắt đầu bằng /r/.",
+          "optionsLang": "en",
+          "audio": "right"
+        }
+      ]
+    }
+  ]
+}

@@ -24,6 +24,7 @@ export function LearnSet({
   words,
   pool,
   next,
+  embedded,
 }: {
   topic: { id: string; title: string };
   setNumber: number;
@@ -31,11 +32,13 @@ export function LearnSet({
   words: LearnWord[];
   pool: PracticeWord[];
   next: { href: string; label: string } | null;
+  embedded?: { exitHref: string; onContinue: () => void };
 }) {
   const canSpeak = useSyncExternalStore(noopSubscribe, () => "speechSynthesis" in window, () => false);
   const [phase, setPhase] = useState<Phase>({ kind: "intro", index: 0 });
   const headingRef = useRef<HTMLHeadingElement>(null);
-  const topicHref = `/vocabulary/topic/${topic.id}`;
+  const topicHref = embedded?.exitHref ?? `/vocabulary/topic/${topic.id}`;
+  const Heading = embedded ? "h2" : "h1";
   const byId = new Map(words.map((w) => [w.id, w]));
 
   function startQuiz() {
@@ -93,9 +96,9 @@ export function LearnSet({
         <p className="text-sm font-medium text-ink-soft">
           {topic.title}, bộ {setNumber}/{setCount}
         </p>
-        <h1 className="mt-1 text-3xl font-semibold tracking-tight sm:text-4xl">
+        <Heading className="mt-1 text-3xl font-semibold tracking-tight sm:text-4xl">
           Đúng {correct}/{words.length} từ
-        </h1>
+        </Heading>
         {phase.missed.length > 0 ? (
           <>
             <p className="mt-3 text-lg text-ink-soft text-pretty">
@@ -109,7 +112,9 @@ export function LearnSet({
           </p>
         )}
         <div className="mt-8 flex flex-wrap gap-3">
-          {next ? (
+          {embedded ? (
+            <button type="button" onClick={embedded.onContinue} className={primaryButton}>Tiếp</button>
+          ) : next ? (
             <Link href={next.href} className={primaryButton}>
               {next.label}
             </Link>
@@ -117,9 +122,7 @@ export function LearnSet({
           <button type="button" onClick={() => setPhase({ kind: "intro", index: 0 })} className={secondaryButton}>
             Học lại bộ này
           </button>
-          <Link href={topicHref} className={secondaryButton}>
-            Về chủ đề
-          </Link>
+          {embedded ? null : <Link href={topicHref} className={secondaryButton}>Về chủ đề</Link>}
         </div>
       </section>
     );
@@ -131,9 +134,7 @@ export function LearnSet({
   return (
     <div className="mx-auto max-w-[42rem]">
       <div className="mb-4 flex items-center justify-between gap-4 text-sm text-ink-soft">
-        <Link href={topicHref} className="back-link">
-          ← {topic.title}
-        </Link>
+        {embedded ? <span>{topic.title}</span> : <Link href={topicHref} className="back-link">← {topic.title}</Link>}
         <span className="tabular-nums">
           Bộ {setNumber}, từ {phase.index + 1}/{words.length}
         </span>
@@ -146,9 +147,9 @@ export function LearnSet({
 
       <section className="oli relative rounded-2xl border border-line p-6 sm:p-8" aria-labelledby="learn-word">
         <WordImage id={w.id} size={88} className="float-right ml-4" />
-        <h1 id="learn-word" ref={headingRef} tabIndex={-1} lang="en" className="en text-5xl leading-tight outline-none sm:text-6xl">
+        <Heading id="learn-word" ref={headingRef} tabIndex={-1} lang="en" className="en text-5xl leading-tight outline-none sm:text-6xl">
           {w.headword}
-        </h1>
+        </Heading>
         <div className="mt-3 flex flex-wrap items-center gap-4 text-lg">
           {w.ipa ? (
             <span translate="no" className="text-ink-soft">
