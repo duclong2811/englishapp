@@ -67,6 +67,17 @@ export function TodayView({ catalog }: { catalog: LearningCatalog }) {
         {days ? <WeekStrip days={days} studied={studied} /> : null}
       </header>
 
+      {state && !Object.keys(state.grammar).length && !Object.keys(state.cards).length &&
+       !Object.keys(state.tests).length && !Object.keys(state.speak).length ? (
+        <section className="oli mb-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-line p-5 sm:p-6">
+          <div>
+            <h2 className="text-xl font-semibold">Bắt đầu từ số 0</h2>
+            <p className="mt-1 text-ink-soft">Tập đọc và nói từng bước nhỏ, 10–15 phút mỗi ngày.</p>
+          </div>
+          <Link href="/foundation" className={primary}>Xem lộ trình</Link>
+        </section>
+      ) : null}
+
       {prefs === undefined || !state ? (
         <p className="text-ink-soft">Đang tải…</p>
       ) : prefs === null || editing ? (

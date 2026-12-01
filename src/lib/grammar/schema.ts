@@ -44,7 +44,7 @@ const mistake = z.object({ wrong: z.string(), right: z.string(), why: z.string()
 
 const explain = z.string().min(1);
 
-const exercise = z.discriminatedUnion("type", [
+export const exerciseSchema = z.discriminatedUnion("type", [
   z.object({
     type: z.literal("choice"),
     /**
@@ -99,8 +99,8 @@ export const grammarLessonSchema = z.object({
   dialogue: z.array(line).min(4),
   sections: z.array(section).min(1),
   mistakes: z.array(mistake).min(3),
-  exercises: z.array(exercise).min(10),
+  exercises: z.array(exerciseSchema).min(10),
 });
 
 export type GrammarLesson = z.infer<typeof grammarLessonSchema>;
-export type Exercise = z.infer<typeof exercise>;
+export type Exercise = z.infer<typeof exerciseSchema>;

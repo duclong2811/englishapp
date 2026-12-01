@@ -1,0 +1,170 @@
+{
+  "day": 6,
+  "title": "Âm cuối, đuôi -s và đuôi -ed",
+  "goal": "Bạn sẽ giữ âm cuối và nghe ba cách đọc của mỗi đuôi từ.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Dừng đúng chỗ, không thêm tiếng",
+      "body": [
+        "`/s/` và `/z/`: đưa đầu lưỡi gần lợi trên cho hơi xì. Cổ rung khi đọc `/z/`. Tiếng Việt có âm đầu tương tự tùy vùng, nhưng không có hai âm này ở cuối tiếng.",
+        "`/t/` và `/d/`: chặn hơi bằng đầu lưỡi ở lợi trên; với `/d/`, giữ cảm giác có tiếng. `/k/`: nâng phần sau lưỡi để chặn hơi. Tiếng Việt có t và c/k ở cuối tiếng, còn `/d/` cuối không có. Chỉ cần đặt lưỡi đúng rồi dừng; không cần bật hơi mạnh.",
+        "`/v/`: môi dưới chạm nhẹ răng trên, cổ rung. Gần v đầu tiếng của một số giọng Việt, nhưng tiếng Việt không có v cuối. Đọc xong âm cuối rồi dừng, không thêm ơ."
+      ],
+      "examples": [
+        {
+          "en": "face",
+          "ipa": "/feɪs/",
+          "vi": "Khuôn mặt."
+        },
+        {
+          "en": "nose",
+          "ipa": "/noʊz/",
+          "vi": "Mũi."
+        },
+        {
+          "en": "hat",
+          "ipa": "/hæt/",
+          "vi": "Mũ."
+        },
+        {
+          "en": "head",
+          "ipa": "/hɛd/",
+          "vi": "Đầu."
+        },
+        {
+          "en": "black",
+          "ipa": "/blæk/",
+          "vi": "Màu đen."
+        },
+        {
+          "en": "five",
+          "ipa": "/faɪv/",
+          "vi": "Số năm."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Nghe âm ngay trước đuôi",
+      "body": [
+        "Với đuôi **-s** hoặc **-es**: sau nhóm âm xì hoặc ch, j (`/s z ʃ ʒ tʃ dʒ/`), đọc thêm một tiếng `/ɪz/`. Với các âm còn lại, đọc `/s/` sau âm không rung, `/z/` sau âm rung (gồm cả nguyên âm).",
+        "Với đuôi **-ed** của động từ: sau `/t/` hoặc `/d/`, đọc thêm một tiếng `/ɪd/`. Với các âm còn lại, đọc `/t/` sau âm không rung và `/d/` sau âm rung.",
+        "Nghe các từ bên dưới và gõ tay mỗi tiếng một lần. Mỗi nhóm chỉ có từ thứ ba phát sinh thêm một tiếng."
+      ],
+      "examples": [
+        {
+          "en": "cats",
+          "ipa": "/kæts/",
+          "vi": "Những con mèo."
+        },
+        {
+          "en": "dogs",
+          "ipa": "/dɔɡz/",
+          "vi": "Những con chó."
+        },
+        {
+          "en": "boxes",
+          "ipa": "/ˈbɑksɪz/",
+          "vi": "Những cái hộp."
+        },
+        {
+          "en": "looked",
+          "ipa": "/lʊkt/",
+          "vi": "Đã nhìn."
+        },
+        {
+          "en": "played",
+          "ipa": "/pleɪd/",
+          "vi": "Đã chơi."
+        },
+        {
+          "en": "wanted",
+          "ipa": "/ˈwɑntɪd/",
+          "vi": "Đã muốn."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "face",
+        "nose",
+        "hat",
+        "head",
+        "black",
+        "five",
+        "dog",
+        "box",
+        "look",
+        "play"
+      ]
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Bạn giữ âm cuối của five thế nào?",
+          "options": [
+            "Thêm một tiếng ơ",
+            "Chạm nhẹ môi dưới vào răng trên",
+            "Dừng trước khi chạm môi"
+          ],
+          "answer": 1,
+          "explain": "Hơi đi qua khe môi dưới và răng trên khi cổ rung.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Nghe rồi chọn từ có đuôi đọc /ɪz/.",
+          "options": [
+            "cats",
+            "dogs",
+            "boxes"
+          ],
+          "answer": 2,
+          "explain": "Box kết thúc bằng /s/, nên boxes thêm một tiếng /ɪz/.",
+          "optionsLang": "en",
+          "audio": "boxes"
+        },
+        {
+          "type": "choice",
+          "prompt": "Đuôi -s trong dogs đọc thế nào?",
+          "options": [
+            "/z/",
+            "/s/",
+            "/ɪz/"
+          ],
+          "answer": 0,
+          "explain": "Dog kết thúc bằng /ɡ/, là âm rung, nên dùng /z/.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Với looked, đuôi -ed đọc thế nào?",
+          "options": [
+            "/ɪd/",
+            "/t/",
+            "/d/"
+          ],
+          "answer": 1,
+          "explain": "Âm trước đuôi là /k/, không rung, nên đọc /t/.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Từ nào thêm một tiếng riêng khi có -ed?",
+          "options": [
+            "looked",
+            "played",
+            "wanted"
+          ],
+          "answer": 2,
+          "explain": "Want kết thúc bằng /t/, nên wanted thêm /ɪd/.",
+          "optionsLang": "en"
+        }
+      ]
+    }
+  ]
+}

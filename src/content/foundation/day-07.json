@@ -1,0 +1,137 @@
+{
+  "day": 7,
+  "title": "Trọng âm và nối âm",
+  "goal": "Bạn sẽ tìm tiếng được nhấn và đọc liền hai từ dễ nối.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Nghe tiếng nổi bật",
+      "body": [
+        "**Trọng âm** là chỗ một tiếng nổi hơn các tiếng khác trong cùng từ. Nó có thể rõ, dài hoặc cao hơn. Trong phiên âm, dấu `ˈ` đứng ngay trước tiếng được nhấn chính.",
+        "Tiếng Việt có dấu thanh giúp phân biệt từ như “ma” và “má”. Trọng âm tiếng Anh là nhịp nhấn giữa các tiếng của một từ, khác với dấu thanh.",
+        "Nghe ba từ rồi gõ tay đúng tiếng được nhấn. Trong hai từ đầu, tiếng nhấn ở hai chỗ khác nhau."
+      ],
+      "examples": [
+        {
+          "en": "table",
+          "ipa": "/ˈteɪbəl/",
+          "vi": "Cái bàn."
+        },
+        {
+          "en": "today",
+          "ipa": "/təˈdeɪ/",
+          "vi": "Hôm nay."
+        },
+        {
+          "en": "banana",
+          "ipa": "/bəˈnænə/",
+          "vi": "Quả chuối."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Nối âm cuối với tiếng sau",
+      "body": [
+        "Khi một từ kết thúc bằng phụ âm và từ sau bắt đầu bằng nguyên âm, bạn có thể đọc liền để giữa hai tiếng không có khoảng dừng. Giữ âm cuối rõ, không thêm ơ.",
+        "Nghe các cụm dưới đây. Đọc từng từ trước, rồi đọc cả cụm trong một hơi. Trong cụm đầu, đưa âm `/k/` sát vào âm đầu của từ sau.",
+        "Ôn tuần này: đánh vần tên một lần, nghe lại một cặp âm dễ nhầm, rồi quay lại đọc liền ba cụm."
+      ],
+      "examples": [
+        {
+          "en": "Take it.",
+          "vi": "Cầm lấy đi."
+        },
+        {
+          "en": "Come in.",
+          "vi": "Mời vào."
+        },
+        {
+          "en": "An egg.",
+          "vi": "Một quả trứng."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "table",
+        "today",
+        "banana",
+        "open",
+        "apple",
+        "milk",
+        "desk",
+        "egg",
+        "come",
+        "take"
+      ]
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Dấu ˈ trong phiên âm đặt ở đâu?",
+          "options": [
+            "Trước tiếng được nhấn chính",
+            "Sau tiếng được nhấn",
+            "Trước tiếng nhẹ nhất"
+          ],
+          "answer": 0,
+          "explain": "Tìm dấu ˈ rồi nhấn tiếng ngay sau nó.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Nghe today. Tiếng nào nổi bật hơn?",
+          "options": [
+            "Tiếng đầu",
+            "Tiếng thứ hai",
+            "Hai tiếng ngang nhau"
+          ],
+          "answer": 1,
+          "explain": "Today được ghi /təˈdeɪ/. Dấu nhấn đứng trước phần /deɪ/.",
+          "optionsLang": "vi",
+          "audio": "today"
+        },
+        {
+          "type": "choice",
+          "prompt": "Khi đọc liền take it, bạn nối âm nào?",
+          "options": [
+            "/s/ vào đầu từ sau",
+            "/t/ vào đầu từ sau",
+            "/k/ vào đầu từ sau"
+          ],
+          "answer": 2,
+          "explain": "Take kết thúc bằng /k/, it bắt đầu bằng /ɪ/.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Nghe rồi chọn từ có /ɪ/ chứ không phải /i/.",
+          "options": [
+            "sheep",
+            "ship"
+          ],
+          "answer": 1,
+          "explain": "Ship được ghi /ʃɪp/.",
+          "optionsLang": "en",
+          "audio": "ship"
+        },
+        {
+          "type": "choice",
+          "prompt": "Khi đọc liền an egg, bạn làm gì với /n/?",
+          "options": [
+            "Giữ /n/ và chuyển ngay sang âm đầu egg",
+            "Bỏ /n/",
+            "Thêm một tiếng ơ sau /n/"
+          ],
+          "answer": 0,
+          "explain": "An kết thúc bằng /n/ và egg bắt đầu bằng nguyên âm.",
+          "optionsLang": "vi"
+        }
+      ]
+    }
+  ]
+}

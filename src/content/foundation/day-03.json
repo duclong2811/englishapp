@@ -1,0 +1,144 @@
+{
+  "day": 3,
+  "title": "Nguyên âm dài và những cặp dễ nhầm",
+  "goal": "Bạn sẽ phân biệt ship với sheep và full với fool bằng cách nghe và đọc lại.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Đổi vị trí của lưỡi",
+      "body": [
+        "Một số bảng gọi đây là nhóm **nguyên âm dài** và ghi `/iː/`, `/uː/`. Vở ghi `/i/`, `/u/`. Để phân biệt với `/ɪ/` và `/ʊ/`, hãy đổi cả vị trí lưỡi, đừng chỉ kéo dài.",
+        "`/i/`: nâng lưỡi cao về trước, gần i tiếng Việt. Với `/ɪ/`, hạ lưỡi nhẹ. `/u/`: nâng lưỡi, tròn môi, gần u tiếng Việt, đôi khi lưỡi nằm tiến hơn. Với `/ʊ/`, môi và lưỡi thả lỏng hơn.",
+        "Nghe mỗi cặp hai lượt. Lượt đầu chỉ nghe. Lượt sau nhắc lại, giữ nguyên âm cuối."
+      ],
+      "examples": [
+        {
+          "en": "ship",
+          "ipa": "/ʃɪp/",
+          "vi": "Tàu thủy."
+        },
+        {
+          "en": "sheep",
+          "ipa": "/ʃip/",
+          "vi": "Con cừu."
+        },
+        {
+          "en": "full",
+          "ipa": "/fʊl/",
+          "vi": "Đầy."
+        },
+        {
+          "en": "fool",
+          "ipa": "/ful/",
+          "vi": "Người ngốc."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Nghe các nguyên âm trước âm r",
+      "body": [
+        "Một số bảng ghi nhóm này bằng `/ɑː/`, `/ɔː/`, `/ɜː/`. Theo giọng Mỹ trong Vở, bạn sẽ gặp `/ɑ/`, `/ɔ/`, và `/ɝ/` trong các ví dụ tương ứng bên dưới.",
+        "`/ɑ/`: mở hàm, lưỡi lùi, môi thả, gần a tiếng Việt nhưng ở phía sau hơn. `/ɔ/`: tròn môi, gần o tiếng Việt. Trong hai từ đầu, chữ r cuối vẫn được đọc theo giọng Mỹ.",
+        "`/ɝ/`: giữ lưỡi ở giữa miệng và kéo phần trước lưỡi lên, không chạm vòm miệng. Hơi gợi ơ, nhưng tiếng Việt không có nguyên âm mang âm r như vậy."
+      ],
+      "examples": [
+        {
+          "en": "car",
+          "ipa": "/kɑr/",
+          "vi": "Xe hơi."
+        },
+        {
+          "en": "door",
+          "ipa": "/dɔr/",
+          "vi": "Cửa."
+        },
+        {
+          "en": "bird",
+          "ipa": "/bɝd/",
+          "vi": "Con chim."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "ship",
+        "sheep",
+        "see",
+        "green",
+        "car",
+        "park",
+        "door",
+        "food",
+        "bird",
+        "girl"
+      ]
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Nghe và chọn từ có âm /i/.",
+          "options": [
+            "ship",
+            "sheep"
+          ],
+          "answer": 1,
+          "explain": "Sheep có /i/; ship có /ɪ/.",
+          "optionsLang": "en",
+          "audio": "sheep"
+        },
+        {
+          "type": "choice",
+          "prompt": "Để chuyển từ /ɪ/ sang /i/, bạn nên làm gì?",
+          "options": [
+            "Đổi âm cuối",
+            "Chúm môi thật tròn",
+            "Nâng lưỡi cao hơn về trước"
+          ],
+          "answer": 2,
+          "explain": "/i/ được tạo bằng lưỡi cao và hướng về phía trước.",
+          "optionsLang": "vi"
+        },
+        {
+          "type": "choice",
+          "prompt": "Nghe và chọn từ được đọc.",
+          "options": [
+            "full",
+            "fool"
+          ],
+          "answer": 0,
+          "explain": "Full có /ʊ/, còn fool có /u/.",
+          "optionsLang": "en",
+          "audio": "full"
+        },
+        {
+          "type": "choice",
+          "prompt": "Từ nào được ghi với /ɝ/?",
+          "options": [
+            "car",
+            "bird",
+            "door"
+          ],
+          "answer": 1,
+          "explain": "Bird có phiên âm /bɝd/.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Khi đọc car theo mẫu Mỹ ở trên, phần cuối thì sao?",
+          "options": [
+            "Bỏ âm r",
+            "Thêm một tiếng ơ",
+            "Giữ âm r"
+          ],
+          "answer": 2,
+          "explain": "Car được ghi /kɑr/, có r ở cuối.",
+          "optionsLang": "vi"
+        }
+      ]
+    }
+  ]
+}
