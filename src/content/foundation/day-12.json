@@ -1,0 +1,153 @@
+{
+  "day": 12,
+  "title": "Số đếm, tuổi và số điện thoại",
+  "goal": "Bạn sẽ ghép các số từ 1 đến 100, nói tuổi và đọc từng chữ số điện thoại.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Ghép các số đến 100",
+      "body": [
+        "Nghe hai hàng đầu và đọc lại theo thứ tự từ một đến mười hai. Nghe tiếp hàng 13 đến 19. Hãy đọc rõ âm cuối của mỗi số.",
+        "Hàng tiếp theo đếm theo chục từ hai mươi đến chín mươi. Ghép hàng chục trước, rồi đến hàng đơn vị. Chẳng hạn, 24 là *twenty-four*, 57 là *fifty-seven*.",
+        "Khi viết số bằng chữ, dùng gạch nối nếu số từ 21 đến 99 có cả hàng chục và hàng đơn vị. Với 100, nói *one hundred* hoặc *a hundred*."
+      ],
+      "examples": [
+        {
+          "en": "one, two, three, four, five",
+          "vi": "1, 2, 3, 4, 5."
+        },
+        {
+          "en": "six, seven, eight, nine, ten, eleven, twelve",
+          "vi": "6, 7, 8, 9, 10, 11, 12."
+        },
+        {
+          "en": "thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen",
+          "vi": "13, 14, 15, 16, 17, 18, 19."
+        },
+        {
+          "en": "twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety",
+          "vi": "20, 30, 40, 50, 60, 70, 80, 90."
+        },
+        {
+          "en": "twenty-four, fifty-seven, one hundred",
+          "vi": "24, 57, 100."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Dùng số để nói tuổi và đọc điện thoại",
+      "body": [
+        "Để nói tuổi của mình, dùng *I am* rồi đến số tuổi. Có thể thêm *years old*. Chẳng hạn, “Tôi 24 tuổi” nói là *I’m twenty-four*.",
+        "Khi đọc số điện thoại, đọc **từng chữ số**. Với 0, có thể đọc *zero* hoặc *oh*. Nghe ba chữ số đầu dưới đây rồi thử đọc phần đầu số điện thoại của bạn."
+      ],
+      "examples": [
+        {
+          "en": "I'm twenty-four.",
+          "vi": "Tôi 24 tuổi."
+        },
+        {
+          "en": "I'm thirty years old.",
+          "vi": "Tôi 30 tuổi."
+        },
+        {
+          "en": "Zero, nine, eight.",
+          "vi": "0, 9, 8."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "one",
+        "two",
+        "four",
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "thirteen",
+        "twenty",
+        "thirty"
+      ]
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Chọn số 13.",
+          "options": [
+            "thirty",
+            "thirteen",
+            "three"
+          ],
+          "answer": 1,
+          "explain": "Thirteen là 13; thirty là 30.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Nghe rồi chọn số được đọc.",
+          "options": [
+            "15",
+            "57",
+            "50"
+          ],
+          "answer": 2,
+          "explain": "Fifty là 50. Fifteen là 15.",
+          "optionsLang": "vi",
+          "audio": "fifty"
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn cách đọc số 27.",
+          "options": [
+            "twenty-seven",
+            "seventy-two",
+            "two-seven"
+          ],
+          "answer": 0,
+          "explain": "Đọc hàng chục twenty rồi đến hàng đơn vị seven.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn cách nói “Tôi 24 tuổi”.",
+          "options": [
+            "I have twenty-four.",
+            "I am twenty-four.",
+            "I is twenty-four."
+          ],
+          "answer": 1,
+          "explain": "Khi nói tuổi của mình, dùng I am rồi đến số tuổi.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn cách đọc từng chữ số của 098.",
+          "options": [
+            "nine, zero, eight",
+            "zero, eight, nine",
+            "zero, nine, eight"
+          ],
+          "answer": 2,
+          "explain": "Đọc theo thứ tự 0, 9, 8.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Số nào có thể đọc là one hundred hoặc a hundred?",
+          "options": [
+            "100",
+            "10",
+            "90"
+          ],
+          "answer": 0,
+          "explain": "Cả one hundred và a hundred đều chỉ 100.",
+          "optionsLang": "vi"
+        }
+      ]
+    }
+  ]
+}

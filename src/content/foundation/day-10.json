@@ -1,0 +1,146 @@
+{
+  "day": 10,
+  "title": "Hỏi và nói không với be",
+  "goal": "Bạn sẽ hỏi và trả lời có hoặc không bằng am, is và are.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Thêm not để nói không",
+      "body": [
+        "Trong tiếng Việt, “không” đứng trước “mệt” trong “Tôi không mệt”. Ở ví dụ tiếng Anh, *not* đứng sau *am*, *is* hoặc *are*.",
+        "Bạn có thể viết *I’m not*. Hai cách nói gọn khác là *isn’t* và *aren’t*."
+      ],
+      "examples": [
+        {
+          "en": "I'm not tired.",
+          "vi": "Tôi không mệt."
+        },
+        {
+          "en": "He isn't here.",
+          "vi": "Anh ấy không có ở đây."
+        },
+        {
+          "en": "They aren't ready.",
+          "vi": "Họ chưa sẵn sàng."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Đưa am, is hoặc are lên trước để hỏi",
+      "body": [
+        "Để đổi câu “Bạn sẵn sàng rồi” thành câu hỏi, đưa *are* lên trước *you*. Làm tương tự với *am* và *is*.",
+        "Với câu hỏi *Are you…?*, người trả lời nói về mình nên dùng *I*. Khi trả lời có, nói *Yes, I am.* Khi trả lời không, có thể nói *No, I’m not.*"
+      ],
+      "examples": [
+        {
+          "en": "Are you ready?",
+          "vi": "Bạn sẵn sàng chưa?"
+        },
+        {
+          "en": "Yes, I am.",
+          "vi": "Rồi."
+        },
+        {
+          "en": "No, I'm not.",
+          "vi": "Chưa."
+        },
+        {
+          "en": "Is Nam at home?",
+          "vi": "Nam có ở nhà không?"
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "not",
+        "ask",
+        "answer",
+        "question",
+        "still",
+        "there",
+        "new",
+        "old",
+        "sad",
+        "busy"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "be-present",
+      "note": "Xem phần phủ định và câu hỏi để tập đổi câu kể thành câu hỏi."
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Chọn câu nói “Tôi không mệt”.",
+          "options": [
+            "I not am tired.",
+            "I am not tired.",
+            "I am tired."
+          ],
+          "answer": 1,
+          "explain": "Trong câu phủ định, not đứng ngay sau am.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "order",
+          "vi": "Cô ấy có ở đây không?",
+          "words": [
+            "Is",
+            "she",
+            "here?"
+          ],
+          "explain": "Đưa Is lên trước she để hỏi."
+        },
+        {
+          "type": "choice",
+          "prompt": "Bạn đã sẵn sàng. Chọn câu trả lời cho “Are you ready?”",
+          "options": [
+            "Yes, he is.",
+            "No, I'm not.",
+            "Yes, I am."
+          ],
+          "answer": 2,
+          "explain": "Dùng I am để trả lời có về chính mình.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "fix",
+          "sentence": "Are Nam at home?",
+          "answers": [
+            "Is Nam at home?"
+          ],
+          "explain": "Nam là một người, nên câu hỏi mở đầu bằng Is."
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn cụm nói gọn của they are not.",
+          "options": [
+            "they aren't",
+            "they isn't",
+            "they am not"
+          ],
+          "answer": 0,
+          "explain": "Are not có thể nói gọn thành aren't.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn câu hỏi về bản thân mình.",
+          "options": [
+            "Are I ready?",
+            "Am I ready?",
+            "Is I ready?"
+          ],
+          "answer": 1,
+          "explain": "Với I, đưa Am lên trước để hỏi xem mình đã sẵn sàng chưa.",
+          "optionsLang": "en"
+        }
+      ]
+    }
+  ]
+}
