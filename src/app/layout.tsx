@@ -3,6 +3,7 @@ import { Be_Vietnam_Pro, Literata } from "next/font/google";
 import { Suspense } from "react";
 import { SyncProvider } from "@/components/account/sync-provider";
 import { AppNav } from "@/components/app-nav";
+import { HabitCelebration } from "@/components/habit/habit-panel";
 import "./globals.css";
 
 const beVietnam = Be_Vietnam_Pro({
@@ -51,9 +52,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <AppNav />
           </Suspense>
           <SyncProvider />
+          <HabitCelebration />
           <main
             id="main"
-            className="pb-safe-tabbar mx-auto w-full max-w-6xl px-4 pt-6 sm:px-6 lg:px-10 lg:pb-12 lg:pt-12"
+            className="pb-safe-tabbar mx-auto w-full max-w-6xl px-4 pt-6 max-lg:has-[[data-swipe]]:pb-[max(1rem,env(safe-area-inset-bottom))] max-lg:has-[[data-swipe]]:pt-[max(1rem,env(safe-area-inset-top))] sm:px-6 lg:px-10 lg:pb-12 lg:pt-12"
           >
             {children}
           </main>

@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
 import { AccountLink } from "@/components/account/account-link";
 import { LanguageSwitcher } from "@/components/language-switcher";
+import { HabitChip } from "@/components/habit/habit-panel";
 import { LANGS, langFromPath, type LangCode } from "@/lib/langs";
 
 type NavItem = {
@@ -161,17 +162,21 @@ export function AppNav() {
   const lang = langFromPath(pathname);
   const items = NAV_BY_LANG[lang];
   const home = LANGS[lang].home;
+  const swipe = pathname === "/swipe" || pathname === "/ko/swipe";
 
   return (
     <>
       {/* Desktop sidebar */}
       <aside className="hidden border-r border-line bg-sheet lg:sticky lg:top-0 lg:flex lg:h-dvh lg:flex-col lg:px-4 lg:py-8">
+        <div className="mb-4 flex items-center justify-between">
         <Link
           href={home}
-          className="mb-4 rounded-md px-3 text-xl font-semibold tracking-tight focus-visible:outline-2 focus-visible:outline-accent"
+          className="inline-flex min-h-11 items-center rounded-md px-3 text-xl font-semibold tracking-tight focus-visible:outline-2 focus-visible:outline-accent"
         >
           <Brand lang={lang} />
         </Link>
+        <HabitChip />
+        </div>
         <div className="mb-8">
           <LanguageSwitcher />
         </div>
@@ -202,11 +207,13 @@ export function AppNav() {
       </aside>
 
       {/* Mobile top bar */}
-      <header className="sticky top-0 z-30 flex items-center justify-between gap-3 border-b border-line bg-paper/90 px-4 pb-1.5 pt-[calc(0.375rem+env(safe-area-inset-top))] backdrop-blur lg:hidden">
-        <Link href={home} className="inline-flex min-h-11 items-center text-lg font-semibold tracking-tight">
+      {!swipe && <>
+      <header className="sticky top-0 z-30 flex items-center justify-between gap-1 border-b border-line bg-paper/90 px-2 pb-1.5 pt-[calc(0.375rem+env(safe-area-inset-top))] backdrop-blur min-[360px]:gap-3 min-[360px]:px-4 lg:hidden">
+        <Link href={home} className="inline-flex min-h-11 items-center whitespace-nowrap text-base font-semibold tracking-tight focus-visible:outline-2 focus-visible:outline-accent sm:text-lg">
           <Brand lang={lang} />
         </Link>
         <div className="flex items-center gap-1">
+          <HabitChip />
           <LanguageSwitcher compact />
           {items.filter((i) => i.sidebarOnly).map((item) => (
             <Link
@@ -251,6 +258,7 @@ export function AppNav() {
           })}
         </ul>
       </nav>
+      </>}
     </>
   );
 }

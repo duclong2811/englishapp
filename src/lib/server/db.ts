@@ -46,6 +46,15 @@ const SCHEMA = [
     updated_at TEXT NOT NULL,
     PRIMARY KEY (user_id, key)
   )`,
+  `CREATE TABLE IF NOT EXISTS reminders (
+    user_id INTEGER PRIMARY KEY,
+    enabled INTEGER NOT NULL DEFAULT 0,
+    time TEXT NOT NULL DEFAULT '20:00',
+    tz TEXT NOT NULL DEFAULT 'UTC',
+    last_sent_day TEXT,
+    last_active_day TEXT,
+    updated_at TEXT NOT NULL
+  )`,
   `CREATE TABLE IF NOT EXISTS ai_cost (
     user_id INTEGER NOT NULL,
     day TEXT NOT NULL,

@@ -1,5 +1,7 @@
 "use client";
 
+import { recordActivity } from "@/lib/habit/activity";
+
 import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { Grade } from "ts-fsrs";
@@ -40,6 +42,7 @@ export function KoReview({ cards }: { cards: KoCard[] }) {
   function rate(rating: Grade) {
     if (!current) return;
     koSrs.grade(current.id, rating, new Date());
+    recordActivity("review", 1);
     setQueue((q) => (q ? q.slice(1) : q));
     setRevealed(false);
     setDone((d) => d + 1);

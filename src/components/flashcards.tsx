@@ -1,5 +1,7 @@
 "use client";
 
+import { recordActivity } from "@/lib/habit/activity";
+
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Explain, Marked, plain } from "@/components/grammar/rich-text";
@@ -244,6 +246,7 @@ export function Flashcards({
 
   function answer(remembered: boolean) {
     if (!queue || !current) return;
+    recordActivity("review", 1);
     const nextMissed = remembered ? missed : [...missed, current];
     if (remembered && round === 1) setFirstTry((n) => n + 1);
     setMissed(nextMissed);

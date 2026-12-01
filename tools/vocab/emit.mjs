@@ -33,6 +33,7 @@ const entries = await Promise.all(files.elements.map(async (element) => {
 }));
 const levels = ["A1", "A2", "B1", "B2", "C1", "C2"];
 const byLevel = new Map(words.map(({ id, level }) => [id, level]));
+const baseById = new Map(words.map((word) => [word.id, word]));
 for (const file of entries) {
   for (const { id } of file.entries) {
     if (!byLevel.has(id)) throw new Error(`Vietnamese entry "${id}" has no matching word in words.json`);
@@ -43,6 +44,15 @@ await mkdir(output, { recursive: true });
 const emit = (name, data) => writeFile(new URL(name, output), JSON.stringify(data));
 await Promise.all([
   emit("topics.json", topics),
+  ...levels.map((level) => emit(`swipe-${level.toLowerCase()}.json`, entries.flatMap((file) =>
+    file.entries.filter(({ id }) => byLevel.get(id) === level).map(({ id, meanings, ipa, examples }) => {
+      const base = baseById.get(id);
+      return {
+        id, word: base.headword, pronunciation: ipa ?? base.ipa,
+        meaning: meanings[0].vi, example: { text: examples[0].en, vi: examples[0].vi },
+      };
+    }),
+  ))),
   // Keep localized batches ordered by the registry, independent of base-word rank.
   ...levels.map((level) => emit(`${level.toLowerCase()}.json`, {
     words: words.filter((word) => word.level === level),

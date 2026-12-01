@@ -1,5 +1,7 @@
 "use client";
 
+import { recordActivity } from "@/lib/habit/activity";
+
 import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { SaveButton } from "@/components/save-button";
@@ -51,6 +53,7 @@ export function LearnSet({
       words.map((w) => ({ id: w.id, correct: !wrong.has(w.id) })),
       new Date(),
     );
+    recordActivity("words", words.length);
     setPhase({ kind: "done", missed });
   }
 

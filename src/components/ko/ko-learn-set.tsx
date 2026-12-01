@@ -1,5 +1,7 @@
 "use client";
 
+import { recordActivity } from "@/lib/habit/activity";
+
 import { useState } from "react";
 import { koSrs } from "@/lib/ko/srs";
 import type { KoCard } from "@/lib/ko/vocab";
@@ -27,6 +29,7 @@ export function KoLearnSet({ cards, pool, next }: { cards: KoCard[]; pool: { id:
         onFinish={(_, missed) => {
           const wrong = new Set(missed);
           koSrs.recordResults(cards.map((c) => ({ id: c.id, correct: !wrong.has(c.id) })), new Date());
+          recordActivity("words", cards.length);
         }}
         next={next}
       />

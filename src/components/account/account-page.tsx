@@ -12,6 +12,7 @@ import * as srs from "@/lib/vocab/srs-store";
 import { summarize, type LearningCatalog } from "@/lib/account/summary";
 import { LevelProgress, WeakSpots } from "./progress-panels";
 import { card, input, primary, secondary } from "./ui";
+import { ReminderSettings } from "./reminder-settings";
 
 const LEVELS: PolicyLevel[] = ["A1", "A2", "B1", "B2"];
 const FEATURES: AiFeature[] = ["write-check", "talk-check", "speak-chat", "speak-feedback"];
@@ -51,6 +52,7 @@ export function AccountPage({ catalog }: { catalog: LearningCatalog }) {
     <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] [&>*]:min-w-0">
       <div className="flex flex-col gap-4">
         <Profile name={viewer.user.name} email={viewer.user.email} admin={admin} since={viewer.user.created_at} />
+        <ReminderSettings key={viewer.user.id} />
         <LearnerProgress catalog={catalog} />
 
         <section aria-labelledby="ai-heading" className={card}>

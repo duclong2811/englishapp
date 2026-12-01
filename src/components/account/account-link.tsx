@@ -28,11 +28,12 @@ export function AccountLink({ variant }: { variant: "sidebar" | "topbar" }) {
     return (
       <Link
         href={href}
+        aria-label={user ? `Tài khoản của ${label(user.name, user.email)}` : "Đăng nhập"}
         aria-current={active ? "page" : undefined}
-        className="inline-flex min-h-11 items-center gap-2 rounded-full px-2 text-sm font-medium text-ink-soft hover:text-ink focus-visible:outline-2 focus-visible:outline-accent aria-[current=page]:text-accent"
+        className="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-2 rounded-full px-2 text-sm font-medium text-ink-soft hover:text-ink focus-visible:outline-2 focus-visible:outline-accent aria-[current=page]:text-accent"
       >
         <PersonIcon />
-        <span className="max-w-[9rem] truncate">{user ? label(user.name, user.email) : "Đăng nhập"}</span>
+        <span className="hidden max-w-[9rem] truncate sm:inline">{user ? label(user.name, user.email) : "Đăng nhập"}</span>
       </Link>
     );
   }

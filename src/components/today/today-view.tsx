@@ -1,13 +1,14 @@
 "use client";
 
 import Link from "next/link";
+import { HabitPanel } from "@/components/habit/habit-panel";
 import { useMemo, useState, useSyncExternalStore } from "react";
 import { signedIn, useViewer } from "@/lib/account/viewer";
 import type { LearningCatalog } from "@/lib/account/summary";
 import { grammarScores } from "@/lib/grammar/progress";
 import * as speakStore from "@/lib/speaking/progress";
 import { testScores } from "@/lib/tests/progress";
-import { buildPlan, minutesToday, roadmap, week, type Goal, type PlanItem, type TodayState } from "@/lib/today/plan";
+import { buildPlan, minutesToday, roadmap, type Goal, type PlanItem, type TodayState } from "@/lib/today/plan";
 import { prefsStore, type Prefs } from "@/lib/today/prefs";
 import * as srs from "@/lib/vocab/srs-store";
 
@@ -49,8 +50,6 @@ export function TodayView({ catalog }: { catalog: LearningCatalog }) {
   const now = new Date();
 
   const name = signedIn(viewer) ? viewer.user.name || viewer.user.email.split("@")[0] : null;
-  const days = state ? week(state, now) : null;
-  const studied = days?.filter((d) => d.studied).length ?? 0;
 
   return (
     <div>
@@ -64,8 +63,9 @@ export function TodayView({ catalog }: { catalog: LearningCatalog }) {
             {name ? `Chào ${name}, học tiếp nhé.` : "Hôm nay học gì?"}
           </h1>
         </div>
-        {days ? <WeekStrip days={days} studied={studied} /> : null}
       </header>
+
+      <HabitPanel />
 
       {state && !Object.keys(state.grammar).length && !Object.keys(state.cards).length &&
        !Object.keys(state.tests).length && !Object.keys(state.speak).length ? (
@@ -90,42 +90,6 @@ export function TodayView({ catalog }: { catalog: LearningCatalog }) {
       ) : (
         <Dashboard catalog={catalog} state={state} prefs={prefs} now={now} onEdit={() => setEditing(true)} />
       )}
-    </div>
-  );
-}
-
-function WeekStrip({ days, studied }: { days: ReturnType<typeof week>; studied: number }) {
-  return (
-    <div className="flex items-center gap-3 rounded-2xl border border-line bg-sheet px-3 py-2">
-      <ol className="flex gap-1" aria-label={`Tuần này đã học ${studied}/7 ngày`}>
-        {days.map((d) => (
-          <li key={d.label} className="flex w-8 flex-col items-center gap-1">
-            <span className={`text-[0.6875rem] ${d.today ? "font-semibold text-accent" : "text-ink-soft"}`}>{d.label}</span>
-            <span
-              aria-label={`${d.label}: ${d.studied ? "đã học" : d.future ? "chưa tới" : "chưa học"}`}
-              className={`grid size-6 place-items-center rounded-full text-xs ${
-                d.studied
-                  ? "bg-accent text-accent-ink"
-                  : d.today
-                    ? "border-2 border-accent"
-                    : d.future
-                      ? "border border-dashed border-line"
-                      : "border border-line"
-              }`}
-            >
-              {d.studied ? (
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" aria-hidden="true">
-                  <path d="M5 12l5 5 9-10" />
-                </svg>
-              ) : null}
-            </span>
-          </li>
-        ))}
-      </ol>
-      <p className="hidden border-l border-line pl-3 text-sm sm:block">
-        <span className="block text-xs text-ink-soft">Tuần này</span>
-        <span className="font-semibold tabular-nums">{studied}/7 ngày</span>
-      </p>
     </div>
   );
 }

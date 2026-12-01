@@ -1,5 +1,7 @@
 "use client";
 
+import { recordActivity } from "@/lib/habit/activity";
+
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { SaveButton } from "@/components/save-button";
@@ -43,6 +45,7 @@ export function LessonView({
     if (firstRound) {
       const right = outcomes.filter((o) => o.right).length;
       scores.save(lesson.id, Math.round((right / outcomes.length) * 100));
+      recordActivity("grammar");
     }
     go({ kind: "done", outcomes, order });
   }

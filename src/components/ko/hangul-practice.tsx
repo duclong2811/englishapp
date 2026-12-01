@@ -1,5 +1,7 @@
 "use client";
 
+import { recordActivity } from "@/lib/habit/activity";
+
 import { getHangulLesson } from "@/content/ko/hangul";
 import { buildHangulQuiz } from "@/lib/ko/hangul-quiz";
 import { saveHangulScore } from "@/lib/ko/hangul-progress";
@@ -12,7 +14,10 @@ export function HangulPractice({ lessonId, next }: { lessonId: string; next: { h
     <KoQuiz
       build={(canListen) => buildHangulQuiz(lesson, canListen)}
       intro="10 câu ngắn để nhớ bài: nhìn chữ, chọn cách đọc, nghe và chọn chữ khi máy có giọng tiếng Hàn."
-      onFinish={(pct) => saveHangulScore(lesson.id, pct)}
+onFinish={(pct) => {
+        saveHangulScore(lesson.id, pct);
+        recordActivity("grammar");
+      }}
       next={next}
     />
   );

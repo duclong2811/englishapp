@@ -1,5 +1,7 @@
 "use client";
 
+import { recordActivity } from "@/lib/habit/activity";
+
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Highlighted, vocabMatcher, type VocabHint } from "@/components/speaking/highlighted";
 import { VoicePicker } from "@/components/speaking/voice-picker";
@@ -113,6 +115,7 @@ export function ScriptPractice({
   }
 
   function finish() {
+    recordActivity("speaking");
     setPhase("done");
     setResults((r) => {
       const mine = lines.map((l, i) => (l.who === "you" ? lineScore(r[i]) : null)).filter((x) => x !== null);
