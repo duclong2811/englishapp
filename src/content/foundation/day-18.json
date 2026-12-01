@@ -1,0 +1,129 @@
+{
+  "day": 18,
+  "title": "Hỏi và nói không với do, does",
+  "goal": "Bạn sẽ hỏi và nói không về thói quen bằng do và does.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Đưa do hoặc does lên đầu để hỏi",
+      "body": [
+        "Khi câu kể dùng động từ chỉ việc làm như *read* hoặc *drink*, thêm **do** vào đầu câu hỏi với *I*, *you*, *we*, *they*. Với *he*, *she*, *it* hoặc tên một người, dùng **does**.",
+        "Sau *does*, dùng lại dạng gốc của động từ. Câu kể *She drinks tea* đổi thành *Does she drink tea?*. Với câu có *am*, *is*, *are*, dùng cách hỏi ở ngày 10."
+      ],
+      "examples": [
+        {
+          "en": "Do you read every day?",
+          "vi": "Bạn có đọc sách mỗi ngày không?"
+        },
+        {
+          "en": "Does she drink tea?",
+          "vi": "Cô ấy có uống trà không?"
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Thêm don't hoặc doesn't để nói không",
+      "body": [
+        "Đặt **don't** sau *I*, *you*, *we*, *they*. Đặt **doesn't** sau *he*, *she*, *it* hoặc tên một người. Cả hai đều đi với động từ dạng gốc.",
+        "*Don't* là cách nói gọn của *do not*. *Doesn't* là cách nói gọn của *does not*."
+      ],
+      "examples": [
+        {
+          "en": "I don't drink tea.",
+          "vi": "Tôi không uống trà."
+        },
+        {
+          "en": "He doesn't watch TV.",
+          "vi": "Anh ấy không xem ti vi."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "do",
+        "does",
+        "like",
+        "coffee",
+        "cook",
+        "buy",
+        "want",
+        "need",
+        "meet",
+        "call"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "present-simple-questions",
+      "note": "Bài này cho thêm ví dụ để hỏi và nói không về thói quen với do và does."
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Chọn câu hỏi xem bạn có uống trà không.",
+          "options": [
+            "Are you drink tea?",
+            "Do you drink tea?",
+            "Does you drink tea?"
+          ],
+          "answer": 1,
+          "explain": "Với you và động từ drink, mở đầu câu hỏi bằng Do."
+        },
+        {
+          "type": "fill",
+          "prompt": "___ she read every day?",
+          "answers": [
+            "Does"
+          ],
+          "explain": "Mở đầu câu hỏi với she bằng Does."
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn câu nói anh ấy không xem ti vi.",
+          "options": [
+            "He doesn't watches TV.",
+            "He don't watch TV.",
+            "He doesn't watch TV."
+          ],
+          "answer": 2,
+          "explain": "Dùng doesn't với He, rồi giữ watch ở dạng gốc."
+        },
+        {
+          "type": "fix",
+          "sentence": "Does she drinks tea?",
+          "answers": [
+            "Does she drink tea?"
+          ],
+          "explain": "Sau Does dùng drink, không thêm -s."
+        },
+        {
+          "type": "order",
+          "vi": "Họ có đọc sách mỗi ngày không? (Đặt “mỗi ngày” ở cuối.)",
+          "words": [
+            "Do",
+            "they",
+            "read",
+            "every",
+            "day?"
+          ],
+          "explain": "Mở đầu bằng Do, rồi đến they và read."
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn câu hỏi “Cô ấy có ở nhà không?”.",
+          "options": [
+            "Is she at home?",
+            "Does she at home?",
+            "Do she at home?"
+          ],
+          "answer": 0,
+          "explain": "Câu có is dùng cách đưa is lên trước she."
+        }
+      ]
+    }
+  ]
+}

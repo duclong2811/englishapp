@@ -1,0 +1,153 @@
+{
+  "day": 19,
+  "title": "Giờ, thứ và ngày tháng",
+  "goal": "Bạn sẽ nói giờ, lịch theo thứ và đọc một ngày cụ thể theo cách Mỹ.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Nói giờ và thứ trong tuần",
+      "body": [
+        "Dùng số giờ rồi đến số phút, như *seven thirty* (7 giờ 30). Với giờ tròn, có thể nói *seven o’clock*. *A.m.* dùng từ nửa đêm đến trước trưa, còn *p.m.* dùng từ trưa đến trước nửa đêm.",
+        "Nếu thêm thời gian vào câu, dùng **at** trước giờ và **on** trước một thứ. Nghe rồi đọc lại từng thứ từ thứ Hai đến Chủ nhật."
+      ],
+      "examples": [
+        {
+          "en": "seven o’clock",
+          "vi": "7 giờ đúng."
+        },
+        {
+          "en": "seven thirty a.m.",
+          "vi": "7 giờ 30 sáng."
+        },
+        {
+          "en": "Monday, Tuesday, Wednesday, Thursday",
+          "vi": "Thứ Hai, thứ Ba, thứ Tư, thứ Năm."
+        },
+        {
+          "en": "Friday, Saturday, Sunday",
+          "vi": "Thứ Sáu, thứ Bảy, Chủ nhật."
+        },
+        {
+          "en": "We eat at seven.",
+          "vi": "Chúng tôi ăn lúc 7 giờ."
+        },
+        {
+          "en": "We meet on Friday.",
+          "vi": "Chúng tôi gặp nhau vào thứ Sáu."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Đọc ngày và tháng",
+      "body": [
+        "Theo cách thường dùng ở Mỹ, có thể nói tên tháng rồi đến số thứ tự của ngày. Chẳng hạn, *May fifth* là ngày 5 tháng 5. Ba số đầu có dạng riêng: *first*, *second*, *third*. *Fifth* nghĩa là đứng thứ năm, khác với *Thursday* là tên ngày trong tuần.",
+        "Nếu chỉ nói tháng, dùng **in**. Khi nói một ngày cụ thể có cả tháng và ngày, dùng **on**. Tên tháng và tên thứ viết hoa."
+      ],
+      "examples": [
+        {
+          "en": "January, February, March, April",
+          "vi": "Tháng Một, tháng Hai, tháng Ba, tháng Tư."
+        },
+        {
+          "en": "May, June, July, August",
+          "vi": "Tháng Năm, tháng Sáu, tháng Bảy, tháng Tám."
+        },
+        {
+          "en": "September, October, November, December",
+          "vi": "Tháng Chín, tháng Mười, tháng Mười Một, tháng Mười Hai."
+        },
+        {
+          "en": "We meet in May.",
+          "vi": "Chúng tôi gặp nhau vào tháng Năm."
+        },
+        {
+          "en": "We meet on May fifth.",
+          "vi": "Chúng tôi gặp nhau vào ngày 5 tháng 5."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday",
+        "month",
+        "hour",
+        "minute"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "prepositions-time",
+      "note": "Xem các ví dụ có at, on và in để chọn từ đứng trước giờ, thứ hoặc tháng."
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Chọn cách đọc 7 giờ 30.",
+          "options": [
+            "thirty-seven",
+            "seven thirty",
+            "seven o’clock"
+          ],
+          "answer": 1,
+          "explain": "Đọc giờ trước rồi đọc phút."
+        },
+        {
+          "type": "fill",
+          "prompt": "We eat ___ seven.",
+          "answers": [
+            "at"
+          ],
+          "explain": "Dùng at trước giờ."
+        },
+        {
+          "type": "fill",
+          "prompt": "We meet ___ Friday.",
+          "answers": [
+            "on"
+          ],
+          "explain": "Dùng on trước thứ trong tuần."
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn cách nói ngày 5 tháng 5 theo mẫu hôm nay.",
+          "options": [
+            "May first",
+            "May third",
+            "May fifth"
+          ],
+          "answer": 2,
+          "explain": "Đọc tên tháng May rồi đến số thứ tự fifth."
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn cụm nói “vào tháng Năm”, chỉ rõ tháng mà không rõ ngày.",
+          "options": [
+            "in May",
+            "at May",
+            "on May"
+          ],
+          "answer": 0,
+          "explain": "Dùng in khi chỉ nêu tháng."
+        },
+        {
+          "type": "fill",
+          "prompt": "We meet ___ May fifth.",
+          "answers": [
+            "on"
+          ],
+          "explain": "Dùng on với ngày cụ thể."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "day": 16,
+  "title": "Việc thường làm với I, you, we, they",
+  "goal": "Bạn sẽ nói về thói quen của mình và của một nhóm người.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Dùng dạng gốc của động từ",
+      "body": [
+        "Để kể việc thường làm, đặt hành động sau người làm. Với *I*, *you*, *we*, *they*, dùng **dạng gốc**, tức dạng như *read*, *eat*, *drink* khi đứng riêng.",
+        "Trong tiếng Việt, động từ trong “Tôi đọc” và “Họ đọc” vẫn là “đọc”. Với bốn từ chỉ người ở trên, tiếng Anh cũng giữ nguyên động từ."
+      ],
+      "examples": [
+        {
+          "en": "I read every day.",
+          "vi": "Tôi đọc sách mỗi ngày."
+        },
+        {
+          "en": "You drink tea.",
+          "vi": "Bạn uống trà."
+        },
+        {
+          "en": "We run every morning.",
+          "vi": "Chúng tôi chạy mỗi sáng."
+        },
+        {
+          "en": "They eat lunch at home.",
+          "vi": "Họ ăn trưa ở nhà."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Thêm lúc bạn thường làm việc đó",
+      "body": [
+        "Để người nghe biết việc lặp lại lúc nào, bạn có thể thêm *every day* (mỗi ngày) hoặc *every morning* (mỗi sáng) vào cuối câu.",
+        "Tự nói một câu với việc bạn làm mỗi ngày. Bắt đầu bằng *I*, nói hành động rồi thêm *every day*."
+      ],
+      "examples": [
+        {
+          "en": "I walk every morning.",
+          "vi": "Tôi đi bộ mỗi sáng."
+        },
+        {
+          "en": "We listen to music every day.",
+          "vi": "Chúng tôi nghe nhạc mỗi ngày."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "every",
+        "morning",
+        "lunch",
+        "tea",
+        "listen",
+        "music",
+        "study",
+        "learn",
+        "school",
+        "class"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "present-simple",
+      "note": "Xem phần đầu để nghe thêm ví dụ về việc lặp lại hằng ngày."
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Chọn câu kể một việc lặp lại mỗi sáng.",
+          "options": [
+            "We are at home.",
+            "We run every morning.",
+            "Are we ready?"
+          ],
+          "answer": 1,
+          "explain": "Every morning cho biết việc chạy lặp lại mỗi sáng."
+        },
+        {
+          "type": "fill",
+          "prompt": "I ___ tea every day.",
+          "answers": [
+            "drink"
+          ],
+          "explain": "Sau I dùng dạng gốc drink.",
+          "hint": "drink"
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn câu nói “Họ ăn trưa ở nhà”.",
+          "options": [
+            "They eats lunch at home.",
+            "They are eat lunch at home.",
+            "They eat lunch at home."
+          ],
+          "answer": 2,
+          "explain": "Sau They, dùng eat và không thêm are."
+        },
+        {
+          "type": "order",
+          "vi": "Chúng tôi chạy mỗi sáng. (Đặt “mỗi sáng” ở cuối.)",
+          "words": [
+            "We",
+            "run",
+            "every",
+            "morning."
+          ],
+          "explain": "Đặt We trước run rồi thêm every morning."
+        },
+        {
+          "type": "fix",
+          "sentence": "You reads every day.",
+          "answers": [
+            "You read every day.",
+            "Every day you read."
+          ],
+          "explain": "Sau You dùng read, không thêm -s."
+        },
+        {
+          "type": "choice",
+          "prompt": "Cụm nào có nghĩa là “mỗi ngày”?",
+          "options": [
+            "every day",
+            "at home",
+            "every morning"
+          ],
+          "answer": 0,
+          "explain": "Every day nghĩa là mỗi ngày."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "day": 20,
+  "title": "Biết làm gì với can và can't",
+  "goal": "Bạn sẽ nói và hỏi một người có biết làm việc gì hay không.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Thêm can hoặc can't trước hành động",
+      "body": [
+        "Dùng **can** để nói ai có thể làm gì. Dùng **can't** hoặc **cannot** để nói người đó không thể làm việc ấy.",
+        "Dùng *can* với mọi chủ ngữ, kể cả *he* và *she*. Từ chỉ hành động sau *can* giữ dạng gốc: *She can swim*."
+      ],
+      "examples": [
+        {
+          "en": "I can swim.",
+          "vi": "Tôi biết bơi."
+        },
+        {
+          "en": "She can sing.",
+          "vi": "Cô ấy biết hát."
+        },
+        {
+          "en": "He can't drive.",
+          "vi": "Anh ấy không biết lái xe."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Đưa can lên trước để hỏi",
+      "body": [
+        "Để hỏi người nghe có biết làm việc gì, đưa *can* lên đầu câu. Bạn có thể trả lời *Yes, I can* hoặc *No, I can't*.",
+        "Nghe câu hỏi rồi thử trả lời theo khả năng của bạn. Đọc chậm *can't* và chú ý âm cuối khi tập."
+      ],
+      "examples": [
+        {
+          "en": "Can you swim?",
+          "vi": "Bạn biết bơi không?"
+        },
+        {
+          "en": "Yes, I can.",
+          "vi": "Có, tôi biết."
+        },
+        {
+          "en": "No, I can't.",
+          "vi": "Không, tôi không biết."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "can",
+        "swim",
+        "drive",
+        "speak",
+        "help",
+        "try",
+        "dance",
+        "ride",
+        "jump",
+        "move"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "can",
+      "note": "Xem phần nói về khả năng để luyện câu kể, câu hỏi và câu trả lời ngắn."
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Chọn câu nói cô ấy biết bơi.",
+          "options": [
+            "She cans swim.",
+            "She can swims.",
+            "She can swim."
+          ],
+          "answer": 2,
+          "explain": "Can giữ nguyên và đi với swim dạng gốc."
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn câu nói anh ấy không biết lái xe.",
+          "options": [
+            "He doesn't can drive.",
+            "He can't drive.",
+            "He can drive."
+          ],
+          "answer": 1,
+          "explain": "Dùng can't rồi đến động từ drive."
+        },
+        {
+          "type": "order",
+          "vi": "Bạn biết hát không?",
+          "words": [
+            "Can",
+            "you",
+            "sing?"
+          ],
+          "explain": "Đưa Can lên đầu câu hỏi rồi đến you và sing."
+        },
+        {
+          "type": "choice",
+          "prompt": "Bạn không biết bơi. Trả lời “Can you swim?” thế nào?",
+          "options": [
+            "No, I can't.",
+            "Yes, I can.",
+            "No, she can't."
+          ],
+          "answer": 0,
+          "explain": "Dùng I để trả lời về mình và can't để nói không."
+        },
+        {
+          "type": "fix",
+          "sentence": "He can drives.",
+          "answers": [
+            "He can drive."
+          ],
+          "explain": "Sau can, dùng drive dạng gốc."
+        },
+        {
+          "type": "choice",
+          "prompt": "Dạng đầy đủ của can't là gì?",
+          "options": [
+            "can to",
+            "cannot",
+            "can do"
+          ],
+          "answer": 1,
+          "explain": "Can't là dạng nói gọn của cannot."
+        }
+      ]
+    }
+  ]
+}
