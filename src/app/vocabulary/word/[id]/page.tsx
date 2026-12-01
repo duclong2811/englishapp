@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { SaveButton } from "@/components/save-button";
+import { wordCard } from "@/lib/flashcards";
 import { SpeakButton } from "@/components/speak-button";
 import { ExampleLine, Ipa, LevelBadge } from "@/components/vocab/word-parts";
 import { getVocabData, POS_VI } from "@/lib/vocab/data";
@@ -56,6 +58,7 @@ export default async function WordPage({ params }: PageProps<"/vocabulary/word/[
         <div className="mt-3 flex flex-wrap items-center gap-4 text-lg">
           <Ipa ipa={word.ipa} />
           <SpeakButton text={word.headword} />
+          <SaveButton card={wordCard(word)} />
         </div>
       </header>
 

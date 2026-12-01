@@ -5,7 +5,10 @@ import { useEffect, useRef, useState } from "react";
 import { Explain, Marked, plain } from "@/components/grammar/rich-text";
 import { SpeakButton } from "@/components/speak-button";
 import { WordImage } from "@/components/vocab/word-image";
-import type { Flashcard } from "@/lib/flashcards";
+import { SaveButton } from "@/components/save-button";
+import { KoWordDetails, KoWordFront } from "@/components/ko/ko-word-card";
+import { useStudyLang } from "@/components/study-lang";
+import type { SavedCard } from "@/lib/saved-decks";
 
 const primary =
   "inline-flex min-h-12 items-center justify-center rounded-full bg-accent px-6 font-semibold text-accent-ink transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
@@ -23,9 +26,10 @@ function shuffled<T>(items: T[]): T[] {
 
 /** "S + [was / were] + V-ing": the part in brackets is the focus. */
 function FormulaLine({ text }: { text: string }) {
+  const L = useStudyLang();
   const parts = text.split(/(\[[^\]]+\])/g).filter(Boolean);
   return (
-    <p className="en text-lg">
+    <p className={`${L.cls} text-lg`}>
       {parts.map((p, i) =>
         p.startsWith("[") ? (
           <strong key={i} className="font-semibold text-accent">
@@ -41,7 +45,9 @@ function FormulaLine({ text }: { text: string }) {
 
 type Direction = "en-vi" | "vi-en";
 
-function Front({ card, direction }: { card: Flashcard; direction: Direction }) {
+function Front({ card, direction }: { card: SavedCard; direction: Direction }) {
+  const L = useStudyLang();
+  if (card.kind === "ko-word") return <KoWordFront card={card} save={false} />;
   if (card.kind === "rule") {
     return (
       <>
@@ -54,7 +60,7 @@ function Front({ card, direction }: { card: Flashcard; direction: Direction }) {
     return (
       <>
         <p className="text-sm text-ink-soft">Câu này sai ở đâu? Sửa lại thế nào?</p>
-        <p className="en mt-3 text-2xl text-mistake line-through decoration-2 text-pretty" lang="en">
+        <p className={`${L.cls} mt-3 text-2xl text-mistake line-through decoration-2 text-pretty`} lang={L.lang}>
           {card.wrong}
         </p>
       </>
@@ -84,7 +90,14 @@ function Front({ card, direction }: { card: Flashcard; direction: Direction }) {
   );
 }
 
-function Back({ card }: { card: Flashcard }) {
+function Back({ card }: { card: SavedCard }) {
+  const L = useStudyLang();
+  return <><BackContent card={card} /><div className="mt-4"><SaveButton card={card} lang={L.lang} /></div></>;
+}
+
+function BackContent({ card }: { card: SavedCard }) {
+  const L = useStudyLang();
+  if (card.kind === "ko-word") return <KoWordDetails card={card} />;
   if (card.kind === "rule") {
     return (
       <>
@@ -127,10 +140,10 @@ function Back({ card }: { card: Flashcard }) {
         {card.example ? (
           <div className="mt-4 border-l-2 border-accent pl-3">
             <p className="flex items-start gap-2">
-              <span className="en flex-1 text-xl text-pretty" lang="en">
+              <span className={`${L.cls} flex-1 text-xl text-pretty`} lang={L.lang}>
                 <Marked text={card.example.en} />
               </span>
-              <SpeakButton text={plain(card.example.en)} compact />
+              <L.Speak text={plain(card.example.en)} compact />
             </p>
             <p className="text-ink-soft text-pretty">{card.example.vi}</p>
             {card.example.why ? (
@@ -148,10 +161,10 @@ function Back({ card }: { card: Flashcard }) {
     return (
       <>
         <p className="flex items-start gap-2">
-          <span className="en flex-1 text-2xl font-medium text-correct text-pretty" lang="en">
+          <span className={`${L.cls} flex-1 text-2xl font-medium text-correct text-pretty`} lang={L.lang}>
             {card.right}
           </span>
-          <SpeakButton text={card.right} compact />
+          <L.Speak text={card.right} compact />
         </p>
         <p className="mt-2 text-pretty">{card.why}</p>
       </>
@@ -180,9 +193,7 @@ function Back({ card }: { card: Flashcard }) {
       ) : null}
       {card.example ? (
         <div className="mt-4 border-l-2 border-accent pl-3">
-          <p className="en text-lg text-pretty" lang="en">
-            {card.example.en}
-          </p>
+          <div className="flex items-start gap-2"><p className="en flex-1 text-lg text-pretty" lang="en">{card.example.en}</p><SpeakButton text={card.example.en} compact /></div>
           <p className="text-ink-soft text-pretty">{card.example.vi}</p>
         </div>
       ) : null}
@@ -199,25 +210,27 @@ export function Flashcards({
   title,
   back,
   words = false,
+  autoStart = false,
 }: {
-  cards: Flashcard[];
+  cards: SavedCard[];
   title: string;
   back: { href: string; label: string };
   /** Word decks can be studied either way round. */
   words?: boolean;
+  autoStart?: boolean;
 }) {
   const [direction, setDirection] = useState<Direction>("en-vi");
-  const [queue, setQueue] = useState<Flashcard[] | null>(null);
+  const [queue, setQueue] = useState<SavedCard[] | null>(() => autoStart ? shuffled(cards) : null);
   const [pos, setPos] = useState(0);
   const [flipped, setFlipped] = useState(false);
-  const [missed, setMissed] = useState<Flashcard[]>([]);
+  const [missed, setMissed] = useState<SavedCard[]>([]);
   const [round, setRound] = useState(1);
   const [firstTry, setFirstTry] = useState(0);
   const cardRef = useRef<HTMLDivElement>(null);
 
   const current = queue?.[pos];
 
-  function start(list: Flashcard[], isNewRound: boolean) {
+  function start(list: SavedCard[], isNewRound: boolean) {
     setQueue(shuffled(list));
     setPos(0);
     setFlipped(false);
@@ -247,7 +260,7 @@ export function Flashcards({
   useEffect(() => {
     if (!current) return;
     function onKey(e: KeyboardEvent) {
-      if (e.target instanceof HTMLButtonElement || e.target instanceof HTMLInputElement) return;
+      if (e.target instanceof HTMLElement && e.target.closest("dialog, button, input, textarea, select, a")) return;
       const k = keys.current;
       if ((e.key === " " || e.key === "Enter") && !k.flipped) {
         e.preventDefault();

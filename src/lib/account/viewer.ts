@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { setSavedOwner } from "@/lib/saved-account";
 
 export type AccountUser = { id: number; email: string; name: string; role: "member" | "admin"; created_at?: string };
 export type UsageRow = { feature: string; level: string; count: number };
@@ -27,14 +28,12 @@ export function refreshViewer(): Promise<void> {
   loading = fetch("/api/auth/me", { cache: "no-store" })
     .then((r) => (r.ok ? (r.json() as Promise<ClientViewer>) : ({ kind: "open" } as ClientViewer)))
     .catch(() => snapshot ?? ({ kind: "open" } as ClientViewer))
-    .then((v) => {
-      snapshot = v;
-      emit();
-    });
+    .then(setViewer);
   return loading;
 }
 
 export function setViewer(v: ClientViewer) {
+  setSavedOwner(signedIn(v) ? v.user.id : null);
   snapshot = v;
   emit();
 }

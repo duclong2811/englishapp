@@ -1,10 +1,29 @@
 import { z } from "zod";
+import { SAVED_KEY } from "@/lib/saved-decks";
+import type { SqlDb } from "@/lib/server/db";
 import { fromOtherSite, json, jsonError, needUser } from "@/lib/server/api";
 import { readProgress, totals } from "@/lib/account/summary";
 import { mergeValues, SYNC_KEYS } from "@/lib/sync/merge";
 
 const MAX_BYTES = 1_500_000;
 const body = z.object({ values: z.record(z.string(), z.string()) });
+
+// The compare-and-swap keeps simultaneous saves from overwriting another device's merge.
+async function syncSaved(db: SqlDb, userId: number, key: string, local: string, remote: string | undefined, now: string) {
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const merged = mergeValues(key, remote, local);
+    if (merged === remote) return merged;
+    const update = remote === undefined
+      ? db.prepare("INSERT OR IGNORE INTO progress (user_id, key, value, updated_at) VALUES (?, ?, ?, ?) RETURNING value")
+          .bind(userId, key, merged, now)
+      : db.prepare("UPDATE progress SET value = ?, updated_at = ? WHERE user_id = ? AND key = ? AND value = ? RETURNING value")
+          .bind(merged, now, userId, key, remote);
+    if (await update.first()) return merged;
+    remote = (await db.prepare("SELECT value FROM progress WHERE user_id = ? AND key = ?")
+      .bind(userId, key).first<{ value: string }>())?.value;
+  }
+  return null;
+}
 
 /**
  * Syncs learning progress: the browser sends what it has, the server merges it
@@ -36,6 +55,12 @@ export async function POST(request: Request) {
     const local = parsed.data.values[key];
     const remote = server.get(key);
     if (local === undefined && remote === undefined) continue;
+    if (key.endsWith(SAVED_KEY)) {
+      const saved = local === undefined ? remote : await syncSaved(ctx.db, ctx.user.id, key, local, remote, now);
+      if (saved === null) return jsonError(409, "Chưa đồng bộ được bộ thẻ. Hãy thử lại.");
+      if (saved !== undefined) values[key] = saved;
+      continue;
+    }
     const merged = mergeValues(key, remote, local);
     values[key] = merged;
     if (merged !== remote) {

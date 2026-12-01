@@ -1,3 +1,4 @@
+import { SaveButton } from "@/components/save-button";
 import type { KoCard } from "@/lib/ko/vocab";
 import { KoSpeakButton } from "./ko-speak";
 
@@ -37,7 +38,7 @@ export function KoWordDetails({ card }: { card: KoCard }) {
 }
 
 /** The front: the word, its spoken form and a speak button. */
-export function KoWordFront({ card, size = "text-5xl" }: { card: KoCard; size?: string }) {
+export function KoWordFront({ card, size = "text-5xl", save = true }: { card: KoCard; size?: string; save?: boolean }) {
   return (
     <div className="flex flex-wrap items-center gap-3">
       <span lang="ko" className={`ko ${size} font-medium`}>
@@ -49,6 +50,7 @@ export function KoWordFront({ card, size = "text-5xl" }: { card: KoCard; size?: 
         </span>
       ) : null}
       <KoSpeakButton text={card.word} label={`Nghe ${card.word}`} />
+      {save ? <SaveButton key={card.id} lang="ko" card={{ ...card, kind: "ko-word" }} /> : null}
     </div>
   );
 }

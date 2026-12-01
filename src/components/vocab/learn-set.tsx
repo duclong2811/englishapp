@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { SaveButton } from "@/components/save-button";
+import { wordCard } from "@/lib/flashcards";
 import { SpeakButton } from "@/components/speak-button";
 import { WordImage } from "@/components/vocab/word-image";
 import { recordResults } from "@/lib/vocab/srs-store";
@@ -67,7 +69,7 @@ export function LearnSet({
     function onKey(e: KeyboardEvent) {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const target = e.target as HTMLElement | null;
-      if (target?.tagName === "BUTTON" && e.key === "Enter") return; // let the focused button act
+      if (target?.closest("dialog, input, textarea, select") || (target?.closest("button, a") && e.key === "Enter")) return;
       if (e.key === "ArrowRight" || e.key === "Enter") {
         e.preventDefault();
         goRef.current(1);
@@ -154,6 +156,7 @@ export function LearnSet({
             </span>
           ) : null}
           <SpeakButton key={w.id} text={w.headword} />
+          <SaveButton key={w.id + ":save"} card={wordCard({ ...w, ipa: w.ipa ?? null })} />
         </div>
       </section>
 
