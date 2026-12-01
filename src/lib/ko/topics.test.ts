@@ -37,3 +37,15 @@ describe("Korean vocabulary topics", () => {
     }
   });
 });
+
+describe("Korean topic illustrations", () => {
+  it("has a picture for every topic, and the file exists", async () => {
+    const { ILLUSTRATIONS } = await import("@/content/illustrations");
+    const { existsSync } = await import("node:fs");
+    for (const t of koTopics("A")) {
+      const name = ILLUSTRATIONS[t.id];
+      expect(name, t.id).toBeTruthy();
+      expect(existsSync(`public/illustrations/${name}.svg`), t.id).toBe(true);
+    }
+  });
+});
