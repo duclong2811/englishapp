@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { SaveButton } from "@/components/save-button";
+import { lessonCards, mistakeCard, type RuleCard } from "@/lib/flashcards";
 import { useStudyLang } from "@/components/study-lang";
 import { grammarScores } from "@/lib/grammar/progress";
 import type { GrammarLesson } from "@/lib/grammar/schema";
@@ -142,7 +144,7 @@ function Steps({
   });
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
-      if (e.target instanceof HTMLInputElement || e.metaKey || e.ctrlKey || e.altKey) return;
+      if ((e.target instanceof HTMLElement && e.target.closest("dialog, input, textarea, select")) || e.metaKey || e.ctrlKey || e.altKey) return;
       const n = nav.current;
       if (e.key === "ArrowRight" && n.page < n.count - 1) n.onPage(n.page + 1);
       if (e.key === "ArrowLeft" && n.page > 0) n.onPage(n.page - 1);
@@ -202,7 +204,7 @@ function Steps({
       <div>
         <div key={page} className="motion-safe:animate-[fadein_160ms_ease-out]">
           {current.kind === "dialogue" ? <Dialogue lesson={lesson} /> : null}
-          {current.kind === "section" ? <SectionView section={lesson.sections[current.index]} /> : null}
+          {current.kind === "section" ? <SectionView section={lesson.sections[current.index]} card={lessonCards(lesson).find((card): card is RuleCard => card.kind === "rule" && card.id === `${lesson.id}:r${current.index}`)} /> : null}
           {current.kind === "mistakes" ? <Mistakes lesson={lesson} /> : null}
           {current.kind === "summary" ? <Summary lesson={lesson} /> : null}
           {current.kind === "start" ? (
@@ -269,7 +271,7 @@ function Dialogue({ lesson }: { lesson: GrammarLesson }) {
   );
 }
 
-function SectionView({ section: s }: { section: GrammarLesson["sections"][number] }) {
+function SectionView({ section: s, card }: { section: GrammarLesson["sections"][number]; card?: RuleCard }) {
   const L = useStudyLang();
   return (
     <section aria-labelledby="section-heading">
@@ -277,7 +279,7 @@ function SectionView({ section: s }: { section: GrammarLesson["sections"][number
         {s.heading}
       </h2>
 
-      {s.rule ? <Rule text={s.rule} /> : null}
+      {s.rule ? <Rule text={s.rule} card={card} /> : null}
       {s.formula.length ? <Formula lines={s.formula} /> : null}
 
       {s.body.map((b, k) => (
@@ -364,13 +366,15 @@ function isVietnamese(text: string) {
   return /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i.test(text);
 }
 
-function Rule({ text }: { text: string }) {
+function Rule({ text, card }: { text: string; card?: RuleCard }) {
+  const L = useStudyLang();
   return (
     <div className="mt-4 rounded-r-2xl border-l-4 border-accent bg-accent/[0.07] px-5 py-4">
       <p className="text-xs font-semibold text-accent">Quy tắc</p>
       <p className="mt-1 text-lg leading-relaxed text-pretty">
         <Explain text={text} />
       </p>
+      {card ? <div className="mt-2"><SaveButton card={card} lang={L.lang} /></div> : null}
     </div>
   );
 }
@@ -520,6 +524,7 @@ function Mistakes({ lesson }: { lesson: GrammarLesson }) {
               {m.right}
             </p>
             <p className="mt-1 text-pretty">{m.why}</p>
+            <div className="mt-2"><SaveButton card={mistakeCard(lesson, i)} lang={L.lang} /></div>
           </li>
         ))}
       </ul>

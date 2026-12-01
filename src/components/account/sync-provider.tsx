@@ -3,7 +3,9 @@
 import { useEffect, useRef } from "react";
 import { signedIn, useViewer } from "@/lib/account/viewer";
 import { allowNaturalVoice } from "@/lib/speaking/speaker";
-import { SYNC_KEYS } from "@/lib/sync/merge";
+import { isSavedOwner } from "@/lib/saved-account";
+import { SAVED_KEY } from "@/lib/saved-decks";
+import { mergeValues, SYNC_KEYS } from "@/lib/sync/merge";
 
 const EVERY_MS = 60_000;
 
@@ -21,9 +23,12 @@ function readLocal() {
 }
 
 /** Writes merged progress back and tells the stores on this page to re-read it. */
-function writeLocal(values: Record<string, string>) {
-  for (const [key, value] of Object.entries(values)) {
+function writeLocal(values: Record<string, string>, userId: number) {
+  for (const [key, remote] of Object.entries(values)) {
     try {
+      const saved = key.endsWith(SAVED_KEY);
+      if (saved && !isSavedOwner(userId)) continue;
+      const value = saved ? mergeValues(key, localStorage.getItem(key), remote) : remote;
       if (localStorage.getItem(key) === value) continue;
       localStorage.setItem(key, value);
       window.dispatchEvent(new StorageEvent("storage", { key, newValue: value }));
@@ -35,7 +40,7 @@ function writeLocal(values: Record<string, string>) {
 
 /**
  * Keeps this browser's learning progress in the signed-in account: merges on
- * sign-in and page load, then sends changes every minute and when the page is hidden.
+ * sign-in and page load, sends changes, and refreshes when the page becomes visible.
  */
 export function SyncProvider() {
   const viewer = useViewer();
@@ -49,38 +54,75 @@ export function SyncProvider() {
   useEffect(() => {
     if (userId === null) return;
     let stopped = false;
+    let syncing = false;
+    let pending: { refresh: boolean } | undefined;
+    let debounce: number | undefined;
     last.current = "";
 
-    async function sync(opts: { keepalive?: boolean } = {}) {
-      const body = JSON.stringify({ values: readLocal() });
-      if (body === last.current) return;
+    function localBody() {
+      const values = readLocal();
+      if (userId === null || !isSavedOwner(userId)) {
+        for (const key of Object.keys(values)) if (key.endsWith(SAVED_KEY)) delete values[key];
+      }
+      return JSON.stringify({ values });
+    }
+
+    async function sync(opts: { keepalive?: boolean; refresh?: boolean } = {}) {
+      if (syncing) {
+        pending = { refresh: Boolean(pending?.refresh || opts.refresh) };
+        return;
+      }
+      const body = localBody();
+      const changed = body !== last.current;
+      if (!changed && !opts.refresh) return;
+      // The same endpoint returns remote progress with an empty upload.
+      const upload = changed ? body : '{"values":{}}';
+      syncing = true;
       try {
         const res = await fetch("/api/progress", {
           method: "POST",
           headers: { "content-type": "application/json" },
-          body,
+          body: upload,
           // keepalive requests are limited to 64 KB.
-          keepalive: opts.keepalive && body.length < 60_000,
+          keepalive: opts.keepalive && upload.length < 60_000,
         });
         if (!res.ok || stopped) return;
-        const { values } = (await res.json()) as { values: Record<string, string> };
-        writeLocal(values);
-        last.current = JSON.stringify({ values: readLocal() });
+        const { values: remote } = (await res.json()) as { values: Record<string, string> };
+        if (stopped || userId === null) return;
+        const editedDuringSync = localBody() !== body;
+        writeLocal(remote, userId);
+        // Keep concurrent local edits eligible for the next upload.
+        last.current = editedDuringSync ? body : localBody();
       } catch {
         // offline: try again later
+      } finally {
+        syncing = false;
+        if (pending && !stopped) {
+          const next = pending;
+          pending = undefined;
+          void sync(next);
+        }
       }
     }
 
     void sync();
     const timer = window.setInterval(() => void sync(), EVERY_MS);
-    const onHide = () => {
-      if (document.visibilityState === "hidden") void sync({ keepalive: true });
+    const onSave = () => {
+      window.clearTimeout(debounce);
+      debounce = window.setTimeout(() => void sync(), 350);
     };
-    document.addEventListener("visibilitychange", onHide);
+    window.addEventListener("saved-decks-change", onSave);
+    const onVisibility = () => {
+      if (document.visibilityState === "visible") void sync({ refresh: true });
+      else void sync({ keepalive: true });
+    };
+    document.addEventListener("visibilitychange", onVisibility);
     return () => {
       stopped = true;
       window.clearInterval(timer);
-      document.removeEventListener("visibilitychange", onHide);
+      window.clearTimeout(debounce);
+      window.removeEventListener("saved-decks-change", onSave);
+      document.removeEventListener("visibilitychange", onVisibility);
     };
   }, [userId]);
 

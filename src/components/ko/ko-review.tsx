@@ -54,6 +54,7 @@ export function KoReview({ cards }: { cards: KoCard[] }) {
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.target instanceof HTMLElement && e.target.closest("dialog, button, input, textarea, select, a")) return;
       if (!revealedRef.current && (e.key === " " || e.key === "Enter")) {
         e.preventDefault();
         setRevealed(true);

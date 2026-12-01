@@ -58,13 +58,12 @@ export function lessonCards(lesson: GrammarLesson): Flashcard[] {
         ]
       : [],
   );
-  const mistakes: Flashcard[] = lesson.mistakes.slice(0, 3).map((m, i) => ({
-    kind: "mistake",
-    id: `${lesson.id}:m${i}`,
-    lesson: lesson.id,
-    ...m,
-  }));
+  const mistakes = lesson.mistakes.slice(0, 3).map((_, i) => mistakeCard(lesson, i));
   return [...rules, ...mistakes];
+}
+
+export function mistakeCard(lesson: GrammarLesson, index: number): MistakeCard {
+  return { kind: "mistake", id: `${lesson.id}:m${index}`, lesson: lesson.id, ...lesson.mistakes[index] };
 }
 
 export function wordCard(w: {

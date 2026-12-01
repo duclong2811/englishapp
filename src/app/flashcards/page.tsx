@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SavedDecks } from "@/components/saved-decks";
 import { PageHeading } from "@/components/empty-state";
 import { FlashcardsOverview } from "@/components/flashcards-overview";
 import { ReviewSwitch } from "@/components/review-switch";
@@ -39,6 +40,7 @@ export default async function FlashcardsPage() {
         title="Thẻ ghi nhớ"
         intro="Tự kiểm tra nhanh: nhìn mặt trước, nhớ lại, lật thẻ. Thẻ nào chưa nhớ sẽ quay lại đến khi bạn nhớ hết."
       />
+      <SavedDecks />
       <FlashcardsOverview levels={levels} />
     </>
   );
