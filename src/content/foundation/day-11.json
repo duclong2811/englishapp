@@ -1,0 +1,143 @@
+{
+  "day": 11,
+  "title": "a, an và cách chỉ đồ vật",
+  "goal": "Bạn sẽ chỉ một hoặc nhiều đồ vật ở gần hay ở xa.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "a hay an khi nói về một vật",
+      "body": [
+        "Khi nói đến một vật đếm được, bạn có thể đặt *a* hoặc *an* trước tên vật để nói “một cái” hoặc “một quả”.",
+        "Nghe **âm đầu** của từ ngay sau đó. *Book* mở đầu bằng âm `/b/` nên dùng *a*. *Orange* mở đầu bằng nguyên âm nên dùng *an*. Hãy nghe âm, vì chữ viết chỉ là gợi ý."
+      ],
+      "examples": [
+        {
+          "en": "a book",
+          "vi": "Một quyển sách."
+        },
+        {
+          "en": "an orange",
+          "vi": "Một quả cam."
+        },
+        {
+          "en": "a pencil",
+          "vi": "Một cây bút chì."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Gần hay xa, một hay nhiều",
+      "body": [
+        "Gần bạn: *this* cho một vật, *these* cho nhiều vật. Xa hơn: *that* cho một vật, *those* cho nhiều vật.",
+        "Một vật đi với *is*; nhiều vật đi với *are*. Với những từ ở đây, thêm *-s* vào tên vật khi có nhiều. Với nhiều vật, bạn bỏ *a* và *an*."
+      ],
+      "examples": [
+        {
+          "en": "This is a pencil.",
+          "vi": "Đây là một cây bút chì."
+        },
+        {
+          "en": "That is an orange.",
+          "vi": "Kia là một quả cam."
+        },
+        {
+          "en": "These are books.",
+          "vi": "Đây là những quyển sách."
+        },
+        {
+          "en": "Those are cups.",
+          "vi": "Kia là những cái cốc."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "a",
+        "an",
+        "this",
+        "that",
+        "these",
+        "those",
+        "orange",
+        "pencil",
+        "paper",
+        "picture"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "this-that",
+      "note": "Bài này cho thêm ví dụ để bạn chọn từ chỉ đồ vật theo khoảng cách và số lượng."
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Chọn cụm “một quả cam”.",
+          "options": [
+            "a orange",
+            "an orange",
+            "an oranges"
+          ],
+          "answer": 1,
+          "explain": "Orange bắt đầu bằng nguyên âm, nên dùng an cho một quả.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Bạn đang cầm một cây bút chì. Chọn câu phù hợp.",
+          "options": [
+            "Those are pencils.",
+            "That is a pencil.",
+            "This is a pencil."
+          ],
+          "answer": 2,
+          "explain": "This chỉ một vật gần người nói.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Có nhiều cái cốc ở xa bạn. Chọn từ để chỉ chúng.",
+          "options": [
+            "Those",
+            "These",
+            "That"
+          ],
+          "answer": 0,
+          "explain": "Those chỉ nhiều vật ở xa.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "fill",
+          "prompt": "These ___ books.",
+          "answers": [
+            "are"
+          ],
+          "explain": "These chỉ nhiều vật nên đi với are."
+        },
+        {
+          "type": "fix",
+          "sentence": "That is an book.",
+          "answers": [
+            "That is a book.",
+            "That's a book."
+          ],
+          "explain": "Book bắt đầu bằng âm /b/, nên dùng a."
+        },
+        {
+          "type": "order",
+          "vi": "Đây là những quả cam.",
+          "words": [
+            "These",
+            "are",
+            "oranges."
+          ],
+          "explain": "These đi với are và oranges là dạng nhiều."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "day": 13,
+  "title": "Giới thiệu bản thân",
+  "goal": "Bạn sẽ nói bốn câu ngắn về tên, tuổi, quê quán và nghề.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Ghép bốn câu từ những mẫu đã học",
+      "body": [
+        "Bắt đầu bằng *I’m* rồi nói tên của bạn. Câu thứ hai cũng bắt đầu bằng *I’m*, lần này nói số tuổi.",
+        "Khi nói bạn đến từ đâu, dùng *from* rồi nói tên nơi đó. Khi nói nghề, dùng *I’m* rồi thêm *a* hoặc *an* trước tên nghề, như *a teacher*."
+      ],
+      "examples": [
+        {
+          "en": "I'm Vy.",
+          "vi": "Mình là Vy."
+        },
+        {
+          "en": "I'm twenty-five.",
+          "vi": "Mình 25 tuổi."
+        },
+        {
+          "en": "I'm from Hue.",
+          "vi": "Mình đến từ Huế."
+        },
+        {
+          "en": "I'm a teacher.",
+          "vi": "Mình là giáo viên."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Thử nói liền bốn câu",
+      "body": [
+        "Nghe mẫu rồi đọc lại từng câu. Dừng một nhịp sau mỗi câu để người nghe kịp hiểu.",
+        "Thay tên, tuổi, quê quán và nghề trong mẫu bằng thông tin của bạn. Nếu đang đi học, bạn có thể nói *I’m a student*."
+      ],
+      "examples": [
+        {
+          "en": "I'm An. I'm twenty.",
+          "vi": "Mình là An. Mình 20 tuổi."
+        },
+        {
+          "en": "I'm from Da Nang. I'm a student.",
+          "vi": "Mình đến từ Đà Nẵng. Mình là sinh viên."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "from",
+        "teacher",
+        "student",
+        "doctor",
+        "office",
+        "work",
+        "age",
+        "city",
+        "live",
+        "my"
+      ]
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Câu nào giới thiệu tên của bạn là Vy?",
+          "options": [
+            "I'm Vy.",
+            "I'm from Vy.",
+            "I'm a Vy."
+          ],
+          "answer": 0,
+          "explain": "Sau I'm, bạn có thể nói thẳng tên mình.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "fill",
+          "prompt": "I'm ___ Hue.",
+          "answers": [
+            "from"
+          ],
+          "explain": "Đặt from ngay trước Hue để nói bạn đến từ Huế."
+        },
+        {
+          "type": "fix",
+          "sentence": "I'm teacher.",
+          "answers": [
+            "I'm a teacher.",
+            "I am a teacher."
+          ],
+          "explain": "Teacher là một nghề đếm được, nên đặt a trước từ này khi tự giới thiệu."
+        },
+        {
+          "type": "choice",
+          "prompt": "Câu nào giới thiệu độ tuổi?",
+          "options": [
+            "I'm from Hue.",
+            "I'm twenty-five.",
+            "I'm a student."
+          ],
+          "answer": 1,
+          "explain": "I'm đứng trước số tuổi trong câu này.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "order",
+          "vi": "Mình là sinh viên.",
+          "words": [
+            "I",
+            "am",
+            "a",
+            "student."
+          ],
+          "explain": "Đặt a trước student, sau I am."
+        },
+        {
+          "type": "translate",
+          "vi": "Mình đến từ Huế. (Dùng from và viết tên thành phố là Hue.)",
+          "answers": [
+            "I'm from Hue.",
+            "I am from Hue."
+          ],
+          "explain": "Nói I am from hoặc I'm from trước Hue."
+        }
+      ]
+    }
+  ]
+}

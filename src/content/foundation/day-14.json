@@ -1,0 +1,149 @@
+{
+  "day": 14,
+  "title": "Ôn tập câu đầu tiên",
+  "goal": "Bạn sẽ dùng lại đại từ, be, cách chỉ đồ vật và các câu giới thiệu.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Đổi một câu theo ba cách",
+      "body": [
+        "Đọc một câu kể, rồi nói câu phủ định và câu hỏi. Trong câu phủ định, thêm *not* sau *be*. Trong câu hỏi có hoặc không, đưa *be* lên trước người hoặc vật được nói đến.",
+        "Thử thay *she* bằng *they*. Đổi *is* thành *are* ở cả ba câu."
+      ],
+      "examples": [
+        {
+          "en": "She is ready.",
+          "vi": "Cô ấy sẵn sàng rồi."
+        },
+        {
+          "en": "She is not ready.",
+          "vi": "Cô ấy chưa sẵn sàng."
+        },
+        {
+          "en": "Is she ready?",
+          "vi": "Cô ấy đã sẵn sàng chưa?"
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Chỉ đồ vật rồi tự giới thiệu",
+      "body": [
+        "Chọn một đồ vật gần bạn và một nhóm đồ ở xa. Dùng *this is* cho một vật ở gần và *those are* cho nhiều vật ở xa. Nghe câu mẫu, rồi thay tên đồ vật bằng thứ bạn nhìn thấy.",
+        "Cuối cùng, nhắc lại bốn câu giới thiệu về tên, tuổi, quê và nghề. Tự kiểm xem bạn đã dùng *am* với *I*, *from* trước quê và *a* hoặc *an* trước nghề chưa."
+      ],
+      "examples": [
+        {
+          "en": "This is a book.",
+          "vi": "Đây là một quyển sách."
+        },
+        {
+          "en": "Those are pencils.",
+          "vi": "Kia là những cây bút chì."
+        },
+        {
+          "en": "I'm thirty. I'm from Hue.",
+          "vi": "Mình 30 tuổi. Mình đến từ Huế."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "mother",
+        "father",
+        "room",
+        "family",
+        "group",
+        "people",
+        "man",
+        "woman",
+        "child",
+        "parent"
+      ]
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Bạn nói về Mai và Nam, không có bạn trong nhóm. Chọn đại từ.",
+          "options": [
+            "I",
+            "They",
+            "We"
+          ],
+          "answer": 1,
+          "explain": "They chỉ những người đang được nhắc đến.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "order",
+          "vi": "Họ có ở đây không?",
+          "words": [
+            "Are",
+            "they",
+            "here?"
+          ],
+          "explain": "Đưa Are lên trước they để hỏi."
+        },
+        {
+          "type": "fix",
+          "sentence": "She not is ready.",
+          "answers": [
+            "She is not ready.",
+            "She's not ready.",
+            "She isn't ready."
+          ],
+          "explain": "Not đứng sau is; có thể dùng dạng đầy đủ hoặc dạng nói gọn."
+        },
+        {
+          "type": "choice",
+          "prompt": "Bạn chỉ nhiều cây bút chì ở xa. Chọn câu đúng.",
+          "options": [
+            "That is a pencil.",
+            "These are pencils.",
+            "Those are pencils."
+          ],
+          "answer": 2,
+          "explain": "Those chỉ nhiều vật ở xa, nên đi với are.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Nghe rồi chọn độ tuổi được nói đến.",
+          "options": [
+            "40",
+            "14",
+            "44"
+          ],
+          "answer": 1,
+          "explain": "Fourteen là 14. Forty là 40.",
+          "optionsLang": "vi",
+          "audio": "I'm fourteen."
+        },
+        {
+          "type": "translate",
+          "vi": "Tôi là bác sĩ. (Dùng doctor.)",
+          "answers": [
+            "I am a doctor.",
+            "I'm a doctor."
+          ],
+          "explain": "Dùng a doctor sau I am hoặc I'm."
+        },
+        {
+          "type": "choice",
+          "prompt": "Bạn muốn nói quê mình là Huế. Chọn câu đúng.",
+          "options": [
+            "I'm from Hue.",
+            "I'm at home.",
+            "I'm a teacher."
+          ],
+          "answer": 0,
+          "explain": "Dùng from trước tên quê.",
+          "optionsLang": "en"
+        }
+      ]
+    }
+  ]
+}

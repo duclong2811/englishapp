@@ -1,0 +1,147 @@
+{
+  "day": 8,
+  "title": "I, you, he, she, it, we, they",
+  "goal": "Bạn sẽ chọn đúng từ thay cho người hoặc vật mình đang nói đến.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Chỉ người nói và người nghe",
+      "body": [
+        "Trong tiếng Việt, bạn có thể tự gọi là “mình”, “em” hoặc “cháu”. Khi dùng tiếng Anh để nói về **chính mình**, bạn dùng *I*. Luôn viết hoa chữ này.",
+        "*You* chỉ người đang nghe. Dùng cùng một từ khi nói với một người hoặc cả nhóm. Nếu nói về mình cùng ít nhất một người nữa, dùng *we*."
+      ],
+      "examples": [
+        {
+          "en": "I",
+          "vi": "Tôi, mình."
+        },
+        {
+          "en": "You",
+          "vi": "Bạn, các bạn."
+        },
+        {
+          "en": "We",
+          "vi": "Chúng tôi, chúng ta."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Nói về người hoặc vật khác",
+      "body": [
+        "Nếu đang kể về Nam, bạn có thể dùng *he* thay cho tên Nam. Khi kể về Mai, dùng *she*. Với một vật như một quyển sách, dùng *it*.",
+        "Khi nói về nhiều người hoặc nhiều vật, dùng *they*. Trong các câu sắp học, những từ này dùng ở chỗ người hoặc vật mà câu nói đến."
+      ],
+      "examples": [
+        {
+          "en": "He",
+          "vi": "Anh ấy, cậu ấy."
+        },
+        {
+          "en": "She",
+          "vi": "Cô ấy, chị ấy."
+        },
+        {
+          "en": "It",
+          "vi": "Nó (ví dụ một quyển sách)."
+        },
+        {
+          "en": "They",
+          "vi": "Họ, chúng (ví dụ hai quyển sách)."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "i",
+        "you",
+        "he",
+        "person",
+        "it",
+        "we",
+        "they",
+        "friend",
+        "sister",
+        "brother"
+      ]
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Bạn đang nói về chính mình. Chọn từ nào?",
+          "options": [
+            "I",
+            "You",
+            "We"
+          ],
+          "answer": 0,
+          "explain": "Dùng I khi nói về một mình bạn.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Bạn đang nói thẳng với hai người bạn. Chọn từ chỉ hai người đang nghe.",
+          "options": [
+            "They",
+            "You",
+            "We"
+          ],
+          "answer": 1,
+          "explain": "You dùng được với cả một người và nhiều người đang nghe.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Bạn nhắc lại về chị Mai. Từ nào thay được cho tên chị?",
+          "options": [
+            "He",
+            "It",
+            "She"
+          ],
+          "answer": 2,
+          "explain": "Dùng she để nói về chị Mai.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Bạn và Nam cùng đến lớp. Dùng từ nào để chỉ cả hai, có cả bạn?",
+          "options": [
+            "We",
+            "They",
+            "He"
+          ],
+          "answer": 0,
+          "explain": "We chỉ người nói cùng ít nhất một người khác.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Bạn chỉ nói về một quyển sách. Dùng từ nào thay cho quyển sách ấy?",
+          "options": [
+            "She",
+            "It",
+            "They"
+          ],
+          "answer": 1,
+          "explain": "Dùng it với một đồ vật.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "choice",
+          "prompt": "Bạn nói với Nam về Mai và Lan. Chọn từ thay cho Mai và Lan.",
+          "options": [
+            "You",
+            "We",
+            "They"
+          ],
+          "answer": 2,
+          "explain": "Mai và Lan đều là người đang được nhắc đến, nên dùng they.",
+          "optionsLang": "en"
+        }
+      ]
+    }
+  ]
+}

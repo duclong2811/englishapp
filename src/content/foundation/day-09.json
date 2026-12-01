@@ -1,0 +1,140 @@
+{
+  "day": 9,
+  "title": "am, is, are",
+  "goal": "Bạn sẽ nói một câu ngắn về tên, nơi chốn hoặc cảm giác.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Chọn am, is hoặc are",
+      "body": [
+        "Trong tiếng Việt nói “Tôi mệt” là đủ. Trong một câu kể tiếng Anh như vậy, bạn thêm một từ ở giữa. Với *I* dùng *am*. Với *he*, *she*, *it* dùng *is*. Với *you*, *we*, *they* dùng *are*.",
+        "*Am*, *is* và *are* là ba dạng của *be*. Bạn cũng dùng *is* sau tên của một người, như Mai hoặc Nam."
+      ],
+      "examples": [
+        {
+          "en": "I am tired.",
+          "vi": "Tôi mệt."
+        },
+        {
+          "en": "She is happy.",
+          "vi": "Cô ấy vui."
+        },
+        {
+          "en": "You are here.",
+          "vi": "Bạn ở đây."
+        },
+        {
+          "en": "We are at home.",
+          "vi": "Chúng tôi ở nhà."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Nghe dạng nói gọn",
+      "body": [
+        "Khi nói, bạn thường nghe *I’m* thay cho *I am*, *she’s* thay cho *she is* và *we’re* thay cho *we are*. Dấu nháy cho biết có chữ được lược bớt.",
+        "Bạn có thể tập dạng đầy đủ trước, rồi nghe và nhắc lại dạng nói gọn."
+      ],
+      "examples": [
+        {
+          "en": "I'm Mai.",
+          "vi": "Mình là Mai."
+        },
+        {
+          "en": "She's here.",
+          "vi": "Cô ấy ở đây."
+        },
+        {
+          "en": "We're happy.",
+          "vi": "Chúng tôi vui."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "be",
+        "feel",
+        "is",
+        "are",
+        "here",
+        "at",
+        "tired",
+        "happy",
+        "hungry",
+        "ready"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "be-present",
+      "note": "Mở phần đầu để nghe thêm cách chọn am, is hoặc are trong câu ngắn."
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Chọn dạng của be đi sau I.",
+          "options": [
+            "is",
+            "am",
+            "are"
+          ],
+          "answer": 1,
+          "explain": "I đi với am.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "fill",
+          "prompt": "He ___ here.",
+          "answers": [
+            "is"
+          ],
+          "explain": "Điền is sau He. Trong câu đầy đủ, hai từ viết cách nhau."
+        },
+        {
+          "type": "fill",
+          "prompt": "We ___ tired.",
+          "answers": [
+            "are"
+          ],
+          "explain": "Điền are sau We. Trong câu đầy đủ, hai từ viết cách nhau."
+        },
+        {
+          "type": "choice",
+          "prompt": "Dạng nói gọn của She is là gì?",
+          "options": [
+            "She's",
+            "She're",
+            "She'm"
+          ],
+          "answer": 0,
+          "explain": "She is rút gọn thành She's.",
+          "optionsLang": "en"
+        },
+        {
+          "type": "fix",
+          "sentence": "Mai are here.",
+          "answers": [
+            "Mai is here.",
+            "Mai's here."
+          ],
+          "explain": "Mai là một người, nên dùng is."
+        },
+        {
+          "type": "order",
+          "vi": "Họ đang ở nhà. (Dùng at home.)",
+          "words": [
+            "They",
+            "are",
+            "at",
+            "home."
+          ],
+          "explain": "Đặt They trước are, rồi đến at home."
+        }
+      ]
+    }
+  ]
+}
