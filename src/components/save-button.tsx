@@ -23,7 +23,7 @@ export function SaveButton({ card, lang = "en" }: { card: SavedCard; lang?: Lang
 
   useEffect(() => {
     if (!notice) return;
-    const timeout = window.setTimeout(() => setNotice(undefined), 6500);
+    const timeout = window.setTimeout(() => setNotice(undefined), 3000);
     return () => window.clearTimeout(timeout);
   }, [notice]);
 
@@ -32,7 +32,7 @@ export function SaveButton({ card, lang = "en" }: { card: SavedCard; lang?: Lang
     const target = decks.find((deck) => deck.id === store.recentDeck()) ?? decks[0];
     const failure = saved ? store.removeEverywhere(key) : store.toggleItem(target.id, key, card);
     if (failure) setError(failure);
-    else setNotice({ key, text: saved ? "Đã bỏ lưu thẻ." : `Đã lưu vào ${target.name}` });
+    else setNotice({ key, text: saved ? "Đã bỏ lưu thẻ." : `Đã lưu vào “${target.name}”` });
   }
 
   function openPicker() {
@@ -67,12 +67,14 @@ export function SaveButton({ card, lang = "en" }: { card: SavedCard; lang?: Lang
   }
 
   return (
-    <div ref={anchor} className="flex min-w-0 flex-wrap items-center gap-x-2">
+    <div ref={anchor} className="relative flex min-w-0 flex-wrap items-center gap-x-2">
       <button type="button" onClick={toggle} aria-pressed={saved} aria-label={saved ? "Đã lưu" : "Lưu vào bộ thẻ"} className={`${button} min-w-11 border border-line bg-sheet ${saved ? "text-accent" : "text-ink"}`}>
-        <span aria-hidden="true" className="mr-1 text-lg">{saved ? "★" : "☆"}</span>{saved ? "Đã lưu" : "Lưu"}
+        <span aria-hidden="true" className="mr-1 text-lg">★</span>{saved ? "Đã lưu" : "Lưu"}
       </button>
-      <span role="status" className="min-w-0 break-words text-ink-soft">{notice?.key === key ? notice.text : ""}</span>
       {saved ? <button type="button" aria-haspopup="dialog" onClick={openPicker} className={`${button} text-accent`}>Đổi bộ</button> : null}
+      <span role="status" aria-live="polite" aria-atomic="true" className="pointer-events-none absolute top-full left-0 z-10 mt-1 w-max max-w-[min(16rem,65vw)] break-words rounded-lg border border-line bg-sheet px-3 py-2 text-sm text-ink shadow-sm empty:sr-only">
+        {notice?.key === key ? notice.text : ""}
+      </span>
       <p role="status" className="basis-full text-mistake empty:hidden">{error}</p>
       <dialog
         ref={dialog}

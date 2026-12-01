@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useId, useRef, useState, type FormEvent } from "react";
+import { Explain, plain } from "@/components/grammar/rich-text";
 import { Flashcards } from "@/components/flashcards";
 import { StudyLangProvider, useStudyLang } from "@/components/study-lang";
 import { activeDecks, activeItems, cardKey, DEFAULT_DECK, type SavedCard } from "@/lib/saved-decks";
@@ -48,7 +49,7 @@ export function SavedDecks({ lang = "en" }: { lang?: LangCode }) {
         </form>
       ) : null}
       {!decks.some((deck) => activeItems(deck).length) && (
-        <p className="mt-2 text-ink-soft">Bấm ☆ trên từ hoặc quy tắc để lưu vào đây.</p>
+        <p className="mt-2 text-ink-soft">Bấm ★ trên từ hoặc quy tắc để lưu vào đây.</p>
       )}
       <ul className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-3">
         {decks.map((deck) => (
@@ -66,13 +67,32 @@ export function SavedDecks({ lang = "en" }: { lang?: LangCode }) {
 
 function CardLabel({ card }: { card: SavedCard }) {
   const L = useStudyLang();
-  if (card.kind === "rule") return <span className="break-words">{card.cue}</span>;
+  if (card.kind === "rule") {
+    return (
+      <div className="min-w-0 flex-1">
+        <p className="break-words font-medium">{card.cue}</p>
+        <p className="truncate text-ink-soft"><Explain text={card.rule} /></p>
+      </div>
+    );
+  }
   const text = card.kind === "ko-word" ? card.word : card.kind === "word" ? card.headword : card.right;
+  const meaning = card.kind === "ko-word" ? card.meanings.map((item) => item.vi).join(", ") : card.kind === "word" ? card.meaning : null;
   return (
-    <span className="flex min-w-0 items-center gap-2">
-      <span lang={L.lang} className={`${L.cls} min-w-0 break-words text-lg`}>{text}</span>
-      <L.Speak text={text} compact />
-    </span>
+    <div className="flex min-w-0 flex-1 items-center gap-2">
+      {card.kind === "mistake" ? (
+        <p lang={L.lang} className={`${L.cls} min-w-0 truncate text-lg`}>
+          <span className="text-mistake line-through">{plain(card.wrong)}</span>
+          {" → "}
+          <span className="text-correct">{plain(card.right)}</span>
+        </p>
+      ) : (
+        <div className="min-w-0">
+          <p lang={L.lang} className={`${L.cls} break-words text-lg`}>{text}</p>
+          <p className="truncate text-ink-soft">{meaning}</p>
+        </div>
+      )}
+      <L.Speak text={plain(text)} compact />
+    </div>
   );
 }
 
@@ -157,7 +177,7 @@ export function SavedDeckPage({ id, lang }: { id: string; lang: LangCode }) {
                   ))}
                 </ul>
               </section>
-            ) : <p className="mt-5 text-ink-soft">Bộ này chưa có thẻ. Bấm ☆ trên từ hoặc quy tắc để lưu.</p>}
+            ) : <p className="mt-5 text-ink-soft">Bộ này chưa có thẻ. Bấm ★ trên từ hoặc quy tắc để lưu.</p>}
             <dialog ref={confirm} aria-labelledby={confirmId} className="m-auto w-[min(calc(100%-2rem),26rem)] rounded-2xl border border-line bg-sheet p-5 text-ink backdrop:bg-ink/35">
               <h2 id={confirmId} className="break-words text-lg font-semibold">Xóa bộ {deck.name}?</h2>
               <p className="mt-2 text-ink-soft">Bộ và các thẻ trong bộ sẽ bị xóa khỏi danh sách của bạn.</p>
