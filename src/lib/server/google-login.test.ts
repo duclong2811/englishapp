@@ -16,7 +16,7 @@ const { GET: start } = await import("@/app/api/auth/google/route");
 const { GET: callback } = await import("@/app/api/auth/google/callback/route");
 const { POST: login } = await import("@/app/api/auth/login/route");
 const { POST: password } = await import("@/app/api/auth/password/route");
-const { hashPassword, SESSION_COOKIE } = await import("./auth");
+const { hashPassword, SESSION_COOKIE, startSession } = await import("./auth");
 
 const sqlite = new DatabaseSync(":memory:");
 function statement(sql: string, args: unknown[] = []): SqlStatement {
@@ -83,8 +83,8 @@ it("validates the signature, audience, expiry, verified email, nonce and caches 
   expect(provider.mock.calls.filter(([url]) => url.endsWith("/certs"))).toHaveLength(1);
 });
 
-async function begin(next = "/account") {
-  const response = await start(request("/api/auth/google?" + new URLSearchParams({ next })));
+async function begin(next = "/account", mode = "login") {
+  const response = await start(request("/api/auth/google?" + new URLSearchParams({ next, mode })));
   const google = new URL(response.headers.get("location")!);
   expect(google.searchParams.get("code_challenge_method")).toBe("S256");
   expect(google.searchParams.get("redirect_uri")).toBe(origin + "/api/auth/google/callback");
@@ -110,9 +110,71 @@ it("consumes state, stops mismatches before exchange, and blocks external next p
 async function signIn(claims: Record<string, unknown>, next = "/account") {
   jar.delete(SESSION_COOKIE);
   const state = await begin(next);
+  return complete(state, claims);
+}
+
+async function complete(state: string, claims: Record<string, unknown>) {
   token = await signedToken(claims);
   return callback(request("/api/auth/google/callback?" + new URLSearchParams({ state, code: "demo" })));
 }
+
+function addAccount(email: string) {
+  return Number(sqlite.prepare("INSERT INTO users (email, password_hash, password_salt, created_at) VALUES (?, '', '', ?) RETURNING id")
+    .get(email, "2026-01-01")?.id);
+}
+
+it.each([
+  ["workspace@team.example", "TEAM.EXAMPLE", true],
+  ["wrong@team.example", "other.example", false],
+  ["external@outlook.com", undefined, false],
+] as const)("only auto-links an existing %s account when Google is authoritative", async (email, hd, allowed) => {
+  const id = addAccount(email);
+  const response = await signIn({ email, hd, sub: email });
+  expect(response.headers.get("location")).toBe(allowed ? origin + "/account" : origin + "/login?error=google&reason=link&next=%2Faccount");
+  expect(jar.has(SESSION_COOKIE)).toBe(allowed);
+  expect(sqlite.prepare("SELECT user_id FROM user_identities WHERE subject = ?").get(email)?.user_id).toBe(allowed ? id : undefined);
+});
+
+it("links a different Google email to the initiating user and rejects a reused sub", async () => {
+  const first = addAccount("first@example.com");
+  const second = addAccount("second@example.com");
+  jar.delete(SESSION_COOKIE);
+  expect((await start(request("/api/auth/google?mode=link"))).headers.get("location")).toBe(origin + "/login?next=/account");
+  await startSession(db, first);
+  const claims = { email: "external@outlook.com", sub: "explicit" };
+  const state = await begin("/lessons", "link");
+  const session = jar.get(SESSION_COOKIE);
+  expect(JSON.parse(jar.get(GOOGLE_COOKIE)!.value)).toMatchObject({ userId: first, mode: "link" });
+  expect((await complete(state, claims)).headers.get("location")).toBe(origin + "/account?google=linked");
+  expect(jar.get(SESSION_COOKIE)).toEqual(session);
+  expect(sqlite.prepare("SELECT user_id FROM user_identities WHERE subject = 'explicit'").get()?.user_id).toBe(first);
+  expect(sqlite.prepare("SELECT email FROM users WHERE id = ?").get(first)?.email).toBe("first@example.com");
+  await startSession(db, second);
+  expect((await complete(await begin("/account", "link"), claims)).headers.get("location")).toBe(origin + "/account?google=conflict");
+  const pending = await begin("/account", "link");
+  await startSession(db, first);
+  expect((await complete(pending, { ...claims, sub: "switched" })).headers.get("location")).toBe(origin + "/account?google=session");
+  expect(sqlite.prepare("SELECT user_id FROM user_identities WHERE subject = 'switched'").get()).toBeUndefined();
+});
+
+it("grants an allowlisted role only for authoritative Google addresses", async () => {
+  const gmail = "admin@gmail.com";
+  const workspace = "admin@team.example";
+  const external = "admin@outlook.com";
+  vi.stubEnv("ADMIN_EMAILS", [gmail, workspace, external].join(","));
+  try {
+    for (const [email, hd, role] of [[gmail, undefined, "admin"], [workspace, "team.example", "admin"], [external, undefined, "member"]]) {
+      expect((await signIn({ email, hd, sub: email })).headers.get("location")).toBe(origin + "/account");
+      expect(sqlite.prepare("SELECT role FROM users WHERE email = ?").get(email!)?.role).toBe(role);
+    }
+    expect((await signIn({ email: external, sub: external })).headers.get("location")).toBe(origin + "/account");
+    expect((await password(request("/api/auth/password", { next: "member-password" }))).status).toBe(200);
+    const signedIn = await login(request("/api/auth/login", { email: external, password: "member-password" }));
+    expect((await signedIn.json()).kind).toBe("member");
+  } finally {
+    vi.stubEnv("ADMIN_EMAILS", "");
+  }
+});
 
 it("links normalized email to the same account, prefers sub after the email changes, and refuses locked users", async () => {
   const saved = await hashPassword("old-password");

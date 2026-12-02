@@ -32,10 +32,16 @@ function fromBase64Url(value: string) {
 
 const random = () => toBase64Url(crypto.getRandomValues(new Uint8Array(32)));
 const randomValue = z.string().regex(/^[A-Za-z0-9_-]{43}$/);
-const flowSchema = z.object({ state: randomValue, nonce: randomValue, verifier: randomValue, next: z.string(), expires: z.number() });
+const modeSchema = z.discriminatedUnion("mode", [
+  z.object({ mode: z.literal("login") }),
+  z.object({ mode: z.literal("link"), userId: z.number().int().positive() }),
+]);
+const flowSchema = z.object({ state: randomValue, nonce: randomValue, verifier: randomValue, next: z.string(), expires: z.number() })
+  .and(modeSchema);
+type GoogleFlowMode = z.infer<typeof modeSchema>;
 
-export function makeGoogleFlow(next: string | null) {
-  return { state: random(), nonce: random(), verifier: random(), next: safeNext(next), expires: Date.now() + GOOGLE_COOKIE_SECONDS * 1000 };
+export function makeGoogleFlow(next: string | null, mode: GoogleFlowMode = { mode: "login" }) {
+  return { ...mode, state: random(), nonce: random(), verifier: random(), next: safeNext(next), expires: Date.now() + GOOGLE_COOKIE_SECONDS * 1000 };
 }
 
 export function readGoogleFlow(cookie: string | undefined, state: string | null) {
@@ -76,7 +82,7 @@ async function googleKeys(kid: string) {
     (!key.alg || key.alg === "RS256") && (!key.use || key.use === "sig"));
 }
 
-export type GoogleIdentity = { sub: string; email: string; name: string };
+export type GoogleIdentity = { sub: string; email: string; name: string; hd?: string };
 
 export async function verifyGoogleToken(token: string, clientId: string, nonce: string): Promise<GoogleIdentity> {
   if (token.length > 16000) throw new Error("Invalid ID token");
@@ -101,7 +107,10 @@ export async function verifyGoogleToken(token: string, clientId: string, nonce: 
   if (!await crypto.subtle.verify(algorithm, key, fromBase64Url(signature), encoder.encode(header + "." + payload))) {
     throw new Error("Invalid Google signature");
   }
-  return { sub: claims.sub, email, name: typeof claims.name === "string" ? claims.name.trim().slice(0, 60) : "" };
+  return {
+    sub: claims.sub, email, name: typeof claims.name === "string" ? claims.name.trim().slice(0, 60) : "",
+    hd: typeof claims.hd === "string" ? claims.hd : undefined,
+  };
 }
 
 export async function exchangeGoogleCode(code: string, config: { id: string; secret: string }, origin: string, flow: ReturnType<typeof makeGoogleFlow>) {

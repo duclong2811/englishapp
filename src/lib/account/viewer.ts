@@ -13,7 +13,7 @@ export type UsageRow = { feature: string; level: string; count: number };
 export type ClientViewer =
   | { kind: "open" }
   | { kind: "guest"; googleEnabled?: boolean }
-  | { kind: "member" | "admin"; user: AccountUser; usage?: UsageRow[] };
+  | { kind: "member" | "admin"; user: AccountUser; usage?: UsageRow[]; googleEnabled?: boolean };
 
 const listeners = new Set<() => void>();
 let snapshot: ClientViewer | null = null;

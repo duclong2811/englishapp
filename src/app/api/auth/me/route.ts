@@ -23,6 +23,7 @@ export async function GET() {
   ).bind(viewer.user.id).first<{ has_password: number; google_linked: number }>();
   return json({
     ...out,
+    googleEnabled: Boolean(googleConfig()),
     user: { ...out.user, created_at: viewer.user.created_at, hasPassword: Boolean(methods?.has_password), googleLinked: Boolean(methods?.google_linked) },
     usage: usage.results,
   });

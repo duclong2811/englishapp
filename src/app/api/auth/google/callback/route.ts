@@ -1,10 +1,10 @@
 import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
-import { attemptsThisHour, clientIp, isAdminEmail, MAX_LOGIN_FAILS_PER_HOUR, recordAttempt, startSession } from "@/lib/server/auth";
+import { attemptsThisHour, clientIp, MAX_LOGIN_FAILS_PER_HOUR, recordAttempt, sessionUser, startSession } from "@/lib/server/auth";
 import { getDb } from "@/lib/server/db";
 import { jsonError } from "@/lib/server/api";
 import { exchangeGoogleCode, GOOGLE_COOKIE, googleConfig, googleOrigin, readGoogleFlow } from "@/lib/server/google-oauth";
-import { resolveGoogleUser } from "@/lib/server/google-user";
+import { linkGoogleUser, resolveGoogleUser } from "@/lib/server/google-user";
 
 export async function GET(request: Request) {
   const config = googleConfig();
@@ -21,6 +21,10 @@ export async function GET(request: Request) {
   const flow = readGoogleFlow(jar.get(GOOGLE_COOKIE)?.value, url.searchParams.get("state"));
   jar.set(GOOGLE_COOKIE, "", { path: "/", httpOnly: true, secure: true, sameSite: "lax", maxAge: 0 });
   function failure(reason?: string) {
+    if (flow?.mode === "link") {
+      const query = new URLSearchParams({ google: reason ?? "error" });
+      return redirect("/account?" + query.toString());
+    }
     const query = new URLSearchParams({ error: "google" });
     if (reason) query.set("reason", reason);
     if (flow && flow.next !== "/") query.set("next", flow.next);
@@ -36,8 +40,16 @@ export async function GET(request: Request) {
   }
 
   try {
+    if (flow.mode === "link") {
+      const user = await sessionUser(db);
+      if (user?.id !== flow.userId) return failure("session");
+      const identity = await exchangeGoogleCode(code, config, origin, flow);
+      const linked = await linkGoogleUser(db, identity, user.id);
+      return redirect(linked ? "/account?google=linked" : "/account?google=conflict");
+    }
     const identity = await exchangeGoogleCode(code, config, origin, flow);
-    const user = await resolveGoogleUser(db, identity);
+    const { user, reason } = await resolveGoogleUser(db, identity);
+    if (reason === "link") return failure(reason);
     if (!user) {
       await recordAttempt(db, key);
       return failure();
@@ -46,9 +58,8 @@ export async function GET(request: Request) {
       await recordAttempt(db, key);
       return failure("locked");
     }
-    const role = user.role === "admin" || isAdminEmail(user.email) ? "admin" : "member";
-    const active = await db.prepare("UPDATE users SET last_login_at = ?, role = ? WHERE id = ? AND status = 'active' RETURNING id")
-      .bind(new Date().toISOString(), role, user.id).first();
+    const active = await db.prepare("UPDATE users SET last_login_at = ? WHERE id = ? AND status = 'active' RETURNING id")
+      .bind(new Date().toISOString(), user.id).first();
     if (!active) return failure("locked");
     await startSession(db, user.id);
     return redirect(flow.next);

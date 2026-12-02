@@ -22,7 +22,7 @@ function used(usage: UsageRow[] | undefined, feature: string, level: string) {
   return usage?.find((u) => u.feature === feature && u.level === level)?.count ?? 0;
 }
 
-export function AccountPage({ catalog }: { catalog: LearningCatalog }) {
+export function AccountPage({ catalog, googleResult }: { catalog: LearningCatalog; googleResult?: string }) {
   const viewer = useViewer();
   const router = useRouter();
   // Fresh AI counts each time the page opens.
@@ -53,7 +53,7 @@ export function AccountPage({ catalog }: { catalog: LearningCatalog }) {
   return (
     <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] [&>*]:min-w-0">
       <div className="flex flex-col gap-4">
-        <Profile name={viewer.user.name} email={viewer.user.email} admin={admin} since={viewer.user.created_at} googleLinked={viewer.user.googleLinked} />
+        <Profile name={viewer.user.name} email={viewer.user.email} admin={admin} since={viewer.user.created_at} googleLinked={viewer.user.googleLinked} googleEnabled={viewer.googleEnabled} googleResult={googleResult} />
         <ReminderSettings key={viewer.user.id} />
         <LearnerProgress catalog={catalog} />
 
@@ -117,7 +117,17 @@ export function AccountPage({ catalog }: { catalog: LearningCatalog }) {
   );
 }
 
-function Profile({ name, email, admin, since, googleLinked }: { name: string; email: string; admin: boolean; since?: string; googleLinked?: boolean }) {
+const googleErrors: Record<string, string> = {
+  conflict: "Tài khoản Google này đã được liên kết, hoặc bạn đã liên kết một tài khoản Google khác.",
+  session: "Phiên đăng nhập đã thay đổi. Hãy đăng nhập lại rồi liên kết Google.",
+  limit: "Bạn đã thử nhiều lần. Hãy thử lại sau một giờ.",
+  error: "Chưa liên kết được với Google. Hãy thử lại.",
+};
+
+function Profile({ name, email, admin, since, googleLinked, googleEnabled, googleResult }: {
+  name: string; email: string; admin: boolean; since?: string;
+  googleLinked?: boolean; googleEnabled?: boolean; googleResult?: string;
+}) {
   const [editing, setEditing] = useState(false);
   const [error, setError] = useState("");
 
@@ -153,7 +163,10 @@ function Profile({ name, email, admin, since, googleLinked }: { name: string; em
             {name || email.split("@")[0]}
           </h2>
           <p className="mt-1 break-all text-ink-soft">{email}</p>
-          {googleLinked && <p className="mt-1 text-sm text-ink-soft">Đã liên kết Google</p>}
+          {googleLinked && <p role={googleResult === "linked" ? "status" : undefined} className="mt-1 text-sm text-ink-soft">Đã liên kết Google</p>}
+          {googleResult && Object.hasOwn(googleErrors, googleResult) && (
+            <p role="alert" className="mt-1 text-sm text-mistake">{googleErrors[googleResult]}</p>
+          )}
           {since ? (
             <p className="mt-1 text-sm text-ink-soft">Tham gia từ {new Date(since).toLocaleDateString("vi-VN")}</p>
           ) : null}
@@ -161,6 +174,7 @@ function Profile({ name, email, admin, since, googleLinked }: { name: string; em
             <button type="button" onClick={() => setEditing(true)} className={secondary}>
               Đổi tên
             </button>
+            {googleEnabled && !googleLinked && <a href="/api/auth/google?mode=link" className={secondary}>Liên kết Google</a>}
             {admin ? (
               <Link href="/admin" className={secondary}>
                 Trang quản trị

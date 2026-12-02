@@ -19,6 +19,7 @@ export function LoginForm() {
     if (params.get("error") !== "google") return "";
     if (params.get("reason") === "locked") return "Tài khoản này đang bị khóa. Liên hệ quản trị viên.";
     if (params.get("reason") === "limit") return "Bạn đã thử nhiều lần. Hãy thử lại sau một giờ.";
+    if (params.get("reason") === "link") return "Email này đã có tài khoản. Hãy đăng nhập bằng mật khẩu, rồi vào Tài khoản → Liên kết Google.";
     return "Chưa đăng nhập được bằng Google. Hãy thử lại.";
   });
   const [busy, setBusy] = useState(false);
