@@ -1,15 +1,21 @@
 "use client";
 
 import { useEffect } from "react";
-import { claimRemembered } from "../../../public/push-queue.js";
+import "../../../public/push-queue.js";
 import { signedIn, useViewer } from "@/lib/account/viewer";
 import * as srs from "@/lib/vocab/srs-store";
+
+type PushWordQueue = {
+  claimRemembered: (userId: number, known: Set<string>) => Promise<{ id: string; at: number }[]>;
+};
 
 export function PushQueue() {
   const viewer = useViewer();
   const account = signedIn(viewer) ? viewer.user.id : null;
   useEffect(() => {
     if (account === null || !("indexedDB" in window) || !("serviceWorker" in navigator)) return;
+    const queue = (window as Window & { pushWordQueue?: PushWordQueue }).pushWordQueue;
+    if (!queue) return;
     let stopped = false;
     let running = false;
     let pending = false;
@@ -20,7 +26,7 @@ export function PushQueue() {
       if (!known.size) return;
       running = true;
       try {
-        const entries = await claimRemembered(account, known);
+        const entries = await queue!.claimRemembered(account, known);
         for (const { id, at } of entries.sort((a, b) => a.at - b.at)) {
           if (stopped) break;
           const card = srs.getSnapshot().cards[id];

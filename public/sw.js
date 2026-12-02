@@ -1,4 +1,4 @@
-import { enqueueRemembered } from "./push-queue.js";
+importScripts("/push-queue.js");
 
 const ICON = "/icon-192.png";
 
@@ -8,7 +8,9 @@ function wordHref(word) {
 
 function showWord(data, index) {
   const word = data.words[index];
-  if (!word) return Promise.resolve();
+  if (!word) return self.registration.showNotification("Đã xong lượt này", {
+    icon: ICON, tag: "your-word", data: { kind: "words-done" },
+  });
   const ios = /iPhone|iPad|iPod/.test(self.navigator.userAgent);
   const actions = ios ? [] : [
     { action: "next", title: "Từ tiếp ▸" },
@@ -53,12 +55,14 @@ async function openPage(path) {
 self.addEventListener("notificationclick", (event) => {
   const data = event.notification.data;
   event.notification.close();
+  if (data?.kind === "words-done") return;
   const word = data?.kind === "words" ? data.words[data.index] : null;
   if (word && event.action === "next") {
-    event.waitUntil(showWord(data, (data.index + 1) % data.words.length));
+    event.waitUntil(showWord(data, data.index + 1));
   } else if (word && event.action === "remember") {
     event.waitUntil((async () => {
-      await enqueueRemembered(data.userId, word.id);
+      await self.pushWordQueue.enqueueRemembered(data.userId, word.id);
+      await showWord(data, data.index + 1);
       const windows = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
       for (const client of windows) client.postMessage({ type: "push-word-remembered" });
     })());

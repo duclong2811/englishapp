@@ -13,7 +13,7 @@ export async function existingPushSubscription() {
 export async function enablePush(publicKey: string) {
   const permission = await Notification.requestPermission();
   if (permission !== "granted") throw new Error("Hãy cho phép thông báo trong cài đặt của trình duyệt.");
-  await navigator.serviceWorker.register("/sw.js", { scope: SW_SCOPE, type: "module" });
+  await navigator.serviceWorker.register("/sw.js", { scope: SW_SCOPE });
   const registration = await navigator.serviceWorker.ready;
   const key = Uint8Array.from(atob(publicKey.replace(/-/g, "+").replace(/_/g, "/")), (value) => value.charCodeAt(0));
   let current = await registration.pushManager.getSubscription();

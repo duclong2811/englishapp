@@ -2,8 +2,7 @@ import { readFile } from "node:fs/promises";
 import { runInNewContext } from "node:vm";
 import { expect, it, vi } from "vitest";
 
-const script = (await readFile(new URL("../../../public/sw.js", import.meta.url), "utf8"))
-  .replace(/^import .*\n/, "");
+const script = await readFile(new URL("../../../public/sw.js", import.meta.url), "utf8");
 const words = {
   kind: "words", userId: 42,
   words: [{ id: "tea", word: "tea", pronunciation: "ti", meaning: "trà" }, { id: "go", word: "go", meaning: "đi" }],
@@ -15,13 +14,18 @@ function worker(userAgent: string) {
   const enqueueRemembered = vi.fn(async () => undefined);
   const openWindow = vi.fn(async () => undefined);
   const postMessage = vi.fn();
-  runInNewContext(script, {
-    enqueueRemembered,
-    self: {
+  const self = {
       navigator: { userAgent }, location: { origin: "https://app.example" },
       registration: { showNotification },
       clients: { matchAll: async () => [{ postMessage }], openWindow },
       addEventListener: (type: string, handler: (event: unknown) => void) => handlers.set(type, handler),
+    pushWordQueue: undefined as { enqueueRemembered: typeof enqueueRemembered } | undefined,
+  };
+  runInNewContext(script, {
+    self,
+    importScripts: (path: string) => {
+      expect(path).toBe("/push-queue.js");
+      self.pushWordQueue = { enqueueRemembered };
     },
     URL,
   });
@@ -42,8 +46,14 @@ it("continues offline, keeps a fixed notification tag, and queues the rated word
   const close = vi.fn();
   await dispatch("notificationclick", { action: "next", notification: { close, data: { ...words, index: 0 } } });
   expect(showNotification).toHaveBeenLastCalledWith("go", expect.objectContaining({ tag: "your-word" }));
+  await dispatch("notificationclick", { action: "remember", notification: { close, data: { ...words, index: 0 } } });
+  expect(enqueueRemembered).toHaveBeenCalledWith(42, "tea");
+  expect(showNotification).toHaveBeenLastCalledWith("go", expect.objectContaining({ tag: "your-word" }));
   await dispatch("notificationclick", { action: "remember", notification: { close, data: { ...words, index: 1 } } });
   expect(enqueueRemembered).toHaveBeenCalledWith(42, "go");
+  expect(showNotification).toHaveBeenLastCalledWith("Đã xong lượt này", {
+    icon: "/icon-192.png", tag: "your-word", data: { kind: "words-done" },
+  });
   expect(postMessage).toHaveBeenCalledWith({ type: "push-word-remembered" });
 });
 

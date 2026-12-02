@@ -17,7 +17,7 @@ function openQueue() {
 }
 
 /** @param {number} userId @param {string} id */
-export async function enqueueRemembered(userId, id) {
+async function enqueueRemembered(userId, id) {
   const db = await openQueue();
   await new Promise((resolve, reject) => {
     const transaction = db.transaction(STORE, "readwrite");
@@ -31,7 +31,7 @@ export async function enqueueRemembered(userId, id) {
 /** Claims only entries for this account and cards already available on this device.
  * @param {number} userId @param {Set<string>} known @returns {Promise<RememberedWord[]>}
  */
-export async function claimRemembered(userId, known) {
+async function claimRemembered(userId, known) {
   const db = await openQueue();
   return await new Promise((resolve, reject) => {
     const transaction = db.transaction(STORE, "readwrite");
@@ -51,3 +51,5 @@ export async function claimRemembered(userId, known) {
     transaction.onabort = () => { db.close(); reject(transaction.error); };
   });
 }
+
+if (typeof self !== "undefined") self.pushWordQueue = { enqueueRemembered, claimRemembered };
