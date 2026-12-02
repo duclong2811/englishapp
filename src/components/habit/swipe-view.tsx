@@ -54,6 +54,7 @@ export function SwipeView({ lang, topics, words, extraFiles }: SwipeViewProps) {
   const topicKey = storageKey(lang, "swipe:topic:v1");
   const savedSource = useSyncExternalStore(noop, () => readSetting(sourceKey), () => null);
   const savedTopic = useSyncExternalStore(noop, () => readSetting(topicKey), () => null);
+  const linkedWord = useSyncExternalStore(noop, () => new URLSearchParams(window.location.search).get("word"), () => null);
   const [selection, select] = useState<string | null>(null);
   const [topicSelection, selectTopic] = useState<string | null>(null);
   const decks = activeDecks(saved).map((deck) => ({
@@ -73,19 +74,22 @@ export function SwipeView({ lang, topics, words, extraFiles }: SwipeViewProps) {
   const gesture = useRef<{ id: number; x: number; y: number } | null>(null);
   const byId = useMemo(() => new Map(words?.map((word) => [word.id, word])), [words]);
   const topicByWord = useMemo(() => new Map(topics.flatMap((topic) => topic.words.map((id) => [id, topic] as const))), [topics]);
+  const notifiedWord = linkedWord && (byId.has(linkedWord) || topicByWord.has(linkedWord) || Object.hasOwn(extraFiles ?? {}, linkedWord))
+    ? linkedWord : null;
   const practiced = state ? Object.keys(state.cards)
     .filter((id) => byId.has(id) || topicByWord.has(id) || Object.hasOwn(extraFiles ?? {}, id))
     .sort((a, b) => (state.cards[b].last_review ?? "").localeCompare(state.cards[a].last_review ?? "")) : [];
-  const rawSource = selection ?? savedSource ?? "topic";
+  const rawSource = selection ?? (notifiedWord ? "notification" : savedSource) ?? "topic";
   const deck = decks.find((deck) => rawSource === `deck:${deck.id}`);
-  const source = deck || rawSource === "due" || rawSource === "recent" ? rawSource : "topic";
+  const source = deck || rawSource === "due" || rawSource === "recent" || (notifiedWord && rawSource === "notification") ? rawSource : "topic";
   const topic = topics.find((item) => item.id === (topicSelection ?? savedTopic))
     ?? topicByWord.get(practiced[0]) ?? topics[0];
-  const sourceId = source === "topic" ? topic?.id : source;
+  const sourceId = source === "topic" ? topic?.id : source === "notification" ? notifiedWord : source;
   const sessionKey = `${sourceId}:${restart}`;
   const queue = session?.key === sessionKey ? session.ids : null;
   if (queue === null && state) {
     const ids = deck ? deck.cards.map(({ id }) => id)
+      : source === "notification" && notifiedWord ? [notifiedWord]
       : source === "due" ? srs.dueIds(state, practiced, new Date())
       : source === "recent" ? practiced.slice(0, 60)
       : topic?.words ?? [];
@@ -167,12 +171,13 @@ export function SwipeView({ lang, topics, words, extraFiles }: SwipeViewProps) {
           <span className="mb-1 block text-sm text-ink-soft">Nguồn từ</span>
           <select className={selectClass} name="swipe-source" value={source} onChange={(event) => {
             const value = event.target.value;
-            writeSetting(sourceKey, value);
+            if (value !== "notification") writeSetting(sourceKey, value);
             select(value);
           }}>
             <option value="topic">Chủ đề đang học</option>
             <option value="due">Đến hạn ôn</option>
             <option value="recent">Đã học gần đây</option>
+            {notifiedWord && <option value="notification">Từ trong thông báo</option>}
             <optgroup label="Bộ thẻ của tôi">{decks.map(({ id, name }) => <option key={id} value={`deck:${id}`}>{name}</option>)}</optgroup>
           </select>
         </label>

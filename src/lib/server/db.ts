@@ -1,5 +1,6 @@
 import "server-only";
 import { getCloudflareContext } from "@opennextjs/cloudflare";
+import { PUSH_SCHEMA } from "@/lib/push/schema";
 
 /** The part of Cloudflare D1's API the app uses (tests provide the same over SQLite). */
 export interface SqlStatement {
@@ -13,6 +14,7 @@ export interface SqlDb {
 }
 
 const SCHEMA = [
+  ...PUSH_SCHEMA,
   `CREATE TABLE IF NOT EXISTS users (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     email TEXT NOT NULL UNIQUE,

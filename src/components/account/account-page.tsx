@@ -13,6 +13,7 @@ import { summarize, type LearningCatalog } from "@/lib/account/summary";
 import { LevelProgress, WeakSpots } from "./progress-panels";
 import { card, input, primary, secondary } from "./ui";
 import { ReminderSettings } from "./reminder-settings";
+import { stopPushOnLogout } from "@/lib/push/client";
 
 const LEVELS: PolicyLevel[] = ["A1", "A2", "B1", "B2"];
 const FEATURES: AiFeature[] = ["write-check", "talk-check", "speak-chat", "speak-feedback"];
@@ -43,6 +44,7 @@ export function AccountPage({ catalog }: { catalog: LearningCatalog }) {
   const admin = viewer.kind === "admin";
 
   async function logout() {
+    await stopPushOnLogout().catch(() => {});
     await fetch("/api/auth/logout", { method: "POST" }).catch(() => undefined);
     setViewer({ kind: "guest" });
     router.push("/");

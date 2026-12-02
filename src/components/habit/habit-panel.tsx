@@ -59,8 +59,8 @@ export function HabitChip() {
   const date = useHabitDate();
   const count = date ? streak(days, date) : 0;
   return (
-    <Link href="/#muc-tieu" aria-label={`Chuỗi ${count} ngày học`} className="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-1 rounded-full px-2 text-sm font-semibold tabular-nums hover:bg-accent/10 focus-visible:outline-2 focus-visible:outline-accent">
-      <span aria-hidden="true">🔥</span>{count}
+    <Link href="/#muc-tieu" aria-label={`Chuỗi ${count} ngày học`} className={`inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-1 rounded-full px-2 text-sm font-semibold tabular-nums hover:bg-accent/10 focus-visible:outline-2 focus-visible:outline-accent ${count === 0 ? "text-ink-soft" : ""}`}>
+      <span aria-hidden="true" className={count === 0 ? "opacity-50" : undefined}>🔥</span>{count}
     </Link>
   );
 }

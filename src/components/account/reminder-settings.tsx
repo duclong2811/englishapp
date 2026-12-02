@@ -3,6 +3,7 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { postJson } from "@/lib/account/viewer";
 import { card, input, primary } from "./ui";
+import { PushSettings } from "./push-settings";
 
 type Settings = { enabled: boolean; time: string; tz: string | null };
 
@@ -56,7 +57,7 @@ export function ReminderSettings() {
   return (
     <section aria-labelledby="reminder-heading" className={card}>
       <h2 id="reminder-heading" className="text-lg font-semibold">Nhắc học</h2>
-      <p className="mt-1 text-ink-soft">Bạn có thể đặt trước giờ nhắc. Thông báo sẽ có trong bản cập nhật sau.</p>
+      <p className="mt-1 text-ink-soft">Chọn giờ nhắc vào những ngày bạn chưa học.</p>
       {loading && <p className="mt-3 text-ink-soft">Đang tải…</p>}
       {settings && (
         <form onSubmit={save} className="mt-4 flex flex-col items-start gap-3">
@@ -79,6 +80,7 @@ export function ReminderSettings() {
         {error && <p className="mt-3 text-mistake">{error}</p>}
         {notice && <p className="mt-3 text-correct">{notice}</p>}
       </div>
+      {settings && <PushSettings zone={zone} />}
     </section>
   );
 }
