@@ -31,3 +31,5 @@ When asked to build saved flashcard decks ("Bộ thẻ của tôi"), follow `doc
 When asked to build or write the beginner course ("Bắt đầu từ số 0"), follow `docs/foundation-brief.md` exactly.
 
 When asked to build the study streak, reminders, push notifications or the "Lướt từ" swipe screen, follow `docs/habit-brief.md` exactly.
+
+When asked to add sign-in with Google, follow `docs/google-login-brief.md` exactly.
