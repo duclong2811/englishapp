@@ -55,6 +55,7 @@ export async function hashPassword(password: string) {
 }
 
 export async function verifyPassword(password: string, hash: string, salt: string) {
+  if (!hash || !salt) return false;
   const [scheme, rounds, expected] = hash.split("$");
   if (scheme !== "pbkdf2" || !rounds || !expected) return false;
   const bits = toB64(await pbkdf2(password, fromB64(salt), Number(rounds)));

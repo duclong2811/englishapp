@@ -3,7 +3,7 @@
 import { useSyncExternalStore } from "react";
 import { setSavedOwner } from "@/lib/saved-account";
 
-export type AccountUser = { id: number; email: string; name: string; role: "member" | "admin"; created_at?: string };
+export type AccountUser = { id: number; email: string; name: string; role: "member" | "admin"; created_at?: string; hasPassword?: boolean; googleLinked?: boolean };
 export type UsageRow = { feature: string; level: string; count: number };
 
 /**
@@ -12,8 +12,8 @@ export type UsageRow = { feature: string; level: string; count: number };
  */
 export type ClientViewer =
   | { kind: "open" }
-  | { kind: "guest" }
-  | { kind: "member" | "admin"; user: AccountUser; usage?: UsageRow[] };
+  | { kind: "guest"; googleEnabled?: boolean }
+  | { kind: "member" | "admin"; user: AccountUser; usage?: UsageRow[]; googleEnabled?: boolean };
 
 const listeners = new Set<() => void>();
 let snapshot: ClientViewer | null = null;

@@ -34,8 +34,11 @@ export async function POST(request: Request) {
   }
   if (user.status !== "active") return jsonError(403, "Tài khoản này đang bị khóa. Liên hệ quản trị viên.");
 
-  // An address added to ADMIN_EMAILS later becomes administrator at its next sign-in.
-  const role = user.role === "admin" || isAdminEmail(email) ? "admin" : "member";
+  // Setting a password must not bypass the role check used when a Google account is created.
+  const eligible = user.role !== "admin" && isAdminEmail(email) && !await db.prepare(
+    "SELECT 1 FROM user_identities WHERE user_id = ? AND provider = 'google'",
+  ).bind(user.id).first();
+  const role = user.role === "admin" || eligible ? "admin" : "member";
   await db.prepare("UPDATE users SET last_login_at = ?, role = ? WHERE id = ?").bind(new Date().toISOString(), role, user.id).run();
   await startSession(db, user.id);
   const { password_hash: _h, password_salt: _s, ...safe } = user;
