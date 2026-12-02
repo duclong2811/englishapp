@@ -4,23 +4,25 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { postJson, refreshViewer, useViewer } from "@/lib/account/viewer";
+import { safeNext } from "@/lib/account/next-path";
+import { GoogleLink } from "./google-link";
 import { input, primary } from "./ui";
 
 type Mode = "login" | "register";
-
-/** Only paths on this site, so the link cannot send people elsewhere. */
-function safeNext(next: string | null) {
-  return next && next.startsWith("/") && !next.startsWith("//") ? next : "/account";
-}
 
 export function LoginForm() {
   const params = useSearchParams();
   const router = useRouter();
   const viewer = useViewer();
   const [mode, setMode] = useState<Mode>(params.get("mode") === "register" ? "register" : "login");
-  const [error, setError] = useState("");
+  const [error, setError] = useState(() => {
+    if (params.get("error") !== "google") return "";
+    if (params.get("reason") === "locked") return "Tài khoản này đang bị khóa. Liên hệ quản trị viên.";
+    if (params.get("reason") === "limit") return "Bạn đã thử nhiều lần. Hãy thử lại sau một giờ.";
+    return "Chưa đăng nhập được bằng Google. Hãy thử lại.";
+  });
   const [busy, setBusy] = useState(false);
-  const next = safeNext(params.get("next"));
+  const next = safeNext(params.get("next"), "/account");
 
   if (viewer?.kind === "open") {
     return <p className="max-w-[28rem] text-ink-soft">Trang web này chưa bật tài khoản. Mọi tính năng đang mở cho tất cả mọi người.</p>;
@@ -80,6 +82,7 @@ export function LoginForm() {
         {tab("login", "Đăng nhập")}
         {tab("register", "Tạo tài khoản")}
       </div>
+      {viewer?.kind === "guest" && viewer.googleEnabled && <GoogleLink next={safeNext(params.get("next"))} />}
 
       <form onSubmit={submit} className="mt-6 flex flex-col gap-4">
         {mode === "register" ? (

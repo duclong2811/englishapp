@@ -53,7 +53,7 @@ export function AccountPage({ catalog }: { catalog: LearningCatalog }) {
   return (
     <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] [&>*]:min-w-0">
       <div className="flex flex-col gap-4">
-        <Profile name={viewer.user.name} email={viewer.user.email} admin={admin} since={viewer.user.created_at} />
+        <Profile name={viewer.user.name} email={viewer.user.email} admin={admin} since={viewer.user.created_at} googleLinked={viewer.user.googleLinked} />
         <ReminderSettings key={viewer.user.id} />
         <LearnerProgress catalog={catalog} />
 
@@ -108,7 +108,7 @@ export function AccountPage({ catalog }: { catalog: LearningCatalog }) {
 
       <div className="flex flex-col gap-4">
         <Stats />
-        <PasswordForm />
+        <PasswordForm hasPassword={viewer.user.hasPassword !== false} />
         <button type="button" onClick={logout} className={`${secondary} self-start`}>
           Đăng xuất
         </button>
@@ -117,7 +117,7 @@ export function AccountPage({ catalog }: { catalog: LearningCatalog }) {
   );
 }
 
-function Profile({ name, email, admin, since }: { name: string; email: string; admin: boolean; since?: string }) {
+function Profile({ name, email, admin, since, googleLinked }: { name: string; email: string; admin: boolean; since?: string; googleLinked?: boolean }) {
   const [editing, setEditing] = useState(false);
   const [error, setError] = useState("");
 
@@ -153,6 +153,7 @@ function Profile({ name, email, admin, since }: { name: string; email: string; a
             {name || email.split("@")[0]}
           </h2>
           <p className="mt-1 break-all text-ink-soft">{email}</p>
+          {googleLinked && <p className="mt-1 text-sm text-ink-soft">Đã liên kết Google</p>}
           {since ? (
             <p className="mt-1 text-sm text-ink-soft">Tham gia từ {new Date(since).toLocaleDateString("vi-VN")}</p>
           ) : null}
@@ -219,7 +220,7 @@ function Stats() {
   );
 }
 
-function PasswordForm() {
+function PasswordForm({ hasPassword }: { hasPassword: boolean }) {
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
   const [busy, setBusy] = useState(false);
 
@@ -228,22 +229,26 @@ function PasswordForm() {
     const formEl = e.currentTarget;
     const form = new FormData(formEl);
     setBusy(true);
-    const { ok, data } = await postJson("/api/auth/password", { current: form.get("current"), next: form.get("next") });
+    const { ok, data } = await postJson("/api/auth/password", { current: form.get("current") ?? "", next: form.get("next") })
+      .catch(() => ({ ok: false, data: { error: "Kiểm tra kết nối rồi thử lại." } }));
     setBusy(false);
-    setMessage(ok ? { ok, text: "Đã đổi mật khẩu. Các thiết bị khác đã được đăng xuất." } : { ok, text: data.error ?? "Chưa đổi được." });
-    if (ok) formEl.reset();
+    setMessage(ok ? { ok, text: hasPassword ? "Đã đổi mật khẩu. Các thiết bị khác đã được đăng xuất." : "Đã đặt mật khẩu." } : { ok, text: data.error ?? "Chưa lưu được." });
+    if (ok) {
+      formEl.reset();
+      await refreshViewer();
+    }
   }
 
   return (
     <section aria-labelledby="pw-heading" className={card}>
       <h2 id="pw-heading" className="font-semibold">
-        Đổi mật khẩu
+        {hasPassword ? "Đổi mật khẩu" : "Đặt mật khẩu"}
       </h2>
       <form onSubmit={submit} className="mt-3 flex flex-col gap-3">
-        <label>
+        {hasPassword && <label>
           <span className="mb-1.5 block text-sm font-medium">Mật khẩu hiện tại</span>
           <input name="current" type="password" required autoComplete="current-password" className={input} />
-        </label>
+        </label>}
         <label>
           <span className="mb-1.5 block text-sm font-medium">Mật khẩu mới</span>
           <input name="next" type="password" required minLength={8} autoComplete="new-password" className={input} />
@@ -252,7 +257,7 @@ function PasswordForm() {
           {message?.text}
         </p>
         <button type="submit" disabled={busy} className={`${secondary} self-start`}>
-          {busy ? "Đang lưu…" : "Đổi mật khẩu"}
+          {busy ? "Đang lưu…" : hasPassword ? "Đổi mật khẩu" : "Đặt mật khẩu"}
         </button>
       </form>
     </section>

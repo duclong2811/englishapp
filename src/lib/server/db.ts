@@ -26,6 +26,16 @@ const SCHEMA = [
     created_at TEXT NOT NULL,
     last_login_at TEXT
   )`,
+  `CREATE TABLE IF NOT EXISTS user_identities (
+    provider TEXT NOT NULL,
+    subject TEXT NOT NULL,
+    user_id INTEGER NOT NULL,
+    email TEXT NOT NULL,
+    created_at TEXT NOT NULL,
+    PRIMARY KEY (provider, subject),
+    UNIQUE (provider, user_id)
+  )`,
+  `CREATE INDEX IF NOT EXISTS user_identities_user ON user_identities(user_id)`,
   `CREATE TABLE IF NOT EXISTS sessions (
     token_hash TEXT PRIMARY KEY,
     user_id INTEGER NOT NULL,
