@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SavedDecks } from "@/components/saved-decks";
 import { PageHeading } from "@/components/empty-state";
+import { SwipeLink } from "@/components/habit/swipe-link";
 import { FlashcardsOverview } from "@/components/flashcards-overview";
 import { ReviewSwitch } from "@/components/review-switch";
 import { GRAMMAR_LEVELS, type GrammarLevel } from "@/content/grammar/syllabus";
@@ -40,6 +41,7 @@ export default async function FlashcardsPage() {
         title="Thẻ ghi nhớ"
         intro="Tự kiểm tra nhanh: nhìn mặt trước, nhớ lại, lật thẻ. Thẻ nào chưa nhớ sẽ quay lại đến khi bạn nhớ hết."
       />
+      <SwipeLink />
       <SavedDecks />
       <FlashcardsOverview levels={levels} />
     </>

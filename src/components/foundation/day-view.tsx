@@ -1,5 +1,7 @@
 "use client";
 
+import { recordActivity } from "@/lib/habit/activity";
+
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Practice, type Outcome } from "@/components/grammar/practice";
@@ -38,6 +40,7 @@ export function FoundationDayView({ day, words, last }: { day: FoundationDay; wo
   function finish(outcomes: Outcome[]) {
     const correct = outcomes.filter((outcome) => outcome.right).length;
     completeFoundationDay(day.day, Math.round(correct / outcomes.length * 100));
+    recordActivity("foundation");
     setResult({ correct, total: outcomes.length });
   }
 

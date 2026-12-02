@@ -1,5 +1,7 @@
 "use client";
 
+import { recordActivity } from "@/lib/habit/activity";
+
 import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { Grade } from "ts-fsrs";
@@ -63,6 +65,7 @@ export function Review({ cards }: { cards: ReviewCard[] }) {
     if (!current || !queue) return;
     const at = new Date();
     grade(current.id, rating, at);
+    recordActivity("review", 1);
     const due = new Date(getSnapshot().cards[current.id].due);
     const rest = queue.slice(1);
     // Cards forgotten now come back later in the same session.

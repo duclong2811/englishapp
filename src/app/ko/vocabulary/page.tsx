@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SavedDecks } from "@/components/saved-decks";
 import { PageHeading } from "@/components/empty-state";
+import { SwipeLink } from "@/components/habit/swipe-link";
 import { KoReviewLink } from "@/components/ko/ko-review-link";
 import { koCounts, koWords } from "@/lib/ko/vocab";
 import { KO_GRADES } from "@/lib/ko/vocab-schema";
@@ -18,6 +19,7 @@ export default function KoVocabularyPage() {
         title="Từ vựng tiếng Hàn"
         intro="Danh sách từ cho người học của Viện Quốc ngữ Hàn Quốc, chia ba cấp. Mỗi từ có nghĩa tiếng Việt, âm Hán Việt khi có, cách đọc thực tế và câu ví dụ."
       />
+      <SwipeLink lang="ko" />
       <SavedDecks lang="ko" />
       <div className="mb-4 max-w-xl">
         <KoReviewLink ids={koWords().map((w) => w.id)} />

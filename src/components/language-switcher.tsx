@@ -12,11 +12,16 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
     <details key={pathname} className="group relative">
       <summary
         className={`flex min-h-11 cursor-pointer list-none items-center gap-2 rounded-lg border border-line bg-sheet text-sm font-medium transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-accent [&::-webkit-details-marker]:hidden ${
-          compact ? "px-3" : "w-full px-3"
+          compact ? "px-2 min-[360px]:px-3" : "w-full px-3"
         }`}
       >
         <span className="sr-only">Ngôn ngữ đang học: </span>
-        <span className={compact ? "" : "flex-1"}>{compact ? LANGS[current].native : LANGS[current].name}</span>
+        {compact ? (
+          <>
+            <span className="hidden min-[360px]:inline">{LANGS[current].native}</span>
+            <span className="min-[360px]:hidden" aria-label={LANGS[current].name}>{current.toUpperCase()}</span>
+          </>
+        ) : <span className="flex-1">{LANGS[current].name}</span>}
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="shrink-0 transition-transform group-open:rotate-180">
           <path d="M6 9l6 6 6-6" />
         </svg>

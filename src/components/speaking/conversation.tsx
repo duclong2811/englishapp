@@ -1,5 +1,7 @@
 "use client";
 
+import { recordActivity } from "@/lib/habit/activity";
+
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { SpeakButton } from "@/components/speak-button";
@@ -266,6 +268,7 @@ export function Conversation({
     speaker.current?.cancel();
     updatePhase("ended");
     if (learnerTurns === 0) return;
+    recordActivity("speaking");
     setFeedbackState("loading");
     try {
       const res = await fetch("/api/speak/feedback", {

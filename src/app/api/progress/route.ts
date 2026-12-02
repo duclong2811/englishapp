@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { SAVED_KEY } from "@/lib/saved-decks";
+import { HABIT_KEY, readHabit } from "@/lib/habit/state";
 import type { SqlDb } from "@/lib/server/db";
 import { fromOtherSite, json, jsonError, needUser } from "@/lib/server/api";
 import { readProgress, totals } from "@/lib/account/summary";
@@ -9,7 +10,7 @@ const MAX_BYTES = 1_500_000;
 const body = z.object({ values: z.record(z.string(), z.string()) });
 
 // The compare-and-swap keeps simultaneous saves from overwriting another device's merge.
-async function syncSaved(db: SqlDb, userId: number, key: string, local: string, remote: string | undefined, now: string) {
+async function syncConcurrent(db: SqlDb, userId: number, key: string, local: string, remote: string | undefined, now: string) {
   for (let attempt = 0; attempt < 5; attempt++) {
     const merged = mergeValues(key, remote, local);
     if (merged === remote) return merged;
@@ -55,10 +56,18 @@ export async function POST(request: Request) {
     const local = parsed.data.values[key];
     const remote = server.get(key);
     if (local === undefined && remote === undefined) continue;
-    if (key.endsWith(SAVED_KEY)) {
-      const saved = local === undefined ? remote : await syncSaved(ctx.db, ctx.user.id, key, local, remote, now);
-      if (saved === null) return jsonError(409, "Chưa đồng bộ được bộ thẻ. Hãy thử lại.");
-      if (saved !== undefined) values[key] = saved;
+    if (key.endsWith(SAVED_KEY) || key === HABIT_KEY) {
+      const merged = local === undefined ? remote : await syncConcurrent(ctx.db, ctx.user.id, key, local, remote, now);
+      if (merged === null) return jsonError(409, "Chưa đồng bộ được tiến độ. Hãy thử lại.");
+      if (merged !== undefined) values[key] = merged;
+      if (key === HABIT_KEY && local !== undefined) {
+        const latestDay = Object.keys(readHabit(merged).days).at(-1);
+        if (latestDay) await ctx.db.prepare(
+          `INSERT INTO reminders (user_id, last_active_day, updated_at) VALUES (?, ?, ?)
+           ON CONFLICT (user_id) DO UPDATE SET last_active_day = excluded.last_active_day
+           WHERE reminders.last_active_day IS NULL OR reminders.last_active_day < excluded.last_active_day`,
+        ).bind(ctx.user.id, latestDay, now).run();
+      }
       continue;
     }
     const merged = mergeValues(key, remote, local);

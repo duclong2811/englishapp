@@ -1,5 +1,7 @@
 "use client";
 
+import { recordActivity } from "@/lib/habit/activity";
+
 import Link from "next/link";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { Practice } from "@/components/grammar/practice";
@@ -95,6 +97,7 @@ export function TestRunner({ level, mode, testKey, title }: { level: string; mod
     const details = items.map((_, i) => outcomes.find((o) => o.index === i)?.detail);
     const summary = summarize(items, right);
     testScores.save(testKey, summary.percent);
+    recordActivity("test", Math.max(1, outcomes.filter(({ right }) => right).length));
     addSeen(bank!.level, items.map((i) => i.id));
     setResult({ summary, right, details });
     setStage("done");

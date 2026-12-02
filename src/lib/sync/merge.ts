@@ -4,11 +4,12 @@
 import { mergeSaved, readSaved, SAVED_KEY } from "@/lib/saved-decks";
 import { DEFAULT_LANG, LANG_CODES, storageKey } from "@/lib/langs";
 import { FOUNDATION_KEY } from "@/lib/foundation/key";
+import { HABIT_KEY, mergeHabit, readHabit } from "@/lib/habit/state";
 
 /** Learning stores, one set per language (English keys as is, others prefixed "<lang>:"). */
 const LEARNING_KEYS = ["vocab:srs:v1", "grammar:a1:v1", "speak:lessons:v1", "tests:scores:v1", "tests:seen:v1", "hangul:v1", SAVED_KEY, FOUNDATION_KEY] as const;
 /** Settings shared by every language. */
-const SHARED_KEYS = ["prefs:v1"] as const;
+const SHARED_KEYS = ["prefs:v1", HABIT_KEY] as const;
 type BaseKey = (typeof LEARNING_KEYS)[number] | (typeof SHARED_KEYS)[number];
 
 /** localStorage keys that follow the learner's account. */
@@ -98,6 +99,7 @@ function latest(a: Obj, b: Obj) {
 
 /** Combines two stored values (JSON strings) of one key. */
 export function mergeValues(key: SyncKey, a: string | null | undefined, b: string | null | undefined): string {
+  if (key === HABIT_KEY) return JSON.stringify(mergeHabit(readHabit(a), readHabit(b)));
   if (baseKey(key) === SAVED_KEY) return JSON.stringify(mergeSaved(readSaved(a), readSaved(b)));
   const pa = parse(a);
   const pb = parse(b);
