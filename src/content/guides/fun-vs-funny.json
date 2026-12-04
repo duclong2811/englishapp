@@ -28,7 +28,8 @@
             "*a funny story* (một chuyện buồn cười)"
           ]
         ]
-      }
+      },
+      "easy": "Đi công viên nước cả ngày là *fun* (vui), dù không có gì để cười. Xem chú hề làm trò thì *funny* (buồn cười)."
     },
     {
       "heading": "Ví dụ trong đời sống",
@@ -58,7 +59,8 @@
           "vi": "Chúng tôi chơi rất vui ở công viên."
         }
       ],
-      "tip": "Bạn có thể thấy một hoạt động rất vui dù chẳng có chuyện gì gây cười."
+      "tip": "Bạn có thể thấy một hoạt động rất vui dù chẳng có chuyện gì gây cười.",
+      "easy": "Nếu nghe *something funny* đi với mùi, tiếng động, cảm giác (*I feel funny*), nghĩa thường là «lạ», không phải buồn cười."
     }
   ],
   "quiz": [
@@ -103,5 +105,40 @@
       "explain": "Have fun là lời chúc người kia chơi vui."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "**Fun** = vui, thú vị (*The party was fun*). **Funny** = buồn cười (*The joke was funny*).",
+      "*Funny* còn có nghĩa là lạ: *a funny smell* (mùi lạ)."
+    ],
+    "faq": [
+      {
+        "q": "The trip was funny có đúng không?",
+        "a": "Câu này nghĩa là chuyến đi gây cười hoặc kỳ lạ. Muốn nói chuyến đi vui thì *The trip was fun.*"
+      },
+      {
+        "q": "Have fun nghĩa là gì?",
+        "a": "«Chơi vui nhé». *Have fun at the party!* Không nói *have funny*."
+      },
+      {
+        "q": "Very fun có đúng không?",
+        "a": "Khi nói chuyện nhiều người dùng, nhưng chuẩn hơn là *great fun* hoặc *really fun*."
+      },
+      {
+        "q": "Làm sao biết funny là buồn cười hay là lạ?",
+        "a": "Nhìn ngữ cảnh: chuyện cười, phim hài thì là buồn cười; mùi, tiếng động, cảm giác thì thường là lạ."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – fun",
+        "url": "https://dictionary.cambridge.org/dictionary/english/fun"
+      },
+      {
+        "title": "Cambridge Dictionary – funny",
+        "url": "https://dictionary.cambridge.org/dictionary/english/funny"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

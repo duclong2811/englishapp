@@ -34,7 +34,8 @@
             "*some … others …* (một số …, những người khác …)"
           ]
         ]
-      }
+      },
+      "easy": "Ăn xong một cái bánh, xin thêm cái nữa: *another*. Nhiều thứ khác: *other* + danh từ. Đã nói danh từ rồi, không nhắc lại: *others*."
     },
     {
       "heading": "Ví dụ trong đời sống",
@@ -68,7 +69,8 @@
           "vi": "Ba trong năm cái cốc đã sạch. Những cái còn lại vẫn bẩn."
         }
       ],
-      "tip": "Nếu danh từ số nhiều còn xuất hiện ngay sau chỗ trống, chọn other thay vì others."
+      "tip": "Nếu danh từ số nhiều còn xuất hiện ngay sau chỗ trống, chọn other thay vì others.",
+      "easy": "Hai chiếc dép, mất một chiếc thì chiếc còn lại là *the other*. Một nhóm người, những người còn lại là *the others*."
     }
   ],
   "quiz": [
@@ -113,5 +115,40 @@
       "explain": "The other chỉ chiếc còn lại trong hai chiếc đã xác định."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "**Another** = thêm một cái nữa, đi với danh từ số ít (*another cup*). **Other** đi với danh từ số nhiều (*other people*). **Others** đứng một mình, thay cho danh từ (*Some like tea, others like coffee*).",
+      "*The other* = cái còn lại trong hai cái."
+    ],
+    "faq": [
+      {
+        "q": "Another books có đúng không?",
+        "a": "Không. *another* chỉ đi với số ít: *another book*. Số nhiều dùng *other books*."
+      },
+      {
+        "q": "Others people có đúng không?",
+        "a": "Không. Có danh từ theo sau thì dùng *other*: *other people*. *others* đứng một mình."
+      },
+      {
+        "q": "Each other nghĩa là gì?",
+        "a": "«Nhau»: *They love each other.* (Họ yêu nhau.)"
+      },
+      {
+        "q": "Another two days có đúng không?",
+        "a": "Đúng, khi nói «thêm hai ngày nữa»: *I need another two days.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – another",
+        "url": "https://dictionary.cambridge.org/dictionary/english/another"
+      },
+      {
+        "title": "Cambridge Dictionary – other",
+        "url": "https://dictionary.cambridge.org/dictionary/english/other"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

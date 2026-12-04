@@ -29,7 +29,8 @@
             "*an economical car* (xe tiết kiệm nhiên liệu)"
           ]
         ]
-      }
+      },
+      "easy": "*economic* là chuyện của cả đất nước (giá cả, việc làm). *economical* là chuyện ví tiền của bạn: xe máy đi ít tốn xăng là *economical*."
     },
     {
       "heading": "Ví dụ trong đời sống",
@@ -59,7 +60,8 @@
           "vi": "Với chúng tôi, đi xe buýt tiết kiệm hơn lái xe."
         }
       ],
-      "tip": "Nếu thay được bằng «thuộc về nền kinh tế», thử economic. Nếu ý là «tốn ít hơn», thử economical."
+      "tip": "Nếu thay được bằng «thuộc về nền kinh tế», thử economic. Nếu ý là «tốn ít hơn», thử economical.",
+      "easy": "Nhìn từ đứng cạnh: *economic crisis, economic growth* (kinh tế); *economical car, economical way* (tiết kiệm)."
     }
   ],
   "quiz": [
@@ -104,5 +106,36 @@
       "explain": "Economical phù hợp khi so mức tiết kiệm giữa hai cách đi."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "**Economic** = thuộc về kinh tế: *economic growth* (tăng trưởng kinh tế). **Economical** = tiết kiệm: *an economical car* (xe tiết kiệm xăng).",
+      "Thay được bằng «tiết kiệm» thì dùng *economical*."
+    ],
+    "faq": [
+      {
+        "q": "Economic policy hay economical policy?",
+        "a": "*economic policy* = chính sách kinh tế. *economical* chỉ dùng khi nói thứ gì đó tốn ít tiền."
+      },
+      {
+        "q": "Economics là gì?",
+        "a": "*economics* (danh từ) = môn kinh tế học. *economist* = nhà kinh tế."
+      },
+      {
+        "q": "Nói «tiết kiệm điện» dùng từ nào?",
+        "a": "*energy-efficient* hoặc *economical to run*: *This fridge is economical to run.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – economic",
+        "url": "https://dictionary.cambridge.org/dictionary/english/economic"
+      },
+      {
+        "title": "Cambridge Dictionary – economical",
+        "url": "https://dictionary.cambridge.org/dictionary/english/economical"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

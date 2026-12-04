@@ -29,7 +29,8 @@
             "*a sensible choice* (một lựa chọn hợp lý)"
           ]
         ]
-      }
+      },
+      "easy": "Da dễ bị đỏ khi trời nắng là *sensitive*. Mang áo mưa vì trời sắp mưa là việc *sensible*, tức là khôn ngoan, hợp lý."
     },
     {
       "heading": "Ví dụ trong đời sống",
@@ -59,7 +60,8 @@
           "vi": "Cô ấy tinh tế, biết để ý đến cảm xúc của người khác."
         }
       ],
-      "tip": "Nếu bạn khen ai chọn cách làm thực tế, dùng sensible. Nếu bạn nói họ dễ nhận ra hoặc dễ bị ảnh hưởng bởi điều gì, cân nhắc sensitive."
+      "tip": "Nếu bạn khen ai chọn cách làm thực tế, dùng sensible. Nếu bạn nói họ dễ nhận ra hoặc dễ bị ảnh hưởng bởi điều gì, cân nhắc sensitive.",
+      "easy": "*sensitive* còn dùng để khen người biết để ý cảm xúc người khác. Nhưng *too sensitive* thì nghĩa là dễ tự ái."
     }
   ],
   "quiz": [
@@ -104,5 +106,40 @@
       "explain": "Sensitive to other people's feelings mô tả sự tinh tế khi để ý cảm xúc."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "**Sensitive** = nhạy cảm (*sensitive skin*, dễ buồn). **Sensible** = hợp lý, biết suy nghĩ (*a sensible decision*).",
+      "Hai từ dễ nhầm vì giống nhau, nhưng nghĩa khác hẳn."
+    ],
+    "faq": [
+      {
+        "q": "Sensible có nghĩa là nhạy cảm không?",
+        "a": "Không. *sensible* = khôn ngoan, hợp lý. Nhạy cảm là *sensitive*."
+      },
+      {
+        "q": "Sensitive topic là gì?",
+        "a": "Chủ đề nhạy cảm, dễ làm người khác khó chịu như tôn giáo, chính trị."
+      },
+      {
+        "q": "Khen ai đó chu đáo, tinh tế dùng từ gì?",
+        "a": "*sensitive* (biết để ý cảm xúc người khác) hoặc *thoughtful*."
+      },
+      {
+        "q": "Sensible shoes là gì?",
+        "a": "Giày thực tế, dễ đi, không cầu kỳ."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – sensitive",
+        "url": "https://dictionary.cambridge.org/dictionary/english/sensitive"
+      },
+      {
+        "title": "Cambridge Dictionary – sensible",
+        "url": "https://dictionary.cambridge.org/dictionary/english/sensible"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

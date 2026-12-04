@@ -29,7 +29,8 @@
             "*remind me to call* (nhắc tôi gọi điện)"
           ]
         ]
-      }
+      },
+      "easy": "*remember* là việc trong đầu bạn. *remind* cần hai người: một người nhắc, một người được nhắc. Như mẹ *reminds* bạn mang áo mưa."
     },
     {
       "heading": "Ví dụ trong đời sống",
@@ -63,7 +64,8 @@
           "vi": "Nhắc mình đóng cửa sổ nhé."
         }
       ],
-      "tip": "Nếu câu có nghĩa «nhắc ai đó làm gì», hãy kiểm tra đã có từ chỉ người nhận lời nhắc sau remind chưa."
+      "tip": "Nếu câu có nghĩa «nhắc ai đó làm gì», hãy kiểm tra đã có từ chỉ người nhận lời nhắc sau remind chưa.",
+      "easy": "Nhìn sau động từ: *remember to V* là nhớ việc sắp làm; *remember V-ing* là nhớ lại việc đã làm; *remind* + người + *to V* là nhắc ai làm."
     }
   ],
   "quiz": [
@@ -110,5 +112,40 @@
   ],
   "related": [
     "gerund-infinitive-meaning"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Remember** = tự mình nhớ (*I remember her name*). **Remind** = nhắc ai đó nhớ (*Remind me to call Mum*).",
+      "*remind someone **to** do something* (nhắc làm gì); *remind someone **of** something* (làm ai nhớ đến)."
+    ],
+    "faq": [
+      {
+        "q": "Remember me to call có đúng không?",
+        "a": "Không. Nhờ ai nhắc thì dùng *remind*: *Remind me to call.*"
+      },
+      {
+        "q": "Remember to V và remember V-ing khác nhau thế nào?",
+        "a": "*remember to lock the door* = nhớ để làm (chưa làm). *remember locking the door* = nhớ là đã làm."
+      },
+      {
+        "q": "You remind me of my sister nghĩa là gì?",
+        "a": "«Bạn làm tôi nhớ đến chị gái tôi», vì giống nhau."
+      },
+      {
+        "q": "Nói «nhớ ai đó» (thương nhớ) dùng từ gì?",
+        "a": "Dùng *miss*: *I miss you.* *remember* chỉ là nhớ ra, không phải thương nhớ."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – remember",
+        "url": "https://dictionary.cambridge.org/dictionary/english/remember"
+      },
+      {
+        "title": "Cambridge Dictionary – remind",
+        "url": "https://dictionary.cambridge.org/dictionary/english/remind"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

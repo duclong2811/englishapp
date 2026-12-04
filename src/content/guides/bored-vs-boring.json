@@ -29,7 +29,8 @@
             "*a boring game* (một trò chơi chán)"
           ]
         ]
-      }
+      },
+      "easy": "Giống «chán» và «chán phèo» trong tiếng Việt: *bored* là bạn đang thấy chán, *boring* là bộ phim chán phèo làm bạn thấy vậy."
     },
     {
       "heading": "Ví dụ trong đời sống",
@@ -59,7 +60,8 @@
           "vi": "Ben nói chuyện công việc nghe chán lắm."
         }
       ],
-      "tip": "Nếu muốn nói mình đang thấy chán, nói *I'm bored*. Câu *I'm boring* là tự nhận mình làm người khác chán."
+      "tip": "Nếu muốn nói mình đang thấy chán, nói *I'm bored*. Câu *I'm boring* là tự nhận mình làm người khác chán.",
+      "easy": "Nói người: *He's bored* (anh ấy đang chán) khác hẳn *He's boring* (anh ấy nhạt nhẽo). Câu sau là lời chê, cẩn thận khi nói."
     }
   ],
   "quiz": [
@@ -104,5 +106,40 @@
       "explain": "Boring nói người nghe thấy chán khi anh ấy kể."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "**Bored** = mình thấy chán (*I'm bored*). **Boring** = cái gì đó gây chán (*The film is boring*).",
+      "Quy tắc chung: đuôi **-ed** cho cảm giác của người, đuôi **-ing** cho thứ gây ra cảm giác: *tired/tiring, excited/exciting*."
+    ],
+    "faq": [
+      {
+        "q": "I'm boring có nghĩa là gì?",
+        "a": "Nghĩa là «tôi là người nhạt nhẽo, làm người khác chán». Muốn nói mình đang chán thì nói *I'm bored.*"
+      },
+      {
+        "q": "Bored of hay bored with?",
+        "a": "Cả hai đều dùng: *I'm bored with/of this game.* *bored with* phổ biến hơn trong văn viết."
+      },
+      {
+        "q": "Quy tắc -ed/-ing có áp dụng cho từ khác không?",
+        "a": "Có: *interested/interesting, tired/tiring, surprised/surprising, confused/confusing*."
+      },
+      {
+        "q": "Nói «chán chết» thế nào?",
+        "a": "*I'm bored to death* hoặc *I'm bored stiff*, thân mật."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – bored",
+        "url": "https://dictionary.cambridge.org/dictionary/english/bored"
+      },
+      {
+        "title": "Cambridge Dictionary – boring",
+        "url": "https://dictionary.cambridge.org/dictionary/english/boring"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

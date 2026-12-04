@@ -34,7 +34,8 @@
             "do a favor, do research"
           ]
         ]
-      }
+      },
+      "easy": "*make* là khi làm xong có thêm một thứ mới: cái bánh, bức tranh, kế hoạch. *do* là khi bạn làm một việc, như rửa bát, làm bài tập."
     },
     {
       "heading": "Cụm phải học thuộc",
@@ -54,7 +55,8 @@
           "note": "Do a favor."
         }
       ],
-      "tip": "Học cả động từ lẫn danh từ trong mỗi cụm, như *make a decision* (đưa ra quyết định) và *do your homework* (làm bài tập về nhà)."
+      "tip": "Học cả động từ lẫn danh từ trong mỗi cụm, như *make a decision* (đưa ra quyết định) và *do your homework* (làm bài tập về nhà).",
+      "easy": "Có những cụm phải học thuộc như học tên bạn mới: *make friends, make money, do your best, do business*. Đọc to vài lần là nhớ."
     }
   ],
   "quiz": [
@@ -94,5 +96,40 @@
       "answer": 1,
       "explain": "Do someone a favor."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Make** = tạo ra thứ gì mới (*make a cake, make a plan*). **Do** = làm một việc, hoạt động (*do homework, do the dishes*).",
+      "Nhiều cụm không theo quy tắc, nên học theo cụm: *make a mistake, do your best*."
+    ],
+    "faq": [
+      {
+        "q": "Make a mistake hay do a mistake?",
+        "a": "*make a mistake*. Đây là cụm cố định."
+      },
+      {
+        "q": "Do homework hay make homework?",
+        "a": "*do homework*. Bài tập là việc phải làm, không phải thứ tạo ra."
+      },
+      {
+        "q": "Make a decision hay do a decision?",
+        "a": "*make a decision* (đưa ra quyết định)."
+      },
+      {
+        "q": "Có mẹo nào nhớ nhanh không?",
+        "a": "Việc nhà, công việc, bài tập thường đi với *do*: *do the housework, do your job*. Đồ ăn, tiếng động, kế hoạch đi với *make*: *make dinner, make noise*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Do or make?",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/do-or-make"
+      },
+      {
+        "title": "Cambridge Grammar – Collocation: do or make?",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/collocation-do-or-make"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

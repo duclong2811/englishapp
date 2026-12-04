@@ -29,7 +29,8 @@
             "*raise prices* (tăng giá)"
           ]
         ]
-      }
+      },
+      "easy": "Mặt trời tự mọc lên: *rise*. Bạn giơ tay lên: *raise* (có người làm, có vật bị nâng). Nhớ: *raise* luôn có thứ đi sau."
     },
     {
       "heading": "Ví dụ trong đời sống",
@@ -63,7 +64,8 @@
           "vi": "Công ty lại tăng giá vé xe buýt."
         }
       ],
-      "tip": "Đặt chủ ngữ cạnh động từ và hỏi chính chủ ngữ đi lên hay chủ ngữ nâng một thứ khác lên."
+      "tip": "Đặt chủ ngữ cạnh động từ và hỏi chính chủ ngữ đi lên hay chủ ngữ nâng một thứ khác lên.",
+      "easy": "Đừng nhầm dạng quá khứ: *rose* (tự tăng) và *raised* (làm tăng). Đặt chủ ngữ cạnh động từ rồi hỏi: nó tự lên, hay nó nâng thứ khác?"
     }
   ],
   "quiz": [
@@ -108,5 +110,40 @@
       "explain": "Sau have, dùng risen để nói giá vé đã tăng."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "**Rise** = tự tăng, tự lên (*Prices rise*). **Raise** = nâng, làm tăng thứ khác (*They raised prices*).",
+      "*rise – rose – risen*; *raise – raised – raised*."
+    ],
+    "faq": [
+      {
+        "q": "Prices raised có đúng không?",
+        "a": "Không. Giá tự tăng thì *Prices rose.* Người làm tăng thì *They raised prices.*"
+      },
+      {
+        "q": "Raise your hand hay rise your hand?",
+        "a": "*Raise your hand.* Bạn nâng tay lên, tay không tự lên."
+      },
+      {
+        "q": "The sun rises hay the sun raises?",
+        "a": "*The sun rises.* Mặt trời tự mọc."
+      },
+      {
+        "q": "Danh từ của hai từ là gì?",
+        "a": "*a rise in prices* (sự tăng); *a pay rise* (Anh) / *a raise* (Mỹ) = tăng lương."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – rise",
+        "url": "https://dictionary.cambridge.org/dictionary/english/rise"
+      },
+      {
+        "title": "Cambridge Dictionary – raise",
+        "url": "https://dictionary.cambridge.org/dictionary/english/raise"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

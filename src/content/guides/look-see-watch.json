@@ -34,7 +34,8 @@
             "*watch a game* (xem một trận đấu)"
           ]
         ]
-      }
+      },
+      "easy": "Mở mắt ra là *see* (thấy). Hướng mắt về một bức tranh là *look at* (nhìn). Ngồi theo dõi trận bóng đang diễn ra là *watch* (xem)."
     },
     {
       "heading": "Ví dụ trong đời sống",
@@ -68,7 +69,8 @@
           "vi": "Bạn có thấy xe buýt không?"
         }
       ],
-      "tip": "Một câu có thể kể cả hai việc: bạn hướng mắt nhìn, rồi thấy một vật."
+      "tip": "Một câu có thể kể cả hai việc: bạn hướng mắt nhìn, rồi thấy một vật.",
+      "easy": "Có vật được nhìn thì *look* cần *at*: *look at me*. *see* và *watch* thì đi thẳng: *see a bird, watch the match*."
     }
   ],
   "quiz": [
@@ -113,5 +115,40 @@
       "explain": "Khi nêu vật được hướng mắt tới, dùng look at."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "**See** = thấy (mắt tự nhận ra). **Look at** = nhìn (cố ý hướng mắt). **Watch** = xem, theo dõi (thứ đang chuyển động, trong một lúc).",
+      "Xem tivi: *watch TV*. Xem phim ở rạp: *see a film*."
+    ],
+    "faq": [
+      {
+        "q": "Look the picture có đúng không?",
+        "a": "Không, cần *at*: *Look at the picture.*"
+      },
+      {
+        "q": "Watch TV hay see TV?",
+        "a": "*watch TV*. Nhưng đi rạp thì hay nói *see a film*: *We saw a great film last night.*"
+      },
+      {
+        "q": "See you later có liên quan đến nghĩa «thấy» không?",
+        "a": "Đây là câu chào cố định, nghĩa là «hẹn gặp lại»."
+      },
+      {
+        "q": "Look có nghĩa khác không?",
+        "a": "*look* + tính từ = trông có vẻ: *You look tired.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Look at, see or watch?",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/look-at-see-or-watch"
+      },
+      {
+        "title": "Cambridge Dictionary – watch",
+        "url": "https://dictionary.cambridge.org/dictionary/english/watch"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

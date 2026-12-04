@@ -28,7 +28,8 @@
             "*have an effect on sleep* (có ảnh hưởng đến giấc ngủ)"
           ]
         ]
-      }
+      },
+      "easy": "Giống như mưa làm bạn ướt: mưa *affects* (tác động) bạn, còn bộ quần áo ướt là *effect* (kết quả). Một bên là việc xảy ra, một bên là thứ để lại."
     },
     {
       "heading": "Ví dụ trong đời sống",
@@ -58,7 +59,8 @@
           "vi": "Việc đổi giá ảnh hưởng đến kế hoạch của chúng tôi."
         }
       ],
-      "tip": "Với nghĩa thông dụng, nói affect something hoặc have an effect on something."
+      "tip": "Với nghĩa thông dụng, nói affect something hoặc have an effect on something.",
+      "easy": "Trong văn bản trang trọng, *effect change* nghĩa là tạo ra thay đổi. Khi nói chuyện hằng ngày bạn gần như không cần dùng nghĩa này."
     }
   ],
   "quiz": [
@@ -103,5 +105,40 @@
       "explain": "Effect ở đây là động từ có nghĩa tạo ra hoặc thực hiện."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "**Affect** là động từ: tác động đến (*Stress affects sleep*). **Effect** là danh từ: kết quả, ảnh hưởng (*Stress has an effect on sleep*).",
+      "Mẹo: *affect* là **A**ction (việc làm), *effect* là **E**nd result (kết quả)."
+    ],
+    "faq": [
+      {
+        "q": "Nói «ảnh hưởng đến» dùng affect hay effect?",
+        "a": "Dùng động từ **affect**: *The rain affected the match.* Nếu muốn dùng danh từ thì *The rain had an effect on the match.*"
+      },
+      {
+        "q": "Có viết affect on không?",
+        "a": "Không. *affect* đi thẳng với tân ngữ: *affect your health*. Chỉ *have an effect **on*** mới có *on*."
+      },
+      {
+        "q": "Side effect là gì?",
+        "a": "*side effect* = tác dụng phụ của thuốc. Luôn dùng *effect* vì là danh từ."
+      },
+      {
+        "q": "Hai từ có đọc giống nhau không?",
+        "a": "Gần giống: *affect* /əˈfekt/, *effect* /ɪˈfekt/. Khi nói nhanh rất khó phân biệt, nên chú ý khi viết."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – affect",
+        "url": "https://dictionary.cambridge.org/dictionary/english/affect"
+      },
+      {
+        "title": "Cambridge Dictionary – effect",
+        "url": "https://dictionary.cambridge.org/dictionary/english/effect"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

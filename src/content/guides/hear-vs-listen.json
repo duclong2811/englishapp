@@ -29,7 +29,8 @@
             "*listen to music* (nghe nhạc)"
           ]
         ]
-      }
+      },
+      "easy": "*hear* như khi bạn đang ngủ mà nghe thấy tiếng chó sủa, không cần cố. *listen* như khi bạn ngồi nghe cô giáo giảng, phải chú ý."
     },
     {
       "heading": "Ví dụ trong đời sống",
@@ -59,7 +60,8 @@
           "vi": "Nghe kìa! Tôi nghe thấy tiếng mưa."
         }
       ],
-      "tip": "Thử hỏi mình đang nói về việc tập trung nghe hay về âm thanh tai có nghe thấy được."
+      "tip": "Thử hỏi mình đang nói về việc tập trung nghe hay về âm thanh tai có nghe thấy được.",
+      "easy": "Bạn có thể *listen* (cố nghe) mà vẫn không *hear* (nghe thấy): *I listened, but I couldn't hear anything.* Nhớ *listen to* khi có người hoặc vật theo sau."
     }
   ],
   "quiz": [
@@ -104,5 +106,40 @@
       "explain": "Couldn't hear nói rằng bạn không nghe thấy tiếng người kia."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "**Hear** = nghe thấy (tai tự nhận âm thanh). **Listen** = lắng nghe (cố ý chú ý).",
+      "Có người hoặc vật đi sau thì dùng **listen to**: *I listen to music.*"
+    ],
+    "faq": [
+      {
+        "q": "Listen music có đúng không?",
+        "a": "Không, phải có *to*: *I listen to music every day.*"
+      },
+      {
+        "q": "Can you hear me hay can you listen me?",
+        "a": "*Can you hear me?* (bạn có nghe thấy tôi không, như khi gọi điện). *listen* là chú ý nghe."
+      },
+      {
+        "q": "Hear có dùng thì tiếp diễn không?",
+        "a": "Thường không: *I hear a noise*, không nói *I'm hearing a noise*."
+      },
+      {
+        "q": "I've heard that… nghĩa là gì?",
+        "a": "«Tôi nghe nói là…»: *I've heard that the shop is closing.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – hear",
+        "url": "https://dictionary.cambridge.org/dictionary/english/hear"
+      },
+      {
+        "title": "Cambridge Dictionary – listen",
+        "url": "https://dictionary.cambridge.org/dictionary/english/listen"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

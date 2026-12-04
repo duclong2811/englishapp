@@ -28,7 +28,8 @@
             "*lend a pen to Mai* (cho Mai mượn bút)"
           ]
         ]
-      }
+      },
+      "easy": "Hãy nhìn đồ vật đi về đâu. Đồ đến với bạn: *borrow*. Đồ đi khỏi bạn: *lend*. Như cái bút chạy từ tay Lan sang tay bạn."
     },
     {
       "heading": "Ví dụ trong đời sống",
@@ -58,7 +59,8 @@
           "vi": "Lan cho Mai mượn một quyển sách."
         }
       ],
-      "tip": "Xác định chủ ngữ trước. Mai nhận sách nên Mai dùng borrow. Lan đưa sách nên Lan dùng lend."
+      "tip": "Xác định chủ ngữ trước. Mai nhận sách nên Mai dùng borrow. Lan đưa sách nên Lan dùng lend.",
+      "easy": "Cùng một chuyện, hai cách kể: *I borrowed a pen from Lan* (bạn mượn) hoặc *Lan lent me a pen* (Lan cho mượn). Ai làm thì người đó đứng đầu câu."
     }
   ],
   "quiz": [
@@ -103,5 +105,40 @@
       "explain": "Trong câu hỏi này, you là người đưa ô cho mượn nên dùng lend."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "**Borrow** = mượn (lấy về dùng): *Can I borrow your pen?* **Lend** = cho mượn (đưa đi): *Can you lend me your pen?*",
+      "Quá khứ của *lend* là *lent*: *She lent me her book.*"
+    ],
+    "faq": [
+      {
+        "q": "Can I lend your pen? có đúng không?",
+        "a": "Không. Bạn là người lấy bút về nên dùng *borrow*: *Can I borrow your pen?* Hoặc *Can you lend me your pen?*"
+      },
+      {
+        "q": "Borrow from hay borrow to?",
+        "a": "*borrow something **from** someone*: *I borrowed money from my brother.*"
+      },
+      {
+        "q": "Quá khứ của lend là gì?",
+        "a": "*lend – lent – lent*: *He lent me 100,000 dong.*"
+      },
+      {
+        "q": "Mượn tiền ngân hàng nói thế nào?",
+        "a": "*borrow money from the bank* hoặc *take out a loan*. Ngân hàng là bên *lend*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Lend or borrow?",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/lend-or-borrow"
+      },
+      {
+        "title": "Cambridge Dictionary – borrow",
+        "url": "https://dictionary.cambridge.org/dictionary/english/borrow"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

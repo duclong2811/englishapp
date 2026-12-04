@@ -39,7 +39,8 @@
             "*We talked about the trip.*"
           ]
         ]
-      }
+      },
+      "easy": "*say* chỉ cần lời nói. *tell* phải có người nghe đi kèm. *speak* cho ngôn ngữ. *talk* cho câu chuyện qua lại như khi ngồi cà phê với bạn."
     },
     {
       "heading": "Cụm cố định với tell",
@@ -64,7 +65,8 @@
           "note": "Talk to sb."
         }
       ],
-      "tip": "Không nói *say me*. Muốn nêu người nghe với say thì thêm to: *say something to me*."
+      "tip": "Không nói *say me*. Muốn nêu người nghe với say thì thêm to: *say something to me*.",
+      "easy": "Các cụm cố định đi với *tell*: *tell the truth, tell a lie, tell a story, tell a joke, tell the time*. Học như một khối."
     }
   ],
   "quiz": [
@@ -108,5 +110,40 @@
       "answer": 1,
       "explain": "Talk about."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Say** + lời nói (*say hello*). **Tell** + người (*tell me the truth*). **Speak** + ngôn ngữ (*speak English*). **Talk** = trò chuyện (*talk to someone about something*).",
+      "Không nói *say me*; nói *tell me* hoặc *say to me*."
+    ],
+    "faq": [
+      {
+        "q": "Say me hay tell me?",
+        "a": "*Tell me.* Nếu muốn dùng *say* thì thêm *to*: *Say it to me.*"
+      },
+      {
+        "q": "Speak English hay talk English?",
+        "a": "*speak English*. *talk* không đi trực tiếp với tên ngôn ngữ."
+      },
+      {
+        "q": "Tell a lie hay say a lie?",
+        "a": "*tell a lie*. Cũng *tell the truth, tell a story, tell a joke*."
+      },
+      {
+        "q": "Speak và talk khác nhau thế nào?",
+        "a": "*speak* trang trọng hơn, nhấn người nói. *talk* là cuộc trò chuyện giữa hai người: *We talked for hours.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Say or tell?",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/say-or-tell"
+      },
+      {
+        "title": "Cambridge Grammar – Speak or talk?",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/speak-or-talk"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

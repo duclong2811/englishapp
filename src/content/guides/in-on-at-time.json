@@ -34,7 +34,8 @@
             "*in May, in 2025, in summer, in the morning*"
           ]
         ]
-      }
+      },
+      "easy": "Nghĩ như ba cái hộp: hộp nhỏ *at* cho giờ, hộp vừa *on* cho ngày, hộp to *in* cho tháng, năm. Thời gian càng dài thì hộp càng to."
     },
     {
       "heading": "Trường hợp đặc biệt",
@@ -59,7 +60,8 @@
           "vi": "Chúng tôi gặp nhau năm 2019.",
           "note": "Năm → in."
         }
-      ]
+      ],
+      "easy": "Vài cụm học thuộc: *at night, at the weekend, at Christmas*. Khi có *next, last, this, every* thì bỏ giới từ: *next week*."
     }
   ],
   "quiz": [
@@ -106,5 +108,40 @@
   ],
   "related": [
     "prepositions-time"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**At** + giờ (*at 7 o'clock*), **on** + ngày (*on Monday, on 5 May*), **in** + tháng, năm, mùa, buổi (*in May, in 2025, in the morning*).",
+      "Nhớ hình tháp: *at* nhỏ nhất, *on* ở giữa, *in* lớn nhất."
+    ],
+    "faq": [
+      {
+        "q": "In the weekend hay at the weekend?",
+        "a": "Người Anh nói *at the weekend*, người Mỹ nói *on the weekend*. Không dùng *in*."
+      },
+      {
+        "q": "At night hay in the night?",
+        "a": "*at night* = ban đêm nói chung. *in the night* = trong một đêm cụ thể: *I woke up in the night.*"
+      },
+      {
+        "q": "Có dùng giới từ trước next, last, this không?",
+        "a": "Không: *next Monday, last year, this morning*. Không nói *on next Monday*."
+      },
+      {
+        "q": "On Monday morning hay in Monday morning?",
+        "a": "*on Monday morning*. Khi có tên ngày, dùng *on* cho cả cụm."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – At, on and in (time)",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/at-in-on-time"
+      },
+      {
+        "title": "Cambridge Grammar – At",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/at"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }
