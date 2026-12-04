@@ -1,7 +1,7 @@
 {
   "id": "a-an-the",
   "category": "grammar",
-  "title": "A, an hay the trước danh từ?",
+  "title": "Khi nào dùng a, an hoặc the?",
   "summary": "Chọn a hoặc an theo âm đầu, dùng the khi người nghe biết bạn nói đến vật nào và bỏ mạo từ khi nói chung.",
   "levels": [
     "A1",
@@ -13,7 +13,8 @@
     {
       "heading": "A và an chỉ một người hoặc một vật",
       "body": [
-        "Dùng **a/an** trước danh từ đếm được số ít khi người nghe chưa cần biết chính xác đó là người hay vật nào. Chọn theo **âm đầu ngay sau mạo từ**."
+        "*A bike* nghĩa là «một chiếc xe đạp». Dùng {{mao-tu|a/an}} trước một {{dem-duoc}} ở dạng {{so-it}} khi chưa cần xác định cụ thể là cái nào.",
+        "Chọn theo âm của từ ngay sau *a/an*: âm {{nguyen-am}} dùng *an*, âm {{phu-am}} dùng *a*."
       ],
       "examples": [
         {
@@ -29,12 +30,13 @@
           "vi": "Đó là một quyển sách cũ.",
           "note": "Âm đầu của old đứng ngay sau mạo từ."
         }
-      ]
+      ],
+      "easy": "Bạn muốn mượn một cây bút chì bất kỳ thì nói *a pencil*. Nếu muốn xin một quả cam bất kỳ, nói *an orange*."
     },
     {
       "heading": "Dùng the khi người nghe biết bạn nói đến ai hoặc vật nào",
       "body": [
-        "Dùng **the** khi người nghe biết bạn đang nói đến ai hay cái gì. Có thể vì bạn vừa nhắc đến, hoặc vì tình huống đã làm rõ."
+        "*I bought a bag. The bag is blue.* nghĩa là «Mình mua một chiếc cặp. Chiếc cặp đó màu xanh». Người nghe đã biết chiếc cặp nào nên dùng *the*."
       ],
       "examples": [
         {
@@ -46,12 +48,13 @@
           "vi": "Làm ơn đóng cửa.",
           "note": "Người nghe biết bạn nói đến cánh cửa nào trong tình huống này."
         }
-      ]
+      ],
+      "easy": "Bạn vừa kể có một con mèo trước cửa. Lúc kể tiếp về chính con mèo đó, gọi nó là *the cat*."
     },
     {
       "heading": "Nói chung thì có thể bỏ mạo từ",
       "body": [
-        "Khi nói chung về một nhóm, thường dùng danh từ số nhiều không có mạo từ. Khi nói chung về một chất như nước, cũng có thể bỏ mạo từ."
+        "Khi nói chung về một nhóm, thường dùng dạng {{so-nhieu}} như *apples*. Với {{khong-dem-duoc}} như *water*, cũng thường để từ đứng riêng khi nói chung."
       ],
       "examples": [
         {
@@ -62,7 +65,8 @@
           "en": "Water is important.",
           "vi": "Nước rất quan trọng."
         }
-      ]
+      ],
+      "easy": "Khi nói mình thích táo nói chung, bạn không cần chỉ quả nào trong rổ: *I like apples*."
     },
     {
       "heading": "Nâng cao (B1): nghe âm, đừng chỉ nhìn chữ",
@@ -75,10 +79,14 @@
         {
           "en": "She is a university student.",
           "vi": "Cô ấy là sinh viên đại học.",
-          "note": "University bắt đầu bằng âm /j/, như đầu từ yes."
+          "note": "University bắt đầu bằng âm y như trong từ tiếng Anh yes."
         }
       ],
-      "tip": "Nếu có tính từ sau chỗ trống, hãy nghe âm đầu của tính từ đó, như trong *an old book* (một quyển sách cũ)."
+      "tip": "Đọc riêng từ ngay sau chỗ trống. Trong *an old book*, nghe *old* để chọn *an*.",
+      "easy": "Bạn nghe *hour* mà không nghe tiếng h ở đầu, nên nói *an hour*. Khi nghe tiếng y như trong *yes* ở đầu *university*, nói *a university*.",
+      "body": [
+        "*University* và *hour* cho thấy chữ cái đầu có thể đánh lừa mắt. Hãy đọc từ lên rồi chọn theo âm đầu."
+      ]
     }
   ],
   "quiz": [
@@ -126,5 +134,33 @@
   "related": [
     "articles-plurals",
     "articles-the"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "*A bike* là một chiếc xe đạp chưa cần biết chiếc nào. *An egg* cũng chỉ một quả trứng, nhưng dùng **an** vì âm ngay sau đó là âm mở đầu của *egg*.",
+      "Dùng **the** khi người nghe nhận ra thứ bạn nói đến: *I see a dog. The dog is small.*",
+      "Khi nói về cả nhóm hoặc một chất nói chung, thường bỏ cả ba từ: *I like cats. Water is important.*"
+    ],
+    "faq": [
+      {
+        "q": "Có nói a my bag được không?",
+        "a": "Chỉ cần *my bag* nếu nói «cặp của mình». Nếu chỉ nói «một chiếc cặp», dùng *a bag*."
+      },
+      {
+        "q": "Vừa bước vào phòng, có thể nói Close the door không?",
+        "a": "Có. Nếu cả hai đều biết cánh cửa nào từ tình huống, bạn có thể nói *Close the door* ngay lần đầu nhắc đến."
+      },
+      {
+        "q": "Tại sao là a blue umbrella dù umbrella bắt đầu bằng u?",
+        "a": "Nghe *blue*, từ ngay sau chỗ điền. Âm b khiến bạn chọn *a blue umbrella*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Articles: a, an, the",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

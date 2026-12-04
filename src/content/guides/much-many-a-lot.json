@@ -12,7 +12,7 @@
     {
       "heading": "Nhìn danh từ đứng sau",
       "body": [
-        "Dùng **many** với danh từ đếm được ở số nhiều, như *books* (sách). Dùng **much** với danh từ không đếm được, như *water* (nước)."
+        "*Many* đi với {{dem-duoc}} ở {{so-nhieu}} như *books*. *Much* đi với {{khong-dem-duoc}} như *water*."
       ],
       "examples": [
         {
@@ -23,12 +23,13 @@
           "en": "How much water do you need?",
           "vi": "Bạn cần bao nhiêu nước?"
         }
-      ]
+      ],
+      "easy": "Đếm ghế thì đếm từng cái: *How many chairs?* Muốn biết cần đổ bao nhiêu nước vào bình, hỏi *How much water?*."
     },
     {
       "heading": "Nói có nhiều bằng a lot of",
       "body": [
-        "**A lot of** dùng được với cả danh từ số nhiều lẫn danh từ không đếm được. Cụm này tự nhiên trong câu khẳng định thường ngày. Giữ **of** khi có danh từ theo sau."
+        "Trong {{khang-dinh|câu nói có nhiều}}, *a lot of* tự nhiên với cả hai nhóm. Giữ *of* khi có tên đồ vật hoặc chất đi ngay sau."
       ],
       "examples": [
         {
@@ -39,12 +40,13 @@
           "en": "We drink a lot of water.",
           "vi": "Chúng tôi uống nhiều nước."
         }
-      ]
+      ],
+      "easy": "Muốn kể trong tủ có nhiều táo hay nhiều sữa, bạn đều dùng được *a lot of*: *a lot of apples*, *a lot of milk*."
     },
     {
       "heading": "Nói không có nhiều",
       "body": [
-        "**Much** và **many** đều hay gặp trong câu hỏi và câu phủ định. *Many* cũng có thể dùng trong câu khẳng định, như *Many people walk to school* (Nhiều người đi bộ đến trường)."
+        "*Much* và *many* đều thường gặp trong câu hỏi và {{phu-dinh|câu có «không»}}. *Many* cũng dùng được trong câu kể."
       ],
       "examples": [
         {
@@ -56,7 +58,8 @@
           "vi": "Chúng ta không có nhiều ghế."
         }
       ],
-      "tip": "Thử đếm trực tiếp một, hai, ba. Nếu đếm ghế, dùng many. Nếu nói về lượng nước, dùng much."
+      "tip": "Thử đếm từng cái. Đếm ghế dùng *many chairs*; hỏi lượng nước dùng *much water*.",
+      "easy": "Khi họp nhóm mà ghế còn ít, nói *We don’t have many chairs*. Nếu sắp hết giờ, nói *I don’t have much time*."
     }
   ],
   "quiz": [
@@ -104,5 +107,32 @@
   "related": [
     "how-much-many",
     "quantifiers"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **many** với thứ đếm từng cái: *How many chairs?* Dùng **much** với thứ thường đo hoặc đong: *How much milk?*",
+      "Dùng **a lot of** với cả hai nhóm: *a lot of chairs*, *a lot of milk*."
+    ],
+    "faq": [
+      {
+        "q": "Hỏi giá thì dùng how many hay how much?",
+        "a": "Hỏi *How much is this bag?* để biết giá chiếc cặp."
+      },
+      {
+        "q": "Nói I eat a lot thì có thiếu of không?",
+        "a": "Không, vì không có tên món ăn theo sau. Nói *I eat a lot* hoặc *I eat a lot of rice*."
+      },
+      {
+        "q": "Many people có dùng được trong câu kể không?",
+        "a": "Có. *Many people come here on Sundays* là câu kể đúng. Trong lời nói thường ngày, *a lot of people* cũng tự nhiên."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Quantifiers",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/quantifiers"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
