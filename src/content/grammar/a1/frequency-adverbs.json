@@ -1,7 +1,7 @@
 {
   "id": "frequency-adverbs",
   "level": "A1",
-  "title": "Always, usually, often, never",
+  "title": "Đặt always, usually, sometimes và never ở đâu?",
   "summary": "Nói mức độ thường xuyên (luôn luôn, thường, thỉnh thoảng, không bao giờ) và đặt các từ này đúng chỗ trong câu.",
   "dialogue": [
     {
@@ -39,44 +39,46 @@
     {
       "part": "Mức độ",
       "heading": "Từ luôn luôn đến không bao giờ",
-      "rule": "Trạng từ tần suất cho biết **bao lâu làm một lần**: *always* (100%) → *usually* → *often* → *sometimes* → *rarely* → *never* (0%).",
-      "body": [],
+      "rule": "{{trang-tu-tan-suat}} cho biết việc xảy ra thường xuyên đến đâu. *Always* là luôn luôn, còn *never* là không bao giờ.",
+      "body": [
+        "Những từ ở giữa như *usually*, *often*, *sometimes* và *rarely* không có tỉ lệ cố định. Sơ đồ chỉ minh họa sự khác nhau giữa làm lần nào cũng vậy và làm vào một vài dịp."
+      ],
       "table": {
         "head": [
           "Từ",
           "Nghĩa",
-          "Khoảng"
+          "Cách hiểu"
         ],
         "rows": [
           [
             "always",
             "luôn luôn",
-            "100%"
+            "Lần nào cũng vậy"
           ],
           [
             "usually",
             "thường thường",
-            "80–90%"
+            "Hầu hết các lần"
           ],
           [
             "often",
             "hay, thường",
-            "60–70%"
+            "Nhiều lần"
           ],
           [
             "sometimes",
             "thỉnh thoảng",
-            "30–50%"
+            "Có lúc như vậy"
           ],
           [
             "rarely",
             "hiếm khi",
-            "10%"
+            "Rất ít lần"
           ],
           [
             "never",
             "không bao giờ",
-            "0%"
+            "Không lần nào"
           ]
         ]
       },
@@ -92,9 +94,9 @@
           "why": "Lúc có lúc không → sometimes."
         },
         {
-          "en": "He [[never]] drinks alcohol.",
-          "vi": "Anh ấy không bao giờ uống rượu.",
-          "why": "Không lần nào → never."
+          "en": "He [[never]] eats onions.",
+          "vi": "Bạn ấy không bao giờ ăn hành.",
+          "why": "Never nói rằng việc này không xảy ra lần nào."
         }
       ],
       "check": {
@@ -106,12 +108,31 @@
         ],
         "answer": 1,
         "explain": "Hiếm khi → rarely."
+      },
+      "easy": "Hãy nhìn lịch một tuần: ngày nào cũng đánh răng trước khi ngủ thì nói *I always brush my teeth*. Nếu chỉ vài hôm đi bộ đến trường, có thể nói *I sometimes walk to school*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Hai hàng minh họa hoạt động lặp đều và hoạt động chỉ xảy ra vào một vài dịp.",
+        "events": [
+          {
+            "kind": "repeat",
+            "from": -0.9,
+            "to": 0.85,
+            "label": "always: lần nào cũng làm"
+          },
+          {
+            "kind": "repeat",
+            "from": -0.42,
+            "to": 0.45,
+            "label": "sometimes: có lúc làm"
+          }
+        ]
       }
     },
     {
       "part": "Vị trí",
       "heading": "Đặt ở đâu trong câu?",
-      "rule": "Đứng **trước động từ thường**, nhưng **sau be** (am, is, are).",
+      "rule": "Thường đặt từ như *always* trước từ chỉ việc làm, nhưng sau {{to-be|am/is/are}}.",
       "formula": [
         {
           "text": "Chủ ngữ + [always / often…] + động từ thường"
@@ -141,14 +162,15 @@
         }
       ],
       "check": {
-        "prompt": "Câu nào đúng?",
+        "prompt": "Chọn vị trí thường dùng của always trong câu kể trung tính.",
         "options": [
           "She is always happy.",
           "She always is happy."
         ],
         "answer": 0,
         "explain": "Có be → always đứng sau is."
-      }
+      },
+      "easy": "Kể Mai hay đi bộ thì nói *Mai usually walks*. Kể Mai luôn đến sớm thì đặt *always* sau *is*: *Mai is always early*."
     },
     {
       "part": "How often",
@@ -183,7 +205,8 @@
         ],
         "answer": 0,
         "explain": "Hỏi bao lâu một lần → How often."
-      }
+      },
+      "easy": "Bạn muốn biết mỗi tuần bạn mình đá bóng mấy lần. Hỏi *How often do you play soccer?* rồi nghe câu như *Twice a week*."
     }
   ],
   "mistakes": [
@@ -193,9 +216,9 @@
       "why": "Always đứng trước động từ thường (go)."
     },
     {
-      "wrong": "She always is late.",
+      "wrong": "She is always be late.",
       "right": "She is always late.",
-      "why": "Với be, always đứng sau is."
+      "why": "Giữ is trước always. Không thêm be vì câu đã có is."
     },
     {
       "wrong": "I don't never eat meat.",
@@ -238,7 +261,7 @@
     },
     {
       "type": "choice",
-      "prompt": "Câu nào đúng?",
+      "prompt": "Chọn vị trí thường dùng của usually trong câu kể trung tính.",
       "options": [
         "They are usually tired after work.",
         "They usually are tired after work."
@@ -259,13 +282,13 @@
     },
     {
       "type": "choice",
-      "prompt": "My dad ___ smokes. He hates cigarettes.",
+      "prompt": "Mai ___ eats onions. (Mai không bao giờ ăn hành.)",
       "options": [
         "always",
         "never"
       ],
       "answer": 1,
-      "explain": "Ghét thuốc lá → không bao giờ hút → never."
+      "explain": "Never nghĩa là «không bao giờ»."
     },
     {
       "type": "fill",
@@ -342,11 +365,11 @@
     },
     {
       "type": "fix",
-      "sentence": "He always is hungry.",
+      "sentence": "He is always be hungry.",
       "answers": [
         "He is always hungry."
       ],
-      "explain": "Với be, always đứng sau is."
+      "explain": "Giữ is trước always. Câu đã có is nên bỏ be."
     },
     {
       "type": "fix",
@@ -376,5 +399,37 @@
       ],
       "explain": "Có be (is) → usually đứng sau is."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Các từ như **always, usually, sometimes, never** cho biết làm việc đó thường xuyên đến đâu: *I often walk to school*.",
+      "Thông thường, đặt chúng **trước từ chỉ việc làm** nhưng **sau am/is/are**: *Mai usually walks*. *Mai is always early*.",
+      "Hỏi **How often…?** và có thể đáp *Twice a week* (hai lần mỗi tuần)."
+    ],
+    "faq": [
+      {
+        "q": "Sometimes có đứng đầu câu được không?",
+        "a": "Có. *Sometimes I walk to school* và *I sometimes walk to school* đều tự nhiên."
+      },
+      {
+        "q": "Có cần thêm don’t với never không?",
+        "a": "Không. *I never miss the bus* đã nói «Mình không bao giờ lỡ xe buýt»."
+      },
+      {
+        "q": "Twice a week nghĩa là gì?",
+        "a": "Nghĩa là hai lần mỗi tuần. Ví dụ *I play soccer twice a week*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – How often",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/how-often"
+      },
+      {
+        "title": "British Council LearnEnglish – Where adverbials go in a sentence",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/where-adverbials-go-sentence"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

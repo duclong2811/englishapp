@@ -45,6 +45,9 @@
     "dao-ngu": { "term": "đảo ngữ", "short": "Đổi vị trí của các từ trong câu. Ví dụ đưa *had* lên trước *I* trong *Never had I seen so many kites* để nhấn «chưa bao giờ»." },
     "chu-dong": { "term": "câu chủ động", "short": "Câu thường nói người hoặc vật làm việc gì trước. Ví dụ *Lan opened the door* là «Lan mở cửa»." },
     "khuyet-thieu": { "term": "động từ khuyết thiếu", "short": "Từ nhỏ như *can* đi trước từ chỉ việc làm để thêm ý như «có thể». Ví dụ *I can swim* là «Mình biết bơi»." },
-    "so-huu": {"term":"từ chỉ sở hữu", "short":"Từ cho biết đồ vật, người hay thứ gì đó gắn với ai. Ví dụ: *my bag* là cặp của tôi, *my sister* là chị hoặc em gái tôi."}
+    "so-huu": {"term":"từ chỉ sở hữu", "short":"Từ cho biết đồ vật, người hay thứ gì đó gắn với ai. Ví dụ: *my bag* là cặp của tôi, *my sister* là chị hoặc em gái tôi."},
+    "hien-tai-tiep-dien": { "term": "hiện tại tiếp diễn", "short": "Cách nói một việc đang diễn ra, dùng *am*, *is* hoặc *are* trước từ có đuôi *-ing*. Ví dụ *I’m reading* là «Mình đang đọc sách»." },
+    "trang-tu-tan-suat": { "term": "trạng từ tần suất", "short": "Từ cho biết một việc xảy ra thường xuyên đến đâu. Ví dụ *I often walk* là «Mình thường đi bộ»." },
+    "menh-lenh": { "term": "câu mệnh lệnh", "short": "Câu dùng để chỉ dẫn hoặc bảo ai làm gì. Ví dụ *Open your book* là «Mở sách ra»." }
   }
 }

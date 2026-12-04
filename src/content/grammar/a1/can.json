@@ -1,7 +1,7 @@
 {
   "id": "can",
   "level": "A1",
-  "title": "Can và can't",
+  "title": "Dùng can và can’t để nói biết làm gì hay xin phép thế nào?",
   "summary": "Nói khả năng (biết làm gì), xin phép và nhờ vả với can, can't.",
   "dialogue": [
     {
@@ -34,7 +34,7 @@
     {
       "part": "Khả năng",
       "heading": "Can: có thể, biết làm",
-      "rule": "**can + động từ nguyên mẫu**, giống nhau với **mọi** chủ ngữ. Phủ định: **can't** (cannot).",
+      "rule": "Dùng *can/can’t* rồi đến {{v1|từ gốc}}. Giữ nguyên *can* với mọi người hoặc vật.",
       "formula": [
         {
           "text": "Chủ ngữ + [can] + V"
@@ -73,12 +73,13 @@
         ],
         "answer": 0,
         "explain": "Can giống nhau với mọi chủ ngữ và không có to."
-      }
+      },
+      "easy": "Bạn kể mình biết bơi: *I can swim*. Nếu bạn chưa bơi được, đổi thành *I can’t swim*."
     },
     {
       "part": "Câu hỏi",
       "heading": "Câu hỏi: Can you…?",
-      "rule": "Câu hỏi: **Can** + chủ ngữ + động từ nguyên mẫu? Trả lời: *Yes, I can. / No, I can't.*",
+      "rule": "Đặt *can* trước {{chu-ngu}} để hỏi, rồi dùng từ gốc.",
       "formula": [
         {
           "text": "[Can] + chủ ngữ + V…?"
@@ -98,7 +99,7 @@
         }
       ],
       "check": {
-        "prompt": "Câu hỏi nào đúng?",
+        "prompt": "Chọn câu hỏi theo mẫu đưa Can lên đầu.",
         "options": [
           "Can you help me?",
           "Do you can help me?",
@@ -106,7 +107,8 @@
         ],
         "answer": 0,
         "explain": "Can tự đứng đầu câu hỏi, không cần do."
-      }
+      },
+      "easy": "Bạn muốn biết bạn mình có biết vẽ không. Đưa *can* lên đầu: *Can you draw?*"
     },
     {
       "part": "Xin phép, nhờ",
@@ -140,7 +142,8 @@
         ],
         "answer": 0,
         "explain": "Xin cho mình → Can I have…?"
-      }
+      },
+      "easy": "Bạn muốn mở cửa sổ thì hỏi *Can I open the window?*. Muốn nhờ bạn mở, đổi *I* thành *you*."
     }
   ],
   "mistakes": [
@@ -193,7 +196,7 @@
     },
     {
       "type": "choice",
-      "prompt": "___ you drive?",
+      "prompt": "Hỏi «Bạn có biết lái xe không?» theo mẫu chỉ khả năng: ___ you drive?",
       "options": [
         "Do",
         "Can",
@@ -326,5 +329,32 @@
       ],
       "explain": "She → vẫn là can; speak nguyên mẫu."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **can + từ gốc** để nói làm được, **can’t + từ gốc** để nói không làm được: *She can swim. I can’t swim*.",
+      "Đưa **can** lên đầu để hỏi: *Can you swim?* Dùng *Can I…?* để xin phép, hoặc *Can you…?* để nhờ."
+    ],
+    "faq": [
+      {
+        "q": "Với she có cần thêm -s vào can không?",
+        "a": "Không. Nói *She can draw*."
+      },
+      {
+        "q": "Can I open the window và Can you open the window khác nhau thế nào?",
+        "a": "Câu đầu xin phép để mình mở. Câu sau có thể nhờ người nghe mở."
+      },
+      {
+        "q": "Có dùng Do you can swim không?",
+        "a": "Không. Mở câu bằng *can*: *Can you swim?*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Can and could",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/can-could"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
