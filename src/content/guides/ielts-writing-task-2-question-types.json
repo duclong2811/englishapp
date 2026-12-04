@@ -38,7 +38,8 @@
             "Một câu trả lời riêng cho từng câu hỏi, kể cả khi cùng chủ đề."
           ]
         ]
-      }
+      },
+      "easy": "Gạch dưới động từ trong đề như *discuss, explain, do you agree*. Đó là việc bạn phải làm, như đề bài toán."
     },
     {
       "heading": "Cùng một chủ đề, hai nhiệm vụ khác nhau",
@@ -55,7 +56,8 @@
       "points": [
         "Đề thứ nhất cần lý do ủng hộ **mở muộn**, lý do ủng hộ **đóng sớm** và ý kiến của bạn.",
         "Đề thứ hai cần **nguyên nhân** và **biện pháp phù hợp với nguyên nhân**. Nếu nguyên nhân là phòng hay kín chỗ, một lịch đặt chỗ công khai có thể giúp cư dân chọn giờ ít người."
-      ]
+      ],
+      "easy": "Cùng chủ đề nhưng đề khác yêu cầu khác: một đề bắt bàn hai mặt, đề kia hỏi bạn đồng ý không."
     },
     {
       "heading": "Nâng cao (C1): nêu rõ cơ sở so sánh",
@@ -69,7 +71,8 @@
           "note": "Câu thừa nhận chi phí và nêu lợi ích cụ thể để cân nhắc."
         }
       ],
-      "tip": "Trước khi viết, đặt mỗi yêu cầu cạnh đoạn dự kiến trả lời. Nếu một yêu cầu chưa có đoạn hoặc câu nào xử lý, bổ sung vào dàn ý."
+      "tip": "Trước khi viết, đặt mỗi yêu cầu cạnh đoạn dự kiến trả lời. Nếu một yêu cầu chưa có đoạn hoặc câu nào xử lý, bổ sung vào dàn ý.",
+      "easy": "Khi so lợi hại, nói rõ bạn dựa vào tiêu chí nào, như số người bị ảnh hưởng hay chi phí."
     }
   ],
   "quiz": [
@@ -118,5 +121,40 @@
     "linking-cause",
     "linking-contrast",
     "hedging"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Trước khi lập dàn ý, tách **chủ đề** và **việc đề yêu cầu làm**: nêu ý kiến, bàn hai mặt, nêu nguyên nhân và giải pháp, hay so lợi hại.",
+      "Mỗi yêu cầu trong đề phải có phần trả lời trong bài."
+    ],
+    "faq": [
+      {
+        "q": "Các dạng đề Task 2 thường gặp?",
+        "a": "Đồng ý/phản đối, bàn hai quan điểm, nguyên nhân và giải pháp, lợi và hại, và đề hai câu hỏi."
+      },
+      {
+        "q": "Đề bàn hai quan điểm có cần nêu ý mình không?",
+        "a": "Nếu đề hỏi *give your own opinion* thì bắt buộc. Đọc kỹ dòng yêu cầu cuối đề."
+      },
+      {
+        "q": "Trả lời thiếu một phần có bị trừ nhiều không?",
+        "a": "Có, tiêu chí Task Response bị ảnh hưởng nặng nếu bỏ sót yêu cầu."
+      },
+      {
+        "q": "Nên mất bao lâu để phân tích đề?",
+        "a": "Khoảng 3–5 phút đọc đề và lập dàn ý là đủ, tiết kiệm thời gian viết lại."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council – IELTS Writing test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/writing"
+      },
+      {
+        "title": "IELTS Writing band descriptors (PDF)",
+        "url": "https://cdn.ielts.org/Guides/ielts-writing-band-descriptors.pdf"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

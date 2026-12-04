@@ -21,7 +21,8 @@
           "en": "Use room twelve. Sorry, room twenty is free today, so use that one.",
           "vi": "Hãy dùng phòng mười hai. Xin lỗi, hôm nay phòng hai mươi còn trống, nên dùng phòng đó nhé."
         }
-      ]
+      ],
+      "easy": "Trong bài nghe, số đầu tiên bạn nghe chưa chắc là đáp án. Nghe tiếp, vì người nói có thể đổi ý."
     },
     {
       "heading": "Rà hai lỗi khi chuyển ý từ tiếng Việt",
@@ -53,7 +54,8 @@
           "en": "I agree with you about the meeting time.",
           "vi": "Tôi đồng ý với bạn về giờ họp."
         }
-      ]
+      ],
+      "easy": "Viết xong một câu, tự hỏi: người bản xứ có nói như vậy không? Nếu bạn ghép từng chữ tiếng Việt, câu đó dễ sai."
     },
     {
       "heading": "Tập sáu phút rồi kiểm tra lại",
@@ -110,5 +112,40 @@
   "related": [
     "articles-plurals",
     "present-simple"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Ba lỗi người Việt hay mất điểm IELTS: **quên đuôi -s**, **chốt thông tin quá sớm khi nghe**, **dịch sát tiếng Việt khi nói, viết**.",
+      "Trước khi nộp bài, rà riêng từng lỗi, mỗi lần một lỗi."
+    ],
+    "faq": [
+      {
+        "q": "Quên -s có bị trừ điểm nhiều không?",
+        "a": "Trong Writing và Speaking, lỗi lặp lại ảnh hưởng điểm ngữ pháp. Trong Listening, thiếu -s có thể làm đáp án sai."
+      },
+      {
+        "q": "Làm sao tránh dịch sát tiếng Việt?",
+        "a": "Học cả câu mẫu tiếng Anh, đừng ghép từng từ. Ví dụ *I really like*, không phải *I very like*."
+      },
+      {
+        "q": "Nên rà lỗi khi nào?",
+        "a": "Dành 2–3 phút cuối bài Viết để rà một lỗi bạn hay mắc nhất."
+      },
+      {
+        "q": "App giúp tập ở đâu?",
+        "a": "Mục Cẩm nang có bài về âm cuối, đuôi -s và lỗi dịch từng chữ; mục Luyện nói để tập nói đúng."
+      }
+    ],
+    "sources": [
+      {
+        "title": "IELTS Writing band descriptors (PDF)",
+        "url": "https://cdn.ielts.org/Guides/ielts-writing-band-descriptors.pdf"
+      },
+      {
+        "title": "IELTS Speaking band descriptors (PDF)",
+        "url": "https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

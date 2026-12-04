@@ -18,7 +18,8 @@
       "points": [
         "Biểu đồ nhiều mốc: tìm hướng tăng, giảm, ổn định hoặc đổi thứ hạng.",
         "Biểu đồ một mốc: so sánh nhóm cao, thấp hoặc chênh lệch rõ. Dùng từ chỉ mức cao thấp, không tự suy ra nhóm nào đang tăng."
-      ]
+      ],
+      "easy": "Trước khi viết, đọc tên biểu đồ, đơn vị, các mốc thời gian. Đơn vị là phần trăm hay nghìn người sẽ đổi cách viết câu."
     },
     {
       "heading": "Đọc số liệu thử về lượt mượn xe",
@@ -73,14 +74,16 @@
       ],
       "body": [
         "Dùng *rose to* để nêu **mức cuối** và *rose by* để nêu **mức tăng**. Nếu biểu đồ chỉ cho số lượt, bạn có thể viết thẳng bằng lượt và không cần đổi sang phần trăm."
-      ]
+      ],
+      "easy": "Câu tổng quan trả lời câu hỏi: nhìn chung, cái gì nổi bật nhất? Ví dụ: cái nào cao nhất, xu hướng tăng hay giảm."
     },
     {
       "heading": "Nâng cao (C1): chọn điểm đổi thứ hạng",
       "body": [
         "Hill dẫn trước River trong tháng Một và tháng Hai, sau đó River vượt Hill vào tháng Ba. Đây là so sánh có ích vì cho thấy kết quả của hai hướng biến động. Biểu đồ không cho biết vì sao lượt mượn thay đổi."
       ],
-      "tip": "Khi đọc lại, dò lần lượt tên điểm mượn, đơn vị, mốc tháng và chiều thay đổi, rồi kiểm tra đã viết ít nhất 150 từ."
+      "tip": "Khi đọc lại, dò lần lượt tên điểm mượn, đơn vị, mốc tháng và chiều thay đổi, rồi kiểm tra đã viết ít nhất 150 từ.",
+      "easy": "Thứ hạng thay đổi, như cột này vượt cột kia, là điểm đáng nói nhất trong biểu đồ."
     }
   ],
   "quiz": [
@@ -125,5 +128,40 @@
       "explain": "Tháng Ba là mốc duy nhất River có số lượt cao hơn Hill."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "Writing Task 1 (Academic): viết **ít nhất 150 từ** trong khoảng **20 phút**, mô tả biểu đồ.",
+      "Bắt buộc có **câu tổng quan** nêu xu hướng chính; chọn số liệu nổi bật để so sánh, không liệt kê hết."
+    ],
+    "faq": [
+      {
+        "q": "Có cần nêu ý kiến không?",
+        "a": "Không. Task 1 chỉ mô tả và so sánh số liệu, không nêu ý kiến hay lý do."
+      },
+      {
+        "q": "Rose to và rose by khác nhau thế nào?",
+        "a": "*rose to 500* = tăng lên mức 500. *rose by 200* = tăng thêm 200."
+      },
+      {
+        "q": "Tổng quan đặt ở đâu?",
+        "a": "Thường ngay sau câu giới thiệu hoặc ở cuối bài. Quan trọng là phải có."
+      },
+      {
+        "q": "Viết quá 150 từ có sao không?",
+        "a": "Không sao, nhưng đừng dài quá vì Task 2 cần nhiều thời gian và điểm hơn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council – IELTS Writing test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/writing"
+      },
+      {
+        "title": "IELTS Writing band descriptors (PDF)",
+        "url": "https://cdn.ielts.org/Guides/ielts-writing-band-descriptors.pdf"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

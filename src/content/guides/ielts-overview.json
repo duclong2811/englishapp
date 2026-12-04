@@ -44,14 +44,16 @@
       },
       "body": [
         "Bài viết này do app tự soạn để định hướng, **không phải tài liệu chính thức**. Hãy kiểm tra thông tin mới nhất trên trang của đơn vị tổ chức thi trước khi đăng ký."
-      ]
+      ],
+      "easy": "Như một kỳ thi bốn môn: nghe, đọc, viết, nói. Ba môn đầu thi liền nhau, môn nói thi riêng với giám khảo."
     },
     {
       "heading": "Dùng band để định hướng việc luyện",
       "body": [
         "**Band IELTS** và cấp độ **CEFR** trong app là hai thang khác nhau. Một band mục tiêu không quy định bạn phải học hết một cấp nào trong app.",
         "Xem kết quả từng kỹ năng và ghi một lỗi hay lặp lại, chẳng hạn nghe được số đầu nhưng bỏ lỡ lời sửa. Dùng thông tin đó để chọn bài luyện phù hợp."
-      ]
+      ],
+      "easy": "Mỗi kỹ năng có điểm riêng. Biết điểm từng phần giúp bạn dồn sức vào chỗ yếu, như học thêm môn đang kém nhất."
     },
     {
       "heading": "Lộ trình gợi ý",
@@ -60,7 +62,8 @@
         "Ưu tiên kỹ năng còn cách xa mục tiêu nhất và chọn một lỗi cụ thể để luyện.",
         "Từ 2–3 tháng trước khi thi: luyện đề và kỹ năng làm bài trong mục này."
       ],
-      "tip": "Band được tính trung bình bốn kỹ năng. Kỹ năng yếu nhất thường kéo điểm xuống, hãy dành thêm thời gian cho nó."
+      "tip": "Band được tính trung bình bốn kỹ năng. Kỹ năng yếu nhất thường kéo điểm xuống, hãy dành thêm thời gian cho nó.",
+      "easy": "Đặt mục tiêu điểm cho từng kỹ năng theo yêu cầu của trường hay nơi làm việc, rồi chia lịch luyện cho hợp."
     }
   ],
   "quiz": [
@@ -94,5 +97,44 @@
       "answer": 1,
       "explain": "Kết quả từng kỹ năng và lỗi cụ thể giúp bạn chọn bài luyện phù hợp."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "IELTS có **4 phần**: Nghe (30 phút, 40 câu), Đọc (60 phút, 40 câu), Viết (60 phút, 2 bài), Nói (11–14 phút, 3 phần).",
+      "Điểm từ 0 đến 9; điểm tổng là trung bình 4 kỹ năng, làm tròn đến 0,5. Nên luyện kỹ năng đang thấp nhất so với mục tiêu."
+    ],
+    "faq": [
+      {
+        "q": "IELTS Academic và General Training khác nhau thế nào?",
+        "a": "Nghe và Nói giống nhau. Đọc và Viết khác: Academic dùng bài đọc học thuật và mô tả biểu đồ; General dùng văn bản đời thường và viết thư."
+      },
+      {
+        "q": "Band 6.5 tương đương trình độ nào?",
+        "a": "Khoảng B2 theo khung CEFR. Đây chỉ là tham khảo, hai thang đo khác nhau."
+      },
+      {
+        "q": "Nên luyện kỹ năng nào trước?",
+        "a": "Làm một bài thi thử, xem kỹ năng nào cách mục tiêu xa nhất, rồi ưu tiên kỹ năng đó."
+      },
+      {
+        "q": "Thi IELTS trên máy hay trên giấy?",
+        "a": "Cả hai đều có, nội dung và cách chấm giống nhau. Chọn cách bạn quen làm hơn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "IELTS.org – IELTS test format",
+        "url": "https://www.ielts.org/en-us/for-test-takers/test-format"
+      },
+      {
+        "title": "IELTS.org – How IELTS is scored",
+        "url": "https://www.ielts.org/en-us/for-test-takers/how-ielts-is-scored"
+      },
+      {
+        "title": "British Council – IELTS test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

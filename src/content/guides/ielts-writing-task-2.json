@@ -31,7 +31,8 @@
             "Đọc lại: lỗi chia động từ, số nhiều, mạo từ, chính tả"
           ]
         ]
-      }
+      },
+      "easy": "Chia 40 phút như chia bữa ăn: 5 phút chuẩn bị, 30 phút viết, 5 phút dọn dẹp, tức là kiểm tra lỗi."
     },
     {
       "heading": "Dàn ý bốn đoạn tham khảo",
@@ -60,7 +61,8 @@
       ],
       "body": [
         "Đây là **một cách bố trí** tùy yêu cầu đề. Nếu đề yêu cầu bàn cả hai quan điểm, dành chỗ cho lý lẽ của từng phía và nêu ý kiến của bạn. Nếu đề có hai câu hỏi, trả lời rõ từng câu trong phần thân bài."
-      ]
+      ],
+      "easy": "Bốn đoạn như bốn tầng nhà: mở bài giới thiệu, hai thân bài mỗi đoạn một ý chính có ví dụ, kết luận nhắc lại ý."
     },
     {
       "heading": "Điều giám khảo chấm",
@@ -88,7 +90,8 @@
           ]
         ]
       },
-      "tip": "Đừng học thuộc cả bài mẫu. Giám khảo nhận ra ngay. Hãy học cấu trúc và collocation rồi áp vào đề của bạn."
+      "tip": "Đừng học thuộc cả bài mẫu. Giám khảo nhận ra ngay. Hãy học cấu trúc và collocation rồi áp vào đề của bạn.",
+      "easy": "Giám khảo chấm bốn điều: trả lời đúng đề, ý mạch lạc, dùng từ chính xác và ngữ pháp đúng."
     }
   ],
   "quiz": [
@@ -134,5 +137,40 @@
     "hedging",
     "discourse-markers",
     "linking-contrast"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Task 2: viết **ít nhất 250 từ** trong khoảng **40 phút**. Dàn ý bốn đoạn: **mở bài → thân bài 1 → thân bài 2 → kết luận**.",
+      "Task 2 chiếm điểm gấp đôi Task 1, nên dành nhiều thời gian hơn."
+    ],
+    "faq": [
+      {
+        "q": "40 phút chia thế nào?",
+        "a": "Khoảng 5 phút đọc đề và lập dàn ý, 30 phút viết, 5 phút kiểm tra."
+      },
+      {
+        "q": "Mở bài viết gì?",
+        "a": "Viết lại đề bằng từ của mình và nêu rõ ý kiến hoặc hướng trả lời."
+      },
+      {
+        "q": "Giám khảo chấm những gì?",
+        "a": "Bốn tiêu chí: trả lời đúng đề, mạch lạc và liên kết, vốn từ, ngữ pháp."
+      },
+      {
+        "q": "Có nên học thuộc bài mẫu không?",
+        "a": "Không nên chép bài mẫu. Học cách lập dàn ý và cụm từ hay rồi tự viết."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council – IELTS Writing test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/writing"
+      },
+      {
+        "title": "IELTS Writing band descriptors (PDF)",
+        "url": "https://cdn.ielts.org/Guides/ielts-writing-band-descriptors.pdf"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

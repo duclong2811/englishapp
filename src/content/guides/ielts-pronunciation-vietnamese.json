@@ -27,7 +27,8 @@
           "vi": "Chúng tôi kiểm tra đèn trước buổi diễn.",
           "note": "Giữ đuôi /t/ trong *checked* và /s/ cuối cụm /ts/ trong *lights*."
         }
-      ]
+      ],
+      "easy": "Âm cuối giúp phân biệt từ: *rice* và *rise*, *bag* và *back*. Nói chậm từng từ, rồi đưa vào câu ngắn."
     },
     {
       "heading": "Đặt trọng âm đúng âm tiết",
@@ -40,7 +41,8 @@
           "vi": "Khách sạn nằm cạnh nhà ga.",
           "note": "*Hotel* nhấn âm tiết thứ hai, *station* nhấn âm tiết thứ nhất."
         }
-      ]
+      ],
+      "easy": "Tra từ điển xem âm tiết nào được nhấn, vỗ tay một nhịp ở đó rồi đọc liền cả từ."
     },
     {
       "heading": "Nâng cao (B2–C1): chia cụm theo ý",
@@ -54,7 +56,8 @@
           "note": "Có thể ngắt nhẹ sau *After lunch*; đọc *picked up the keys* thành một cụm."
         }
       ],
-      "tip": "Thu hai bản của cùng một câu. Chọn một điểm cần sửa, chẳng hạn không thêm nguyên âm sau âm cuối, rồi nghe lại hai bản để so sánh."
+      "tip": "Thu hai bản của cùng một câu. Chọn một điểm cần sửa, chẳng hạn không thêm nguyên âm sau âm cuối, rồi nghe lại hai bản để so sánh.",
+      "easy": "Ngắt nhẹ giữa các ý, không ngắt giữa những từ đi liền nhau như *a cup of coffee*."
     }
   ],
   "quiz": [
@@ -102,5 +105,40 @@
   "related": [
     "articles-plurals",
     "past-simple-regular"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Phát âm IELTS không chấm giọng Anh hay Mỹ mà chấm **dễ hiểu**: giữ **âm cuối**, nhấn **đúng trọng âm**, **ngắt câu theo ý**.",
+      "Thu âm câu trả lời và sửa từng điểm một."
+    ],
+    "faq": [
+      {
+        "q": "Có cần nói giọng bản xứ không?",
+        "a": "Không. Giám khảo chấm mức dễ hiểu và cách dùng các đặc điểm phát âm, không chấm giọng."
+      },
+      {
+        "q": "Lỗi phát âm nào của người Việt ảnh hưởng nhiều nhất?",
+        "a": "Bỏ âm cuối và nhấn sai trọng âm, vì làm người nghe khó nhận ra từ."
+      },
+      {
+        "q": "Nói nhanh có được điểm cao hơn không?",
+        "a": "Không. Nói vừa phải, rõ ràng tốt hơn nói nhanh mà khó hiểu."
+      },
+      {
+        "q": "Luyện phát âm mỗi ngày thế nào?",
+        "a": "Shadowing 8 phút với đoạn ngắn và thu âm để so sánh trước sau."
+      }
+    ],
+    "sources": [
+      {
+        "title": "IELTS Speaking band descriptors (PDF)",
+        "url": "https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf"
+      },
+      {
+        "title": "British Council LearnEnglish – How can I improve my English pronunciation?",
+        "url": "https://learnenglish.britishcouncil.org/level/improve-your-english-level/how-can-i-improve-my-english-pronunciation"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

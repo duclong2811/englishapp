@@ -34,7 +34,8 @@
       },
       "body": [
         "Cả hai bước giúp bạn tìm đúng chỗ. Sau khi tìm được, **đọc kỹ câu đó và câu bên cạnh** để kiểm tra điều kiện, người thực hiện hoặc sự thay đổi."
-      ]
+      ],
+      "easy": "Skimming như nhìn lướt thực đơn để biết quán bán gì; scanning như dò tìm đúng món phở trong thực đơn."
     },
     {
       "heading": "Thử với một đoạn về dịch vụ mượn dụng cụ",
@@ -55,7 +56,8 @@
       "body": [
         "Câu hỏi có thể viết *return deadline*, còn đoạn văn viết *must come back within two days*. Hai cách diễn đạt dẫn tới cùng một thông tin. Tên riêng và con số thường dễ nhìn hơn, nhưng với cụm nghĩa tương đương, hãy đọc quanh từ chỉ hành động."
       ],
-      "tip": "Tự đặt một câu hỏi về ý chính và một câu về chi tiết cho cùng một đoạn, rồi tự chọn cách đọc trước khi tìm đáp án."
+      "tip": "Tự đặt một câu hỏi về ý chính và một câu về chi tiết cho cùng một đoạn, rồi tự chọn cách đọc trước khi tìm đáp án.",
+      "easy": "Câu hỏi viết *return deadline*, bài có thể viết *must come back within two days*. Tìm ý, đừng chỉ tìm đúng chữ."
     }
   ],
   "quiz": [
@@ -100,5 +102,40 @@
       "explain": "Cụm này cho biết hạn phải trả bộ dụng cụ."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "**Skimming** (đọc lướt) để nắm ý chính của đoạn; **scanning** (dò) để tìm nhanh tên, số, từ khóa.",
+      "Tìm được vị trí rồi thì **đọc kỹ câu đó và câu bên cạnh** để kiểm tra điều kiện."
+    ],
+    "faq": [
+      {
+        "q": "Khi nào dùng skimming, khi nào dùng scanning?",
+        "a": "Câu hỏi về ý chính, tiêu đề: skimming. Câu hỏi về tên, số, ngày: scanning."
+      },
+      {
+        "q": "Scanning không thấy từ khóa thì sao?",
+        "a": "Đề hay đổi cách diễn đạt. Tìm từ đồng nghĩa hoặc ý tương đương thay vì đúng chữ."
+      },
+      {
+        "q": "Đọc lướt có hiểu được bài không?",
+        "a": "Đủ để biết mỗi đoạn nói gì, đủ để định vị câu trả lời. Không cần hiểu từng từ."
+      },
+      {
+        "q": "Làm sao luyện đọc nhanh hơn?",
+        "a": "Đọc hằng ngày tài liệu tiếng Anh vừa sức và tập tóm tắt mỗi đoạn trong một câu."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      },
+      {
+        "title": "IELTS.org – IELTS test format",
+        "url": "https://www.ielts.org/en-us/for-test-takers/test-format"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

@@ -30,7 +30,8 @@
             "Nhóm theo khu vực hoặc theo thay đổi, rồi đối chiếu cùng một vị trí giữa hai mốc."
           ]
         ]
-      }
+      },
+      "easy": "Quy trình như công thức nấu ăn: bắt đầu từ nguyên liệu, kết thúc ở món ăn. Bản đồ như so ảnh hai lần chụp cùng một nơi."
     },
     {
       "heading": "Quy trình thử: thu và dùng nước mưa",
@@ -48,7 +49,8 @@
           "vi": "Nước đã lọc được chứa trong bể trước khi được dẫn đến các luống rau.",
           "note": "Dùng bị động khi thao tác và đối tượng được xử lý quan trọng hơn người làm."
         }
-      ]
+      ],
+      "easy": "Mô tả theo đúng thứ tự các bước, dùng từ nối *first, then, finally* như khi chỉ ai nấu một món."
     },
     {
       "heading": "Bản đồ thử: sân của một trung tâm học tập",
@@ -64,14 +66,16 @@
           "en": "The shed in the middle of the yard was enlarged.",
           "vi": "Nhà kho ở giữa sân được mở rộng."
         }
-      ]
+      ],
+      "easy": "So sánh hai bản đồ: cái gì mới xuất hiện, cái gì biến mất, cái gì được chuyển chỗ."
     },
     {
       "heading": "Nâng cao (C1): phân biệt kết quả và suy đoán",
       "body": [
         "*Was replaced by* nêu vật mới thay vị trí của vật cũ. *Was moved to* nói chính vật đó được chuyển chỗ. Nếu bản đồ không cho biết mục đích thay đổi, chỉ mô tả những gì bạn thấy."
       ],
-      "tip": "Đọc lại để kiểm tra mốc thời gian, hướng và quan hệ trước–sau, đồng thời tìm một câu bị động có thể đổi sang chủ động nếu chủ thể thực hiện hành động rõ ràng."
+      "tip": "Đọc lại để kiểm tra mốc thời gian, hướng và quan hệ trước–sau, đồng thời tìm một câu bị động có thể đổi sang chủ động nếu chủ thể thực hiện hành động rõ ràng.",
+      "easy": "Chỉ viết điều bản đồ cho thấy. Không đoán lý do thay đổi nếu đề không nói."
     }
   ],
   "quiz": [
@@ -119,5 +123,40 @@
   "related": [
     "passive-basics",
     "time-clauses"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Quy trình**: tổng quan nêu số bước, bắt đầu và kết thúc; dùng **bị động** (*is collected, is filtered*). **Bản đồ**: tổng quan nêu thay đổi lớn nhất giữa hai thời điểm.",
+      "Viết ít nhất 150 từ, theo thứ tự quy trình hoặc theo khu vực bản đồ."
+    ],
+    "faq": [
+      {
+        "q": "Vì sao quy trình hay dùng bị động?",
+        "a": "Vì người đọc quan tâm việc được làm, không quan tâm ai làm: *The water is filtered.*"
+      },
+      {
+        "q": "Từ nối nào hay dùng cho quy trình?",
+        "a": "*First, then, next, after that, finally, once…*"
+      },
+      {
+        "q": "Bản đồ dùng thì gì?",
+        "a": "Hai mốc quá khứ: quá khứ đơn. Có mốc tương lai (kế hoạch): *will be built*."
+      },
+      {
+        "q": "Replaced by và moved to khác nhau thế nào?",
+        "a": "*was replaced by* = vật mới thay chỗ vật cũ. *was moved to* = chính vật đó chuyển chỗ."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council – IELTS Writing test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/writing"
+      },
+      {
+        "title": "IELTS Writing band descriptors (PDF)",
+        "url": "https://cdn.ielts.org/Guides/ielts-writing-band-descriptors.pdf"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

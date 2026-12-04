@@ -25,7 +25,8 @@
           "vi": "Tôi thường đọc tin tức trên điện thoại. Chuyến xe kế tiếp thường mất mười phút mới đến.",
           "note": "Câu đầu trả lời câu hỏi, câu sau giải thích vì sao bạn có thời gian đọc."
         }
-      ]
+      ],
+      "easy": "Như trò chuyện với người mới quen: trả lời thẳng rồi kể thêm một chút, không cần dài như bài thuyết trình."
     },
     {
       "heading": "Chọn thì theo điều bạn muốn nói",
@@ -54,7 +55,8 @@
           "en": "I used to walk to the station, but now I take the bus.",
           "vi": "Trước đây tôi thường đi bộ đến ga, nhưng giờ tôi đi xe buýt."
         }
-      ]
+      ],
+      "easy": "Nghe kỹ thì trong câu hỏi: *Do you…?* trả lời hiện tại; *Did you…as a child?* trả lời quá khứ."
     },
     {
       "heading": "Nâng cao (B2): tránh đoán nghĩa câu hỏi",
@@ -67,7 +69,8 @@
           "vi": "Bạn có thể nhắc lại câu hỏi được không?"
         }
       ],
-      "tip": "Ghi âm ba câu trả lời về thói quen đi lại, sau đó nghe xem câu đầu của mỗi câu trả lời đã đi thẳng vào ý được hỏi chưa."
+      "tip": "Ghi âm ba câu trả lời về thói quen đi lại, sau đó nghe xem câu đầu của mỗi câu trả lời đã đi thẳng vào ý được hỏi chưa.",
+      "easy": "Hiểu câu hỏi rồi thì trả lời ngay, đừng đoán nghĩa khác. Chưa nghe rõ thì xin nhắc lại một câu ngắn."
     }
   ],
   "quiz": [
@@ -117,5 +120,40 @@
     "frequency-adverbs",
     "past-simple-regular",
     "used-to"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Part 1 hỏi về bản thân, thói quen, sở thích (4–5 phút). Trả lời **trực tiếp** rồi thêm **một lý do hoặc ví dụ**: 2–3 câu là đủ.",
+      "Chọn thì theo câu hỏi: hỏi hiện tại trả lời hiện tại, hỏi quá khứ trả lời quá khứ."
+    ],
+    "faq": [
+      {
+        "q": "Trả lời một câu Yes/No có được không?",
+        "a": "Quá ngắn. Thêm một lý do hoặc ví dụ: *Yes, I do. I usually cook on weekends because…*"
+      },
+      {
+        "q": "Có nên học thuộc câu trả lời không?",
+        "a": "Không nên. Giám khảo nhận ra câu học thuộc; nói tự nhiên dù đơn giản vẫn tốt hơn."
+      },
+      {
+        "q": "Không hiểu câu hỏi thì sao?",
+        "a": "Được hỏi lại: *Sorry, could you repeat the question?*"
+      },
+      {
+        "q": "Nói sai thì có sửa không?",
+        "a": "Có thể tự sửa nhanh rồi nói tiếp. Tự sửa cho thấy bạn kiểm soát được ngôn ngữ."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council – IELTS Speaking test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/speaking"
+      },
+      {
+        "title": "IELTS Speaking band descriptors (PDF)",
+        "url": "https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

@@ -18,7 +18,8 @@
       "points": [
         "Ghi một cụm trả lời câu **đoạn này nói gì về chủ đề?** Tên chủ đề một mình thường quá rộng.",
         "Để ý câu sau *but* hoặc *however*. Đoạn có thể mở bằng bối cảnh rồi chuyển sang ý chính."
-      ]
+      ],
+      "easy": "Tiêu đề như tên một chương truyện: phải nói được cả chương nói về gì, không chỉ một nhân vật xuất hiện trong đó."
     },
     {
       "heading": "Hai đoạn thử về một xưởng sửa đồ",
@@ -62,7 +63,8 @@
       "body": [
         "Tiêu đề về đèn và đài quá hẹp vì hai món chỉ minh họa ai bắt đầu đến và mang gì theo. Tiêu đề kiểu *Changes at a community service* (Những thay đổi ở một dịch vụ cộng đồng) quá rộng vì có thể gán cho cả hai đoạn."
       ],
-      "tip": "Với hai tiêu đề còn phân vân, chỉ ra câu nào trong đoạn giải thích hoặc minh họa từng tiêu đề, rồi chọn tiêu đề bao quát được nhiều ý liên quan nhất."
+      "tip": "Với hai tiêu đề còn phân vân, chỉ ra câu nào trong đoạn giải thích hoặc minh họa từng tiêu đề, rồi chọn tiêu đề bao quát được nhiều ý liên quan nhất.",
+      "easy": "Tiêu đề quá hẹp chỉ nói một ví dụ; quá rộng thì hợp với nhiều đoạn. Chọn tiêu đề vừa khít với đoạn đang đọc."
     }
   ],
   "quiz": [
@@ -109,5 +111,40 @@
       "explain": "Từ trùng có thể chỉ nằm trong một chi tiết phụ."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "Dạng **chọn tiêu đề**: tiêu đề đúng phải nói được **ý chính của cả đoạn**, không chỉ một ví dụ hay một chi tiết.",
+      "Tóm mỗi đoạn bằng một câu ngắn của mình trước, rồi mới so với danh sách tiêu đề."
+    ],
+    "faq": [
+      {
+        "q": "Có nên đọc hết đoạn không?",
+        "a": "Đọc câu đầu, câu cuối và lướt phần giữa để nắm ý chính; đọc kỹ khi còn phân vân."
+      },
+      {
+        "q": "Tiêu đề có từ trùng với đoạn có phải đáp án không?",
+        "a": "Không chắc. Tiêu đề có từ trùng nhưng chỉ nói một chi tiết thường là bẫy."
+      },
+      {
+        "q": "Có tiêu đề thừa không?",
+        "a": "Có, danh sách thường nhiều hơn số đoạn. Đừng cố dùng hết."
+      },
+      {
+        "q": "Nên làm dạng này trước hay sau?",
+        "a": "Nhiều người làm trước vì giúp hiểu cấu trúc cả bài, sau đó làm câu hỏi chi tiết nhanh hơn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      },
+      {
+        "title": "IELTS.org – Academic test format in detail",
+        "url": "https://ielts.org/organisations/ielts-for-organisations/test-types/ielts-academic-test/academic-test-format-in-detail"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }
