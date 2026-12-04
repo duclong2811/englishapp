@@ -39,14 +39,14 @@
     {
       "part": "Tính từ ngắn",
       "heading": "Tính từ một âm tiết: thêm -er",
-      "rule": "Tính từ **ngắn** (một âm tiết) → **thêm -er** + **than**.",
+      "rule": "Để dùng {{so-sanh-hon}} với nhiều {{tinh-tu|tính từ}} ngắn, thêm **-er**, rồi dùng **than** nếu nêu thứ được so: *bigger than*.",
       "formula": [
         {
           "text": "A + be + [adj-er] + than + B"
         }
       ],
       "body": [
-        "Tính từ hai âm tiết tận cùng -y (easy, happy, busy) cũng theo cách này: đổi y thành i rồi thêm -er."
+        "*My new flat is bigger than the old one* so hai căn hộ. *Big* gấp đôi *g* thành *bigger*; *easy* đổi *y* thành *i* rồi thêm *-er*: *easier*."
       ],
       "table": {
         "head": [
@@ -98,20 +98,20 @@
         ],
         "answer": 0,
         "explain": "Hot: 1 nguyên âm + 1 phụ âm → gấp đôi t: hotter."
-      }
+      },
+      "easy": "Đặt hai chiếc cặp cạnh nhau. Cặp này to hơn thì nói *This bag is bigger than that one*."
     },
     {
       "part": "Tính từ dài",
       "heading": "Tính từ dài: more + tính từ",
-      "rule": "Tính từ **dài** (hai âm tiết trở lên, không tận cùng -y) → **more + tính từ + than**.",
+      "rule": "Với hầu hết tính từ từ hai âm trở lên không kết thúc bằng **-y**, đặt **more** ở trước: *more expensive than*.",
       "formula": [
         {
           "text": "A + be + [more] + adj + than + B"
         }
       ],
       "body": [
-        "Không thêm -er cho tính từ dài, và không dùng cả *more* lẫn *-er* trong một từ.",
-        "Ngược lại của more là **less**: *less expensive* = ít đắt hơn, rẻ hơn."
+        "*This chair is more comfortable than that one* có *more* trước từ tả cái ghế. Một số từ hai âm có hai cách so sánh; hãy học theo từng từ thay vì ép một quy tắc cho tất cả."
       ],
       "examples": [
         {
@@ -138,13 +138,16 @@
         ],
         "answer": 0,
         "explain": "Interesting dài → more interesting."
-      }
+      },
+      "easy": "Bạn so giá xe buýt và taxi: *A taxi is more expensive than the bus*. Với *expensive*, thêm *more* ở trước."
     },
     {
       "part": "Đặc biệt",
       "heading": "Dạng bất quy tắc: better, worse, further",
-      "rule": "**good → better**, **bad → worse**, **far → further / farther**. Không dùng *more good*, *badder*.",
-      "body": [],
+      "rule": "Một số dạng cần nhớ riêng: **good → better**, **bad → worse**, **far → farther / further**.",
+      "body": [
+        "*Your English is better than mine* dùng *better* từ *good*. *Worse* từ *bad*. Với khoảng cách, có thể gặp *farther* hoặc *further*."
+      ],
       "table": {
         "head": [
           "Tính từ",
@@ -191,15 +194,15 @@
         ],
         "answer": 0,
         "explain": "Good → better."
-      }
+      },
+      "easy": "Hôm nay bạn làm bài tốt hơn hôm qua: *Today is better than yesterday*. Không nói *more good*."
     },
     {
       "part": "Nhấn mạnh",
       "heading": "Much, a bit + so sánh hơn",
-      "rule": "Nhấn mạnh **hơn nhiều**: **much / a lot** + so sánh hơn. **Hơn một chút**: **a bit / a little**.",
+      "rule": "Để nói mức chênh lệch, đặt **much / a lot** hoặc **a bit / a little** trước dạng so sánh hơn: *much faster*, *a bit cheaper*.",
       "body": [
-        "Không dùng *very* trước so sánh hơn: nói *much bigger*, không nói *very bigger*.",
-        "Sau than, khi nói thường dùng tân ngữ: *taller than me*. Trang trọng hơn: *taller than I am*."
+        "*Flying is much faster than taking the train* nhấn chênh lệch lớn. *This dress is a bit cheaper online* nói chênh lệch nhỏ."
       ],
       "examples": [
         {
@@ -226,7 +229,8 @@
         ],
         "answer": 0,
         "explain": "Không dùng very trước so sánh hơn → much better."
-      }
+      },
+      "easy": "Xe này nhanh hơn nhiều: *much faster*. Áo kia rẻ hơn một chút: *a bit cheaper*."
     }
   ],
   "mistakes": [
@@ -421,5 +425,40 @@
       ],
       "explain": "Hard → harder; difficult → more difficult."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "So sánh **hai** thứ: tính từ ngắn thường thêm **-er + than** (*bigger than*); tính từ dài thường dùng **more + tính từ + than** (*more expensive than*).",
+      "Nhớ các dạng riêng: *good → better*, *bad → worse*. Muốn nói “hơn nhiều”, thêm *much*: *much better*."
+    ],
+    "faq": [
+      {
+        "q": "Nói more bigger có được không?",
+        "a": "Không. *Big* đã đổi thành *bigger*, nên nói *bigger than*, không thêm *more*."
+      },
+      {
+        "q": "Tại sao easy thành easier?",
+        "a": "*Easy* kết thúc bằng *-y*: đổi *y* thành *i* rồi thêm *-er* → *easier*."
+      },
+      {
+        "q": "Farther hay further để nói xa hơn?",
+        "a": "Với khoảng cách, cả *farther* và *further* đều dùng được: *The park is farther/further away*."
+      },
+      {
+        "q": "A bit cheaper nghĩa là gì?",
+        "a": "Rẻ hơn một chút. *A bit* cho biết mức chênh lệch nhỏ: *This bag is a bit cheaper*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Comparative adjectives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/comparative-adjectives"
+      },
+      {
+        "title": "British Council LearnEnglish – Comparative and superlative adjectives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

@@ -39,14 +39,14 @@
     {
       "part": "Bằng nhau",
       "heading": "As + tính từ + as",
-      "rule": "Hai bên **bằng nhau** → **as + tính từ (nguyên dạng) + as**.",
+      "rule": "Dùng **as + tính từ nguyên dạng + as** để nói hai thứ ngang nhau về một điểm; {{tinh-tu|tính từ}} ở giữa giữ nguyên: *as tall as*.",
       "formula": [
         {
           "text": "A + be + [as] + adj + [as] + B"
         }
       ],
       "body": [
-        "Giữa hai chữ as là tính từ **nguyên dạng**, không thêm -er, không dùng more."
+        "*My son is as tall as me now* nói hai người cao ngang nhau. Giữ *tall* nguyên dạng, không đổi thành *taller*."
       ],
       "examples": [
         {
@@ -73,14 +73,15 @@
         ],
         "answer": 0,
         "explain": "Giữa as… as dùng nguyên dạng: pretty."
-      }
+      },
+      "easy": "Hai chiếc bàn cao bằng nhau: *This table is as tall as that one*. Từ *tall* nằm giữa hai chữ *as*."
     },
     {
       "part": "Kém hơn",
       "heading": "Not as … as: không bằng",
-      "rule": "**not as + tính từ + as** = không… bằng (A kém hơn B).",
+      "rule": "Dùng **not as + tính từ nguyên dạng + as** để nói một thứ không bằng thứ kia: *not as fast as*.",
       "body": [
-        "*The bus isn't as fast as the train* = xe buýt không nhanh bằng tàu = tàu nhanh hơn. Đây là cách nói nhẹ nhàng, lịch sự hơn so sánh hơn."
+        "*My English isn’t as good as yours* so trình độ hai người. *Not as good as* nghĩa là không tốt bằng, không cần đổi *good* thành *better*."
       ],
       "examples": [
         {
@@ -107,13 +108,16 @@
         ],
         "answer": 0,
         "explain": "Not as + tính từ + as."
-      }
+      },
+      "easy": "Xe buýt chạy chậm hơn tàu: *The bus isn’t as fast as the train*. Nghĩa là xe buýt không nhanh bằng tàu."
     },
     {
       "part": "Giống, khác",
       "heading": "The same as, similar to, different from",
-      "rule": "**the same as** = giống hệt; **similar to** = gần giống; **different from** = khác với.",
-      "body": [],
+      "rule": "**The same as** nghĩa là giống nhau; **similar to** là gần giống; **different from** là khác.",
+      "body": [
+        "*Your phone is the same as mine* nói hai điện thoại giống nhau về kiểu đang so. *Similar to* là gần giống, còn *different from* nêu điểm khác."
+      ],
       "examples": [
         {
           "en": "Your phone is [[the same as]] mine.",
@@ -140,7 +144,8 @@
         ],
         "answer": 0,
         "explain": "The same as."
-      }
+      },
+      "easy": "Hai bạn dùng cùng một kiểu điện thoại: *Your phone is the same as mine*. Nếu chỉ trông gần giống, nói *similar to*."
     }
   ],
   "mistakes": [
@@ -334,5 +339,36 @@
       ],
       "explain": "Not as good as."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Hai thứ **bằng nhau** về một điểm: **as + tính từ + as** (*as tall as*). Một thứ **không bằng**: **not as + tính từ + as** (*not as tall as*).",
+      "**The same as** nghĩa là giống nhau: *Your phone is the same as mine*. **Different from** nghĩa là khác: *My phone is different from yours*."
+    ],
+    "faq": [
+      {
+        "q": "Có nói as taller as không?",
+        "a": "Không. Giữa hai chữ *as*, dùng tính từ nguyên dạng: *as tall as*."
+      },
+      {
+        "q": "Not as fast as nghĩa là gì?",
+        "a": "Không nhanh bằng. *The bus isn’t as fast as the train* nghĩa là xe buýt chậm hơn tàu."
+      },
+      {
+        "q": "The same as và similar to khác nhau thế nào?",
+        "a": "*The same as* nói giống nhau về điều đang xét; *similar to* nói gần giống nhưng vẫn có thể khác."
+      },
+      {
+        "q": "Nói khác với dùng different than được không?",
+        "a": "Bài này dùng mẫu dễ nhớ *different from*: *This bag is different from mine*. Trong tiếng Anh Mỹ cũng có thể gặp *different than* ở một số câu."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Using as and like",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/using-as-like"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

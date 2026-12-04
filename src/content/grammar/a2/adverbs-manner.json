@@ -39,9 +39,9 @@
     {
       "part": "Cấu tạo",
       "heading": "Tính từ + -ly",
-      "rule": "Trạng từ cách thức thường = **tính từ + -ly**. Tính từ tả **người, vật**; trạng từ tả **cách làm**.",
+      "rule": "{{tinh-tu|Tính từ}} tả người hoặc vật (*careful*); {{trang-tu|trạng từ}} tả cách làm việc, thường thêm **-ly** (*carefully*).",
       "body": [
-        "Tính từ đứng trước danh từ hoặc sau be: *a careful driver, she is careful*. Trạng từ đi với **động từ**: *she drives carefully*."
+        "*She’s a careful driver* tả người lái xe. *She drives carefully* tả cách lái. Với *easy*, đổi *y* thành *i*: *easily*."
       ],
       "table": {
         "head": [
@@ -92,14 +92,15 @@
         ],
         "answer": 0,
         "explain": "Tả cách nói (động từ speaks) → trạng từ fluently."
-      }
+      },
+      "easy": "Bạn lái xe cẩn thận: *You drive carefully*. Từ *carefully* nói cách bạn lái, không phải nói bạn là người thế nào."
     },
     {
       "part": "Bất quy tắc",
       "heading": "Well, fast, hard, late, early",
-      "rule": "**good → well**. **fast, hard, late, early** giữ nguyên, không thêm -ly.",
+      "rule": "Một số từ không theo mẫu **-ly**: **good → well**; **fast, hard, late, early** giữ nguyên khi tả cách làm.",
       "body": [
-        "Cẩn thận: **hardly** nghĩa là *hầu như không*, **lately** nghĩa là *gần đây*. Chúng không phải trạng từ của hard và late."
+        "*She sings well* dùng *well*, không dùng *good* sau *sings* để tả cách hát. *Hardly* không có nghĩa “chăm chỉ”; nó thường là “hầu như không”."
       ],
       "table": {
         "head": [
@@ -154,12 +155,13 @@
         ],
         "answer": 0,
         "explain": "Tả cách nấu → well."
-      }
+      },
+      "easy": "Bạn hát hay: *You sing well*. Bạn làm việc chăm: *You work hard*. Không thêm *-ly* vào *hard* theo nghĩa này."
     },
     {
       "part": "Vị trí",
       "heading": "Vị trí trạng từ",
-      "rule": "Trạng từ cách thức thường đứng **sau động từ** hoặc **sau tân ngữ**, không đứng giữa động từ và tân ngữ.",
+      "rule": "Trạng từ tả cách làm thường đứng sau {{dong-tu|động từ}} hoặc sau {{tan-ngu|người/vật chịu tác động}}: *She sings well*, *She reads the book carefully*.",
       "formula": [
         {
           "text": "S + V + [adv]"
@@ -172,7 +174,9 @@
           "text": "S + V + [adv] + tân ngữ"
         }
       ],
-      "body": [],
+      "body": [
+        "*She speaks English well* đặt *well* sau *English*. Nếu không có vật theo sau, *She sings well* đặt *well* sau việc làm."
+      ],
       "examples": [
         {
           "en": "She speaks English [[well]].",
@@ -193,13 +197,16 @@
         ],
         "answer": 0,
         "explain": "Trạng từ sau tân ngữ."
-      }
+      },
+      "easy": "Bạn đọc sách cẩn thận: *Read the book carefully*. Đặt *carefully* sau *the book*, đừng chen vào giữa *read* và *the book*."
     },
     {
       "part": "So sánh",
       "heading": "So sánh trạng từ",
-      "rule": "Trạng từ -ly → **more** + trạng từ. **well → better**, **fast → faster**, **hard → harder**.",
-      "body": [],
+      "rule": "Khi so cách làm, trạng từ **-ly** thường dùng **more** (*more slowly*); **well → better**, **fast → faster**, **hard → harder**.",
+      "body": [
+        "*Could you speak more slowly?* dùng *more* với *slowly*. *She runs faster than me* dùng *faster*, không nói *more fast*."
+      ],
       "examples": [
         {
           "en": "Could you speak [[more slowly]], please?",
@@ -225,7 +232,8 @@
         ],
         "answer": 0,
         "explain": "Trạng từ -ly → more carefully."
-      }
+      },
+      "easy": "Bạn muốn người khác nói chậm hơn: *Please speak more slowly*. Muốn nói chạy nhanh hơn: *She runs faster*."
     }
   ],
   "mistakes": [
@@ -409,5 +417,36 @@
       ],
       "explain": "Fast → faster."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nói **làm thế nào** thường thêm **-ly**: *careful → carefully*, *She drives carefully*.",
+      "Các dạng cần nhớ riêng: *good → well* (*She sings well*); *fast* và *hard* giữ nguyên (*run fast, work hard*)."
+    ],
+    "faq": [
+      {
+        "q": "Nói She sings good có đúng không?",
+        "a": "Để tả cách hát, nói *She sings well*. *Good* tả người hoặc vật: *She is a good singer*."
+      },
+      {
+        "q": "Hardly có nghĩa là chăm chỉ không?",
+        "a": "Không. *Work hard* là làm việc chăm chỉ; *hardly* thường mang nghĩa “hầu như không”."
+      },
+      {
+        "q": "Đặt carefully ở đâu khi có the book?",
+        "a": "Sau cả cụm *the book*: *Read the book carefully*. Không đặt giữa *read* và *the book*."
+      },
+      {
+        "q": "More slowly hay slowlier?",
+        "a": "Dùng *more slowly*: *Could you speak more slowly?*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Adverbials of manner",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/adverbials-manner"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
