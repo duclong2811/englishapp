@@ -43,7 +43,8 @@
             "Các ý lớn và ví dụ minh họa"
           ]
         ]
-      }
+      },
+      "easy": "Bốn đoạn nghe từ dễ đến khó: hai đoạn đầu chuyện đời thường, hai đoạn sau chuyện học hành. Mỗi đoạn chỉ phát một lần."
     },
     {
       "heading": "Đọc câu hỏi trước khi nghe",
@@ -51,7 +52,8 @@
         "Đọc **hướng dẫn của nhóm câu** để biết phải chọn đáp án hay điền từ.",
         "Khoanh dấu hiệu giúp nhận ra thông tin, chẳng hạn tên phòng hoặc cụm *meeting time*. Với câu điền từ, đoán trước chỗ trống cần một giờ, một nơi hay một đồ vật.",
         "Đọc cả cụm quanh chỗ trống. Người nói có thể dùng cách diễn đạt khác với từ trên đề."
-      ]
+      ],
+      "easy": "Đọc câu hỏi trước giống xem bản đồ trước khi đi: bạn biết mình cần tìm số nhà hay tên đường."
     },
     {
       "heading": "Theo dõi thông tin được sửa",
@@ -64,7 +66,8 @@
       ],
       "body": [
         "Khi nghe *but* hoặc *actually*, đừng vội chốt số vừa nghe. Nghe thêm để xác định người nói đang sửa số cũ hay chỉ bổ sung một chi tiết khác."
-      ]
+      ],
+      "easy": "Khi nghe *but* hay *actually*, người nói có thể đang sửa số vừa nói. Chờ nghe hết rồi mới ghi."
     },
     {
       "heading": "Tập cách bắt lại nhịp",
@@ -72,7 +75,8 @@
         "Nếu lỡ một câu, đánh dấu rồi chuyển mắt sang câu kế tiếp để nhận ra tín hiệu mới.",
         "Sau lượt luyện, nghe lại đoạn quanh câu sai và ghi nguyên nhân cụ thể: chưa nhận ra âm, chốt quá sớm hay đọc sót hướng dẫn."
       ],
-      "tip": "Khi tự luyện, thử nhờ bạn đọc ví dụ một lần trong lúc bạn che phần chữ. Mở lại lời thoại sau khi đã ghi đáp án."
+      "tip": "Khi tự luyện, thử nhờ bạn đọc ví dụ một lần trong lúc bạn che phần chữ. Mở lại lời thoại sau khi đã ghi đáp án.",
+      "easy": "Lỡ một câu như lỡ một chuyến xe buýt: đừng đứng nhìn theo, hãy chờ chuyến sau, tức là câu tiếp theo."
     }
   ],
   "quiz": [
@@ -117,5 +121,40 @@
       "explain": "Ghi chú này chỉ ra chính xác chỗ bạn cần nghe lại."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "IELTS Listening có **4 phần, 40 câu**, khoảng 30 phút, mỗi đoạn **chỉ nghe một lần**.",
+      "Đọc trước câu hỏi, chú ý từ như *but, actually* vì người nói hay sửa thông tin; lỡ một câu thì bỏ qua, theo câu tiếp."
+    ],
+    "faq": [
+      {
+        "q": "Có được nghe lại không?",
+        "a": "Không. Mỗi đoạn chỉ phát một lần, nên đọc trước câu hỏi là rất quan trọng."
+      },
+      {
+        "q": "Phần nào khó nhất?",
+        "a": "Thường là phần 4: một người nói về chủ đề học thuật, không có hội thoại để đoán."
+      },
+      {
+        "q": "Viết sai chính tả có bị trừ điểm không?",
+        "a": "Có. Đáp án sai chính tả bị tính là sai, nên luyện viết đúng tên, số, ngày tháng."
+      },
+      {
+        "q": "Lỡ mất một câu thì làm sao?",
+        "a": "Đừng cố nhớ lại. Đánh dấu, chuyển ngay sang câu tiếp, cuối giờ đoán nếu cần."
+      }
+    ],
+    "sources": [
+      {
+        "title": "IELTS.org – IELTS test format",
+        "url": "https://www.ielts.org/en-us/for-test-takers/test-format"
+      },
+      {
+        "title": "IELTS.org – Academic test format in detail",
+        "url": "https://ielts.org/organisations/ielts-for-organisations/test-types/ielts-academic-test/academic-test-format-in-detail"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

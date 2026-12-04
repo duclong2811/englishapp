@@ -39,7 +39,8 @@
             "Kiểm tra ô trống, số thứ tự và các câu đã đánh dấu."
           ]
         ]
-      }
+      },
+      "easy": "Chia 60 phút như chia ba chặng đường, mỗi chặng có mốc giờ. Đến mốc mà chưa xong thì bước sang chặng sau."
     },
     {
       "heading": "Đặt điểm dừng cho câu khó",
@@ -51,14 +52,16 @@
           "en": "Check the paragraph about weekend opening hours.",
           "vi": "Kiểm tra đoạn nói về giờ mở cửa cuối tuần."
         }
-      ]
+      ],
+      "easy": "Kẹt ở một câu quá lâu giống đứng chờ đèn đỏ hỏng. Đánh dấu và đi tiếp, cuối giờ quay lại."
     },
     {
       "heading": "Nâng cao (C1) — đổi lịch theo lỗi thực tế",
       "body": [
         "Sau hai bài luyện cùng dạng, ghi **số câu để trắng** và **chỗ bạn mất nhiều thời gian nhất**. Nếu một phần cứ vượt mốc nhưng bạn vẫn sai vì đọc lướt qua điều kiện, thử đổi bước đọc quanh bằng chứng trước khi tăng thời lượng."
       ],
-      "tip": "Ba phút cuối, kiểm tra câu bỏ trống và lệnh đề như số từ cho phép trước khi đọc lại những câu bạn đã chắc."
+      "tip": "Ba phút cuối, kiểm tra câu bỏ trống và lệnh đề như số từ cho phép trước khi đọc lại những câu bạn đã chắc.",
+      "easy": "Sau vài bài luyện, xem mình hay mất thời gian ở dạng nào và chỉnh lịch cho hợp."
     }
   ],
   "quiz": [
@@ -103,5 +106,40 @@
       "explain": "Đọc quanh bằng chứng xử lý đúng lỗi khiến bạn phải dò lại."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "Reading có **60 phút** cho 3 bài đọc. Thử chia khoảng **18–19–20 phút** và để **3 phút cuối** kiểm tra.",
+      "Câu khó quá khoảng một phút thì đánh dấu, đi tiếp, quay lại sau."
+    ],
+    "faq": [
+      {
+        "q": "Có thời gian chép đáp án không?",
+        "a": "Bài giấy không có thêm thời gian như Listening. Ghi đáp án vào phiếu ngay khi làm."
+      },
+      {
+        "q": "Nên làm bài đọc theo thứ tự không?",
+        "a": "Thường làm theo thứ tự vì bài sau khó hơn. Bị kẹt ở một bài thì chuyển sang bài kế."
+      },
+      {
+        "q": "Có nên để trống không?",
+        "a": "Không. Không bị trừ điểm khi sai, nên đoán vẫn hơn để trống."
+      },
+      {
+        "q": "Làm sao biết mình chậm ở đâu?",
+        "a": "Luyện với đồng hồ, ghi thời gian từng bài và từng dạng câu hỏi."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      },
+      {
+        "title": "IELTS.org – IELTS test format",
+        "url": "https://www.ielts.org/en-us/for-test-takers/test-format"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

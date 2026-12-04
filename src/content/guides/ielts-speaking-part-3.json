@@ -20,7 +20,8 @@
           "en": "Why might some neighborhoods share tools rather than have each household buy its own?",
           "vi": "Vì sao một số khu dân cư có thể dùng chung dụng cụ thay vì mỗi nhà tự mua?"
         }
-      ]
+      ],
+      "easy": "Từ chuyện của bạn chuyển sang chuyện của mọi người: không hỏi bạn thích gì nữa mà hỏi mọi người thường thế nào, vì sao."
     },
     {
       "heading": "Nối nhận định, lý do và ví dụ",
@@ -34,7 +35,8 @@
         "**Nhận định** nêu lợi ích trực tiếp, ở đây là tiết kiệm tiền.",
         "**Lý do** giải thích điều kiện tạo ra lợi ích, ở đây là ít dùng.",
         "**Ví dụ** cụ thể hóa chính điều kiện đó, thay vì mở sang một lợi ích mới."
-      ]
+      ],
+      "easy": "Ba bước như xây nhà: nhận định là móng, lý do là tường, ví dụ là mái. Thiếu bước nào câu trả lời cũng yếu."
     },
     {
       "heading": "Nâng cao (C1): nói rõ khi nào lập luận đổi",
@@ -52,7 +54,8 @@
       "body": [
         "Dùng *may* hoặc *tend to* khi bạn chỉ nêu một xu hướng. Chỉ thêm ngoại lệ nếu ngoại lệ ấy giúp người nghe hiểu **giới hạn của nhận định**."
       ],
-      "tip": "Luyện cùng một câu hỏi hai lượt. Lượt đầu nêu lý do và ví dụ. Lượt sau thêm đúng một trường hợp mà nhận định không còn phù hợp."
+      "tip": "Luyện cùng một câu hỏi hai lượt. Lượt đầu nêu lý do và ví dụ. Lượt sau thêm đúng một trường hợp mà nhận định không còn phù hợp.",
+      "easy": "Nói rõ khi nào ý kiến của bạn không còn đúng nữa, ví dụ *in big cities* hay *for older people*, nghe chín chắn hơn."
     }
   ],
   "quiz": [
@@ -101,5 +104,40 @@
     "second-conditional",
     "linking-contrast",
     "hedging"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Part 3 hỏi câu **rộng, trừu tượng** liên quan Part 2. Trả lời theo khung: **nhận định → lý do → ví dụ**, có thể thêm giới hạn.",
+      "Dùng *tend to, may, generally* khi nói xu hướng chung."
+    ],
+    "faq": [
+      {
+        "q": "Part 3 khác Part 1 thế nào?",
+        "a": "Part 1 hỏi về bạn; Part 3 hỏi về xã hội, mọi người nói chung, cần giải thích và so sánh."
+      },
+      {
+        "q": "Không có ý kiến thì sao?",
+        "a": "Nói ý kiến đơn giản rồi giải thích. Giám khảo chấm cách lập luận bằng tiếng Anh, không chấm đúng sai."
+      },
+      {
+        "q": "Trả lời bao lâu là đủ?",
+        "a": "Khoảng 3–5 câu cho mỗi câu hỏi: nhận định, lý do, ví dụ, có thể thêm ngoại lệ."
+      },
+      {
+        "q": "Có nên dùng từ khó không?",
+        "a": "Dùng từ bạn chắc nghĩa. Từ khó dùng sai bị trừ điểm hơn từ đơn giản dùng đúng."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council – IELTS Speaking test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/speaking"
+      },
+      {
+        "title": "IELTS Speaking band descriptors (PDF)",
+        "url": "https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

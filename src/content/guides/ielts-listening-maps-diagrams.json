@@ -14,7 +14,8 @@
       "heading": "Chọn điểm bám trước khi nghe",
       "body": [
         "Dạng nghe điền nhãn có thể dùng bản đồ, mặt bằng hoặc sơ đồ. Đọc yêu cầu và danh sách đáp án. Trên bản đồ, tìm **điểm xuất phát** và các mốc cố định. Trên sơ đồ, nhìn hướng của mũi tên và tên các bộ phận đã biết."
-      ]
+      ],
+      "easy": "Như khi có người chỉ đường: phải biết mình đang đứng ở đâu trước, rồi mới theo được *rẽ trái, đi thẳng*."
     },
     {
       "heading": "Bản đồ thử của một nhà văn hóa",
@@ -54,7 +55,8 @@
           "en": "The music room is opposite the art room.",
           "vi": "Phòng nhạc đối diện phòng mỹ thuật."
         }
-      ]
+      ],
+      "easy": "Đặt ngón tay lên bản đồ và di chuyển theo lời người nói. Tay đi đến đâu, mắt nhìn đáp án ở đó."
     },
     {
       "heading": "Sơ đồ thử và cách lấy lại vị trí",
@@ -67,7 +69,8 @@
           "vi": "Chìa khóa dự phòng nằm ngay phía trên khay xanh. Cái khay ở giữa."
         }
       ],
-      "tip": "Nhờ bạn đọc câu tiếng Anh một lần khi bạn che lời thoại. Nếu lạc hướng, tìm lại một mốc có tên rồi mới tiếp tục."
+      "tip": "Nhờ bạn đọc câu tiếng Anh một lần khi bạn che lời thoại. Nếu lạc hướng, tìm lại một mốc có tên rồi mới tiếp tục.",
+      "easy": "Với sơ đồ, nhớ thứ tự trên, giữa, dưới. Nếu lạc, nghe tên bộ phận tiếp theo để tìm lại vị trí."
     }
   ],
   "quiz": [
@@ -116,5 +119,40 @@
   ],
   "related": [
     "prepositions-place"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dạng **bản đồ, sơ đồ**: tìm **điểm xuất phát** trước, rồi bám theo hướng người nói di chuyển (*turn left, opposite, next to*).",
+      "Học chắc từ chỉ vị trí và hướng trước khi luyện."
+    ],
+    "faq": [
+      {
+        "q": "Cần học những từ nào?",
+        "a": "*opposite, next to, between, behind, in front of, on the left/right, at the end of, north/south*."
+      },
+      {
+        "q": "Bị lạc hướng thì làm sao?",
+        "a": "Quay về điểm mốc gần nhất người nói vừa nhắc, rồi đi tiếp từ đó."
+      },
+      {
+        "q": "Bản đồ có la bàn thì sao?",
+        "a": "Chú ý *north, south, east, west*; người nói có thể dùng hướng thay cho trái phải."
+      },
+      {
+        "q": "Sơ đồ máy móc có khó không?",
+        "a": "Học từ chỉ vị trí như *top, bottom, inside, attached to* và nghe theo thứ tự từng bộ phận."
+      }
+    ],
+    "sources": [
+      {
+        "title": "IELTS.org – IELTS test format",
+        "url": "https://www.ielts.org/en-us/for-test-takers/test-format"
+      },
+      {
+        "title": "IELTS.org – Academic test format in detail",
+        "url": "https://ielts.org/organisations/ielts-for-organisations/test-types/ielts-academic-test/academic-test-format-in-detail"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

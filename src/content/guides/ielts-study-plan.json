@@ -25,7 +25,8 @@
           "en": "I found the right sentence but missed the word ‘before’.",
           "vi": "Tôi tìm đúng câu nhưng bỏ sót từ ‘trước’."
         }
-      ]
+      ],
+      "easy": "Đổi nhận xét chung như «đọc chậm» thành lỗi cụ thể như «hay mất thời gian ở dạng True/False/Not Given»."
     },
     {
       "heading": "Xếp lịch mẫu cho tuần bận",
@@ -60,14 +61,16 @@
             "Đối chiếu nguyên nhân sai với buổi trước"
           ]
         ]
-      }
+      },
+      "easy": "Lịch mẫu chỉ để tham khảo. Thay số buổi, thời lượng cho hợp với giờ rảnh của bạn."
     },
     {
       "heading": "Nâng cao (C1): kiểm tra khả năng áp dụng",
       "body": [
         "Chọn bài **chưa làm** để kiểm tra. Nếu bạn chỉ làm đúng ở bài cũ, có thể bạn nhớ đáp án; nếu dùng được cách làm ở bài mới, hãy giữ cách đó và chuyển dần sang lỗi khác."
       ],
-      "tip": "Sau mỗi tuần, giữ lại một thói quen hiệu quả và đổi một việc chưa giúp bạn sửa lỗi, rồi tiếp tục theo dõi lỗi ấy ở tuần sau."
+      "tip": "Sau mỗi tuần, giữ lại một thói quen hiệu quả và đổi một việc chưa giúp bạn sửa lỗi, rồi tiếp tục theo dõi lỗi ấy ở tuần sau.",
+      "easy": "Kiểm tra bằng bài chưa làm. Làm đúng bài mới mới chứng tỏ bạn đã dùng được cách làm."
     }
   ],
   "quiz": [
@@ -112,5 +115,40 @@
       "explain": "Lịch ngắn với một mục tiêu rõ giúp bạn biết mình đã sửa được gì."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "Làm một bài kiểm tra ngắn từng kỹ năng, ghi **một lỗi cụ thể** có thể sửa, rồi xếp lịch luyện vừa sức theo lỗi đó.",
+      "Sau 2–3 tuần, kiểm tra lại bằng **bài mới chưa làm** để biết cách luyện có hiệu quả không."
+    ],
+    "faq": [
+      {
+        "q": "Nên ôn IELTS bao lâu?",
+        "a": "Tùy khoảng cách giữa điểm hiện tại và mục tiêu. Tăng 0,5 band thường cần vài tuần đến vài tháng luyện đều."
+      },
+      {
+        "q": "Bận đi làm thì xếp lịch thế nào?",
+        "a": "3–4 buổi ngắn mỗi tuần, mỗi buổi tập một kỹ năng, cuối tuần làm một bài dài."
+      },
+      {
+        "q": "Có nên làm nhiều đề thi thử không?",
+        "a": "Làm đề để kiểm tra, nhưng phần lớn thời gian nên dành để luyện chỗ yếu."
+      },
+      {
+        "q": "Vì sao phải kiểm tra bằng bài mới?",
+        "a": "Làm lại bài cũ có thể đúng vì nhớ đáp án. Bài mới cho biết bạn thật sự tiến bộ."
+      }
+    ],
+    "sources": [
+      {
+        "title": "IELTS.org – IELTS test format",
+        "url": "https://www.ielts.org/en-us/for-test-takers/test-format"
+      },
+      {
+        "title": "IELTS.org – How IELTS is scored",
+        "url": "https://www.ielts.org/en-us/for-test-takers/how-ielts-is-scored"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

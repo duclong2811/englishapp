@@ -14,7 +14,8 @@
       "heading": "Giữ phần không được đổi",
       "body": [
         "*Paraphrase* là nói lại **cùng một ý** bằng cách khác. Gạch dưới ai làm gì, lúc nào, số lượng và mức độ chắc chắn trước khi đổi từ. Có thể đổi dạng câu hoặc dùng cụm gần nghĩa, miễn là phần cốt lõi vẫn giữ nguyên."
-      ]
+      ],
+      "easy": "Trước khi viết lại, gạch dưới những thứ không được đổi: ai, làm gì, khi nào, bao nhiêu. Giống thay áo mà không thay người."
     },
     {
       "heading": "Đổi cấu trúc chứ không ép đổi mọi từ",
@@ -30,7 +31,8 @@
       ],
       "body": [
         "Đổi sang **bị động** giúp đưa hai phòng lên đầu câu. Con số và mốc tháng Năm giữ nguyên. Trong bài Đọc, nhận ra cấu trúc tương đương có thể giúp bạn tìm đúng bằng chứng."
-      ]
+      ],
+      "easy": "Đổi cách sắp xếp câu thường an toàn hơn thay từng từ: *People built the bridge in 1990* → *The bridge was built in 1990*."
     },
     {
       "heading": "Nâng cao (C1) — kiểm tra mức độ chắc chắn",
@@ -47,7 +49,8 @@
       "body": [
         "Đọc câu thứ nhất theo nghĩa dự đoán. **Some** không có nghĩa là tất cả, và *may* chỉ khả năng. Khi viết lại, đừng đổi một dự đoán thành khẳng định chắc chắn."
       ],
-      "tip": "Đọc câu mới một lần mà không nhìn câu cũ rồi tự hỏi hai câu có thể đúng và sai trong cùng tình huống không."
+      "tip": "Đọc câu mới một lần mà không nhìn câu cũ rồi tự hỏi hai câu có thể đúng và sai trong cùng tình huống không.",
+      "easy": "Giữ đúng mức chắc chắn: *may* (có thể) không được viết thành *will* (sẽ chắc chắn)."
     }
   ],
   "quiz": [
@@ -95,5 +98,40 @@
   "related": [
     "passive-basics",
     "might-may"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Paraphrase** là nói lại cùng một ý bằng cách khác: đổi từ (*buy → purchase*), đổi cấu trúc (chủ động → bị động), nhưng **giữ nguyên** người, thời gian, số lượng, mức độ chắc chắn.",
+      "Trong bài Đọc và Nghe, đáp án hay được viết bằng cách diễn đạt khác với câu hỏi."
+    ],
+    "faq": [
+      {
+        "q": "Có phải thay mọi từ không?",
+        "a": "Không. Thay vài từ chính và đổi cấu trúc là đủ. Thay hết dễ làm sai nghĩa."
+      },
+      {
+        "q": "Dùng từ đồng nghĩa có an toàn không?",
+        "a": "Chỉ khi chắc nghĩa và cách dùng. *big* và *huge* khác mức độ, *some* và *all* khác số lượng."
+      },
+      {
+        "q": "Paraphrase đề bài trong Writing Task 2 thế nào?",
+        "a": "Viết lại ý đề trong câu mở bài bằng từ của mình, không chép nguyên văn."
+      },
+      {
+        "q": "Luyện paraphrase ra sao?",
+        "a": "Mỗi ngày viết lại 3 câu từ bài đọc theo hai cách: đổi từ và đổi cấu trúc."
+      }
+    ],
+    "sources": [
+      {
+        "title": "IELTS Writing band descriptors (PDF)",
+        "url": "https://cdn.ielts.org/Guides/ielts-writing-band-descriptors.pdf"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

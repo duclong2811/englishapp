@@ -15,7 +15,8 @@
       "heading": "Phần thi diễn ra thế nào",
       "body": [
         "Giám khảo đưa bạn một **thẻ đề** nêu chủ đề và các ý gợi ý (ví dụ chủ đề *Describe a place you like to visit*). Bạn có **1 phút** ghi chú rồi nói **1–2 phút**. Sau đó giám khảo có thể hỏi thêm 1–2 câu ngắn."
-      ]
+      ],
+      "easy": "Nhận thẻ đề như nhận đề bài kể chuyện. Bạn có một phút nghĩ, rồi kể liền một mạch khoảng hai phút."
     },
     {
       "heading": "Ghi chú trong 1 phút",
@@ -40,7 +41,8 @@
           "vi": "Tôi đến đó từ hồi còn là sinh viên.",
           "note": "Hiện tại hoàn thành tiếp diễn."
         }
-      ]
+      ],
+      "easy": "Ghi từ khóa ngắn như danh sách đi chợ, không viết câu. Mỗi gợi ý trên thẻ ghi 2–3 chữ."
     },
     {
       "heading": "Nói đủ 2 phút",
@@ -49,7 +51,8 @@
         "Dùng câu nối: *Another thing is…*, *On top of that…*, *What's more…*.",
         "Kết bằng cảm xúc: *That's why it means so much to me.*"
       ],
-      "tip": "Luyện bằng điện thoại: bấm giờ 2 phút, ghi âm, nghe lại và đếm số lần ngập ngừng. Trong app, dùng mục Nói tự do để luyện phản xạ."
+      "tip": "Luyện bằng điện thoại: bấm giờ 2 phút, ghi âm, nghe lại và đếm số lần ngập ngừng. Trong app, dùng mục Nói tự do để luyện phản xạ.",
+      "easy": "Mỗi gợi ý nói ba phần: ý chính, vì sao, một ví dụ. Như vậy rất dễ đủ hai phút."
     }
   ],
   "quiz": [
@@ -85,5 +88,40 @@
   "related": [
     "present-perfect-continuous",
     "cleft-sentences"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Part 2: nhận **thẻ đề**, có **1 phút** chuẩn bị, nói **1–2 phút**. Ghi **từ khóa** theo các gợi ý trên thẻ, không viết câu.",
+      "Mỗi gợi ý nói: ý chính, lý do, ví dụ hoặc kỷ niệm."
+    ],
+    "faq": [
+      {
+        "q": "Nói không đủ 2 phút có sao không?",
+        "a": "Giám khảo có thể hỏi thêm, nhưng nói quá ngắn ảnh hưởng điểm trôi chảy. Kể thêm chi tiết, cảm xúc."
+      },
+      {
+        "q": "Không có trải nghiệm đúng chủ đề thì sao?",
+        "a": "Được kể chuyện tưởng tượng hoặc của người khác. Giám khảo chấm ngôn ngữ, không chấm sự thật."
+      },
+      {
+        "q": "Giám khảo ngắt lời có phải mình nói sai không?",
+        "a": "Không. Hết giờ thì giám khảo dừng bạn lại, đó là bình thường."
+      },
+      {
+        "q": "Câu mở đầu nên nói gì?",
+        "a": "*I'd like to talk about…* hoặc *The place I'm going to describe is…*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council – IELTS Speaking test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/speaking"
+      },
+      {
+        "title": "IELTS Speaking band descriptors (PDF)",
+        "url": "https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

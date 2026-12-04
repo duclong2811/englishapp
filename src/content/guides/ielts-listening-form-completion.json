@@ -34,7 +34,8 @@
             "Đồ cần mang, có thể ở số nhiều"
           ]
         ]
-      }
+      },
+      "easy": "Nhìn ô trống và chữ bên cạnh để đoán cần điền gì: thấy *Date* thì chờ nghe ngày, thấy *Phone* thì chờ nghe số."
     },
     {
       "heading": "Thử điền phiếu xưởng gốm",
@@ -54,7 +55,8 @@
           "en": "Please bring gloves. We have aprons here.",
           "vi": "Vui lòng mang găng tay. Ở đây chúng tôi có tạp dề."
         }
-      ]
+      ],
+      "easy": "Người nói hay đổi ý giữa chừng: *Room 12… sorry, 21*. Chỉ ghi khi thông tin đã chốt."
     },
     {
       "heading": "Nghe xong, kiểm tra ba điều",
@@ -63,7 +65,8 @@
         "**Đúng thông tin cuối cùng.** Khi người nói sửa số, dùng số họ xác nhận sau cùng.",
         "**Đúng chính tả, số ít hoặc số nhiều và giới hạn.** Đừng thêm đơn vị hay danh từ nếu mẫu đã in sẵn."
       ],
-      "tip": "Nhờ một người đọc ba câu theo thứ tự trong khi bạn che phần lời thoại. Sau đó đọc lại cùng họ để biết mình nghe nhầm âm hay chọn nhầm thông tin."
+      "tip": "Nhờ một người đọc ba câu theo thứ tự trong khi bạn che phần lời thoại. Sau đó đọc lại cùng họ để biết mình nghe nhầm âm hay chọn nhầm thông tin.",
+      "easy": "Điền xong, kiểm tra ba điều: đúng ô, đúng chính tả, không quá số từ."
     }
   ],
   "quiz": [
@@ -108,5 +111,40 @@
       "explain": "Mẫu đã in đơn vị người nên chỗ trống chỉ cần số 6."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "Dạng **điền biểu mẫu**: đọc giới hạn từ (ví dụ *ONE WORD AND/OR A NUMBER*), đoán loại thông tin cần điền (tên, số, ngày) trước khi nghe.",
+      "Nghe đến khi thông tin được xác nhận; kiểm tra chính tả và số từ."
+    ],
+    "faq": [
+      {
+        "q": "Viết quá số từ cho phép có sao không?",
+        "a": "Bị tính sai dù nội dung đúng. Đọc kỹ giới hạn từ trước khi điền."
+      },
+      {
+        "q": "Tên riêng được đánh vần thì ghi thế nào?",
+        "a": "Ghi từng chữ cái khi nghe đánh vần. Luyện nghe bảng chữ cái tiếng Anh, nhất là *e, i, a, r*."
+      },
+      {
+        "q": "Viết số hay viết chữ?",
+        "a": "Viết số cho nhanh và đúng: *15* thay cho *fifteen*."
+      },
+      {
+        "q": "Có cần viết hoa không?",
+        "a": "Không bắt buộc, nhưng viết đúng chính tả là bắt buộc."
+      }
+    ],
+    "sources": [
+      {
+        "title": "IELTS.org – IELTS test format",
+        "url": "https://www.ielts.org/en-us/for-test-takers/test-format"
+      },
+      {
+        "title": "IELTS.org – Academic test format in detail",
+        "url": "https://ielts.org/organisations/ielts-for-organisations/test-types/ielts-academic-test/academic-test-format-in-detail"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

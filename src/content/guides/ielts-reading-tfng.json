@@ -34,7 +34,8 @@
       },
       "body": [
         "Dạng này hỏi về **thông tin trong bài**. Khi đề hỏi quan điểm của người viết và cho các lựa chọn *Yes*, *No* hoặc *Not Given*, hãy làm theo bộ nhãn của đề đó."
-      ]
+      ],
+      "easy": "True là bài nói y như vậy. False là bài nói ngược lại. Not Given là bài im lặng, không nhắc tới."
     },
     {
       "heading": "Đọc đoạn thử về một vườn trên mái",
@@ -47,7 +48,8 @@
       "points": [
         "Tách mệnh đề cần kiểm tra thành **ai, làm gì, khi nào**. Từ chỉ lượng như *all* hay *only* cũng có thể đổi đáp án.",
         "Tìm bằng chứng có cùng đối tượng. Nếu đoạn chỉ nói về một nhóm hoặc một thời điểm khác, bạn chưa thể kết luận."
-      ]
+      ],
+      "easy": "Tách mệnh đề thành ai, làm gì, khi nào. So từng phần với bài; chỉ cần một phần ngược lại là False."
     },
     {
       "heading": "Nâng cao (C1): thiếu con số không phải bằng không",
@@ -58,7 +60,8 @@
           "note": "Đoạn nói báo cáo không ghi chi phí, nên mức chi bằng không vẫn chưa được xác nhận hay bác bỏ."
         }
       ],
-      "tip": "Nếu phân vân giữa *False* và *Not Given*, thử gạch dưới cụm từ trực tiếp bác bỏ mệnh đề. Nếu không tìm được, kiểm tra xem bạn có đang thêm giả định ngoài bài không."
+      "tip": "Nếu phân vân giữa *False* và *Not Given*, thử gạch dưới cụm từ trực tiếp bác bỏ mệnh đề. Nếu không tìm được, kiểm tra xem bạn có đang thêm giả định ngoài bài không.",
+      "easy": "Bài không nhắc đến con số không có nghĩa là con số bằng không. Không có thông tin thì là Not Given."
     }
   ],
   "quiz": [
@@ -103,5 +106,40 @@
       "explain": "Đoạn nêu nơi nhận rau thơm nhưng không nói bếp dùng vào những bữa nào."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "**True**: bài nói đúng như mệnh đề. **False**: bài nói **ngược lại**. **Not Given**: bài **không nói đến**.",
+      "Không dùng hiểu biết riêng, chỉ dựa vào chữ trong bài."
+    ],
+    "faq": [
+      {
+        "q": "False và Not Given khác nhau thế nào?",
+        "a": "False có câu trong bài mâu thuẫn với mệnh đề. Not Given là không tìm thấy thông tin để khẳng định hay phủ định."
+      },
+      {
+        "q": "Yes/No/Not Given khác True/False/Not Given không?",
+        "a": "Yes/No hỏi về ý kiến người viết; True/False hỏi về thông tin. Cách làm giống nhau."
+      },
+      {
+        "q": "Từ như all, only, always có quan trọng không?",
+        "a": "Rất quan trọng. Mệnh đề nói *all* mà bài nói *most* thì là False."
+      },
+      {
+        "q": "Mất nhiều thời gian dạng này thì sao?",
+        "a": "Đặt giới hạn khoảng một phút một câu; quá lâu thì chọn Not Given và đi tiếp."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      },
+      {
+        "title": "IELTS.org – Academic test format in detail",
+        "url": "https://ielts.org/organisations/ielts-for-organisations/test-types/ielts-academic-test/academic-test-format-in-detail"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }
