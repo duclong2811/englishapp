@@ -1,0 +1,720 @@
+{
+  "batch": 30,
+  "phrases": [
+    {
+      "id": "toi-dang-kinh-doanh-online",
+      "vi": "Tôi đang kinh doanh online",
+      "en": "I run an online business.",
+      "alts": [
+        {
+          "en": "I sell things online.",
+          "note": "bán hàng online"
+        }
+      ],
+      "note": "*run a business* = điều hành, kinh doanh.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "toi-tu-lam-chu",
+      "vi": "Tôi tự làm chủ",
+      "en": "I'm self-employed.",
+      "alts": [
+        {
+          "en": "I work for myself.",
+          "note": "làm cho chính mình"
+        }
+      ],
+      "note": "*self-employed* = tự kinh doanh, không làm thuê.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "toi-mo-mot-quan-ca-phe",
+      "vi": "Tôi mở một quán cà phê",
+      "en": "I opened a café.",
+      "alts": [
+        {
+          "en": "I started my own business.",
+          "note": "tôi tự mở công ty"
+        }
+      ],
+      "note": "Khởi nghiệp nhỏ. *start my own business* = mở công ty riêng.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work",
+      "lesson": "past-simple-regular"
+    },
+    {
+      "id": "doanh-thu-thang-nay-tang",
+      "vi": "Doanh thu tháng này tăng",
+      "en": "Sales are up this month.",
+      "alts": [
+        {
+          "en": "We made a profit this quarter.",
+          "note": "quý này có lãi"
+        }
+      ],
+      "note": "Giảm: *down*. Lợi nhuận: *profit*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "chung-toi-dang-lo",
+      "vi": "Chúng tôi đang lỗ",
+      "en": "We're losing money.",
+      "alts": [
+        {
+          "en": "We're just breaking even.",
+          "note": "vừa đủ hòa vốn"
+        }
+      ],
+      "note": "*break even* = hòa vốn.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "khach-hang-muc-tieu-la-ai",
+      "vi": "Khách hàng mục tiêu là ai?",
+      "en": "Who's the target customer?",
+      "alts": [
+        {
+          "en": "Who are we selling to?",
+          "note": "bán cho ai"
+        }
+      ],
+      "note": "*target market* = thị trường mục tiêu.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "doi-thu-canh-tranh-rat-manh",
+      "vi": "Đối thủ cạnh tranh rất mạnh",
+      "en": "The competition is tough.",
+      "alts": [
+        {
+          "en": "Our competitors are cheaper.",
+          "note": "đối thủ rẻ hơn"
+        }
+      ],
+      "note": "*competitor* = đối thủ.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "chung-ta-can-chay-quang-cao",
+      "vi": "Chúng ta cần chạy quảng cáo",
+      "en": "We need to run some ads.",
+      "alts": [
+        {
+          "en": "Let's boost the post on Facebook.",
+          "note": "đẩy bài trên Facebook"
+        }
+      ],
+      "note": "*run ads* = chạy quảng cáo.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "toi-dang-tim-nha-cung-cap",
+      "vi": "Tôi đang tìm nhà cung cấp",
+      "en": "I'm looking for a supplier.",
+      "alts": [
+        {
+          "en": "Can you recommend a good supplier?",
+          "note": "giới thiệu nhà cung cấp tốt"
+        }
+      ],
+      "note": "*supplier* = nhà cung cấp.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "don-hang-toi-thieu-la-bao-nhieu",
+      "vi": "Đơn hàng tối thiểu là bao nhiêu?",
+      "en": "What's the minimum order?",
+      "alts": [
+        {
+          "en": "Do you offer bulk discounts?",
+          "note": "mua số lượng lớn có giảm không"
+        }
+      ],
+      "note": "Hỏi nhà cung cấp. *MOQ* = số lượng đặt tối thiểu.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "giao-hang-mat-bao-lau",
+      "vi": "Giao hàng mất bao lâu?",
+      "en": "What's the lead time?",
+      "alts": [
+        {
+          "en": "How soon can you deliver?",
+          "note": "giao sớm nhất khi nào"
+        }
+      ],
+      "note": "*lead time* = thời gian từ lúc đặt đến lúc giao.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "work"
+    },
+    {
+      "id": "chung-toi-chot-don-nhe",
+      "vi": "Chúng tôi chốt đơn nhé",
+      "en": "Let's close the deal.",
+      "alts": [
+        {
+          "en": "Do we have a deal?",
+          "note": "chốt nhé"
+        }
+      ],
+      "note": "*close the deal* = chốt hợp đồng, chốt đơn.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work",
+      "also": [
+        "Chốt đơn"
+      ]
+    },
+    {
+      "id": "thanh-toan-truoc-50",
+      "vi": "Thanh toán trước 50%",
+      "en": "We need a 50% deposit upfront.",
+      "alts": [
+        {
+          "en": "The balance is due on delivery.",
+          "note": "phần còn lại trả khi giao"
+        }
+      ],
+      "note": "*upfront* = trả trước.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "gui-hoa-don-cho-toi-nhe",
+      "vi": "Gửi hóa đơn cho tôi nhé",
+      "en": "Please send me the invoice.",
+      "alts": [
+        {
+          "en": "When is the payment due?",
+          "note": "hạn thanh toán khi nào"
+        }
+      ],
+      "note": "*invoice* = hóa đơn đòi tiền.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "inbox-shop-de-duoc-tu-van",
+      "vi": "Inbox shop để được tư vấn",
+      "en": "Message us for more details.",
+      "alts": [
+        {
+          "en": "DM for prices.",
+          "note": "nhắn riêng để biết giá"
+        }
+      ],
+      "note": "Câu quen thuộc trên bài đăng bán hàng. *DM* = nhắn riêng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone",
+      "also": [
+        "Ib shop nhé"
+      ]
+    },
+    {
+      "id": "san-pham-nay-dang-chay-hang",
+      "vi": "Sản phẩm này đang cháy hàng",
+      "en": "This product is selling out fast.",
+      "alts": [
+        {
+          "en": "Only a few left!",
+          "note": "chỉ còn vài cái"
+        }
+      ],
+      "note": "*sell out* = bán hết.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "shop-co-ship-cod-khong",
+      "vi": "Shop có ship COD không?",
+      "en": "Do you offer cash on delivery?",
+      "alts": [
+        {
+          "en": "Can I pay when it arrives?",
+          "note": "nhận hàng rồi trả được không"
+        }
+      ],
+      "note": "*COD* = thanh toán khi nhận hàng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "cam-on-ban-da-ung-ho-shop",
+      "vi": "Cảm ơn bạn đã ủng hộ shop",
+      "en": "Thanks for supporting our small business!",
+      "alts": [
+        {
+          "en": "We appreciate your order!",
+          "note": "cảm ơn đã đặt hàng"
+        }
+      ],
+      "note": "Người bán cảm ơn khách.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "hang-se-duoc-gui-trong-24-gio",
+      "vi": "Hàng sẽ được gửi trong 24 giờ",
+      "en": "Your order will ship within 24 hours.",
+      "alts": [
+        {
+          "en": "We'll send you a tracking number.",
+          "note": "sẽ gửi mã vận đơn"
+        }
+      ],
+      "note": "Thông báo cho khách. *ship* = gửi hàng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping",
+      "lesson": "will-future"
+    },
+    {
+      "id": "doi-tra-trong-vong-7-ngay",
+      "vi": "Đổi trả trong vòng 7 ngày",
+      "en": "Returns are accepted within seven days.",
+      "alts": [
+        {
+          "en": "You can return it within a week.",
+          "note": "trả trong một tuần"
+        }
+      ],
+      "note": "Chính sách đổi trả. Bị động trong thông báo.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping",
+      "lesson": "passive-basics"
+    },
+    {
+      "id": "feedback-cua-khach",
+      "vi": "Feedback của khách",
+      "en": "Customer feedback.",
+      "alts": [
+        {
+          "en": "Please leave us a review!",
+          "note": "để lại đánh giá nhé"
+        }
+      ],
+      "note": "Khách đánh giá: *reviews*. Xin đánh giá: *Please leave us a review!*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "shopping"
+    },
+    {
+      "id": "chung-toi-se-xu-ly-ngay",
+      "vi": "Chúng tôi sẽ xử lý ngay",
+      "en": "We'll look into it right away.",
+      "alts": [
+        {
+          "en": "Leave it with us.",
+          "note": "cứ để chúng tôi lo"
+        }
+      ],
+      "note": "*look into* = xem xét, xử lý.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "rat-tiec-ve-trai-nghiem-cua-quy-khach",
+      "vi": "Rất tiếc về trải nghiệm của quý khách",
+      "en": "We're sorry to hear about your experience.",
+      "alts": [
+        {
+          "en": "We'll make it right.",
+          "note": "chúng tôi sẽ khắc phục"
+        }
+      ],
+      "note": "Mở đầu trả lời khiếu nại.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "chung-toi-se-hoan-tien-cho-quy-khach",
+      "vi": "Chúng tôi sẽ hoàn tiền cho quý khách",
+      "en": "We'll give you a full refund.",
+      "alts": [
+        {
+          "en": "Would you prefer a replacement?",
+          "note": "quý khách muốn đổi hàng mới không"
+        }
+      ],
+      "note": "Giải pháp khi hàng lỗi.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "quy-khach-co-hai-long-khong",
+      "vi": "Quý khách có hài lòng không?",
+      "en": "Are you happy with everything?",
+      "alts": [
+        {
+          "en": "Is there anything else we can do?",
+          "note": "còn gì chúng tôi làm được không"
+        }
+      ],
+      "note": "Hỏi khách sau khi phục vụ.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "work"
+    },
+    {
+      "id": "toi-co-mot-y-tuong-kinh-doanh",
+      "vi": "Tôi có một ý tưởng kinh doanh",
+      "en": "I have a business idea.",
+      "alts": [
+        {
+          "en": "Let me pitch it to you.",
+          "note": "để tôi trình bày"
+        }
+      ],
+      "note": "Pitch = trình bày ý tưởng: *Let me pitch it to you.*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "chung-toi-dang-goi-von",
+      "vi": "Chúng tôi đang gọi vốn",
+      "en": "We're raising money.",
+      "alts": [
+        {
+          "en": "We're looking for investors.",
+          "note": "đang tìm nhà đầu tư"
+        }
+      ],
+      "note": "*raise funds* = gọi vốn. Nhà đầu tư: *investor*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "rui-ro-cao-nhung-loi-nhuan-lon",
+      "vi": "Rủi ro cao nhưng lợi nhuận lớn",
+      "en": "It's high risk, high reward.",
+      "alts": [
+        {
+          "en": "No risk, no reward.",
+          "note": "không mạo hiểm thì không có thành quả"
+        }
+      ],
+      "note": "Cụm cố định khi bàn về đầu tư.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "dung-bo-trung-vao-mot-gio",
+      "vi": "Đừng bỏ trứng vào một giỏ",
+      "en": "Don't put all your eggs in one basket.",
+      "alts": [
+        {
+          "en": "Spread your risk.",
+          "note": "chia nhỏ rủi ro"
+        }
+      ],
+      "note": "Thành ngữ tiếng Anh giống hệt tiếng Việt: chia nhỏ rủi ro.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "khoi-nghiep-khong-de",
+      "vi": "Khởi nghiệp không dễ",
+      "en": "Starting a business isn't easy.",
+      "alts": [
+        {
+          "en": "It takes a lot of hard work.",
+          "note": "cần rất nhiều nỗ lực"
+        }
+      ],
+      "note": "Chia sẻ kinh nghiệm.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions"
+    },
+    {
+      "id": "rat-vui-duoc-hop-tac-voi-quy-cong-ty",
+      "vi": "Rất vui được hợp tác với quý công ty",
+      "en": "It's a pleasure doing business with you.",
+      "alts": [
+        {
+          "en": "We look forward to a long partnership.",
+          "note": "mong hợp tác lâu dài"
+        }
+      ],
+      "note": "Câu xã giao khi ký kết hoặc chia tay đối tác.",
+      "register": "formal",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "day-la-danh-thiep-cua-toi",
+      "vi": "Đây là danh thiếp của tôi",
+      "en": "Here's my business card.",
+      "alts": [
+        {
+          "en": "Let me give you my card.",
+          "note": "để tôi đưa danh thiếp"
+        }
+      ],
+      "note": "Đổi danh thiếp khi gặp đối tác.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "chung-toi-co-the-gap-truc-tiep-khong",
+      "vi": "Chúng tôi có thể gặp trực tiếp không?",
+      "en": "Could we meet in person?",
+      "alts": [
+        {
+          "en": "Would you be free for a call next week?",
+          "note": "tuần sau gọi được không"
+        }
+      ],
+      "note": "Đề nghị gặp đối tác.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "de-toi-trao-doi-lai-voi-sep",
+      "vi": "Để tôi trao đổi lại với sếp",
+      "en": "Let me run it by my boss.",
+      "alts": [
+        {
+          "en": "I'll need to check with my manager.",
+          "note": "phải hỏi quản lý"
+        }
+      ],
+      "note": "*run by* = hỏi ý kiến ai trước khi quyết.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "chung-ta-can-ky-thoa-thuan-bao-mat",
+      "vi": "Chúng ta cần ký thỏa thuận bảo mật",
+      "en": "We'll need you to sign an NDA.",
+      "alts": [
+        {
+          "en": "This is confidential.",
+          "note": "chuyện này là bí mật"
+        }
+      ],
+      "note": "*NDA* = thỏa thuận bảo mật.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "work"
+    },
+    {
+      "id": "toi-hoi-hop-truoc-buoi-thuyet-trinh",
+      "vi": "Tôi hồi hộp trước buổi thuyết trình",
+      "en": "I'm nervous about my pitch.",
+      "alts": [
+        {
+          "en": "I've got butterflies.",
+          "note": "nôn nao trong bụng"
+        }
+      ],
+      "note": "*pitch* = bài trình bày ý tưởng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "chung-ta-lam-duoc-roi",
+      "vi": "Chúng ta làm được rồi!",
+      "en": "We nailed it!",
+      "alts": [
+        {
+          "en": "We did it!",
+          "note": "làm được rồi"
+        }
+      ],
+      "note": "*nail it* = làm rất tốt, thân mật.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-rat-tu-hao-ve-san-pham-nay",
+      "vi": "Tôi rất tự hào về sản phẩm này",
+      "en": "I'm really proud of this product.",
+      "alts": [
+        {
+          "en": "We've worked so hard on this.",
+          "note": "chúng tôi đã dồn nhiều công sức"
+        }
+      ],
+      "note": "Giới thiệu sản phẩm với khách.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "khach-hang-luon-dung",
+      "vi": "Khách hàng luôn đúng",
+      "en": "The customer is always right.",
+      "alts": [
+        {
+          "en": "Customer service comes first.",
+          "note": "dịch vụ khách hàng là trên hết"
+        }
+      ],
+      "note": "Câu nói kinh điển trong dịch vụ.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions"
+    },
+    {
+      "id": "chat-luong-quan-trong-hon-gia",
+      "vi": "Chất lượng quan trọng hơn giá",
+      "en": "Quality matters more than price.",
+      "alts": [
+        {
+          "en": "You get what you pay for.",
+          "note": "tiền nào của nấy"
+        }
+      ],
+      "note": "So sánh hai yếu tố, hợp bài nói IELTS.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "thi-truong-dang-kho-khan",
+      "vi": "Thị trường đang khó khăn",
+      "en": "The market is tough right now.",
+      "alts": [
+        {
+          "en": "Business is slow.",
+          "note": "kinh doanh chậm"
+        }
+      ],
+      "note": "Bình luận tình hình kinh tế.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "toi-se-gui-bao-gia-qua-email",
+      "vi": "Tôi sẽ gửi báo giá qua email",
+      "en": "I'll email you a quote.",
+      "alts": [
+        {
+          "en": "I'll send over the details.",
+          "note": "tôi gửi chi tiết"
+        }
+      ],
+      "note": "*quote* = báo giá. Hứa gửi sau cuộc gọi.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "phone"
+    },
+    {
+      "id": "cho-toi-so-zalo-de-tien-lien-lac",
+      "vi": "Cho tôi số Zalo để tiện liên lạc",
+      "en": "Can I add you on Zalo to keep in touch?",
+      "alts": [
+        {
+          "en": "Let's connect on LinkedIn.",
+          "note": "kết nối LinkedIn"
+        }
+      ],
+      "note": "Kết nối với khách, đối tác qua ứng dụng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "toi-hoc-quan-tri-kinh-doanh",
+      "vi": "Tôi học quản trị kinh doanh",
+      "en": "I'm studying business administration.",
+      "alts": [
+        {
+          "en": "I'm doing an MBA.",
+          "note": "học MBA"
+        }
+      ],
+      "note": "*MBA* = thạc sĩ quản trị kinh doanh.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-hoc-marketing-online",
+      "vi": "Tôi học marketing online",
+      "en": "I'm taking an online marketing course.",
+      "alts": [
+        {
+          "en": "I'm learning digital marketing.",
+          "note": "học marketing số"
+        }
+      ],
+      "note": "Học kỹ năng mới qua mạng.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "ban-gioi-thieu-khach-cho-toi-nhe",
+      "vi": "Bạn giới thiệu khách cho tôi nhé",
+      "en": "Could you refer some customers to me?",
+      "alts": [
+        {
+          "en": "Spread the word!",
+          "note": "giới thiệu giúp nhé"
+        }
+      ],
+      "note": "*refer* = giới thiệu (khách hàng).",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "requests"
+    },
+    {
+      "id": "ban-co-the-giam-gia-cho-khach-quen-khong",
+      "vi": "Bạn có thể giảm giá cho khách quen không?",
+      "en": "Do you have a discount for regular customers?",
+      "alts": [
+        {
+          "en": "I'm a regular here.",
+          "note": "tôi là khách quen"
+        }
+      ],
+      "note": "*regular* = khách quen.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "requests"
+    }
+  ]
+}

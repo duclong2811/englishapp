@@ -1,0 +1,676 @@
+{
+  "batch": 29,
+  "phrases": [
+    {
+      "id": "con-toi-hoc-co-theo-kip-khong-a",
+      "vi": "Con tôi học có theo kịp không ạ?",
+      "en": "How is my son getting on in class?",
+      "alts": [
+        {
+          "en": "How's my daughter doing at school?",
+          "note": "con gái tôi học thế nào"
+        }
+      ],
+      "note": "Phụ huynh hỏi giáo viên. *get on* = tiến bộ (kiểu Anh).",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "chau-co-ngoan-khong-a",
+      "vi": "Cháu có ngoan không ạ?",
+      "en": "Is she well-behaved in class?",
+      "alts": [
+        {
+          "en": "Does he get along with the other kids?",
+          "note": "có hòa đồng với bạn không"
+        }
+      ],
+      "note": "Hỏi về hạnh kiểm của con ở trường.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "hop-phu-huynh-vao-thu-bay",
+      "vi": "Họp phụ huynh vào thứ Bảy",
+      "en": "The parents' meeting is on Saturday.",
+      "alts": [
+        {
+          "en": "Are you going to the parents' evening?",
+          "note": "có đi họp phụ huynh không"
+        }
+      ],
+      "note": "Người Mỹ: *parent-teacher conference*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "hom-nay-con-toi-xin-nghi-hoc",
+      "vi": "Hôm nay con tôi xin nghỉ học",
+      "en": "My son won't be in school today.",
+      "alts": [
+        {
+          "en": "She's off sick today.",
+          "note": "cháu nghỉ ốm hôm nay"
+        }
+      ],
+      "note": "Báo giáo viên khi con nghỉ. Kèm lý do: *He's not feeling well.*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "may-gio-tan-hoc",
+      "vi": "Mấy giờ tan học?",
+      "en": "What time does school finish?",
+      "alts": [
+        {
+          "en": "When should I pick her up?",
+          "note": "mấy giờ đón cháu"
+        }
+      ],
+      "note": "Người Mỹ: *What time does school get out?*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study"
+    },
+    {
+      "id": "con-toi-bi-ban-bat-nat",
+      "vi": "Con tôi bị bạn bắt nạt",
+      "en": "My child is being bullied.",
+      "alts": [
+        {
+          "en": "Some kids are picking on him.",
+          "note": "vài bạn hay trêu chọc cháu"
+        }
+      ],
+      "note": "*bully* = bắt nạt. Báo nhà trường ngay.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study",
+      "lesson": "passive-more"
+    },
+    {
+      "id": "cam-on-co-da-quan-tam-chau",
+      "vi": "Cảm ơn cô đã quan tâm cháu",
+      "en": "Thank you for taking such good care of her.",
+      "alts": [
+        {
+          "en": "She really loves your class.",
+          "note": "cháu rất thích lớp của cô"
+        }
+      ],
+      "note": "Phụ huynh cảm ơn giáo viên.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "con-can-mua-do-dung-hoc-tap",
+      "vi": "Con cần mua đồ dùng học tập",
+      "en": "I need to buy school supplies.",
+      "alts": [
+        {
+          "en": "We need new pencils and notebooks.",
+          "note": "cần bút chì và vở mới"
+        }
+      ],
+      "note": "*school supplies* = đồ dùng học tập.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "shopping"
+    },
+    {
+      "id": "dong-phuc-mua-o-dau",
+      "vi": "Đồng phục mua ở đâu?",
+      "en": "Where can we buy the school uniform?",
+      "alts": [
+        {
+          "en": "Does the school sell uniforms?",
+          "note": "trường có bán đồng phục không"
+        }
+      ],
+      "note": "Hỏi trường hoặc phụ huynh khác.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "shopping"
+    },
+    {
+      "id": "con-co-thich-truong-moi-khong",
+      "vi": "Con có thích trường mới không?",
+      "en": "Do you like your new school?",
+      "alts": [
+        {
+          "en": "Have you made any friends?",
+          "note": "có bạn mới chưa"
+        }
+      ],
+      "note": "Hỏi thăm con sau những ngày đầu ở trường mới.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "be-may-tuoi-roi",
+      "vi": "Bé mấy tuổi rồi?",
+      "en": "How old is your little one?",
+      "alts": [
+        {
+          "en": "How old is he now?",
+          "note": "giờ bé mấy tuổi"
+        }
+      ],
+      "note": "*little one* = bé nhỏ. Hỏi thân thiện với cha mẹ.",
+      "reply": {
+        "en": "She's just turned three.",
+        "vi": "Bé vừa tròn ba tuổi."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "be-biet-di-chua",
+      "vi": "Bé biết đi chưa?",
+      "en": "Is she walking yet?",
+      "alts": [
+        {
+          "en": "Has he started talking?",
+          "note": "bé biết nói chưa"
+        }
+      ],
+      "note": "Biết nói: *talking*; mọc răng: *teething*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "be-ngu-roi-noi-nho-thoi",
+      "vi": "Bé ngủ rồi, nói nhỏ thôi",
+      "en": "The baby's asleep. Keep your voice down.",
+      "alts": [
+        {
+          "en": "Shh, she's sleeping.",
+          "note": "suỵt, bé đang ngủ"
+        }
+      ],
+      "note": "Nhắc mọi người giữ yên lặng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "den-gio-be-bu-roi",
+      "vi": "Đến giờ bé bú rồi",
+      "en": "It's time for her feed.",
+      "alts": [
+        {
+          "en": "He's hungry again.",
+          "note": "bé lại đói rồi"
+        }
+      ],
+      "note": "*feed* = cữ bú, bữa ăn của em bé.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "thay-ta-cho-be",
+      "vi": "Thay tã cho bé",
+      "en": "Time to change his nappy.",
+      "alts": [
+        {
+          "en": "Can you change her diaper?",
+          "note": "thay tã giúp, kiểu Mỹ"
+        }
+      ],
+      "note": "*nappy* (Anh) = tã. Người Mỹ: *diaper*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "be-dang-moc-rang-nen-quay",
+      "vi": "Bé đang mọc răng nên quấy",
+      "en": "She's teething, so she's a bit fussy.",
+      "alts": [
+        {
+          "en": "He's been cranky all day.",
+          "note": "bé quấy cả ngày"
+        }
+      ],
+      "note": "*fussy* = quấy khóc, khó chịu.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "con-dung-khoc-nua-me-day",
+      "vi": "Con đừng khóc nữa, mẹ đây",
+      "en": "Don't cry, Mummy's here.",
+      "alts": [
+        {
+          "en": "Come here, sweetie.",
+          "note": "lại đây con yêu"
+        }
+      ],
+      "note": "Dỗ con. Người Mỹ: *Mommy*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "con-chia-do-choi-voi-ban-nhe",
+      "vi": "Con chia đồ chơi với bạn nhé",
+      "en": "Share your toys with your friend.",
+      "alts": [
+        {
+          "en": "It's his turn now.",
+          "note": "đến lượt bạn rồi"
+        }
+      ],
+      "note": "Dạy con biết chia sẻ đồ chơi với bạn bè.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "imperatives"
+    },
+    {
+      "id": "con-noi-cam-on-di",
+      "vi": "Con nói cảm ơn đi",
+      "en": "What do you say?",
+      "alts": [
+        {
+          "en": "Say thank you.",
+          "note": "nói cảm ơn đi"
+        }
+      ],
+      "note": "Cha mẹ nhắc con nói cảm ơn. Con đáp: *Thank you!*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "me-dem-den-ba-nhe",
+      "vi": "Mẹ đếm đến ba nhé",
+      "en": "I'm going to count to three.",
+      "alts": [
+        {
+          "en": "One… two…",
+          "note": "một… hai…"
+        }
+      ],
+      "note": "Câu cha mẹ hay dùng để con nghe lời.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "going-to"
+    },
+    {
+      "id": "ong-ba-khoe-khong-a",
+      "vi": "Ông bà khỏe không ạ?",
+      "en": "How are your grandparents?",
+      "alts": [
+        {
+          "en": "Is your grandma doing OK?",
+          "note": "bà bạn khỏe không"
+        }
+      ],
+      "note": "Hỏi thăm ông bà của bạn bè.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "ba-toi-da-ngoai-tam-muoi",
+      "vi": "Bà tôi đã ngoài tám mươi",
+      "en": "My grandmother is in her eighties.",
+      "alts": [
+        {
+          "en": "He's nearly ninety.",
+          "note": "ông gần chín mươi"
+        }
+      ],
+      "note": "*in her eighties* = ở tuổi 80–89.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "greetings"
+    },
+    {
+      "id": "de-chau-giup-ong",
+      "vi": "Để cháu giúp ông",
+      "en": "Let me help you, Grandpa.",
+      "alts": [
+        {
+          "en": "Here, take my arm.",
+          "note": "nắm tay cháu này"
+        }
+      ],
+      "note": "Giúp người lớn tuổi.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "ong-noi-cham-thoi-chau-nghe-khong-kip",
+      "vi": "Ông nói chậm thôi cháu nghe không kịp",
+      "en": "Could you say that more slowly, Grandpa?",
+      "alts": [
+        {
+          "en": "Sorry, I didn't catch that.",
+          "note": "cháu nghe không rõ"
+        }
+      ],
+      "note": "Nhờ người lớn nói chậm, lịch sự.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "chau-den-tham-ong-ba",
+      "vi": "Cháu đến thăm ông bà",
+      "en": "I'm visiting my grandparents.",
+      "alts": [
+        {
+          "en": "We go to Grandma's every Sunday.",
+          "note": "Chủ nhật nào cũng sang bà"
+        }
+      ],
+      "note": "Đi thăm ông bà cuối tuần.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "present-for-future"
+    },
+    {
+      "id": "ong-ba-ke-chuyen-ngay-xua",
+      "vi": "Ông bà kể chuyện ngày xưa",
+      "en": "My grandparents tell stories about the old days.",
+      "alts": [
+        {
+          "en": "Grandpa loves talking about the war.",
+          "note": "ông thích kể chuyện chiến tranh"
+        }
+      ],
+      "note": "*the old days* = ngày xưa.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "ba-toi-bi-lan",
+      "vi": "Bà tôi bị lẫn",
+      "en": "My grandmother is getting forgetful.",
+      "alts": [
+        {
+          "en": "She has dementia.",
+          "note": "bà bị sa sút trí tuệ"
+        }
+      ],
+      "note": "Nói nhẹ nhàng. Bệnh mất trí: *dementia*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "hom-nay-ai-don-con",
+      "vi": "Hôm nay ai đón con?",
+      "en": "Who's picking up the kids today?",
+      "alts": [
+        {
+          "en": "Can you do pick-up today?",
+          "note": "hôm nay anh đón nhé"
+        }
+      ],
+      "note": "Hai vợ chồng phân công nhau đón con.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "con-co-sot-khong",
+      "vi": "Con có sốt không?",
+      "en": "Does he have a temperature?",
+      "alts": [
+        {
+          "en": "Let me check if she's hot.",
+          "note": "để mẹ xem bé có nóng không"
+        }
+      ],
+      "note": "Kiểm tra con khi thấy mệt. Đo nhiệt độ: *take his temperature*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health"
+    },
+    {
+      "id": "day-con-that-kho",
+      "vi": "Dạy con thật khó",
+      "en": "Parenting is hard work.",
+      "alts": [
+        {
+          "en": "Being a parent isn't easy.",
+          "note": "làm cha mẹ không dễ"
+        }
+      ],
+      "note": "*parenting* = việc nuôi dạy con.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "con-lon-nhanh-qua",
+      "vi": "Con lớn nhanh quá",
+      "en": "Kids grow up so fast.",
+      "alts": [
+        {
+          "en": "I can't believe how big she's got.",
+          "note": "không ngờ bé lớn thế"
+        }
+      ],
+      "note": "Câu cảm thán quen thuộc của cha mẹ.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-can-tim-nguoi-trong-tre",
+      "vi": "Tôi cần tìm người trông trẻ",
+      "en": "I need to find a babysitter.",
+      "alts": [
+        {
+          "en": "Do you know a good nanny?",
+          "note": "biết bảo mẫu nào tốt không"
+        }
+      ],
+      "note": "*babysitter* = người trông trẻ theo giờ; *nanny* = bảo mẫu.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "requests"
+    },
+    {
+      "id": "cho-con-di-hoc-them-khong",
+      "vi": "Cho con đi học thêm không?",
+      "en": "Should we send her to extra classes?",
+      "alts": [
+        {
+          "en": "Is she doing too many activities?",
+          "note": "con có học quá nhiều không"
+        }
+      ],
+      "note": "Bàn chuyện học thêm cho con.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions",
+      "lesson": "should"
+    },
+    {
+      "id": "con-ken-an-lam",
+      "vi": "Con kén ăn lắm",
+      "en": "She's a fussy eater.",
+      "alts": [
+        {
+          "en": "He won't eat any vegetables.",
+          "note": "bé không chịu ăn rau"
+        }
+      ],
+      "note": "*fussy eater* (Anh) / *picky eater* (Mỹ).",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "eating"
+    },
+    {
+      "id": "co-ghe-an-cho-em-be-khong",
+      "vi": "Có ghế ăn cho em bé không?",
+      "en": "Do you have a high chair?",
+      "alts": [
+        {
+          "en": "Is there a kids' menu?",
+          "note": "có thực đơn trẻ em không"
+        }
+      ],
+      "note": "Hỏi nhà hàng ghế cho trẻ nhỏ.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating"
+    },
+    {
+      "id": "cat-nho-cho-be",
+      "vi": "Cắt nhỏ cho bé",
+      "en": "Cut it into small pieces for her.",
+      "alts": [
+        {
+          "en": "Make sure it's not too hot.",
+          "note": "đừng để nóng quá"
+        }
+      ],
+      "note": "Dặn người nhà khi chuẩn bị đồ ăn cho trẻ nhỏ.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "be-can-tiem-phong",
+      "vi": "Bé cần tiêm phòng",
+      "en": "The baby needs her jabs.",
+      "alts": [
+        {
+          "en": "He's due for his vaccinations.",
+          "note": "đến lịch tiêm chủng"
+        }
+      ],
+      "note": "*jabs* (Anh) / *shots* (Mỹ) = mũi tiêm.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "con-bi-nga-tray-dau-goi",
+      "vi": "Con bị ngã trầy đầu gối",
+      "en": "He fell over and grazed his knee.",
+      "alts": [
+        {
+          "en": "It's just a scrape.",
+          "note": "chỉ trầy nhẹ thôi"
+        }
+      ],
+      "note": "*graze* = trầy xước nhẹ.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "khong-nen-cho-tre-dung-dien-thoai-nhieu",
+      "vi": "Không nên cho trẻ dùng điện thoại nhiều",
+      "en": "Children shouldn't spend too much time on screens.",
+      "alts": [
+        {
+          "en": "Too much screen time isn't good for kids.",
+          "note": "dùng màn hình nhiều không tốt cho trẻ"
+        }
+      ],
+      "note": "Ý kiến phổ biến, hợp IELTS Speaking Part 3.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions",
+      "lesson": "too-enough"
+    },
+    {
+      "id": "moi-dua-tre-moi-khac",
+      "vi": "Mỗi đứa trẻ mỗi khác",
+      "en": "Every child is different.",
+      "alts": [
+        {
+          "en": "What works for one kid may not work for another.",
+          "note": "cách này hợp bé này chưa chắc hợp bé kia"
+        }
+      ],
+      "note": "Khi bàn về cách dạy con.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions"
+    },
+    {
+      "id": "tre-con-hoc-qua-choi",
+      "vi": "Trẻ con học qua chơi",
+      "en": "Kids learn through play.",
+      "alts": [
+        {
+          "en": "Play is important for children.",
+          "note": "chơi quan trọng với trẻ"
+        }
+      ],
+      "note": "Quan điểm giáo dục sớm.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "co-giao-nhan-tin-cho-toi",
+      "vi": "Cô giáo nhắn tin cho tôi",
+      "en": "The teacher messaged me.",
+      "alts": [
+        {
+          "en": "There's a class group chat for parents.",
+          "note": "có nhóm chat phụ huynh"
+        }
+      ],
+      "note": "Liên lạc với giáo viên qua tin nhắn, nhóm lớp.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "goi-video-cho-ong-ba-di-con",
+      "vi": "Gọi video cho ông bà đi con",
+      "en": "Let's video call Grandma and Grandpa.",
+      "alts": [
+        {
+          "en": "Say hi to Grandma!",
+          "note": "chào bà đi con"
+        }
+      ],
+      "note": "Kết nối con cháu ở xa.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "cam-on-da-trong-con-giup-toi",
+      "vi": "Cảm ơn đã trông con giúp tôi",
+      "en": "Thanks for watching the kids.",
+      "alts": [
+        {
+          "en": "I owe you one for babysitting.",
+          "note": "nợ bạn vụ trông trẻ"
+        }
+      ],
+      "note": "*watch the kids* = trông con.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry"
+    }
+  ]
+}

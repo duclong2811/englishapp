@@ -1,0 +1,715 @@
+{
+  "batch": 28,
+  "phrases": [
+    {
+      "id": "de-toi-xem-lich-da",
+      "vi": "Để tôi xem lịch đã",
+      "en": "Let me check my calendar.",
+      "alts": [
+        {
+          "en": "Can I let you know tomorrow?",
+          "note": "mai trả lời được không"
+        }
+      ],
+      "note": "Câu trì hoãn lịch sự trước khi nhận lời mời, giúp bạn có thời gian từ chối khéo.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "requests"
+    },
+    {
+      "id": "toi-rat-muon-nhung-khong-duoc",
+      "vi": "Tôi rất muốn nhưng không được",
+      "en": "I'd love to, but I can't.",
+      "alts": [
+        {
+          "en": "I wish I could, but I've got plans.",
+          "note": "ước gì đi được nhưng có hẹn rồi"
+        }
+      ],
+      "note": "Từ chối lời mời mà vẫn tỏ ra quý người mời.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "cam-on-nhung-toi-khong-can",
+      "vi": "Cảm ơn nhưng tôi không cần",
+      "en": "Thanks, but I'm OK.",
+      "alts": [
+        {
+          "en": "I'm fine for now, thanks.",
+          "note": "giờ chưa cần, cảm ơn"
+        }
+      ],
+      "note": "Từ chối lời mời bán hàng, giúp đỡ một cách lịch sự.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "toi-khong-tien-noi-chuyen-do",
+      "vi": "Tôi không tiện nói chuyện đó",
+      "en": "I'd rather not talk about it.",
+      "alts": [
+        {
+          "en": "That's a bit personal.",
+          "note": "chuyện đó hơi riêng tư"
+        }
+      ],
+      "note": "Né câu hỏi riêng tư một cách lịch sự, không làm người kia mất mặt.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "requests"
+    },
+    {
+      "id": "hom-khac-duoc-khong",
+      "vi": "Hôm khác được không?",
+      "en": "Could we do another day?",
+      "alts": [
+        {
+          "en": "This week's a bit crazy for me.",
+          "note": "tuần này tôi bận quá"
+        }
+      ],
+      "note": "Xin dời buổi hẹn sang ngày khác một cách nhẹ nhàng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "khong-phai-bay-gio",
+      "vi": "Không phải bây giờ",
+      "en": "Not right now, thanks.",
+      "alts": [
+        {
+          "en": "Maybe later.",
+          "note": "có lẽ để sau"
+        }
+      ],
+      "note": "Từ chối nhẹ nhàng khi chưa sẵn sàng làm điều được đề nghị.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "moi-chuyen-roi-se-qua",
+      "vi": "Mọi chuyện rồi sẽ qua",
+      "en": "This too shall pass.",
+      "alts": [
+        {
+          "en": "It won't always be like this.",
+          "note": "sẽ không mãi như vậy"
+        }
+      ],
+      "note": "Câu an ủi người đang khó khăn: khó khăn nào cũng sẽ qua.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-luon-o-ben-ban",
+      "vi": "Tôi luôn ở bên bạn",
+      "en": "I'm always here for you.",
+      "alts": [
+        {
+          "en": "You can always count on me.",
+          "note": "luôn tin vào tôi được"
+        }
+      ],
+      "note": "Lời hứa ủng hộ bạn thân, người thân khi họ cần.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "dung-tu-trach-minh",
+      "vi": "Đừng tự trách mình",
+      "en": "Don't blame yourself.",
+      "alts": [
+        {
+          "en": "It's not your fault.",
+          "note": "không phải lỗi của bạn"
+        }
+      ],
+      "note": "An ủi người đang day dứt vì một chuyện không phải lỗi của họ.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "ban-da-lam-het-suc-roi",
+      "vi": "Bạn đã làm hết sức rồi",
+      "en": "You did everything you could.",
+      "alts": [
+        {
+          "en": "No one could have done more.",
+          "note": "không ai làm hơn được"
+        }
+      ],
+      "note": "An ủi khi kết quả không như mong đợi dù đã cố gắng.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "hay-tin-vao-ban-than",
+      "vi": "Hãy tin vào bản thân",
+      "en": "Believe in yourself.",
+      "alts": [
+        {
+          "en": "You've got this!",
+          "note": "bạn làm được mà"
+        }
+      ],
+      "note": "Động viên người đang thiếu tự tin trước kỳ thi, buổi phỏng vấn.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "ban-manh-me-hon-ban-nghi",
+      "vi": "Bạn mạnh mẽ hơn bạn nghĩ",
+      "en": "You're stronger than you think.",
+      "alts": [
+        {
+          "en": "You'll get through this.",
+          "note": "bạn sẽ vượt qua"
+        }
+      ],
+      "note": "Động viên người đang gặp chuyện buồn, thử thách lớn.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "khoc-cho-nhe-long-di",
+      "vi": "Khóc cho nhẹ lòng đi",
+      "en": "Let it all out.",
+      "alts": [
+        {
+          "en": "It's OK to cry.",
+          "note": "khóc cũng không sao"
+        }
+      ],
+      "note": "*let it out* = bộc lộ cảm xúc, khóc cho nhẹ lòng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "ngay-mai-se-tot-hon",
+      "vi": "Ngày mai sẽ tốt hơn",
+      "en": "Tomorrow's another day.",
+      "alts": [
+        {
+          "en": "Things will look better in the morning.",
+          "note": "sáng mai mọi thứ sẽ khá hơn"
+        }
+      ],
+      "note": "Câu an ủi quen thuộc sau một ngày tồi tệ.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "ban-nen-nghi-ngoi-di",
+      "vi": "Bạn nên nghỉ ngơi đi",
+      "en": "You should get some rest.",
+      "alts": [
+        {
+          "en": "Take a break, you deserve it.",
+          "note": "nghỉ đi, bạn xứng đáng"
+        }
+      ],
+      "note": "Khuyên người đang mệt hoặc làm việc quá sức.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "health",
+      "lesson": "should"
+    },
+    {
+      "id": "dung-lam-viec-qua-suc",
+      "vi": "Đừng làm việc quá sức",
+      "en": "Don't overdo it.",
+      "alts": [
+        {
+          "en": "Don't work too hard.",
+          "note": "đừng làm quá sức"
+        }
+      ],
+      "note": "*overdo it* = làm quá sức. Dặn bạn bè đang ôm việc nhiều.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "neu-la-toi-toi-se-noi-that",
+      "vi": "Nếu là tôi, tôi sẽ nói thật",
+      "en": "I'd be honest if I were you.",
+      "alts": [
+        {
+          "en": "Honesty is the best policy.",
+          "note": "trung thực là tốt nhất"
+        }
+      ],
+      "note": "Khuyên nhẹ nhàng bằng câu điều kiện loại 2.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions",
+      "lesson": "second-conditional"
+    },
+    {
+      "id": "dung-de-y-nhung-loi-do",
+      "vi": "Đừng để ý những lời đó",
+      "en": "Don't take it personally.",
+      "alts": [
+        {
+          "en": "Just ignore what they said.",
+          "note": "kệ những gì họ nói"
+        }
+      ],
+      "note": "Khuyên không để bụng lời nói hoặc phản ứng của người khác.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "hay-suy-nghi-ky-truoc-khi-quyet-dinh",
+      "vi": "Hãy suy nghĩ kỹ trước khi quyết định",
+      "en": "Think it over before you decide.",
+      "alts": [
+        {
+          "en": "Sleep on it.",
+          "note": "để mai hẵng quyết"
+        }
+      ],
+      "note": "*think over* = cân nhắc kỹ. Khuyên trước quyết định lớn.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "dung-voi",
+      "vi": "Đừng vội",
+      "en": "Don't rush into anything.",
+      "alts": [
+        {
+          "en": "There's no hurry.",
+          "note": "không có gì phải vội"
+        }
+      ],
+      "note": "Khuyên không quyết định vội vàng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "moi-ban-di-truoc",
+      "vi": "Mời bạn đi trước",
+      "en": "After you.",
+      "alts": [
+        {
+          "en": "Go ahead, please.",
+          "note": "mời bạn đi trước"
+        }
+      ],
+      "note": "Nhường người khác đi trước qua cửa, vào thang máy. Rất lịch sự.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "cho-toi-xin-loi-ban-danh-roi-do",
+      "vi": "Cho tôi xin lỗi, bạn đánh rơi đồ",
+      "en": "Excuse me, you dropped this.",
+      "alts": [
+        {
+          "en": "Is this yours?",
+          "note": "cái này của bạn phải không"
+        }
+      ],
+      "note": "Gọi người lạ trả đồ họ đánh rơi.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "giu-cua-giup-toi-voi",
+      "vi": "Giữ cửa giúp tôi với",
+      "en": "Could you hold the door?",
+      "alts": [
+        {
+          "en": "Hold the lift, please!",
+          "note": "giữ thang máy với"
+        }
+      ],
+      "note": "Nhờ giữ cửa khi tay đang bận. Đáp lại: *Thanks!*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "ban-dung-truoc-toi-phai-khong",
+      "vi": "Bạn đứng trước tôi phải không?",
+      "en": "Are you in the queue?",
+      "alts": [
+        {
+          "en": "Is this the end of the line?",
+          "note": "đây là cuối hàng phải không"
+        }
+      ],
+      "note": "Hỏi lịch sự khi không rõ ai đang xếp hàng. Người Mỹ: *in line*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "requests"
+    },
+    {
+      "id": "xin-loi-toi-den-truoc",
+      "vi": "Xin lỗi, tôi đến trước",
+      "en": "Sorry, I think I was here first.",
+      "alts": [
+        {
+          "en": "Excuse me, there's a queue.",
+          "note": "xin lỗi, có hàng đấy"
+        }
+      ],
+      "note": "Nhắc khéo người chen ngang hàng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "requests"
+    },
+    {
+      "id": "toi-rat-vui-vi-ban-da-den",
+      "vi": "Tôi rất vui vì bạn đã đến",
+      "en": "I'm so glad you could make it.",
+      "alts": [
+        {
+          "en": "Thanks so much for coming.",
+          "note": "cảm ơn đã đến"
+        }
+      ],
+      "note": "Chủ tiệc chào khách. *make it* = đến được.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "ban-biet-ai-o-day-khong",
+      "vi": "Bạn biết ai ở đây không?",
+      "en": "Do you know anyone here?",
+      "alts": [
+        {
+          "en": "How do you know the host?",
+          "note": "bạn quen chủ nhà thế nào"
+        }
+      ],
+      "note": "Bắt chuyện ở bữa tiệc với người đứng một mình.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "toi-gioi-thieu-hai-nguoi-voi-nhau-nhe",
+      "vi": "Tôi giới thiệu hai người với nhau nhé",
+      "en": "Let me introduce you two.",
+      "alts": [
+        {
+          "en": "Lan, this is Tom. Tom, Lan.",
+          "note": "Lan, đây là Tom"
+        }
+      ],
+      "note": "Giới thiệu hai người bạn quen nhau ở bữa tiệc.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "rat-vui-duoc-biet-them-ve-ban",
+      "vi": "Rất vui được biết thêm về bạn",
+      "en": "It's great getting to know you.",
+      "alts": [
+        {
+          "en": "I feel like I know you better now.",
+          "note": "giờ tôi hiểu bạn hơn"
+        }
+      ],
+      "note": "*get to know* = làm quen, tìm hiểu thêm.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "greetings"
+    },
+    {
+      "id": "chung-ta-co-diem-chung-day",
+      "vi": "Chúng ta có điểm chung đấy",
+      "en": "We have a lot in common.",
+      "alts": [
+        {
+          "en": "Me too! What a coincidence.",
+          "note": "tôi cũng vậy, trùng hợp ghê"
+        }
+      ],
+      "note": "*have in common* = có điểm chung.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "greetings"
+    },
+    {
+      "id": "chuc-ban-thanh-cong",
+      "vi": "Chúc bạn thành công",
+      "en": "I wish you every success.",
+      "alts": [
+        {
+          "en": "All the best!",
+          "note": "mọi điều tốt đẹp"
+        }
+      ],
+      "note": "Chúc trước dự án mới, công việc mới. Thân mật: *Good luck with everything!*",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "greetings"
+    },
+    {
+      "id": "chuc-ban-thi-tot",
+      "vi": "Chúc bạn thi tốt",
+      "en": "Good luck with your exam!",
+      "alts": [
+        {
+          "en": "You'll do great!",
+          "note": "bạn sẽ làm tốt"
+        }
+      ],
+      "note": "Chúc trước kỳ thi. *Break a leg!* chỉ dùng cho biểu diễn.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "chuc-mung-tot-nghiep",
+      "vi": "Chúc mừng tốt nghiệp",
+      "en": "Congratulations on graduating!",
+      "alts": [
+        {
+          "en": "Congrats, graduate!",
+          "note": "thân mật"
+        }
+      ],
+      "note": "Sau *on* là danh từ hoặc V-ing.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings",
+      "lesson": "verb-ing-to"
+    },
+    {
+      "id": "chuc-mung-nha-moi",
+      "vi": "Chúc mừng nhà mới",
+      "en": "Congratulations on your new home!",
+      "alts": [
+        {
+          "en": "Happy housewarming!",
+          "note": "mừng tân gia"
+        }
+      ],
+      "note": "Tiệc tân gia: *housewarming party*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "chuc-mung-ngay-quoc-te-phu-nu",
+      "vi": "Chúc mừng ngày Quốc tế Phụ nữ",
+      "en": "Happy International Women's Day!",
+      "alts": [
+        {
+          "en": "Happy Vietnamese Women's Day!",
+          "note": "chúc mừng 20/10"
+        }
+      ],
+      "note": "Ngày 8/3. Ở Việt Nam còn có 20/10, giải thích: *Vietnamese Women's Day*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "chuc-mung-ngay-cua-me",
+      "vi": "Chúc mừng ngày của Mẹ",
+      "en": "Happy Mother's Day!",
+      "alts": [
+        {
+          "en": "Thanks for everything, Mum.",
+          "note": "cảm ơn mẹ vì tất cả"
+        }
+      ],
+      "note": "Ngày của Cha: *Father's Day*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "toi-rat-tran-trong-dieu-do",
+      "vi": "Tôi rất trân trọng điều đó",
+      "en": "That means a lot to me.",
+      "alts": [
+        {
+          "en": "I'll never forget this.",
+          "note": "tôi sẽ không quên"
+        }
+      ],
+      "note": "Cảm ơn sâu sắc khi ai đó làm điều ý nghĩa cho mình.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "xin-loi-do-la-so-suat-cua-toi",
+      "vi": "Xin lỗi, đó là sơ suất của tôi",
+      "en": "Sorry, that was an oversight.",
+      "alts": [
+        {
+          "en": "I missed that, sorry.",
+          "note": "tôi bỏ sót, xin lỗi"
+        }
+      ],
+      "note": "*oversight* = sơ suất. Trang trọng, hợp công việc.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "cam-on-da-thong-cam-cho-toi",
+      "vi": "Cảm ơn đã thông cảm cho tôi",
+      "en": "Thanks for being so understanding.",
+      "alts": [
+        {
+          "en": "I appreciate your patience.",
+          "note": "trân trọng sự kiên nhẫn"
+        }
+      ],
+      "note": "Cảm ơn khi người khác bỏ qua lỗi của mình.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "xin-loi-vi-da-lam-ban-kho-xu",
+      "vi": "Xin lỗi vì đã làm bạn khó xử",
+      "en": "Sorry for putting you in that position.",
+      "alts": [
+        {
+          "en": "I didn't mean to make things awkward.",
+          "note": "không cố ý làm khó xử"
+        }
+      ],
+      "note": "*put someone in a difficult position* = làm khó ai.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "loi-noi-chang-mat-tien-mua",
+      "vi": "Lời nói chẳng mất tiền mua",
+      "en": "Kind words cost nothing.",
+      "alts": [
+        {
+          "en": "A little kindness goes a long way.",
+          "note": "chút tử tế mang lại nhiều điều"
+        }
+      ],
+      "note": "Hãy nói năng nhẹ nhàng; câu tiếng Anh gần nghĩa với tục ngữ Việt.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "lang-nghe-nhieu-hon-noi",
+      "vi": "Lắng nghe nhiều hơn nói",
+      "en": "Listen more than you speak.",
+      "alts": [
+        {
+          "en": "We have two ears and one mouth.",
+          "note": "hai tai một miệng"
+        }
+      ],
+      "note": "Lời khuyên giao tiếp.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "dat-minh-vao-vi-tri-nguoi-khac",
+      "vi": "Đặt mình vào vị trí người khác",
+      "en": "Put yourself in their shoes.",
+      "alts": [
+        {
+          "en": "Try to see it from their side.",
+          "note": "thử nhìn từ phía họ"
+        }
+      ],
+      "note": "Thành ngữ: hãy thông cảm với hoàn cảnh người khác.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "xin-loi-toi-phai-cup-may",
+      "vi": "Xin lỗi, tôi phải cúp máy",
+      "en": "Sorry, I have to go now.",
+      "alts": [
+        {
+          "en": "I'll let you go.",
+          "note": "không làm phiền bạn nữa"
+        }
+      ],
+      "note": "Kết thúc cuộc gọi lịch sự. *hang up* = cúp máy.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "rat-vui-duoc-noi-chuyen",
+      "vi": "Rất vui được nói chuyện",
+      "en": "Great to hear from you!",
+      "alts": [
+        {
+          "en": "What a nice surprise!",
+          "note": "bất ngờ dễ thương quá"
+        }
+      ],
+      "note": "Đáp khi bạn cũ gọi, nhắn tin.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "cam-on-y-kien-dong-gop-cua-anh",
+      "vi": "Cảm ơn ý kiến đóng góp của anh",
+      "en": "Thanks for your input.",
+      "alts": [
+        {
+          "en": "That's a helpful suggestion.",
+          "note": "góp ý hữu ích"
+        }
+      ],
+      "note": "Cảm ơn đồng nghiệp góp ý trong họp.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "toi-ton-trong-quyet-dinh-cua-anh",
+      "vi": "Tôi tôn trọng quyết định của anh",
+      "en": "I respect your decision.",
+      "alts": [
+        {
+          "en": "I may not agree, but I understand.",
+          "note": "có thể không đồng ý nhưng tôi hiểu"
+        }
+      ],
+      "note": "Chấp nhận quyết định của sếp, đồng nghiệp dù chưa đồng ý.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    }
+  ]
+}
