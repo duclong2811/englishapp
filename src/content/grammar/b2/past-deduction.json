@@ -1,8 +1,8 @@
 {
   "id": "past-deduction",
   "level": "B2",
-  "title": "Must have been, can't have, might have",
-  "summary": "Đoán về quá khứ: must have + V3 (chắc chắn), can't have + V3 (chắc chắn không), might/could have + V3 (có thể).",
+  "title": "Must have, might have hay can’t have: đoán chuyện đã xảy ra",
+  "summary": "Dùng must have, might have và can’t have để suy đoán chuyện đã qua theo mức bạn tin vào điều đó.",
   "dialogue": [
     {
       "who": "A",
@@ -37,9 +37,9 @@
   ],
   "sections": [
     {
-      "part": "Chắc chắn",
+      "part": "Rất tin",
       "heading": "Must have + V3 / can't have + V3",
-      "rule": "**must have + V3** = chắc chắn đã (có bằng chứng). **can't / couldn't have + V3** = chắc chắn không thể đã.",
+      "rule": "**must have + {{v3}}** = rất tin một việc đã xảy ra dựa vào dấu hiệu; không phải biết chắc tuyệt đối. **can’t / couldn’t have + V3** = rất tin việc đó không thể đã xảy ra.",
       "formula": [
         {
           "text": "S + [must have] + V3"
@@ -58,7 +58,7 @@
         {
           "en": "She [[can't have seen]] me. She didn't say hello.",
           "vi": "Chắc cô ấy không thấy tôi. Cô ấy không chào.",
-          "why": "Chắc chắn không → can't have."
+          "why": "Có dấu hiệu khiến người nói tin rằng cô ấy không nhìn thấy; vẫn là suy đoán."
         },
         {
           "en": "You [[must have been]] tired after the trip.",
@@ -75,7 +75,8 @@
         ],
         "answer": 0,
         "explain": "Đoán chắc về quá khứ → must have left."
-      }
+      },
+      "easy": "Thấy sân ướt, bạn đoán: *It must have rained* (Chắc trời đã mưa). Bạn rất tin, nhưng không tận mắt thấy mưa."
     },
     {
       "part": "Có thể",
@@ -108,7 +109,8 @@
         ],
         "answer": 0,
         "explain": "Không chắc → might have left."
-      }
+      },
+      "easy": "Chưa rõ Lan ở đâu? Nói *She might have gone home* (Có thể Lan đã về). Bạn đang đoán, chưa khẳng định."
     },
     {
       "part": "Lưu ý",
@@ -136,7 +138,8 @@
         ],
         "answer": 0,
         "explain": "Nguy hiểm đã có thể xảy ra → could have been."
-      }
+      },
+      "easy": "*She could have gone home* có thể là một lời đoán. Còn *You could have told me!* là trách bạn vì đã không báo dù bạn có thể báo."
     }
   ],
   "mistakes": [
@@ -332,5 +335,32 @@
       ],
       "explain": "Can't have + V3."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "*Must have + V3* nói rằng bạn rất tin một việc đã xảy ra: *It must have rained* (Chắc trời đã mưa).",
+      "*Might/may/could have + V3* là có thể đã; *can’t have + V3* là bạn tin việc ấy không thể đã xảy ra."
+    ],
+    "faq": [
+      {
+        "q": "*Must have* có chắc 100% không?",
+        "a": "Không. Đây là suy luận rất chắc từ điều bạn biết, không phải tận mắt xác nhận. *The lights are off; they must have left.*"
+      },
+      {
+        "q": "*Might have* và *may have* khác nhau thế nào?",
+        "a": "Cả hai đều nói một việc có thể đã xảy ra. *May have* đôi khi trang trọng hơn; trong câu thường ngày bạn có thể dùng *might have*."
+      },
+      {
+        "q": "*Could have* có luôn nghĩa “có thể đã” không?",
+        "a": "Không. Nó còn nói đến một việc đã có thể làm nhưng không làm: *You could have called me.* Hãy xem câu trước và sau để hiểu."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish: Modals, deductions about the past",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }
