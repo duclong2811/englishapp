@@ -1,0 +1,706 @@
+{
+  "batch": 24,
+  "phrases": [
+    {
+      "id": "toi-dang-hoc-lai-xe",
+      "vi": "Tôi đang học lái xe",
+      "en": "I'm learning to drive.",
+      "alts": [
+        {
+          "en": "I'm taking driving lessons.",
+          "note": "đang học lái"
+        },
+        {
+          "en": "I've got my driving test next week.",
+          "note": "tuần sau thi bằng"
+        }
+      ],
+      "note": "Thi bằng lái: *take my driving test*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "travel"
+    },
+    {
+      "id": "toi-co-bang-lai-roi",
+      "vi": "Tôi có bằng lái rồi",
+      "en": "I've got my driving licence.",
+      "alts": [
+        {
+          "en": "I passed my driving test!",
+          "note": "thi đỗ bằng lái rồi"
+        }
+      ],
+      "note": "Người Mỹ: *driver's license*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "travel"
+    },
+    {
+      "id": "xe-toi-het-xang",
+      "vi": "Xe tôi hết xăng",
+      "en": "I've run out of fuel.",
+      "alts": [
+        {
+          "en": "Where's the nearest petrol station?",
+          "note": "cây xăng gần nhất ở đâu"
+        }
+      ],
+      "note": "*petrol* (Anh) / *gas* (Mỹ). Cây xăng: *petrol station* / *gas station*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "travel"
+    },
+    {
+      "id": "do-day-binh-giup-toi",
+      "vi": "Đổ đầy bình giúp tôi",
+      "en": "Fill it up, please.",
+      "alts": [
+        {
+          "en": "100,000 dong's worth, please.",
+          "note": "đổ 100 nghìn"
+        }
+      ],
+      "note": "Nói ở cây xăng. Đổ 100 nghìn: *100,000 worth, please*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel"
+    },
+    {
+      "id": "xe-toi-khong-no-may",
+      "vi": "Xe tôi không nổ máy",
+      "en": "My car won't start.",
+      "alts": [
+        {
+          "en": "The battery's dead.",
+          "note": "hết ắc quy"
+        }
+      ],
+      "note": "*won't* + động từ cho đồ vật không chịu hoạt động.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "travel"
+    },
+    {
+      "id": "toi-can-sua-xe",
+      "vi": "Tôi cần sửa xe",
+      "en": "I need to get my bike fixed.",
+      "alts": [
+        {
+          "en": "Is there a repair shop near here?",
+          "note": "gần đây có tiệm sửa xe không"
+        }
+      ],
+      "note": "*get + vật + V3* = đem đi sửa.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "travel",
+      "lesson": "have-something-done"
+    },
+    {
+      "id": "lop-xe-bi-non-hoi",
+      "vi": "Lốp xe bị non hơi",
+      "en": "The tyre's a bit flat.",
+      "alts": [
+        {
+          "en": "I need to pump up my tyres.",
+          "note": "phải bơm lốp"
+        }
+      ],
+      "note": "Bơm lốp: *pump up the tyre*. Người Mỹ viết *tire*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "travel"
+    },
+    {
+      "id": "di-cham-thoi",
+      "vi": "Đi chậm thôi",
+      "en": "Slow down, please.",
+      "alts": [
+        {
+          "en": "You're driving too fast.",
+          "note": "bạn lái nhanh quá"
+        }
+      ],
+      "note": "Nhắc người lái xe đi chậm lại.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel",
+      "lesson": "imperatives"
+    },
+    {
+      "id": "nho-that-day-an-toan",
+      "vi": "Nhớ thắt dây an toàn",
+      "en": "Put your seatbelt on.",
+      "alts": [
+        {
+          "en": "Buckle up!",
+          "note": "thắt dây vào, thân mật"
+        }
+      ],
+      "note": "*seatbelt* = dây an toàn.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel"
+    },
+    {
+      "id": "re-phai-o-den-xanh-tiep-theo",
+      "vi": "Rẽ phải ở đèn xanh tiếp theo",
+      "en": "Turn right at the next lights.",
+      "alts": [
+        {
+          "en": "Take a right at the next traffic light.",
+          "note": "kiểu Mỹ"
+        }
+      ],
+      "note": "*the lights* = đèn giao thông (Anh).",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel",
+      "lesson": "prepositions-place"
+    },
+    {
+      "id": "toi-do-xe-o-dau-duoc",
+      "vi": "Tôi đỗ xe ở đâu được?",
+      "en": "Where can I park?",
+      "alts": [
+        {
+          "en": "Is parking free here?",
+          "note": "đỗ xe có mất tiền không"
+        }
+      ],
+      "note": "Phí đỗ xe: *parking fee*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel"
+    },
+    {
+      "id": "toi-bi-canh-sat-dung-xe",
+      "vi": "Tôi bị cảnh sát dừng xe",
+      "en": "I got pulled over by the police.",
+      "alts": [
+        {
+          "en": "The police stopped me.",
+          "note": "cảnh sát dừng tôi"
+        }
+      ],
+      "note": "*pull over* = tấp vào lề, bị dừng xe.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "travel",
+      "lesson": "passive-basics"
+    },
+    {
+      "id": "toi-suyt-bi-dam-xe",
+      "vi": "Tôi suýt bị đâm xe",
+      "en": "I nearly had an accident.",
+      "alts": [
+        {
+          "en": "That was close!",
+          "note": "suýt nữa thì"
+        }
+      ],
+      "note": "*nearly* = suýt. Kể lại lúc vừa thoát một tai nạn.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "travel"
+    },
+    {
+      "id": "duong-nay-dang-sua",
+      "vi": "Đường này đang sửa",
+      "en": "There are roadworks on this street.",
+      "alts": [
+        {
+          "en": "We'll have to take a detour.",
+          "note": "phải đi đường vòng"
+        }
+      ],
+      "note": "Người Mỹ: *road construction*. Đi đường khác: *detour*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "travel"
+    },
+    {
+      "id": "gio-cao-diem-duong-rat-dong",
+      "vi": "Giờ cao điểm đường rất đông",
+      "en": "The roads are packed at rush hour.",
+      "alts": [
+        {
+          "en": "Avoid driving at rush hour.",
+          "note": "tránh đi giờ cao điểm"
+        }
+      ],
+      "note": "*rush hour* = giờ cao điểm.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "travel"
+    },
+    {
+      "id": "toi-di-xe-may-cho-nhanh",
+      "vi": "Tôi đi xe máy cho nhanh",
+      "en": "I take my motorbike because it's faster.",
+      "alts": [
+        {
+          "en": "Motorbikes are everywhere in Vietnam.",
+          "note": "xe máy ở khắp Việt Nam"
+        }
+      ],
+      "note": "Xe máy ở nước ngoài ít phổ biến; giải thích khi kể về Việt Nam.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "o-viet-nam-di-ben-phai",
+      "vi": "Ở Việt Nam đi bên phải",
+      "en": "In Vietnam, we drive on the right.",
+      "alts": [
+        {
+          "en": "Do they drive on the left here?",
+          "note": "ở đây đi bên trái à"
+        }
+      ],
+      "note": "Anh, Úc đi bên trái: *on the left*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel"
+    },
+    {
+      "id": "di-qua-duong-can-than",
+      "vi": "Đi qua đường cẩn thận",
+      "en": "Be careful crossing the road.",
+      "alts": [
+        {
+          "en": "Use the zebra crossing.",
+          "note": "đi vạch qua đường"
+        }
+      ],
+      "note": "Băng qua đường: *cross the road*. Vạch qua đường: *zebra crossing*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel"
+    },
+    {
+      "id": "toi-thue-o-to-tu-lai",
+      "vi": "Tôi thuê ô tô tự lái",
+      "en": "I rented a car.",
+      "alts": [
+        {
+          "en": "We're driving ourselves.",
+          "note": "tự lái"
+        }
+      ],
+      "note": "Người Anh: *hired a car*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "travel"
+    },
+    {
+      "id": "gps-chi-sai-duong",
+      "vi": "GPS chỉ sai đường",
+      "en": "The GPS sent us the wrong way.",
+      "alts": [
+        {
+          "en": "Google Maps got us lost.",
+          "note": "Google Maps làm lạc"
+        }
+      ],
+      "note": "*sat nav* (Anh) = máy định vị.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "travel"
+    },
+    {
+      "id": "toi-mua-ve-thang-xe-buyt",
+      "vi": "Tôi mua vé tháng xe buýt",
+      "en": "I bought a monthly bus pass.",
+      "alts": [
+        {
+          "en": "Do you sell monthly passes?",
+          "note": "có bán vé tháng không"
+        }
+      ],
+      "note": "*pass* = vé đi nhiều lần.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "travel"
+    },
+    {
+      "id": "tau-dien-ngam-di-may-phut-mot-chuyen",
+      "vi": "Tàu điện ngầm đi mấy phút một chuyến?",
+      "en": "How often does the metro run?",
+      "alts": [
+        {
+          "en": "Every ten minutes or so.",
+          "note": "khoảng mười phút một chuyến"
+        }
+      ],
+      "note": "*How often* hỏi tần suất.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "travel"
+    },
+    {
+      "id": "xe-buyt-nay-dung-o-ben-nao",
+      "vi": "Xe buýt này dừng ở bến nào?",
+      "en": "Which stops does this bus make?",
+      "alts": [
+        {
+          "en": "Does it stop near the hospital?",
+          "note": "có dừng gần bệnh viện không"
+        }
+      ],
+      "note": "Hỏi lộ trình xe buýt trước khi lên xe.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "travel"
+    },
+    {
+      "id": "toi-phai-doi-tuyen-o-dau",
+      "vi": "Tôi phải đổi tuyến ở đâu?",
+      "en": "Where do I change lines?",
+      "alts": [
+        {
+          "en": "Do I need to change trains?",
+          "note": "có phải đổi tàu không"
+        }
+      ],
+      "note": "*change* = chuyển tuyến (tàu điện).",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "travel"
+    },
+    {
+      "id": "cho-toi-xuong-ben-nay",
+      "vi": "Cho tôi xuống bến này",
+      "en": "This is my stop.",
+      "alts": [
+        {
+          "en": "Could you let me off here?",
+          "note": "cho tôi xuống đây"
+        }
+      ],
+      "note": "Báo tài xế hoặc bấm chuông xuống xe.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel"
+    },
+    {
+      "id": "xe-dong-qua-khong-co-cho-ngoi",
+      "vi": "Xe đông quá, không có chỗ ngồi",
+      "en": "The bus is packed. There are no seats.",
+      "alts": [
+        {
+          "en": "We'll have to stand.",
+          "note": "phải đứng thôi"
+        }
+      ],
+      "note": "Đứng: *stand*. Than khi xe buýt giờ cao điểm đông.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel"
+    },
+    {
+      "id": "shipper-dang-o-duoi-nha",
+      "vi": "Shipper đang ở dưới nhà",
+      "en": "The delivery driver's downstairs.",
+      "alts": [
+        {
+          "en": "Your food's here.",
+          "note": "đồ ăn tới rồi"
+        }
+      ],
+      "note": "*delivery driver* / *courier* = người giao hàng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "de-hang-o-bao-ve-giup-toi",
+      "vi": "Để hàng ở bảo vệ giúp tôi",
+      "en": "Please leave it with security.",
+      "alts": [
+        {
+          "en": "Just leave it at the door.",
+          "note": "để trước cửa"
+        }
+      ],
+      "note": "Dặn shipper khi vắng nhà.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "bai-gui-xe-o-dau",
+      "vi": "Bãi gửi xe ở đâu?",
+      "en": "Where's the motorbike parking?",
+      "alts": [
+        {
+          "en": "How much is it to park?",
+          "note": "gửi xe bao nhiêu"
+        }
+      ],
+      "note": "Giữ vé xe: *Keep your parking ticket.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel"
+    },
+    {
+      "id": "ket-xe-lam-toi-phat-dien",
+      "vi": "Kẹt xe làm tôi phát điên",
+      "en": "Traffic drives me mad.",
+      "alts": [
+        {
+          "en": "I hate sitting in traffic.",
+          "note": "ghét ngồi kẹt xe"
+        }
+      ],
+      "note": "*drive someone mad* = làm ai phát điên.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-so-lai-xe-tren-duong-cao-toc",
+      "vi": "Tôi sợ lái xe trên đường cao tốc",
+      "en": "I'm nervous about driving on the motorway.",
+      "alts": [
+        {
+          "en": "Highways make me anxious.",
+          "note": "đường cao tốc làm tôi lo"
+        }
+      ],
+      "note": "Người Mỹ: *highway*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "may-ma-khong-ai-bi-thuong",
+      "vi": "May mà không ai bị thương",
+      "en": "Thank goodness nobody was hurt.",
+      "alts": [
+        {
+          "en": "At least everyone's OK.",
+          "note": "ít ra mọi người đều ổn"
+        }
+      ],
+      "note": "Sau một va chạm nhỏ.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-bi-say-xe-khi-doc-sach-tren-xe",
+      "vi": "Tôi bị say xe khi đọc sách trên xe",
+      "en": "Reading in the car makes me sick.",
+      "alts": [
+        {
+          "en": "I can't read on the bus.",
+          "note": "không đọc sách trên xe được"
+        }
+      ],
+      "note": "Say xe: *carsick*. Giải thích vì sao không đọc sách trên xe.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "toi-bi-nga-xe-may",
+      "vi": "Tôi bị ngã xe máy",
+      "en": "I fell off my motorbike.",
+      "alts": [
+        {
+          "en": "I had a little crash.",
+          "note": "va chạm nhẹ"
+        }
+      ],
+      "note": "*fall off* = ngã khỏi xe.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health",
+      "lesson": "past-simple-irregular"
+    },
+    {
+      "id": "ban-cho-toi-ra-ben-xe-duoc-khong",
+      "vi": "Bạn chở tôi ra bến xe được không?",
+      "en": "Could you drop me at the bus station?",
+      "alts": [
+        {
+          "en": "Could you give me a lift to the station?",
+          "note": "cho đi nhờ ra ga"
+        }
+      ],
+      "note": "*drop someone at* = chở đến.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "requests"
+    },
+    {
+      "id": "ban-danh-lai-giup-toi",
+      "vi": "Bạn đánh lái giúp tôi",
+      "en": "Could you guide me while I reverse?",
+      "alts": [
+        {
+          "en": "Tell me when to stop.",
+          "note": "báo khi nào dừng"
+        }
+      ],
+      "note": "*reverse* = lùi xe. Người Mỹ: *back up*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "requests"
+    },
+    {
+      "id": "ban-co-the-doi-xe-mot-chut-khong",
+      "vi": "Bạn có thể dời xe một chút không?",
+      "en": "Could you move your bike a little?",
+      "alts": [
+        {
+          "en": "Your bike's in the way.",
+          "note": "xe bạn chắn đường"
+        }
+      ],
+      "note": "Nhờ dời xe khi bị chắn.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "di-xe-buyt-tiet-kiem-hon",
+      "vi": "Đi xe buýt tiết kiệm hơn",
+      "en": "Taking the bus is cheaper.",
+      "alts": [
+        {
+          "en": "Public transport saves money.",
+          "note": "giao thông công cộng tiết kiệm"
+        }
+      ],
+      "note": "So sánh chi phí đi lại.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "opinions",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "thanh-pho-can-them-tau-dien-ngam",
+      "vi": "Thành phố cần thêm tàu điện ngầm",
+      "en": "The city needs more metro lines.",
+      "alts": [
+        {
+          "en": "Public transport should be improved.",
+          "note": "cần cải thiện giao thông công cộng"
+        }
+      ],
+      "note": "Ý kiến về giao thông đô thị, hợp IELTS.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "uong-ruou-thi-khong-lai-xe",
+      "vi": "Uống rượu thì không lái xe",
+      "en": "Don't drink and drive.",
+      "alts": [
+        {
+          "en": "I'm not driving if I've had a drink.",
+          "note": "uống rồi thì không lái"
+        }
+      ],
+      "note": "Khẩu hiệu an toàn giao thông.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "opinions"
+    },
+    {
+      "id": "cam-on-da-cho-toi-ve",
+      "vi": "Cảm ơn đã chở tôi về",
+      "en": "Thanks for driving me home.",
+      "alts": [
+        {
+          "en": "I owe you for the ride.",
+          "note": "nợ bạn chuyến này"
+        }
+      ],
+      "note": "Cảm ơn người đưa mình về.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "cam-on-bac-tai",
+      "vi": "Cảm ơn bác tài",
+      "en": "Thanks, driver!",
+      "alts": [
+        {
+          "en": "Cheers, mate!",
+          "note": "kiểu Anh"
+        }
+      ],
+      "note": "Người Anh hay nói *Cheers, mate!* khi xuống xe buýt.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "toi-den-muon-vi-tac-duong",
+      "vi": "Tôi đến muộn vì tắc đường",
+      "en": "Sorry, I got held up in traffic.",
+      "alts": [
+        {
+          "en": "Traffic was terrible this morning.",
+          "note": "sáng nay kẹt xe kinh khủng"
+        }
+      ],
+      "note": "*held up* = bị kẹt lại. Báo sếp khi đến muộn.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "cong-ty-co-xe-dua-don",
+      "vi": "Công ty có xe đưa đón",
+      "en": "The company provides a shuttle bus.",
+      "alts": [
+        {
+          "en": "There's a staff bus.",
+          "note": "có xe cho nhân viên"
+        }
+      ],
+      "note": "*shuttle* = xe đưa đón.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "toi-dang-lai-xe-khong-nghe-may-duoc",
+      "vi": "Tôi đang lái xe, không nghe máy được",
+      "en": "I'm driving. I'll call you back.",
+      "alts": [
+        {
+          "en": "Can't talk, I'm driving.",
+          "note": "đang lái, không nói được"
+        }
+      ],
+      "note": "Không dùng điện thoại khi lái xe.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "gui-vi-tri-de-toi-den-don",
+      "vi": "Gửi vị trí để tôi đến đón",
+      "en": "Send me your location and I'll pick you up.",
+      "alts": [
+        {
+          "en": "Where exactly are you?",
+          "note": "bạn ở chỗ nào"
+        }
+      ],
+      "note": "Nhắn khi đi đón ai mà chưa biết chính xác họ ở đâu.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    }
+  ]
+}

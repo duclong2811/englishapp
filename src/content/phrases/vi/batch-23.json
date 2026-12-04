@@ -1,0 +1,818 @@
+{
+  "batch": 23,
+  "phrases": [
+    {
+      "id": "mua-he-o-ha-noi-rat-nong",
+      "vi": "Mùa hè ở Hà Nội rất nóng",
+      "en": "Summers in Hanoi are really hot.",
+      "alts": [
+        {
+          "en": "It gets up to 40 degrees in summer.",
+          "note": "mùa hè lên tới 40 độ"
+        }
+      ],
+      "note": "Kể về khí hậu quê mình cho người nước ngoài nghe.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "mien-nam-chi-co-hai-mua",
+      "vi": "Miền Nam chỉ có hai mùa",
+      "en": "The south only has two seasons.",
+      "alts": [
+        {
+          "en": "There's a rainy season and a dry season.",
+          "note": "mùa mưa và mùa khô"
+        }
+      ],
+      "note": "Mùa mưa: *rainy season*; mùa khô: *dry season*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-thich-mua-thu-nhat",
+      "vi": "Tôi thích mùa thu nhất",
+      "en": "Autumn is my favourite season.",
+      "alts": [
+        {
+          "en": "I love the fall.",
+          "note": "kiểu Mỹ"
+        }
+      ],
+      "note": "Người Mỹ: *fall*, *favorite*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "superlatives"
+    },
+    {
+      "id": "troi-am-u-ca-ngay",
+      "vi": "Trời âm u cả ngày",
+      "en": "It's been grey all day.",
+      "alts": [
+        {
+          "en": "It's really overcast.",
+          "note": "trời u ám"
+        }
+      ],
+      "note": "Người Mỹ viết *gray*. U ám: *overcast*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "co-suong-mu-day-dac",
+      "vi": "Có sương mù dày đặc",
+      "en": "It's really foggy.",
+      "alts": [
+        {
+          "en": "I can barely see the road.",
+          "note": "không nhìn thấy đường"
+        }
+      ],
+      "note": "Lái xe cẩn thận khi có sương mù: *visibility is low*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "troi-dang-chuyen-lanh",
+      "vi": "Trời đang chuyển lạnh",
+      "en": "It's getting colder.",
+      "alts": [
+        {
+          "en": "Winter's on its way.",
+          "note": "mùa đông sắp tới"
+        }
+      ],
+      "note": "*getting* + so sánh hơn = đang dần thay đổi.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "sang-nay-co-mua-da",
+      "vi": "Sáng nay có mưa đá",
+      "en": "There was hail this morning.",
+      "alts": [
+        {
+          "en": "There's a thunderstorm.",
+          "note": "có giông bão"
+        }
+      ],
+      "note": "*hail* = mưa đá. Sấm: *thunder*; chớp: *lightning*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "duong-bi-ngap",
+      "vi": "Đường bị ngập",
+      "en": "The streets are flooded.",
+      "alts": [
+        {
+          "en": "The road's under water.",
+          "note": "đường chìm trong nước"
+        }
+      ],
+      "note": "Ngập lụt: *flooding*. Câu quen thuộc mùa mưa ở Việt Nam.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily",
+      "lesson": "passive-basics"
+    },
+    {
+      "id": "nhiet-do-hom-nay-bao-nhieu",
+      "vi": "Nhiệt độ hôm nay bao nhiêu?",
+      "en": "What's the temperature today?",
+      "alts": [
+        {
+          "en": "How hot is it today?",
+          "note": "hôm nay nóng bao nhiêu"
+        }
+      ],
+      "note": "Người Mỹ dùng độ F; người Việt và người Anh dùng độ C.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "troi-nang-nong-gay-gat",
+      "vi": "Trời nắng nóng gay gắt",
+      "en": "There's a heatwave.",
+      "alts": [
+        {
+          "en": "It's scorching!",
+          "note": "nóng như thiêu"
+        }
+      ],
+      "note": "*heatwave* = đợt nắng nóng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "troi-tanh-mua-roi",
+      "vi": "Trời tạnh mưa rồi",
+      "en": "It's stopped raining.",
+      "alts": [
+        {
+          "en": "It's clearing up.",
+          "note": "trời đang quang"
+        }
+      ],
+      "note": "Tạnh: *stop raining*; quang đãng: *clear up*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily",
+      "lesson": "present-perfect-just-yet"
+    },
+    {
+      "id": "gio-manh-qua",
+      "vi": "Gió mạnh quá",
+      "en": "It's really windy.",
+      "alts": [
+        {
+          "en": "It's blowing a gale.",
+          "note": "gió giật mạnh"
+        }
+      ],
+      "note": "Gió nhẹ: *a light breeze*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "khong-khi-o-nhiem-qua",
+      "vi": "Không khí ô nhiễm quá",
+      "en": "The air pollution is terrible.",
+      "alts": [
+        {
+          "en": "The air quality is really bad today.",
+          "note": "chất lượng không khí kém"
+        }
+      ],
+      "note": "Chỉ số chất lượng không khí: *AQI*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions"
+    },
+    {
+      "id": "chung-ta-nen-bao-ve-moi-truong",
+      "vi": "Chúng ta nên bảo vệ môi trường",
+      "en": "We should protect the environment.",
+      "alts": [
+        {
+          "en": "We need to take care of the planet.",
+          "note": "cần chăm sóc trái đất"
+        }
+      ],
+      "note": "Câu mở đầu quen thuộc trong bài viết, bài nói về môi trường.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions",
+      "lesson": "should"
+    },
+    {
+      "id": "hay-phan-loai-rac",
+      "vi": "Hãy phân loại rác",
+      "en": "Please sort your rubbish.",
+      "alts": [
+        {
+          "en": "Recycling goes in the blue bin.",
+          "note": "rác tái chế bỏ thùng xanh"
+        }
+      ],
+      "note": "Tái chế: *recycle*. Người Mỹ: *trash*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-han-che-dung-tui-ni-long",
+      "vi": "Tôi hạn chế dùng túi ni lông",
+      "en": "I try not to use plastic bags.",
+      "alts": [
+        {
+          "en": "I bring my own shopping bag.",
+          "note": "mang túi riêng"
+        }
+      ],
+      "note": "Mang túi riêng: *bring my own bag*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "bien-doi-khi-hau-la-van-de-lon",
+      "vi": "Biến đổi khí hậu là vấn đề lớn",
+      "en": "Climate change is a big issue.",
+      "alts": [
+        {
+          "en": "Global warming affects us all.",
+          "note": "nóng lên toàn cầu ảnh hưởng mọi người"
+        }
+      ],
+      "note": "Chủ đề phổ biến trong IELTS.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "tiet-kiem-dien-nhe",
+      "vi": "Tiết kiệm điện nhé",
+      "en": "Let's save electricity.",
+      "alts": [
+        {
+          "en": "Turn off what you're not using.",
+          "note": "tắt cái không dùng"
+        }
+      ],
+      "note": "Tắt thiết bị khi không dùng: *switch off*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "cay-xanh-lam-thanh-pho-mat-hon",
+      "vi": "Cây xanh làm thành phố mát hơn",
+      "en": "Trees make the city cooler.",
+      "alts": [
+        {
+          "en": "We need more green spaces.",
+          "note": "cần thêm mảng xanh"
+        }
+      ],
+      "note": "So sánh hơn với *make* + tân ngữ + tính từ.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "trong-cay-la-so-thich-cua-toi",
+      "vi": "Trồng cây là sở thích của tôi",
+      "en": "I love gardening.",
+      "alts": [
+        {
+          "en": "I grow vegetables on my balcony.",
+          "note": "trồng rau ngoài ban công"
+        }
+      ],
+      "note": "*gardening* = làm vườn, trồng cây.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "like-ing"
+    },
+    {
+      "id": "hoa-nay-ten-la-gi",
+      "vi": "Hoa này tên là gì?",
+      "en": "What's this flower called?",
+      "alts": [
+        {
+          "en": "What kind of tree is this?",
+          "note": "cây này là cây gì"
+        }
+      ],
+      "note": "Hỏi tên cây, hoa khi đi dạo công viên, vườn.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "con-cho-nay-co-can-khong",
+      "vi": "Con chó này có cắn không?",
+      "en": "Does your dog bite?",
+      "alts": [
+        {
+          "en": "Can I pet your dog?",
+          "note": "vuốt ve được không"
+        }
+      ],
+      "note": "Hỏi trước khi vuốt ve chó lạ.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-bi-di-ung-long-meo",
+      "vi": "Tôi bị dị ứng lông mèo",
+      "en": "I'm allergic to cats.",
+      "alts": [
+        {
+          "en": "Cat hair makes me sneeze.",
+          "note": "lông mèo làm tôi hắt hơi"
+        }
+      ],
+      "note": "Dị ứng thú cưng nói gọn bằng tên con vật.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health"
+    },
+    {
+      "id": "con-meo-nha-toi-bi-lac",
+      "vi": "Con mèo nhà tôi bị lạc",
+      "en": "Our cat has gone missing.",
+      "alts": [
+        {
+          "en": "Have you seen a grey cat?",
+          "note": "có thấy mèo xám không"
+        }
+      ],
+      "note": "Dán thông báo tìm: *Lost cat*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-so-cho",
+      "vi": "Tôi sợ chó",
+      "en": "I'm scared of dogs.",
+      "alts": [
+        {
+          "en": "Could you hold your dog, please?",
+          "note": "giữ chó giúp"
+        }
+      ],
+      "note": "Nói với chủ chó để họ giữ chó lại.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "feelings"
+    },
+    {
+      "id": "hom-nay-dep-troi-nhi",
+      "vi": "Hôm nay đẹp trời nhỉ?",
+      "en": "Nice day, isn't it?",
+      "alts": [
+        {
+          "en": "Lovely day today!",
+          "note": "hôm nay đẹp trời quá"
+        }
+      ],
+      "note": "Câu đuôi để bắt chuyện, người nghe chỉ cần đồng ý.",
+      "reply": {
+        "en": "Yes, gorgeous!",
+        "vi": "Ừ, đẹp quá!"
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings",
+      "lesson": "question-tags"
+    },
+    {
+      "id": "troi-lanh-the-nay-ma-ban-mac-it-vay",
+      "vi": "Trời lạnh thế này mà bạn mặc ít vậy",
+      "en": "Aren't you cold?",
+      "alts": [
+        {
+          "en": "You'll catch a cold!",
+          "note": "bị cảm đấy"
+        }
+      ],
+      "note": "Hỏi thăm người mặc phong phanh.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "mua-nay-ban-co-di-bien-khong",
+      "vi": "Mùa này bạn có đi biển không?",
+      "en": "Are you going to the beach this summer?",
+      "alts": [
+        {
+          "en": "Any summer plans?",
+          "note": "hè có kế hoạch gì"
+        }
+      ],
+      "note": "Hỏi bạn bè, đồng nghiệp về kế hoạch nghỉ hè.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings",
+      "lesson": "going-to"
+    },
+    {
+      "id": "thang-may-di-da-nang-dep-nhat",
+      "vi": "Tháng mấy đi Đà Nẵng đẹp nhất?",
+      "en": "What's the best month to visit Da Nang?",
+      "alts": [
+        {
+          "en": "When's the rainy season there?",
+          "note": "mùa mưa ở đó khi nào"
+        }
+      ],
+      "note": "Hỏi thời điểm đẹp cho chuyến đi.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "travel",
+      "lesson": "superlatives"
+    },
+    {
+      "id": "chuyen-bay-bi-hoan-vi-bao",
+      "vi": "Chuyến bay bị hoãn vì bão",
+      "en": "The flight's been delayed because of the storm.",
+      "alts": [
+        {
+          "en": "All flights are grounded.",
+          "note": "mọi chuyến bị hoãn"
+        }
+      ],
+      "note": "*because of* + danh từ.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "travel",
+      "lesson": "passive-more"
+    },
+    {
+      "id": "mang-theo-ao-khoac-tren-nui-lanh",
+      "vi": "Mang theo áo khoác, trên núi lạnh",
+      "en": "Bring a jacket. It's cold in the mountains.",
+      "alts": [
+        {
+          "en": "Pack some warm clothes.",
+          "note": "mang đồ ấm"
+        }
+      ],
+      "note": "Dặn bạn bè trước chuyến đi.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel"
+    },
+    {
+      "id": "troi-mua-lam-toi-buon",
+      "vi": "Trời mưa làm tôi buồn",
+      "en": "Rainy days make me sad.",
+      "alts": [
+        {
+          "en": "The weather's getting me down.",
+          "note": "thời tiết làm tôi chán"
+        }
+      ],
+      "note": "*make* + người + tính từ.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "nang-dep-lam-toi-vui",
+      "vi": "Nắng đẹp làm tôi vui",
+      "en": "Sunshine puts me in a good mood.",
+      "alts": [
+        {
+          "en": "I feel great when it's sunny.",
+          "note": "trời nắng tôi thấy vui"
+        }
+      ],
+      "note": "*put someone in a good mood* = làm ai vui.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "troi-tro-lanh-de-om",
+      "vi": "Trời trở lạnh dễ ốm",
+      "en": "It's easy to catch a cold when the weather changes.",
+      "alts": [
+        {
+          "en": "Wrap up warm or you'll get sick.",
+          "note": "mặc ấm kẻo ốm"
+        }
+      ],
+      "note": "*catch a cold* = bị cảm.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "nho-boi-kem-chong-nang",
+      "vi": "Nhớ bôi kem chống nắng",
+      "en": "Don't forget sunscreen.",
+      "alts": [
+        {
+          "en": "Wear SPF 50.",
+          "note": "dùng SPF 50"
+        }
+      ],
+      "note": "*SPF* = chỉ số chống nắng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "health"
+    },
+    {
+      "id": "troi-lanh-an-lau-la-nhat",
+      "vi": "Trời lạnh ăn lẩu là nhất",
+      "en": "Hotpot is perfect on a cold day.",
+      "alts": [
+        {
+          "en": "Nothing beats hotpot in winter.",
+          "note": "mùa đông không gì bằng lẩu"
+        }
+      ],
+      "note": "*hotpot* = lẩu. Người nước ngoài rất thích lẩu Việt.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating"
+    },
+    {
+      "id": "troi-nong-uong-gi-cho-mat",
+      "vi": "Trời nóng uống gì cho mát?",
+      "en": "What's a good drink for hot weather?",
+      "alts": [
+        {
+          "en": "I need something cold.",
+          "note": "cần gì đó mát lạnh"
+        }
+      ],
+      "note": "Hỏi gợi ý đồ uống giải nhiệt.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "mua-nay-co-qua-gi-ngon",
+      "vi": "Mùa này có quả gì ngon?",
+      "en": "What fruit is in season?",
+      "alts": [
+        {
+          "en": "Mangoes are in season now.",
+          "note": "đang mùa xoài"
+        }
+      ],
+      "note": "*in season* = đúng mùa.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "eating"
+    },
+    {
+      "id": "toi-can-mua-ao-mua",
+      "vi": "Tôi cần mua áo mưa",
+      "en": "I need to buy a raincoat.",
+      "alts": [
+        {
+          "en": "Do you sell umbrellas?",
+          "note": "có bán ô không"
+        }
+      ],
+      "note": "Mùa mưa: áo mưa *raincoat*, ủng *wellies* (Anh) / *rain boots* (Mỹ).",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "shopping"
+    },
+    {
+      "id": "do-mua-dong-dang-giam-gia",
+      "vi": "Đồ mùa đông đang giảm giá",
+      "en": "Winter clothes are on sale.",
+      "alts": [
+        {
+          "en": "There's an end-of-season sale.",
+          "note": "giảm giá cuối mùa"
+        }
+      ],
+      "note": "Hàng cuối mùa: *end-of-season sale*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "shopping"
+    },
+    {
+      "id": "hom-nay-lam-o-nha-vi-mua-bao",
+      "vi": "Hôm nay làm ở nhà vì mưa bão",
+      "en": "I'm working from home because of the storm.",
+      "alts": [
+        {
+          "en": "The office is closed due to the typhoon.",
+          "note": "văn phòng đóng cửa vì bão"
+        }
+      ],
+      "note": "Báo sếp khi thời tiết xấu.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "su-kien-bi-huy-vi-thoi-tiet",
+      "vi": "Sự kiện bị hủy vì thời tiết",
+      "en": "The event was cancelled due to the weather.",
+      "alts": [
+        {
+          "en": "It's been postponed until next week.",
+          "note": "dời sang tuần sau"
+        }
+      ],
+      "note": "*due to* trang trọng hơn *because of*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work",
+      "lesson": "passive-basics"
+    },
+    {
+      "id": "cho-toi-tru-mua-nho-mot-lat",
+      "vi": "Cho tôi trú mưa nhờ một lát",
+      "en": "Could I shelter here for a bit?",
+      "alts": [
+        {
+          "en": "Do you mind if I wait here until the rain stops?",
+          "note": "đợi ở đây đến khi tạnh được không"
+        }
+      ],
+      "note": "*shelter* = trú. Xin trú mưa ở hiên nhà, cửa hàng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "requests"
+    },
+    {
+      "id": "ban-co-o-cho-toi-muon-khong",
+      "vi": "Bạn có ô cho tôi mượn không?",
+      "en": "Do you have an umbrella I could borrow?",
+      "alts": [
+        {
+          "en": "Can we share your umbrella?",
+          "note": "che chung ô được không"
+        }
+      ],
+      "note": "Mượn ô khi trời đổ mưa.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "dong-cua-so-giup-toi-gio-qua",
+      "vi": "Đóng cửa sổ giúp tôi, gió quá",
+      "en": "Could you close the window? It's windy.",
+      "alts": [
+        {
+          "en": "There's a draught.",
+          "note": "có gió lùa, kiểu Anh"
+        }
+      ],
+      "note": "Nhờ người ngồi gần đóng cửa sổ khi gió lùa.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "toi-thich-troi-lanh-hon-troi-nong",
+      "vi": "Tôi thích trời lạnh hơn trời nóng",
+      "en": "I prefer cold weather to hot weather.",
+      "alts": [
+        {
+          "en": "I'd rather be cold than hot.",
+          "note": "thà lạnh còn hơn nóng"
+        }
+      ],
+      "note": "*prefer A to B* = thích A hơn B.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "thoi-tiet-that-thuong-qua",
+      "vi": "Thời tiết thất thường quá",
+      "en": "The weather's so unpredictable.",
+      "alts": [
+        {
+          "en": "You never know what to wear.",
+          "note": "chẳng biết mặc gì"
+        }
+      ],
+      "note": "Thời tiết đổi liên tục.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "cam-on-da-cho-toi-di-nho-luc-mua",
+      "vi": "Cảm ơn đã cho tôi đi nhờ lúc mưa",
+      "en": "Thanks for the lift in the rain.",
+      "alts": [
+        {
+          "en": "You saved me from getting soaked.",
+          "note": "bạn cứu tôi khỏi ướt sũng"
+        }
+      ],
+      "note": "*lift* = đi nhờ xe (Anh); người Mỹ: *ride*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "cam-on-da-nhac-toi-mang-o",
+      "vi": "Cảm ơn đã nhắc tôi mang ô",
+      "en": "Thanks for reminding me to bring an umbrella.",
+      "alts": [
+        {
+          "en": "Good thing you told me!",
+          "note": "may mà bạn nhắc"
+        }
+      ],
+      "note": "*remind* + người + *to* V.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "thanks-sorry",
+      "lesson": "verb-object-infinitive"
+    },
+    {
+      "id": "xem-du-bao-thoi-tiet-tren-dien-thoai",
+      "vi": "Xem dự báo thời tiết trên điện thoại",
+      "en": "Check the weather app.",
+      "alts": [
+        {
+          "en": "The app says it'll rain at three.",
+          "note": "ứng dụng báo ba giờ mưa"
+        }
+      ],
+      "note": "Nhắc nhau xem ứng dụng thời tiết trước khi ra ngoài.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "mat-song-vi-bao",
+      "vi": "Mất sóng vì bão",
+      "en": "There's no signal because of the storm.",
+      "alts": [
+        {
+          "en": "The power and internet are both down.",
+          "note": "mất cả điện lẫn mạng"
+        }
+      ],
+      "note": "Sự cố mạng khi thời tiết xấu.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "truong-cho-nghi-vi-bao",
+      "vi": "Trường cho nghỉ vì bão",
+      "en": "School's been cancelled because of the storm.",
+      "alts": [
+        {
+          "en": "We have the day off school.",
+          "note": "được nghỉ học"
+        }
+      ],
+      "note": "Thông báo nghỉ học. Người Mỹ: *a snow day* khi nghỉ vì tuyết.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-dang-lam-bai-thuyet-trinh-ve-moi-truong",
+      "vi": "Tôi đang làm bài thuyết trình về môi trường",
+      "en": "I'm doing a presentation on the environment.",
+      "alts": [
+        {
+          "en": "My topic is plastic pollution.",
+          "note": "chủ đề là ô nhiễm nhựa"
+        }
+      ],
+      "note": "*on* + chủ đề = về chủ đề gì. Dùng cho bài thuyết trình, bài luận.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    }
+  ]
+}
