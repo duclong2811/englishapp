@@ -1,0 +1,131 @@
+{
+  "day": 15,
+  "title": "Ai làm gì?",
+  "goal": "Bạn sẽ xếp người, hành động và vật vào đúng chỗ trong câu ngắn.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Ai, làm gì, với cái gì?",
+      "body": [
+        "Đọc câu “Tôi uống nước”. **Tôi** là người làm, **uống** là hành động, **nước** là thứ được uống. Trong tiếng Anh, câu mẫu dưới đây xếp ba phần theo đúng thứ tự đó.",
+        "Tên gọi của ba phần là **chủ ngữ**, **động từ** và **tân ngữ**. Khi tập, bạn có thể tự hỏi “Ai?”, “Làm gì?” rồi “Với cái gì?”. Tân ngữ cho biết hành động hướng tới ai hoặc cái gì."
+      ],
+      "examples": [
+        {
+          "en": "I drink water.",
+          "vi": "Tôi uống nước."
+        },
+        {
+          "en": "We read books.",
+          "vi": "Chúng tôi đọc sách."
+        },
+        {
+          "en": "They eat rice.",
+          "vi": "Họ ăn cơm."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Khi câu chỉ cần hai phần",
+      "body": [
+        "Một số hành động đứng ngay sau người làm là đã đủ ý. *I run* cho biết ai làm và làm gì.",
+        "Trong lời nói tiếng Việt, bạn có thể đáp “Uống nước” khi người nghe đã biết ai uống. Khi tập câu kể tiếng Anh đầy đủ, hãy viết cả người làm: *I drink water*."
+      ],
+      "examples": [
+        {
+          "en": "I run.",
+          "vi": "Tôi chạy."
+        },
+        {
+          "en": "They walk.",
+          "vi": "Họ đi bộ."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "drink",
+        "water",
+        "read",
+        "eat",
+        "rice",
+        "run",
+        "walk",
+        "write",
+        "draw",
+        "sing"
+      ]
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Trong “I drink water”, từ nào chỉ người làm?",
+          "options": [
+            "drink",
+            "I",
+            "water"
+          ],
+          "answer": 1,
+          "explain": "I là người thực hiện hành động."
+        },
+        {
+          "type": "choice",
+          "prompt": "Từ nào chỉ hành động trong “We read books”?",
+          "options": [
+            "books",
+            "We",
+            "read"
+          ],
+          "answer": 2,
+          "explain": "Read nghĩa là đọc."
+        },
+        {
+          "type": "choice",
+          "prompt": "Trong “They eat rice”, họ ăn gì?",
+          "options": [
+            "rice",
+            "They",
+            "eat"
+          ],
+          "answer": 0,
+          "explain": "Rice là thứ được ăn."
+        },
+        {
+          "type": "order",
+          "vi": "Tôi uống nước.",
+          "words": [
+            "I",
+            "drink",
+            "water."
+          ],
+          "explain": "Đặt I trước drink, rồi đến water."
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn câu có đủ người làm và hành động, dù không có tân ngữ.",
+          "options": [
+            "We walk.",
+            "Walk we.",
+            "We books."
+          ],
+          "answer": 0,
+          "explain": "We là người làm, walk là hành động."
+        },
+        {
+          "type": "order",
+          "vi": "Chúng tôi đọc sách.",
+          "words": [
+            "We",
+            "read",
+            "books."
+          ],
+          "explain": "Xếp We, read, rồi books."
+        }
+      ]
+    }
+  ]
+}

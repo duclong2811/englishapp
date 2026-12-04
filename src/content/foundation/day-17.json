@@ -1,0 +1,141 @@
+{
+  "day": 17,
+  "title": "He, she, it và đuôi -s, -es",
+  "goal": "Bạn sẽ đổi dạng động từ khi kể việc một người hoặc một vật thường làm.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Đổi từ I sang she hoặc he",
+      "body": [
+        "Với *he*, *she*, *it* trong câu kể về việc thường làm, đa số động từ thêm **-s**. Tên một người, như Nam, cũng theo mẫu này.",
+        "Tiếng Việt vẫn nói “đọc” dù đổi “tôi” thành “cô ấy”. Tiếng Anh đổi *read* thành *reads* khi chủ ngữ đổi từ *I* thành *she*."
+      ],
+      "examples": [
+        {
+          "en": "I read every day.",
+          "vi": "Tôi đọc sách mỗi ngày."
+        },
+        {
+          "en": "She reads every day.",
+          "vi": "Cô ấy đọc sách mỗi ngày."
+        },
+        {
+          "en": "Nam walks to school.",
+          "vi": "Nam đi bộ đến trường."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Một số dạng cần nhìn kỹ",
+      "body": [
+        "Với động từ kết thúc bằng *-ch*, *-sh*, *-ss* hoặc *-x*, thường thêm **-es**. Với *go*, dùng *goes*. Nếu chữ cuối là *y* ngay sau một phụ âm, đổi *y* thành *i* rồi thêm *-es*, như *study → studies*. Sau nguyên âm thì giữ *y*, như *play → plays*.",
+        "*Have* đổi thành *has*. Còn *be* dùng lại ba dạng *am*, *is*, *are* của tuần trước. Khi đọc từ đã thêm đuôi, nhớ giữ âm cuối như ngày 6."
+      ],
+      "examples": [
+        {
+          "en": "He watches TV.",
+          "vi": "Anh ấy xem ti vi."
+        },
+        {
+          "en": "She studies at home.",
+          "vi": "Cô ấy học ở nhà."
+        },
+        {
+          "en": "He goes to school.",
+          "vi": "Anh ấy đi học."
+        },
+        {
+          "en": "She has a bike.",
+          "vi": "Cô ấy có xe đạp."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "watch",
+        "tv",
+        "brush",
+        "have",
+        "has",
+        "wash",
+        "teach",
+        "dress",
+        "finish",
+        "use"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "present-simple",
+      "note": "Xem phần thêm -s và -es để luyện đổi chủ ngữ rồi đổi động từ."
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Chọn câu đúng về việc Mai làm mỗi sáng.",
+          "options": [
+            "Mai walk every morning.",
+            "Mai walks every morning.",
+            "Mai are walk every morning."
+          ],
+          "answer": 1,
+          "explain": "Mai là một người, nên dùng walks."
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn dạng của watch đi sau he.",
+          "options": [
+            "watch",
+            "watchs",
+            "watches"
+          ],
+          "answer": 2,
+          "explain": "Watch kết thúc bằng -ch, nên thêm -es."
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn dạng của study đi sau she.",
+          "options": [
+            "studies",
+            "studys",
+            "studyes"
+          ],
+          "answer": 0,
+          "explain": "Đổi y thành i rồi thêm -es."
+        },
+        {
+          "type": "fill",
+          "prompt": "He ___ a bike.",
+          "answers": [
+            "has"
+          ],
+          "explain": "Dạng của have đi với He là has.",
+          "hint": "have"
+        },
+        {
+          "type": "fix",
+          "sentence": "She go to school.",
+          "answers": [
+            "She goes to school."
+          ],
+          "explain": "Trong câu kể, go đổi thành goes sau She."
+        },
+        {
+          "type": "choice",
+          "prompt": "Dạng đúng của play sau he là gì?",
+          "options": [
+            "plaies",
+            "plays",
+            "playes"
+          ],
+          "answer": 1,
+          "explain": "Trước y là nguyên âm a, nên giữ y và thêm -s."
+        }
+      ]
+    }
+  ]
+}

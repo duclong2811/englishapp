@@ -1,0 +1,146 @@
+{
+  "day": 21,
+  "title": "Ôn hành động hằng ngày",
+  "goal": "Bạn sẽ kể thói quen, hỏi về lịch và nói một việc mình biết làm.",
+  "steps": [
+    {
+      "type": "explain",
+      "heading": "Kể rồi đổi thành câu hỏi",
+      "body": [
+        "Bắt đầu bằng câu có người làm và hành động. Với *she*, thêm *-s* trong câu kể dùng động từ *read*. Khi hỏi, dùng *does* và đưa *reads* về *read*.",
+        "Khi nói không, dùng *doesn't* rồi đến *read*. Đọc ba câu liên tiếp để nghe chỗ thay đổi."
+      ],
+      "examples": [
+        {
+          "en": "She reads every day.",
+          "vi": "Cô ấy đọc sách mỗi ngày."
+        },
+        {
+          "en": "Does she read every day?",
+          "vi": "Cô ấy có đọc sách mỗi ngày không?"
+        },
+        {
+          "en": "She doesn't read every day.",
+          "vi": "Cô ấy không đọc sách mỗi ngày."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "heading": "Thêm lịch hoặc nói việc bạn biết làm",
+      "body": [
+        "Thử nói một việc bạn làm lúc 7 giờ hoặc vào thứ Sáu. Dùng *at* trước giờ và *on* trước thứ.",
+        "Nói thêm một việc bạn biết làm. Nếu chuyển sang hỏi với *can*, đưa *can* lên trước người làm."
+      ],
+      "examples": [
+        {
+          "en": "I eat at seven.",
+          "vi": "Tôi ăn lúc 7 giờ."
+        },
+        {
+          "en": "We meet on Friday.",
+          "vi": "Chúng tôi gặp nhau vào thứ Sáu."
+        },
+        {
+          "en": "I can swim.",
+          "vi": "Tôi biết bơi."
+        },
+        {
+          "en": "Can you swim?",
+          "vi": "Bạn biết bơi không?"
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "ids": [
+        "weekend",
+        "week",
+        "dinner",
+        "year",
+        "game",
+        "street",
+        "shop",
+        "night",
+        "afternoon",
+        "evening"
+      ]
+    },
+    {
+      "type": "quiz",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Trong “We drink water”, từ nào chỉ thứ được uống?",
+          "options": [
+            "We",
+            "drink",
+            "water"
+          ],
+          "answer": 2,
+          "explain": "Water là thứ We uống."
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn câu kể về Nam.",
+          "options": [
+            "Nam walks to school.",
+            "Nam walk to school.",
+            "Nam are walk to school."
+          ],
+          "answer": 0,
+          "explain": "Nam là một người, nên dùng walks."
+        },
+        {
+          "type": "fix",
+          "sentence": "Does she reads every day?",
+          "answers": [
+            "Does she read every day?",
+            "Does she read each day?"
+          ],
+          "explain": "Sau does dùng read, không thêm -s."
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn câu nói “Họ không uống trà”.",
+          "options": [
+            "They doesn't drink tea.",
+            "They don't drink tea.",
+            "They don't drinks tea."
+          ],
+          "answer": 1,
+          "explain": "Dùng don't với They và giữ drink dạng gốc."
+        },
+        {
+          "type": "fill",
+          "prompt": "We meet ___ Friday.",
+          "answers": [
+            "on"
+          ],
+          "explain": "Dùng on trước một thứ."
+        },
+        {
+          "type": "order",
+          "vi": "Bạn có biết bơi không?",
+          "words": [
+            "Can",
+            "you",
+            "swim?"
+          ],
+          "explain": "Đưa Can lên đầu câu hỏi."
+        },
+        {
+          "type": "choice",
+          "prompt": "Chọn cách đọc 7 giờ 30.",
+          "options": [
+            "seven thirty",
+            "seven o’clock",
+            "thirty-seven"
+          ],
+          "answer": 0,
+          "explain": "Đọc giờ seven rồi đến phút thirty."
+        }
+      ]
+    }
+  ]
+}
