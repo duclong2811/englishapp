@@ -1,8 +1,8 @@
 {
   "id": "likelihood",
   "level": "B2",
-  "title": "Be likely to, be bound to, be about to",
-  "summary": "Nói khả năng xảy ra: be likely/unlikely to (có thể/khó), be bound to (chắc chắn), be about to (sắp), be due to (theo lịch).",
+  "title": "Likely, bound to, about to: nói khả năng và việc sắp xảy ra",
+  "summary": "Nói một việc có khả năng xảy ra, rất đáng tin, sắp xảy ra hoặc được dự kiến theo lịch.",
   "dialogue": [
     {
       "who": "A",
@@ -39,7 +39,7 @@
     {
       "part": "Khả năng",
       "heading": "Be likely / unlikely to + V",
-      "rule": "**be likely to + V** = có khả năng; **be unlikely to + V** = khó có khả năng. Cũng nói **It is likely that + mệnh đề**.",
+      "rule": "**be likely to + {{v1}}** = có khả năng; **be unlikely to + V1** = ít có khả năng. Cũng có thể nói **It is likely that + một câu đầy đủ**.",
       "body": [],
       "examples": [
         {
@@ -67,12 +67,13 @@
         ],
         "answer": 0,
         "explain": "Be likely to + V."
-      }
+      },
+      "easy": "Trời nhiều mây, bạn nói *It’s likely to rain* (Có khả năng trời mưa). Đây là dự đoán, không phải lời hứa."
     },
     {
-      "part": "Chắc chắn",
+      "part": "Rất tin",
       "heading": "Be bound to + V",
-      "rule": "**be bound to + V** = **chắc chắn sẽ** (người nói rất tin).",
+      "rule": "**be bound to + {{v1}}** = người nói rất tin việc sẽ xảy ra; đây vẫn là dự đoán, không phải bảo đảm.",
       "body": [],
       "examples": [
         {
@@ -95,7 +96,8 @@
         ],
         "answer": 0,
         "explain": "Chắc chắn sẽ → bound to."
-      }
+      },
+      "easy": "Bạn thấy rất nhiều người xếp hàng và nói *It’s bound to be busy* (Chắc sẽ đông). Đó là niềm tin rất mạnh của bạn."
     },
     {
       "part": "Sắp và theo lịch",
@@ -128,7 +130,8 @@
         ],
         "answer": 0,
         "explain": "Sắp xảy ra ngay → about to."
-      }
+      },
+      "easy": "Xe đã mở cửa và sắp chạy? *The bus is about to leave.* Nếu bảng giờ ghi xe chạy lúc sáu giờ, nói *It’s due to leave at six.*"
     }
   ],
   "mistakes": [
@@ -327,5 +330,40 @@
       ],
       "explain": "Be due to + V."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "*The shop is likely to open* = cửa hàng có khả năng mở; *It is bound to be busy* = người nói rất tin sẽ đông.",
+      "*The bus is about to leave* = xe buýt sắp chạy ngay; *The train is due to arrive at six* = theo lịch, tàu đến lúc sáu giờ."
+    ],
+    "faq": [
+      {
+        "q": "*Likely to* có nghĩa là chắc chắn không?",
+        "a": "Không. Nó nói một việc có khả năng xảy ra. *It is likely to rain* vẫn có thể sai."
+      },
+      {
+        "q": "*Bound to* có phải lời bảo đảm không?",
+        "a": "Không. Người nói rất tin, nhưng đây vẫn là nhận định: *It’s bound to be crowded.*"
+      },
+      {
+        "q": "*About to* và *due to* khác gì?",
+        "a": "*About to* nói việc sắp xảy ra rất gần; *due to* nói thời gian dự kiến theo lịch. *The show is due to start at two* không bảo đảm nó sẽ đúng giờ."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar: Likely and unlikely",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/likely-and-unlikely"
+      },
+      {
+        "title": "Cambridge Dictionary: Bound to",
+        "url": "https://dictionary.cambridge.org/dictionary/english/bound-to"
+      },
+      {
+        "title": "Cambridge Dictionary: About to",
+        "url": "https://dictionary.cambridge.org/dictionary/english/about-to"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }
