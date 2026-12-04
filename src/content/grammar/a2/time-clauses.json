@@ -1,7 +1,7 @@
 {
   "id": "time-clauses",
   "level": "A2",
-  "title": "Before, after, when, until, as soon as",
+  "title": "Dùng before, after, when, until và as soon as thế nào?",
   "summary": "Nối hai việc theo thời gian bằng before, after, when, until, as soon as, và thì đúng sau các từ này.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Thứ tự việc",
       "heading": "Before và after",
-      "rule": "**before** = trước khi; **after** = sau khi. Theo sau có thể là **mệnh đề** hoặc **V-ing / danh từ**.",
+      "rule": "Dùng **before** và **after** để nói trước hoặc sau một việc, một mốc. Sau chúng có thể là {{menh-de|một phần câu có đủ người và việc}}, {{v-ing}} hoặc {{danh-tu}}.",
       "formula": [
         {
           "text": "[before / after] + S + V"
@@ -52,7 +52,7 @@
         }
       ],
       "body": [
-        "*Before I go to bed* (mệnh đề), *before going to bed* (V-ing), *before dinner* (danh từ) đều đúng. Không dùng *before to go*."
+        "Bạn có thể nói *before I go to bed* hoặc *before going to bed* (trước khi ngủ), hay *before dinner* (trước bữa tối). Không viết *before to go*."
       ],
       "examples": [
         {
@@ -79,14 +79,15 @@
         ],
         "answer": 0,
         "explain": "Before + V-ing, không dùng to V."
-      }
+      },
+      "easy": "Hãy nhớ thứ tự ở bàn ăn: *I wash my hands before I eat*. Rửa tay xong rồi mới ăn."
     },
     {
       "part": "Until, as soon as",
       "heading": "Until và as soon as",
-      "rule": "**until** = cho đến khi (việc kéo dài rồi dừng). **as soon as** = ngay khi (việc thứ hai xảy ra liền sau).",
+      "rule": "Dùng **until** để nêu mốc mà việc kéo dài tới. Dùng **as soon as** khi muốn nói một việc theo ngay sau mốc.",
       "body": [
-        "Until nhấn mạnh **điểm dừng**: *I waited until 9* = tôi đợi, đến 9 giờ thì thôi. As soon as nhấn mạnh **ngay lập tức**."
+        "Until nêu mốc: I waited until 9 nghĩa là «Mình đợi đến 9 giờ». As soon as nhấn mạnh việc xảy ra ngay ở mốc."
       ],
       "examples": [
         {
@@ -113,12 +114,30 @@
         ],
         "answer": 0,
         "explain": "Nằm nghỉ, kéo dài đến lúc khỏe hơn → until."
+      },
+      "easy": "Bạn đợi dưới mái hiên đến khi tạnh mưa: *We waited until the rain stopped*. Nếu muốn gọi ngay khi về nhà, dùng *as soon as*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Khoảng chờ kéo dài tới lúc tạnh mưa, là điểm đứng sau until.",
+        "events": [
+          {
+            "kind": "span",
+            "from": -0.9,
+            "to": -0.4,
+            "label": "đang đợi"
+          },
+          {
+            "kind": "point",
+            "from": -0.4,
+            "label": "mưa tạnh"
+          }
+        ]
       }
     },
     {
       "part": "Thì tương lai",
-      "heading": "Nói tương lai: không dùng will sau các từ này",
-      "rule": "Nói về **tương lai**, sau when, before, after, until, as soon as dùng **hiện tại đơn**, không dùng will.",
+      "heading": "Dùng dạng hiện tại trong phần chỉ lúc ở tương lai",
+      "rule": "Khi phần *when/before/after/until/as soon as* chỉ lúc trong tương lai, thường dùng {{hien-tai-don}} thay vì *will* trong phần đó.",
       "formula": [
         {
           "text": "[will] + V + when / until… + S + [V hiện tại]"
@@ -133,7 +152,7 @@
         }
       ],
       "body": [
-        "Đây là lỗi người Việt rất hay mắc, vì tiếng Việt nói *khi nào tôi sẽ đến*. Trong tiếng Anh, chỉ mệnh đề chính có will; mệnh đề thời gian giữ hiện tại đơn."
+        "*Will* có thể ở phần nêu việc chính. Phần chỉ lúc thường dùng dạng hiện tại, như *when I get home*. Câu hỏi gián tiếp như *I don’t know when she will arrive* là mẫu khác."
       ],
       "examples": [
         {
@@ -160,12 +179,13 @@
         ],
         "answer": 0,
         "explain": "Sau when nói tương lai → hiện tại đơn: comes."
-      }
+      },
+      "easy": "Bạn hẹn nhắn tin lúc về nhà: *I’ll text you when I get home*. Phần về đến nhà dùng *get*, không thêm *will*."
     },
     {
       "part": "Dấu phẩy",
       "heading": "Vị trí mệnh đề và dấu phẩy",
-      "rule": "Mệnh đề thời gian đứng **đầu câu** → có **dấu phẩy**. Đứng **sau** → không cần dấu phẩy.",
+      "rule": "Khi phần chỉ thời gian đứng đầu câu, thường đặt dấu phẩy ở cuối phần đó. Khi đặt ở sau, thường không cần dấu phẩy.",
       "body": [],
       "examples": [
         {
@@ -187,7 +207,8 @@
         ],
         "answer": 0,
         "explain": "Cụm thời gian đứng đầu câu → có dấu phẩy."
-      }
+      },
+      "easy": "Nếu bạn kể «hồi nhỏ» trước, hãy ngắt nhẹ sau đó: *When I was young, I lived in Hue*."
     }
   ],
   "mistakes": [
@@ -394,5 +415,33 @@
       ],
       "explain": "Until + hiện tại đơn."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Before** là trước khi, **after** là sau khi và **when** là khi: *I wash my hands before I eat*.",
+      "**Until** chỉ mốc chờ tới; **as soon as** chỉ việc xảy ra ngay khi có mốc: *Call me as soon as you get home*.",
+      "Trong phần chỉ lúc ở tương lai, thường dùng dạng hiện tại: *I’ll text you when I get home*."
+    ],
+    "faq": [
+      {
+        "q": "Có thể nói after lunch mà không thêm một câu sau after không?",
+        "a": "Có. *After lunch* nghĩa là «sau bữa trưa». Ví dụ *We played after lunch*."
+      },
+      {
+        "q": "Until six khác at six thế nào?",
+        "a": "*I waited until six* là chờ đến sáu giờ. *I left at six* là rời đi lúc sáu giờ."
+      },
+      {
+        "q": "Có được nói I don’t know when she will arrive không?",
+        "a": "Có. Ở đây *when she will arrive* nói điều bạn chưa biết: cô ấy sẽ đến lúc nào. Nó khác *I’ll call when she arrives*, nơi phần *when* cho biết lúc sẽ gọi."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Verbs in time clauses and if clauses",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verbs-time-clauses-if-clauses"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

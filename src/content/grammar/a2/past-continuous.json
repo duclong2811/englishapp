@@ -1,7 +1,7 @@
 {
   "id": "past-continuous",
   "level": "A2",
-  "title": "Quá khứ tiếp diễn: I was working",
+  "title": "Khi nào dùng quá khứ tiếp diễn: was/were + -ing?",
   "summary": "Kể việc đang diễn ra tại một thời điểm trong quá khứ: was, were + V-ing, phủ định và câu hỏi.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "Was, were + V-ing",
-      "rule": "Quá khứ tiếp diễn = **was / were + V-ing**. I, he, she, it → **was**; you, we, they → **were**.",
+      "rule": "{{qua-khu-tiep-dien}} dùng **was/were** rồi đến {{v-ing}}. Dùng **was** với *I/he/she/it* và **were** với *you/we/they*.",
       "formula": [
         {
           "text": "I / He / She / It + [was] + V-ing"
@@ -49,7 +49,7 @@
         }
       ],
       "body": [
-        "Giống hiện tại tiếp diễn (*I am working*), chỉ đổi am, is, are sang quá khứ: **was, were**. Phần V-ing giữ nguyên quy tắc thêm -ing bạn đã học ở A1."
+        "Nhìn {{chu-ngu}} để chọn *was* hoặc *were*. Trong *Mai was reading*, câu nói về Mai, một người, nên dùng *was*."
       ],
       "table": {
         "head": [
@@ -96,21 +96,20 @@
         ],
         "answer": 1,
         "explain": "We → were."
-      }
+      },
+      "easy": "Bạn xem lại ảnh buổi học và nói: *I was drawing*, *We were drawing*. Chỉ đổi *was/were* theo người đang làm."
     },
     {
       "part": "Cách dùng",
       "heading": "Việc đang diễn ra tại một thời điểm trong quá khứ",
-      "rule": "Nói việc **đang diễn ra** tại **một thời điểm cụ thể** trong quá khứ → quá khứ tiếp diễn.",
+      "rule": "Dùng quá khứ tiếp diễn để nhìn vào một việc đang diễn ra lúc được nhắc đến.",
       "signals": [
         "at 8 p.m. yesterday",
         "at this time last week",
-        "at that moment",
-        "all morning"
+        "at that moment"
       ],
       "body": [
-        "Hãy hình dung một bức ảnh chụp lúc đó: việc đã bắt đầu trước và còn tiếp tục sau. Tiếng Việt dùng *lúc đó đang…*; tiếng Anh dùng was, were + V-ing.",
-        "Quá khứ đơn kể việc **đã xong** (*I cooked dinner* = tôi đã nấu xong). Quá khứ tiếp diễn kể việc **đang dở dang** (*I was cooking* = tôi đang nấu)."
+        "*I cooked dinner* kể việc nấu như một sự kiện bằng {{qua-khu-don}}. *I was cooking at six* cho biết lúc sáu giờ việc nấu đang diễn ra, và chưa cho biết khi nào xong."
       ],
       "examples": [
         {
@@ -137,12 +136,30 @@
         ],
         "answer": 0,
         "explain": "Việc đang diễn ra lúc nửa đêm → was working."
+      },
+      "easy": "Hãy tưởng tượng có người nhìn vào phòng lúc tám giờ. Bạn đang đọc sách, nên kể *I was reading at eight*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Mốc tám giờ nằm trong khoảng đang đọc, còn hai đầu khoảng chỉ để minh họa.",
+        "events": [
+          {
+            "kind": "span",
+            "from": -0.9,
+            "to": -0.15,
+            "label": "đang đọc sách"
+          },
+          {
+            "kind": "point",
+            "from": -0.5,
+            "label": "tám giờ"
+          }
+        ]
       }
     },
     {
       "part": "Cách dùng",
       "heading": "Tả bối cảnh khi kể chuyện",
-      "rule": "Khi kể chuyện, dùng quá khứ tiếp diễn để **tả khung cảnh**, quá khứ đơn để kể **sự việc chính**.",
+      "rule": "Dùng quá khứ tiếp diễn để tả bối cảnh đang diễn ra, rồi có thể dùng quá khứ đơn để kể sự việc chính.",
       "body": [
         "Câu mở đầu câu chuyện thường tả lúc đó đang có chuyện gì: trời đang mưa, mọi người đang làm gì. Sau đó mới kể việc xảy ra."
       ],
@@ -166,12 +183,13 @@
         ],
         "answer": 0,
         "explain": "Tả khung cảnh → was blowing; thiếu was là sai."
-      }
+      },
+      "easy": "Khi mở đầu chuyện đi học, bạn có thể tả điều đang thấy: *It was raining*. Sau đó mới kể chuyện gì xảy ra."
     },
     {
       "part": "Phủ định, câu hỏi",
       "heading": "Wasn't, weren't và câu hỏi",
-      "rule": "Phủ định: **wasn't / weren't + V-ing**. Câu hỏi: **Was / Were** + chủ ngữ + V-ing?",
+      "rule": "Thêm **not** sau *was/were* để tạo {{phu-dinh|câu nói «không»}}. Khi hỏi có hay không, đưa *was/were* lên trước người hoặc vật.",
       "formula": [
         {
           "text": "Chủ ngữ + [wasn't / weren't] + V-ing"
@@ -209,7 +227,8 @@
         ],
         "answer": 0,
         "explain": "Câu có V-ing → hỏi bằng Were, không dùng Did."
-      }
+      },
+      "easy": "Bạn muốn biết bạn mình đang ngủ lúc bạn gọi không. Đặt *were* trước *you*: *Were you sleeping?*"
     }
   ],
   "mistakes": [
@@ -242,7 +261,7 @@
   "exercises": [
     {
       "type": "choice",
-      "prompt": "At 9 p.m. yesterday, I ___ TV.",
+      "prompt": "Chọn dạng nói việc đang diễn ra lúc 9 giờ: At 9 p.m. yesterday, I ___ TV.",
       "options": [
         "was watching",
         "watched",
@@ -415,5 +434,32 @@
       ],
       "explain": "Was + studying."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **was/were + -ing** để nói một việc đang diễn ra tại một lúc trong quá khứ: *At eight, I was reading*.",
+      "Dùng **was** với *I/he/she/it*, **were** với *you/we/they*. Thêm *not* để nói không, hoặc đưa *was/were* lên đầu để hỏi: *Were you reading?*"
+    ],
+    "faq": [
+      {
+        "q": "Làm sao chọn was hay were với tên người?",
+        "a": "Một người như *Mai* đi với *was*: *Mai was drawing*. Hai người như *Mai and Nam* đi với *were*."
+      },
+      {
+        "q": "Was reading có nói mình đọc xong chưa?",
+        "a": "Không. *I was reading at eight* chỉ cho biết lúc tám giờ mình đang đọc."
+      },
+      {
+        "q": "Có cần did khi hỏi đang làm gì không?",
+        "a": "Không. Đưa *was* hoặc *were* ra trước người được hỏi: *What were you reading?*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Past continuous and past simple",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/past-continuous-past-simple"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

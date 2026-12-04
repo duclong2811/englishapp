@@ -1,7 +1,7 @@
 {
   "id": "used-to",
   "level": "A2",
-  "title": "Used to: thói quen trong quá khứ",
+  "title": "Khi nào dùng used to để nói chuyện ngày trước?",
   "summary": "Nói về thói quen, tình trạng ngày trước nay không còn: used to, didn't use to, did you use to…?",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Used to",
       "heading": "Used to + động từ nguyên mẫu",
-      "rule": "**used to + V** = ngày trước thường / từng…, **bây giờ không còn nữa**.",
+      "rule": "Dùng **used to** rồi đến {{v1|từ gốc}} để nói thói quen hoặc tình trạng trước đây mà nay đã khác.",
       "formula": [
         {
           "text": "Chủ ngữ + [used to] + V"
@@ -74,12 +74,30 @@
         ],
         "answer": 0,
         "explain": "Câu khẳng định → used to (có -d)."
+      },
+      "easy": "Nhớ hồi chiều nào cũng chạy ra sân chơi, còn bây giờ đã đổi lịch. Bạn có thể nói *I used to play soccer after school*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Các buổi đá bóng lặp lại trước đây, còn bây giờ thói quen đã đổi.",
+        "events": [
+          {
+            "kind": "repeat",
+            "from": -0.9,
+            "to": -0.2,
+            "label": "trước đây: hay đá bóng"
+          },
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "bây giờ: không còn"
+          }
+        ]
       }
     },
     {
       "part": "Phủ định, câu hỏi",
       "heading": "Didn't use to và Did… use to?",
-      "rule": "Phủ định và câu hỏi đã có **did** thì viết **use to** (không có -d).",
+      "rule": "Trong {{phu-dinh|câu có «không»}} và câu hỏi có **did/didn’t**, viết **use to**, không thêm *-d*.",
       "formula": [
         {
           "text": "Chủ ngữ + [didn't use to] + V"
@@ -89,7 +107,7 @@
         }
       ],
       "body": [
-        "Quy tắc giống quá khứ đơn: did đã mang dấu hiệu quá khứ, nên phía sau bỏ -d. Khi nói, used to và use to phát âm giống nhau: /ˈjuːstə/."
+        "Did đã mang dấu hiệu quá khứ, nên phía sau viết use to. Trong lời nói thông thường, used to và use to trong mẫu này thường nghe giống nhau."
       ],
       "examples": [
         {
@@ -116,15 +134,16 @@
         ],
         "answer": 0,
         "explain": "Sau did → use to."
-      }
+      },
+      "easy": "Hỏi bạn về phim hồi nhỏ: *Did you use to watch cartoons?* Chữ *did* đã báo chuyện cũ, nên *use* bỏ d."
     },
     {
       "part": "So sánh",
       "heading": "Used to hay quá khứ đơn?",
-      "rule": "Nói **một lần** hoặc có **số lần, thời gian cụ thể** → quá khứ đơn. Nói **thói quen kéo dài** đã chấm dứt → used to.",
+      "rule": "Dùng {{qua-khu-don}} để kể một lần cụ thể. Dùng *used to* để làm rõ thói quen hoặc tình trạng hồi trước nay đã đổi.",
       "body": [
-        "Used to không đi với số lần hay khoảng thời gian chính xác. Không nói *I used to go there three times*.",
-        "Cẩn thận: **be used to + V-ing** (quen với việc gì) là cấu trúc khác, sẽ học ở B1."
+        "Quá khứ đơn cũng có thể kể một thói quen cũ. *Used to* làm nổi bật sự khác nhau với bây giờ. Bạn vẫn có thể nêu giai đoạn cho một thói quen: *When I was ten, I used to walk to school*.",
+        "*Be used to* + {{v-ing}} nghĩa là quen với việc gì, như *I’m used to walking*."
       ],
       "examples": [
         {
@@ -140,7 +159,7 @@
         {
           "en": "He [[lived]] in Japan for three years.",
           "vi": "Anh ấy sống ở Nhật ba năm.",
-          "why": "Có thời gian cụ thể (three years) → quá khứ đơn."
+          "why": "Lived kể lại một giai đoạn đã qua và cho biết giai đoạn ấy kéo dài ba năm."
         }
       ],
       "check": {
@@ -151,7 +170,8 @@
         ],
         "answer": 0,
         "explain": "Một lần cụ thể (last Monday) → went."
-      }
+      },
+      "easy": "Kể một chuyến đi: *I went to Sa Pa last year*. Kể hè nào cũng đi như thế hồi trước: *I used to go to Sa Pa every summer*."
     }
   ],
   "mistakes": [
@@ -205,13 +225,13 @@
     },
     {
       "type": "choice",
-      "prompt": "We ___ Ha Long Bay in 2019.",
+      "prompt": "Chúng tôi chỉ đến đó một lần: We ___ Ha Long Bay once in 2019.",
       "options": [
         "visited",
         "used to visit"
       ],
       "answer": 0,
-      "explain": "Một lần, có năm cụ thể → quá khứ đơn."
+      "explain": "Once chỉ một lần, nên dùng visited."
     },
     {
       "type": "choice",
@@ -337,5 +357,32 @@
       ],
       "explain": "Tình trạng ngày trước → used to be."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **used to + từ gốc** cho thói quen hoặc tình trạng trước đây mà nay đã đổi: *I used to walk to school*.",
+      "Sau **did/didn’t**, viết **use to**: *Did you use to walk to school?* Nếu kể một lần cụ thể, dùng quá khứ đơn: *I walked to school yesterday*."
+    ],
+    "faq": [
+      {
+        "q": "Có dùng used to với nơi từng sống không?",
+        "a": "Có. *I used to live near school* nghĩa là trước đây mình sống gần trường, giờ đã khác."
+      },
+      {
+        "q": "Did you used to có cần bỏ d trong bài viết không?",
+        "a": "Có. Viết *Did you use to…?* vì *did* đã thể hiện quá khứ."
+      },
+      {
+        "q": "Used to và be used to khác nhau thế nào?",
+        "a": "*I used to walk* là «trước đây mình hay đi bộ». *I’m used to walking* là «mình quen đi bộ»."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Past habits: used to, would and the past simple",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/past-habits-used-to-would-past-simple"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
