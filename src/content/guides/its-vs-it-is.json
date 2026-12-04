@@ -1,0 +1,152 @@
+{
+  "id": "its-vs-it-is",
+  "category": "mistakes",
+  "title": "Its hay it's: khi nào có dấu nháy?",
+  "summary": "It's là «it is» hoặc «it has». Its là «của nó», không có dấu nháy. Người Việt hay nghĩ cứ sở hữu là có 's, nên dễ viết sai đúng chỗ này.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "Hai việc của dấu nháy",
+      "body": [
+        "Dấu nháy trong tiếng Anh làm hai việc: **sở hữu** với danh từ (*Lan's bag*) và **rút gọn** (*it's = it is*). Nhưng đại từ sở hữu như *his, her, its, ours* **không bao giờ** có dấu nháy. Vì vậy *it's* chỉ có thể là dạng rút gọn."
+      ],
+      "table": {
+        "head": [
+          "Viết",
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*it's*",
+            "*it is* hoặc *it has*",
+            "*It's cold. It's been a long day.*"
+          ],
+          [
+            "*its*",
+            "của nó",
+            "*The cat licked its paw.*"
+          ]
+        ]
+      },
+      "easy": "*his* không có dấu nháy, *her* không có, thì *its* cũng không có. Dấu nháy chỉ xuất hiện khi có chữ bị bỏ đi: *it is* → *it's*."
+    },
+    {
+      "heading": "Phép thử it is",
+      "body": [
+        "Thay bằng **it is** hoặc **it has**. Nếu câu vẫn đúng, viết *it's*. Nếu không, viết *its*."
+      ],
+      "examples": [
+        {
+          "en": "It's raining again.",
+          "vi": "Trời lại mưa.",
+          "note": "It is raining: đúng"
+        },
+        {
+          "en": "The company changed its logo.",
+          "vi": "Công ty đã đổi logo của mình.",
+          "note": "changed it is logo: vô lý → its"
+        },
+        {
+          "en": "It's got a big garden.",
+          "vi": "Nó có một khu vườn lớn.",
+          "note": "It has got"
+        }
+      ],
+      "easy": "Đọc lại câu với *it is*. Câu vẫn có nghĩa thì cần dấu nháy, không có nghĩa thì không."
+    },
+    {
+      "heading": "Không có its'",
+      "body": [],
+      "points": [
+        "*its'* không tồn tại trong tiếng Anh.",
+        "*Every dog has its day* (Ai rồi cũng có lúc gặp thời): *its* không dấu nháy.",
+        "Viết trang trọng thì *it is* đầy đủ an toàn hơn *it's*."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *___ a beautiful day.*",
+      "options": [
+        "It's",
+        "Its"
+      ],
+      "answer": 0,
+      "explain": "It is a beautiful day."
+    },
+    {
+      "prompt": "Điền: *The tree lost all ___ leaves.*",
+      "options": [
+        "it's",
+        "its",
+        "its'"
+      ],
+      "answer": 1,
+      "explain": "Lá của cái cây: sở hữu, không dấu nháy."
+    },
+    {
+      "prompt": "*It's been two years.* Ở đây it's là gì?",
+      "options": [
+        "it is",
+        "it has",
+        "của nó"
+      ],
+      "answer": 1,
+      "explain": "Been đi sau has: it has been."
+    },
+    {
+      "prompt": "Câu nào đúng?",
+      "options": [
+        "The phone and it's charger.",
+        "The phone and its' charger.",
+        "The phone and its charger."
+      ],
+      "answer": 2,
+      "explain": "Sạc của cái điện thoại → its."
+    }
+  ],
+  "related": [
+    "possessives",
+    "possessive-pronouns"
+  ],
+  "book": {
+    "quick": [
+      "**it's** = *it is* / *it has*. **its** = của nó, không có dấu nháy.",
+      "Đại từ sở hữu (*his, her, its*) không bao giờ có dấu nháy."
+    ],
+    "faq": [
+      {
+        "q": "Sao Lan's có dấu nháy mà its thì không?",
+        "a": "Dấu nháy sở hữu chỉ dùng với danh từ (*Lan's, the dog's*). Đại từ có sẵn dạng sở hữu riêng: *his, her, its*."
+      },
+      {
+        "q": "It's có thể là it has không?",
+        "a": "Có, khi theo sau là *been* hoặc *got*: *It's been a long day*, *It's got four wheels*."
+      },
+      {
+        "q": "Có viết its' được không?",
+        "a": "Không. Dạng này không có trong tiếng Anh."
+      },
+      {
+        "q": "Nên viết it's hay it is trong bài IELTS?",
+        "a": "Bài viết học thuật nên dùng dạng đầy đủ *it is*. Khi nói, *it's* là tự nhiên."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – its",
+        "url": "https://dictionary.cambridge.org/dictionary/english/its"
+      },
+      {
+        "title": "Cambridge Dictionary – it's",
+        "url": "https://dictionary.cambridge.org/dictionary/english/it-s"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id": "there-their-theyre",
+  "category": "mistakes",
+  "title": "There, their hay they're?",
+  "summary": "Ba từ đọc giống hệt nhau: there là «ở đó / có», their là «của họ», they're là «they are». Mẹo nhớ bằng hình ảnh và nghĩa tiếng Việt.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Ba từ, ba nghĩa",
+      "body": [],
+      "table": {
+        "head": [
+          "Từ",
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*there*",
+            "ở đó; *there is/are* = có",
+            "*Put it there. There is a bank near here.*"
+          ],
+          [
+            "*their*",
+            "của họ (trước danh từ)",
+            "*their house, their kids*"
+          ],
+          [
+            "*they're*",
+            "*they are*",
+            "*They're from Hue.*"
+          ]
+        ]
+      },
+      "easy": "*there* chỉ chỗ, *their* chỉ của ai, *they're* là «họ đang / họ là». Đọc giống nhau nhưng việc của mỗi từ khác hẳn."
+    },
+    {
+      "heading": "Mẹo nhớ",
+      "body": [],
+      "points": [
+        "**there** chứa chữ *here* (ở đây) → nói về nơi chốn: *here* và *there*.",
+        "**their** chứa chữ *heir* (người thừa kế) → nói về của ai.",
+        "**they're** có dấu nháy → thử đọc *they are*."
+      ],
+      "examples": [
+        {
+          "en": "They're waiting over there with their parents.",
+          "vi": "Họ đang đợi ở đằng kia cùng bố mẹ của họ."
+        }
+      ],
+      "tip": "Một câu có đủ cả ba: They're over there with their friends.",
+      "easy": "Trong *there* có *here*, đều nói về chỗ. *They're* có dấu nháy, đọc thành *they are* thử xem."
+    },
+    {
+      "heading": "Lỗi hay gặp của người Việt",
+      "body": [
+        "Ngoài viết nhầm chính tả, người Việt còn hay dịch «có» thành *have*. Câu «Ở đây có nhiều quán cà phê» là *There are many cafés here*, không phải *Here has many cafés*."
+      ],
+      "examples": [
+        {
+          "en": "There are three people in my family.",
+          "vi": "Nhà tôi có ba người."
+        },
+        {
+          "en": "Their English is very good.",
+          "vi": "Tiếng Anh của họ rất tốt."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *___ is a pharmacy on the corner.*",
+      "options": [
+        "Their",
+        "There",
+        "They're"
+      ],
+      "answer": 1,
+      "explain": "There is = có."
+    },
+    {
+      "prompt": "Điền: *The kids forgot ___ homework.*",
+      "options": [
+        "their",
+        "there",
+        "they're"
+      ],
+      "answer": 0,
+      "explain": "Bài tập của bọn trẻ."
+    },
+    {
+      "prompt": "Điền: *___ coming to dinner tonight.*",
+      "options": [
+        "There",
+        "Their",
+        "They're"
+      ],
+      "answer": 2,
+      "explain": "They are coming."
+    },
+    {
+      "prompt": "Câu nào đúng cho «Ở đây có nhiều cây»?",
+      "options": [
+        "Here has many trees.",
+        "There are many trees here.",
+        "Their are many trees here."
+      ],
+      "answer": 1,
+      "explain": "«Có» dịch là there are."
+    }
+  ],
+  "related": [
+    "there-is-are",
+    "possessives"
+  ],
+  "book": {
+    "quick": [
+      "**there** = ở đó / *there is* (có). **their** = của họ. **they're** = *they are*.",
+      "«Có» tồn tại dịch là *there is/are*, không phải *have*."
+    ],
+    "faq": [
+      {
+        "q": "Làm sao nhớ their với there?",
+        "a": "*there* có chữ *here* nên nói về nơi chốn. *their* luôn đứng trước danh từ: *their car*."
+      },
+      {
+        "q": "Theirs là gì?",
+        "a": "Dạng đứng một mình của *their*: *This car is theirs* (Xe này của họ)."
+      },
+      {
+        "q": "«Có» trong «Tôi có xe» và «Ở đây có xe» khác nhau à?",
+        "a": "Đúng. Sở hữu dùng *have*: *I have a car*. Tồn tại dùng *there is*: *There is a car here*."
+      },
+      {
+        "q": "There's có dùng với số nhiều được không?",
+        "a": "Khi nói nhanh, người bản xứ hay nói *There's two...*. Khi viết, dùng *There are two...*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – there",
+        "url": "https://dictionary.cambridge.org/dictionary/english/there"
+      },
+      {
+        "title": "Cambridge Dictionary – their",
+        "url": "https://dictionary.cambridge.org/dictionary/english/their"
+      },
+      {
+        "title": "Cambridge Dictionary – they're",
+        "url": "https://dictionary.cambridge.org/dictionary/english/they-re"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

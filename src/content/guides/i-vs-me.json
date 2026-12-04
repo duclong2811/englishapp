@@ -1,0 +1,151 @@
+{
+  "id": "i-vs-me",
+  "category": "grammar",
+  "title": "My friend and I hay my friend and me?",
+  "summary": "Tiếng Việt dùng «tôi» ở mọi vị trí, tiếng Anh thì chia I (chủ ngữ) và me (tân ngữ). Mẹo bỏ người kia ra để thử giúp chọn đúng ngay.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "I làm, me nhận",
+      "body": [],
+      "table": {
+        "head": [
+          "Vị trí",
+          "Dùng",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "chủ ngữ (trước động từ)",
+            "*I*",
+            "*I live in Hue.*"
+          ],
+          [
+            "tân ngữ (sau động từ, giới từ)",
+            "*me*",
+            "*Call me. Come with me.*"
+          ]
+        ]
+      },
+      "easy": "*I* đứng đầu và làm việc. *me* đứng sau và nhận việc: *I call Lan*, *Lan calls me*."
+    },
+    {
+      "heading": "Mẹo bỏ người kia ra",
+      "body": [
+        "Khi có hai người, hãy bỏ người kia đi rồi đọc lại. Câu nào đúng với một mình bạn thì giữ dạng đó."
+      ],
+      "examples": [
+        {
+          "en": "My friend and I went to Da Lat.",
+          "vi": "Tôi và bạn đã đi Đà Lạt.",
+          "note": "I went: đúng → I"
+        },
+        {
+          "en": "She invited my friend and me.",
+          "vi": "Cô ấy mời tôi và bạn tôi.",
+          "note": "She invited me: đúng → me"
+        },
+        {
+          "en": "This is between you and me.",
+          "vi": "Chuyện này chỉ giữa bạn và tôi.",
+          "note": "sau giới từ between → me"
+        }
+      ],
+      "tip": "Lịch sự: nói người kia trước, mình sau. My friend and I, không nói I and my friend.",
+      "easy": "Bỏ *my friend and* đi. Còn lại *I went* hay *me went*? *I went* nghe đúng, vậy viết *My friend and I went*."
+    },
+    {
+      "heading": "Những chỗ hay sai",
+      "body": [],
+      "points": [
+        "*Me and my friend went…* rất phổ biến khi nói thân mật, nhưng bài viết nên dùng *My friend and I went…*.",
+        "*between you and I* là lỗi «sửa quá tay»; đúng là *between you and me*.",
+        "Trả lời ngắn: *Who wants tea? – Me!* là tự nhiên. *I!* nghe rất lạ.",
+        "*It's me* tự nhiên hơn *It is I* (quá trang trọng)."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *Lan and ___ are classmates.*",
+      "options": [
+        "me",
+        "I",
+        "my"
+      ],
+      "answer": 1,
+      "explain": "I are classmates (bỏ Lan) → chủ ngữ I."
+    },
+    {
+      "prompt": "Điền: *Can you help Nam and ___?*",
+      "options": [
+        "I",
+        "me",
+        "mine"
+      ],
+      "answer": 1,
+      "explain": "Help me → tân ngữ."
+    },
+    {
+      "prompt": "Điền: *Just between you and ___.*",
+      "options": [
+        "me",
+        "I"
+      ],
+      "answer": 0,
+      "explain": "Sau giới từ dùng me."
+    },
+    {
+      "prompt": "Câu nào hợp bài viết trang trọng nhất?",
+      "options": [
+        "Me and my brother run a shop.",
+        "My brother and I run a shop.",
+        "I and my brother run a shop."
+      ],
+      "answer": 1,
+      "explain": "Chủ ngữ I, người kia nói trước."
+    }
+  ],
+  "related": [
+    "object-pronouns"
+  ],
+  "book": {
+    "quick": [
+      "Chủ ngữ dùng **I**, sau động từ hay giới từ dùng **me**.",
+      "Bỏ người kia đi để thử: *(Lan and) I went*, *with (Lan and) me*."
+    ],
+    "faq": [
+      {
+        "q": "Me and my friend có sai không?",
+        "a": "Khi nói chuyện thân mật thì rất phổ biến. Khi viết bài hay nói trang trọng, dùng *My friend and I*."
+      },
+      {
+        "q": "Between you and I có đúng không?",
+        "a": "Không. Sau giới từ *between* phải là *me*: *between you and me*."
+      },
+      {
+        "q": "Vì sao phải nói người kia trước?",
+        "a": "Đây là phép lịch sự trong tiếng Anh, không phải luật ngữ pháp: *you and I*, *my wife and I*."
+      },
+      {
+        "q": "Trả lời Who's there? thế nào?",
+        "a": "*It's me.* Dạng *It is I* đúng theo sách cũ nhưng nghe rất cứng."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – me",
+        "url": "https://dictionary.cambridge.org/dictionary/english/me"
+      },
+      {
+        "title": "Cambridge Dictionary – I",
+        "url": "https://dictionary.cambridge.org/dictionary/english/i"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

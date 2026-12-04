@@ -1,0 +1,174 @@
+{
+  "id": "also-too-as-well",
+  "category": "words",
+  "title": "Also, too hay as well: «cũng» đặt ở đâu?",
+  "summary": "Ba từ cùng nghĩa «cũng», khác nhau ở vị trí: also đứng giữa câu, too và as well đứng cuối câu. Câu phủ định dùng either, và me too khác me neither.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Cùng nghĩa, khác chỗ đứng",
+      "body": [],
+      "table": {
+        "head": [
+          "Từ",
+          "Vị trí",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*also*",
+            "trước động từ thường, sau *be*",
+            "*I also like jazz. She is also a doctor.*"
+          ],
+          [
+            "*too*",
+            "cuối câu",
+            "*I like jazz too.*"
+          ],
+          [
+            "*as well*",
+            "cuối câu (hơi Anh)",
+            "*I like jazz as well.*"
+          ]
+        ]
+      },
+      "easy": "*also* chen vào giữa câu, ngay trước động từ chính. *too* và *as well* đứng ở cuối câu, như dấu chấm hết."
+    },
+    {
+      "heading": "Lỗi vị trí của người Việt",
+      "body": [
+        "Tiếng Việt đặt «cũng» trước động từ, nên người Việt thường đặt *also* đúng chỗ. Lỗi hay gặp là đưa *too* lên giữa câu hoặc đặt *also* sau động từ thường."
+      ],
+      "examples": [
+        {
+          "en": "My sister also speaks French.",
+          "vi": "Chị tôi cũng nói tiếng Pháp.",
+          "note": "không nói speaks also"
+        },
+        {
+          "en": "My sister speaks French too.",
+          "vi": "Chị tôi cũng nói tiếng Pháp."
+        },
+        {
+          "en": "I can also cook.",
+          "vi": "Tôi cũng biết nấu ăn.",
+          "note": "sau trợ động từ can"
+        }
+      ],
+      "tip": "also: sau be và trợ động từ, trước động từ thường.",
+      "easy": "Nhớ thứ tự: *I can also cook*, *She is also tired*, *I also cook*. Nếu không chắc, dùng *too* ở cuối câu là an toàn."
+    },
+    {
+      "heading": "Câu phủ định: either",
+      "body": [
+        "Trong câu phủ định, «cũng không» là **not… either**, không dùng *too*. Trả lời ngắn đồng ý với câu phủ định là **Me neither** hoặc **Neither do I**."
+      ],
+      "points": [
+        "Không nói *Me too* để đồng ý với câu phủ định.",
+        "Văn viết đầu câu: *Also, …* dùng được nhưng *In addition, …* trang trọng hơn."
+      ],
+      "examples": [
+        {
+          "en": "I don't eat meat. – I don't either.",
+          "vi": "Tôi không ăn thịt. – Tôi cũng không."
+        },
+        {
+          "en": "I love durian! – Me too!",
+          "vi": "Tôi mê sầu riêng! – Tôi cũng vậy!"
+        },
+        {
+          "en": "I can't swim. – Me neither.",
+          "vi": "Tôi không biết bơi. – Tôi cũng không."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền đúng vị trí: *She is ___ a nurse.*",
+      "options": [
+        "too",
+        "also",
+        "either"
+      ],
+      "answer": 1,
+      "explain": "also đứng sau be."
+    },
+    {
+      "prompt": "Bạn của bạn nói *I don't like horror films.* Bạn cũng vậy. Trả lời:",
+      "options": [
+        "Me too.",
+        "Me neither.",
+        "Me also."
+      ],
+      "answer": 1,
+      "explain": "Đồng ý với câu phủ định → Me neither."
+    },
+    {
+      "prompt": "Câu nào đúng?",
+      "options": [
+        "I too play badminton.",
+        "I play also badminton.",
+        "I play badminton too."
+      ],
+      "answer": 2,
+      "explain": "too đứng cuối câu."
+    },
+    {
+      "prompt": "Điền: *He didn't come, and his wife didn't come ___.*",
+      "options": [
+        "too",
+        "either",
+        "also"
+      ],
+      "answer": 1,
+      "explain": "Phủ định → either."
+    }
+  ],
+  "related": [
+    "linking-words"
+  ],
+  "book": {
+    "quick": [
+      "**also** đứng giữa câu (*I also like it*), **too / as well** đứng cuối (*I like it too*).",
+      "Câu phủ định: *I don't either*, *Me neither*. Không dùng *too*."
+    ],
+    "faq": [
+      {
+        "q": "Me also có đúng không?",
+        "a": "Không tự nhiên. Nói *Me too* hoặc *So do I*."
+      },
+      {
+        "q": "Too đứng đầu câu được không?",
+        "a": "Không. *Too* chỉ đứng cuối câu (hoặc ngay sau chủ ngữ trong văn rất trang trọng)."
+      },
+      {
+        "q": "As well và as well as khác nhau thế nào?",
+        "a": "*as well* = cũng (cuối câu). *as well as* = cũng như, ngoài ra: *She speaks English as well as French.*"
+      },
+      {
+        "q": "Also đầu câu có được không?",
+        "a": "Được khi thêm ý mới: *Also, the hotel was dirty.* Bài luận trang trọng nên dùng *In addition* hoặc *Moreover*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – also",
+        "url": "https://dictionary.cambridge.org/dictionary/english/also"
+      },
+      {
+        "title": "Cambridge Dictionary – too",
+        "url": "https://dictionary.cambridge.org/dictionary/english/too"
+      },
+      {
+        "title": "Cambridge Dictionary – either",
+        "url": "https://dictionary.cambridge.org/dictionary/english/either"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

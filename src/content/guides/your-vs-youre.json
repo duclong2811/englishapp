@@ -1,0 +1,149 @@
+{
+  "id": "your-vs-youre",
+  "category": "mistakes",
+  "title": "Your hay you're: viết sai thế nào cũng thấy?",
+  "summary": "Your là «của bạn», you're là «you are». Đọc giống nhau nên rất hay viết nhầm, cả với người bản xứ. Một phép thử nhỏ giúp bạn không sai nữa.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "Hai từ, một âm",
+      "body": [],
+      "table": {
+        "head": [
+          "Từ",
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*your*",
+            "của bạn (đứng trước danh từ)",
+            "*your phone, your mother*"
+          ],
+          [
+            "*you're*",
+            "viết gọn của *you are*",
+            "*You're late.*"
+          ]
+        ]
+      },
+      "easy": "*your* luôn có một đồ vật hay một người theo sau: *your bag*. *you're* là «bạn đang / bạn là» viết gọn lại."
+    },
+    {
+      "heading": "Phép thử you are",
+      "body": [
+        "Thay bằng **you are**. Nếu câu vẫn đúng thì viết *you're*; nếu nghe vô lý thì viết *your*."
+      ],
+      "examples": [
+        {
+          "en": "You're my best friend.",
+          "vi": "Bạn là bạn thân nhất của tôi.",
+          "note": "You are my best friend: đúng → you're"
+        },
+        {
+          "en": "Is this your bag?",
+          "vi": "Đây có phải túi của bạn không?",
+          "note": "Is this you are bag: vô lý → your"
+        },
+        {
+          "en": "You're going to love your new room.",
+          "vi": "Bạn sẽ thích căn phòng mới của mình."
+        }
+      ],
+      "tip": "Dấu nháy (') là chỗ chữ a của are bị bỏ đi.",
+      "easy": "Thử đọc lại thành *you are*. Nghe đúng thì giữ dấu nháy. Nghe lạ thì bỏ dấu nháy, dùng *your*."
+    },
+    {
+      "heading": "Những chỗ hay sai",
+      "body": [],
+      "points": [
+        "*Your welcome* sai → *You're welcome* (Bạn được chào đón / Không có gì).",
+        "*Your right* sai → *You're right* (Bạn nói đúng).",
+        "*See you're mum* sai → *See your mum*.",
+        "Dạng sở hữu đứng một mình là *yours*: *Is this pen yours?*"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *___ welcome!*",
+      "options": [
+        "Your",
+        "You're"
+      ],
+      "answer": 1,
+      "explain": "You are welcome → You're welcome."
+    },
+    {
+      "prompt": "Điền: *What's ___ name?*",
+      "options": [
+        "your",
+        "you're"
+      ],
+      "answer": 0,
+      "explain": "Theo sau là danh từ name."
+    },
+    {
+      "prompt": "Câu nào đúng?",
+      "options": [
+        "Your right, I was wrong.",
+        "You're right, I was wrong.",
+        "Yours right, I was wrong."
+      ],
+      "answer": 1,
+      "explain": "You are right."
+    },
+    {
+      "prompt": "Điền: *I think ___ phone is ringing.*",
+      "options": [
+        "you're",
+        "yours",
+        "your"
+      ],
+      "answer": 2,
+      "explain": "Phone là danh từ, cần your."
+    }
+  ],
+  "related": [
+    "possessives"
+  ],
+  "book": {
+    "quick": [
+      "**your** = của bạn: *your phone*. **you're** = *you are*: *You're late.*",
+      "Thử thay bằng *you are*: nghe đúng thì viết *you're*."
+    ],
+    "faq": [
+      {
+        "q": "Your welcome có đúng không?",
+        "a": "Không. Câu đáp lại lời cảm ơn là *You're welcome*, tức *You are welcome*."
+      },
+      {
+        "q": "Yours và your khác nhau thế nào?",
+        "a": "*your* đứng trước danh từ (*your book*); *yours* đứng một mình (*The book is yours*)."
+      },
+      {
+        "q": "Viết bài thi có nên dùng you're không?",
+        "a": "Trong bài viết trang trọng, nên viết đầy đủ *you are*. Khi nhắn tin, email thân mật thì *you're* rất tự nhiên."
+      },
+      {
+        "q": "Người bản xứ có viết nhầm không?",
+        "a": "Có, khá thường gặp trên mạng. Nhưng trong bài thi hay email công việc, lỗi này vẫn bị coi là cẩu thả."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – your",
+        "url": "https://dictionary.cambridge.org/dictionary/english/your"
+      },
+      {
+        "title": "Cambridge Dictionary – you're",
+        "url": "https://dictionary.cambridge.org/dictionary/english/you-re"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

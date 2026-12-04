@@ -1,0 +1,153 @@
+{
+  "id": "a-lot-vs-alot",
+  "category": "mistakes",
+  "title": "A lot hay alot?",
+  "summary": "A lot luôn viết thành hai chữ; alot là lỗi chính tả. Kèm cách dùng a lot, a lot of, lots of và vài cách nói «nhiều» khác cho đỡ lặp.",
+  "levels": [
+    "A1",
+    "A2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "Luôn viết tách",
+      "body": [
+        "**a lot** gồm hai chữ: mạo từ *a* và danh từ *lot*. Viết liền *alot* là sai, dù hay gặp trên mạng. Đừng nhầm với **allot** (phân bổ), là một động từ khác hẳn."
+      ],
+      "easy": "Giống *a cup*, *a book*, ta có *a lot*: hai chữ tách nhau, giữa có khoảng trắng."
+    },
+    {
+      "heading": "A lot, a lot of, lots of",
+      "body": [],
+      "table": {
+        "head": [
+          "Cách dùng",
+          "Ví dụ",
+          "Nghĩa"
+        ],
+        "rows": [
+          [
+            "*a lot of / lots of* + danh từ",
+            "*a lot of friends, lots of water*",
+            "nhiều (đếm được và không đếm được)"
+          ],
+          [
+            "*a lot* đứng cuối",
+            "*I like it a lot.*",
+            "rất, nhiều"
+          ],
+          [
+            "*a lot* + so sánh hơn",
+            "*a lot cheaper*",
+            "hơn nhiều"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "She has a lot of books.",
+          "vi": "Cô ấy có nhiều sách."
+        },
+        {
+          "en": "Thanks a lot!",
+          "vi": "Cảm ơn nhiều!"
+        },
+        {
+          "en": "This phone is a lot faster.",
+          "vi": "Điện thoại này nhanh hơn nhiều."
+        }
+      ],
+      "easy": "Có đồ vật theo sau thì thêm *of*: *a lot of books*. Không có gì theo sau thì thôi: *I read a lot*."
+    },
+    {
+      "heading": "Nói «nhiều» cách khác",
+      "body": [],
+      "points": [
+        "Khi viết trang trọng: *many* (đếm được), *much* (không đếm được), *a great deal of*, *a large number of*.",
+        "Thân mật: *loads of, tons of*.",
+        "Câu phủ định và câu hỏi thường dùng *much/many*: *I don't have much time.*"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Chọn cách viết đúng.",
+      "options": [
+        "alot of people",
+        "a lot of people",
+        "allot of people"
+      ],
+      "answer": 1,
+      "explain": "Hai chữ tách nhau."
+    },
+    {
+      "prompt": "Điền: *I miss you ___.*",
+      "options": [
+        "a lot",
+        "a lot of",
+        "lots of"
+      ],
+      "answer": 0,
+      "explain": "Không có danh từ theo sau."
+    },
+    {
+      "prompt": "Câu nào trang trọng hơn cho bài luận?",
+      "options": [
+        "Lots of students cheat.",
+        "A large number of students cheat.",
+        "Tons of students cheat."
+      ],
+      "answer": 1,
+      "explain": "A large number of hợp văn viết."
+    },
+    {
+      "prompt": "Điền: *This bag is ___ heavier than mine.*",
+      "options": [
+        "a lot of",
+        "much of",
+        "a lot"
+      ],
+      "answer": 2,
+      "explain": "a lot + so sánh hơn."
+    }
+  ],
+  "related": [
+    "how-much-many",
+    "quantifiers"
+  ],
+  "book": {
+    "quick": [
+      "Viết **a lot** (hai chữ). *alot* là lỗi chính tả.",
+      "Có danh từ theo sau thì dùng *a lot of*: *a lot of time*."
+    ],
+    "faq": [
+      {
+        "q": "Alot có được chấp nhận không?",
+        "a": "Không. Từ điển không công nhận *alot*. Luôn viết *a lot*."
+      },
+      {
+        "q": "A lot of và lots of khác gì?",
+        "a": "Nghĩa như nhau; *lots of* thân mật hơn một chút."
+      },
+      {
+        "q": "Có dùng a lot of trong IELTS Writing được không?",
+        "a": "Được, nhưng đừng lặp lại. Xen kẽ *many, much, a large number of, a significant amount of*."
+      },
+      {
+        "q": "Allot nghĩa là gì?",
+        "a": "Phân bổ, chia phần: *Each team is allotted 10 minutes.* Không liên quan đến *a lot*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – lot",
+        "url": "https://dictionary.cambridge.org/dictionary/english/lot"
+      },
+      {
+        "title": "Cambridge Dictionary – allot",
+        "url": "https://dictionary.cambridge.org/dictionary/english/allot"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

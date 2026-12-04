@@ -1,0 +1,165 @@
+{
+  "id": "each-vs-every",
+  "category": "words",
+  "title": "Each hay every: «mỗi» hay «mọi»?",
+  "summary": "Each nhìn từng cái riêng lẻ, every nhìn cả nhóm như một tổng thể. Cả hai đi với danh từ số ít. Kèm các trường hợp chỉ dùng được một từ.",
+  "levels": [
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Nhìn từng cái hay nhìn cả nhóm",
+      "body": [],
+      "table": {
+        "head": [
+          "Từ",
+          "Cách nhìn",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*each*",
+            "từng cái một, riêng lẻ (từ 2 trở lên)",
+            "*Each student has a desk.*"
+          ],
+          [
+            "*every*",
+            "tất cả, không trừ cái nào (từ 3 trở lên)",
+            "*Every student passed.*"
+          ]
+        ]
+      },
+      "easy": "*each* giống thầy giáo đi qua từng bàn phát bài. *every* giống thầy nhìn cả lớp và nói «ai cũng đỗ»."
+    },
+    {
+      "heading": "Cả hai đi với số ít",
+      "body": [
+        "Dù nghĩa là nhiều người, **each** và **every** đi với **danh từ số ít** và **động từ số ít**."
+      ],
+      "examples": [
+        {
+          "en": "Every child needs love.",
+          "vi": "Đứa trẻ nào cũng cần tình thương.",
+          "note": "không nói every children"
+        },
+        {
+          "en": "Each room has a balcony.",
+          "vi": "Mỗi phòng đều có ban công."
+        },
+        {
+          "en": "I go jogging every morning.",
+          "vi": "Sáng nào tôi cũng chạy bộ."
+        }
+      ],
+      "tip": "every + số ít: every day, every student, every time.",
+      "easy": "Dù cả lớp có 30 bạn, vẫn nói *every student is*, không phải *every students are*."
+    },
+    {
+      "heading": "Khi chỉ dùng được một từ",
+      "body": [],
+      "points": [
+        "Không nói *every of*: dùng *every one of*.",
+        "*each other* = nhau: *They help each other.*"
+      ],
+      "table": {
+        "head": [
+          "Chỉ dùng each",
+          "Chỉ dùng every"
+        ],
+        "rows": [
+          [
+            "Hai thứ: *She had a ring on each hand.*",
+            "Tần suất có số: *every two hours, every 3 days*"
+          ],
+          [
+            "Đứng một mình: *They cost 5 dollars each.*",
+            "Với *almost, nearly*: *almost every day*"
+          ],
+          [
+            "*each of + the/them*: *each of the students*",
+            "*every single*: *every single time*"
+          ]
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *She wore a bracelet on ___ wrist.*",
+      "options": [
+        "every",
+        "each"
+      ],
+      "answer": 1,
+      "explain": "Chỉ có hai cổ tay → each."
+    },
+    {
+      "prompt": "Điền: *Take this medicine ___ six hours.*",
+      "options": [
+        "each",
+        "every"
+      ],
+      "answer": 1,
+      "explain": "Tần suất có số → every."
+    },
+    {
+      "prompt": "Câu nào đúng?",
+      "options": [
+        "Every students has a laptop.",
+        "Each of the students has a laptop.",
+        "Every of the students has a laptop."
+      ],
+      "answer": 1,
+      "explain": "each of + the + số nhiều, động từ số ít."
+    },
+    {
+      "prompt": "Điền: *I've read almost ___ book in this shop.*",
+      "options": [
+        "every",
+        "each",
+        "all"
+      ],
+      "answer": 0,
+      "explain": "almost đi với every."
+    }
+  ],
+  "related": [
+    "quantifiers"
+  ],
+  "book": {
+    "quick": [
+      "**each** = từng cái riêng (từ 2 trở lên). **every** = tất cả, không trừ (từ 3 trở lên).",
+      "Cả hai đi với danh từ và động từ số ít: *every day*, *each room has*."
+    ],
+    "faq": [
+      {
+        "q": "Every day hay everyday?",
+        "a": "*every day* (mỗi ngày) là trạng từ: *I study every day*. *everyday* (thường ngày) là tính từ: *everyday English*."
+      },
+      {
+        "q": "Each of them is hay are?",
+        "a": "Chuẩn là *is*: *Each of them is ready.* Khi nói thân mật, nghe *are* cũng không hiếm."
+      },
+      {
+        "q": "Each other và one another khác gì?",
+        "a": "Gần như giống nhau. *one another* hơi trang trọng hơn."
+      },
+      {
+        "q": "All và every khác nhau thế nào?",
+        "a": "*all* + số nhiều: *all students*. *every* + số ít: *every student*. Nghĩa gần như nhau."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – each",
+        "url": "https://dictionary.cambridge.org/dictionary/english/each"
+      },
+      {
+        "title": "Cambridge Dictionary – every",
+        "url": "https://dictionary.cambridge.org/dictionary/english/every"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

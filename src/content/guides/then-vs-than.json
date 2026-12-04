@@ -1,0 +1,148 @@
+{
+  "id": "then-vs-than",
+  "category": "mistakes",
+  "title": "Then hay than khi so sánh?",
+  "summary": "Than dùng để so sánh («hơn»), then nói về thời gian («sau đó», «lúc đó»). Hai từ chỉ khác một chữ cái và là lỗi rất hay gặp trong bài viết.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "Phân biệt nhanh",
+      "body": [],
+      "table": {
+        "head": [
+          "Từ",
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*than*",
+            "hơn (so sánh)",
+            "*taller than me, more than 10*"
+          ],
+          [
+            "*then*",
+            "sau đó; lúc đó; vậy thì",
+            "*I ate, then I slept.*"
+          ]
+        ]
+      },
+      "easy": "*than* đi với so sánh: cao **hơn**, nhiều **hơn**. *then* đi với thời gian: **rồi**, **sau đó**."
+    },
+    {
+      "heading": "Mẹo chữ a và chữ e",
+      "body": [],
+      "points": [
+        "th**a**n – so s**á**nh (comp**a**re) → chữ a.",
+        "th**e**n – thời gian (wh**e**n) → chữ e."
+      ],
+      "examples": [
+        {
+          "en": "My sister is older than me.",
+          "vi": "Chị tôi lớn tuổi hơn tôi."
+        },
+        {
+          "en": "Finish your homework, then you can play.",
+          "vi": "Làm xong bài tập rồi con được chơi."
+        },
+        {
+          "en": "If you're tired, then go to bed.",
+          "vi": "Nếu mệt thì đi ngủ đi."
+        }
+      ],
+      "easy": "Nhớ *than* có chữ *a* như *compare* (so sánh), *then* có chữ *e* như *when* (khi nào)."
+    },
+    {
+      "heading": "Những cụm hay gặp",
+      "body": [],
+      "points": [
+        "*rather than* (thay vì): *I'll walk rather than take a taxi.*",
+        "*more than / less than / other than* luôn là *than*.",
+        "*back then* (hồi đó), *by then* (đến lúc đó), *since then* (từ đó) luôn là *then*.",
+        "*and then* (rồi sau đó)."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *Ha Noi is colder ___ Saigon in winter.*",
+      "options": [
+        "then",
+        "than"
+      ],
+      "answer": 1,
+      "explain": "So sánh colder → than."
+    },
+    {
+      "prompt": "Điền: *We had lunch and ___ went to the museum.*",
+      "options": [
+        "than",
+        "then"
+      ],
+      "answer": 1,
+      "explain": "Sau đó → then."
+    },
+    {
+      "prompt": "Điền: *I'd rather stay home ___ go out.*",
+      "options": [
+        "than",
+        "then",
+        "that"
+      ],
+      "answer": 0,
+      "explain": "Rather than = thay vì."
+    },
+    {
+      "prompt": "Điền: *I lived in Da Nang in 2015. Back ___, the city was quieter.*",
+      "options": [
+        "than",
+        "that",
+        "then"
+      ],
+      "answer": 2,
+      "explain": "Back then = hồi đó."
+    }
+  ],
+  "related": [
+    "comparatives",
+    "linking-words"
+  ],
+  "book": {
+    "quick": [
+      "**than** = hơn, dùng khi so sánh: *bigger than*. **then** = sau đó, lúc đó: *and then*."
+    ],
+    "faq": [
+      {
+        "q": "Rather than hay rather then?",
+        "a": "Luôn là *rather than* vì đây là phép so sánh lựa chọn."
+      },
+      {
+        "q": "Than me hay than I?",
+        "a": "Khi nói, *taller than me* là tự nhiên. Văn trang trọng có thể viết *taller than I am*."
+      },
+      {
+        "q": "If… then có bắt buộc không?",
+        "a": "Không. *then* trong câu điều kiện chỉ để nhấn mạnh: *If it rains, (then) we'll stay in.*"
+      },
+      {
+        "q": "Vì sao hay viết nhầm?",
+        "a": "Khi nói nhanh, cả hai thường đọc nhẹ /ðən/ nên nghe như nhau. Hãy kiểm tra nghĩa khi viết."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – than",
+        "url": "https://dictionary.cambridge.org/dictionary/english/than"
+      },
+      {
+        "title": "Cambridge Dictionary – then",
+        "url": "https://dictionary.cambridge.org/dictionary/english/then"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

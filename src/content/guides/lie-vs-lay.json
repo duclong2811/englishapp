@@ -1,0 +1,191 @@
+{
+  "id": "lie-vs-lay",
+  "category": "words",
+  "title": "Lie hay lay: nằm hay đặt?",
+  "summary": "Lie là «nằm» (không cần tân ngữ), lay là «đặt» (cần tân ngữ). Khó vì lay cũng là quá khứ của lie. Bảng dạng động từ và mẹo nhớ.",
+  "levels": [
+    "B1",
+    "B2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Hai động từ khác nhau",
+      "body": [],
+      "table": {
+        "head": [
+          "Động từ",
+          "Nghĩa",
+          "Tân ngữ?",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*lie*",
+            "nằm",
+            "không",
+            "*I lie on the sofa.*"
+          ],
+          [
+            "*lay*",
+            "đặt, để xuống",
+            "có",
+            "*Lay the baby on the bed.*"
+          ],
+          [
+            "*lie*",
+            "nói dối",
+            "không",
+            "*Don't lie to me.*"
+          ]
+        ]
+      },
+      "easy": "*lie* là tự mình nằm xuống. *lay* là đặt một thứ khác xuống. Mẹo: *lay* có chữ *a* như *a thing* (một đồ vật)."
+    },
+    {
+      "heading": "Bảng dạng dễ rối",
+      "body": [
+        "Chỗ khó là **lay** vừa là động từ «đặt», vừa là quá khứ của «nằm». Học thuộc cả ba hàng:"
+      ],
+      "table": {
+        "head": [
+          "Nghĩa",
+          "Hiện tại",
+          "Quá khứ",
+          "Phân từ",
+          "-ing"
+        ],
+        "rows": [
+          [
+            "nằm",
+            "lie",
+            "lay",
+            "lain",
+            "lying"
+          ],
+          [
+            "đặt",
+            "lay",
+            "laid",
+            "laid",
+            "laying"
+          ],
+          [
+            "nói dối",
+            "lie",
+            "lied",
+            "lied",
+            "lying"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Yesterday I lay in bed all day.",
+          "vi": "Hôm qua tôi nằm trên giường cả ngày.",
+          "note": "quá khứ của lie"
+        },
+        {
+          "en": "She laid the keys on the table.",
+          "vi": "Cô ấy đặt chìa khóa lên bàn."
+        },
+        {
+          "en": "He lied about his age.",
+          "vi": "Anh ta nói dối về tuổi."
+        }
+      ],
+      "tip": "Có đồ vật sau động từ không? Có thì là lay/laid.",
+      "easy": "Hôm nay tôi *lie* (nằm), hôm qua tôi *lay* (đã nằm). Hôm nay tôi *lay* cuốn sách (đặt), hôm qua tôi *laid* nó."
+    },
+    {
+      "heading": "Cách nói hằng ngày",
+      "body": [],
+      "points": [
+        "*lie down*: nằm xuống. *I need to lie down.*",
+        "*lay the table*: dọn bàn ăn (Anh).",
+        "Người bản xứ hay nói *I'm going to lay down*; trong văn chuẩn vẫn là *lie down*.",
+        "*get some rest* là cách tránh hẳn từ này."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *I feel dizzy. I need to ___ down.*",
+      "options": [
+        "lay",
+        "lie",
+        "laid"
+      ],
+      "answer": 1,
+      "explain": "Tự nằm, không tân ngữ."
+    },
+    {
+      "prompt": "Điền: *Please ___ your bags here.*",
+      "options": [
+        "lie",
+        "lay",
+        "lain"
+      ],
+      "answer": 1,
+      "explain": "Đặt túi xuống: có tân ngữ."
+    },
+    {
+      "prompt": "Điền: *Last night the dog ___ by the door.*",
+      "options": [
+        "laid",
+        "lied",
+        "lay"
+      ],
+      "answer": 2,
+      "explain": "Quá khứ của lie (nằm) là lay."
+    },
+    {
+      "prompt": "Điền: *She ___ to her boss about being sick.*",
+      "options": [
+        "lied",
+        "lay",
+        "laid"
+      ],
+      "answer": 0,
+      "explain": "Nói dối: lie – lied."
+    }
+  ],
+  "related": [
+    "past-simple-irregular"
+  ],
+  "book": {
+    "quick": [
+      "**lie** = nằm (không tân ngữ): *lie down*. **lay** = đặt (có tân ngữ): *lay the book down*.",
+      "Quá khứ: *lie → lay* (nằm), *lay → laid* (đặt), *lie → lied* (nói dối)."
+    ],
+    "faq": [
+      {
+        "q": "Vì sao lay vừa là hiện tại vừa là quá khứ?",
+        "a": "*lay* (đặt) là động từ riêng, còn *lay* cũng là quá khứ của *lie* (nằm). Hai từ trùng hình thức nên phải nhìn ngữ cảnh."
+      },
+      {
+        "q": "Lying là nằm hay nói dối?",
+        "a": "Cả hai. *She's lying on the beach* (đang nằm), *He's lying* (đang nói dối)."
+      },
+      {
+        "q": "Lay down có sai không?",
+        "a": "Khi nói thân mật, người bản xứ dùng nhiều. Trong bài viết chuẩn, «nằm xuống» là *lie down*."
+      },
+      {
+        "q": "Gà đẻ trứng nói thế nào?",
+        "a": "*Hens lay eggs.* Đây là *lay* có tân ngữ (*eggs*)."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – lie",
+        "url": "https://dictionary.cambridge.org/dictionary/english/lie"
+      },
+      {
+        "title": "Cambridge Dictionary – lay",
+        "url": "https://dictionary.cambridge.org/dictionary/english/lay"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

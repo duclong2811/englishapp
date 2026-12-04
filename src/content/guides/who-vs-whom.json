@@ -1,0 +1,153 @@
+{
+  "id": "who-vs-whom",
+  "category": "grammar",
+  "title": "Who hay whom: còn ai dùng whom?",
+  "summary": "Whom là dạng tân ngữ của who. Khi nói, người ta gần như chỉ dùng who; whom còn trong văn trang trọng và sau giới từ. Mẹo thay bằng he/him để chọn đúng.",
+  "levels": [
+    "B1",
+    "B2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Who làm, whom bị",
+      "body": [
+        "**who** đứng ở vị trí chủ ngữ (người làm việc), giống *he/she*. **whom** đứng ở vị trí tân ngữ (người nhận hành động), giống *him/her*."
+      ],
+      "table": {
+        "head": [
+          "Vị trí",
+          "Đại từ",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "chủ ngữ",
+            "*who* (≈ he)",
+            "*Who called you?* → *He called me.*"
+          ],
+          [
+            "tân ngữ",
+            "*whom* (≈ him)",
+            "*Whom did you call?* → *I called him.*"
+          ]
+        ]
+      },
+      "easy": "Trả lời thử câu hỏi. Nếu câu trả lời là *he* thì dùng *who*. Nếu là *him* thì dùng *whom*. Cả *him* và *whom* đều có chữ m."
+    },
+    {
+      "heading": "Mẹo he / him",
+      "body": [],
+      "examples": [
+        {
+          "en": "Who is your teacher?",
+          "vi": "Ai là giáo viên của bạn?",
+          "note": "She is → who"
+        },
+        {
+          "en": "The man whom I met was friendly.",
+          "vi": "Người đàn ông tôi gặp rất thân thiện.",
+          "note": "I met him → whom"
+        },
+        {
+          "en": "To whom should I send this?",
+          "vi": "Tôi nên gửi cái này cho ai?",
+          "note": "send it to him → whom"
+        }
+      ],
+      "tip": "him – whom: cùng kết thúc bằng m.",
+      "easy": "*him* có chữ m, *whom* cũng có chữ m. Câu trả lời ra *him* thì chọn *whom*."
+    },
+    {
+      "heading": "Thực tế người ta nói thế nào",
+      "body": [
+        "Trong hội thoại, **who** dùng cho cả hai vị trí: *Who did you call?* là hoàn toàn tự nhiên. Nói *Whom did you call?* nghe cứng và kiểu cách.",
+        "**whom** vẫn bắt buộc ngay sau giới từ (*to whom, with whom*) và hay gặp trong thư trang trọng, văn học thuật. Trong mệnh đề quan hệ, có thể bỏ hẳn: *the man I met*."
+      ],
+      "points": [
+        "Nói: *Who are you going with?*",
+        "Viết trang trọng: *With whom are you going?*",
+        "Sau giới từ luôn là *whom*, không viết *to who*."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *___ broke the window?*",
+      "options": [
+        "Who",
+        "Whom"
+      ],
+      "answer": 0,
+      "explain": "Người làm: He broke it → who."
+    },
+    {
+      "prompt": "Điền (trang trọng): *To ___ it may concern.*",
+      "options": [
+        "who",
+        "whom"
+      ],
+      "answer": 1,
+      "explain": "Sau giới từ to → whom."
+    },
+    {
+      "prompt": "Cách nói tự nhiên nhất trong hội thoại?",
+      "options": [
+        "Whom are you talking to?",
+        "Who are you talking to?",
+        "To who are you talking?"
+      ],
+      "answer": 1,
+      "explain": "Khi nói, who dùng được cho vị trí tân ngữ."
+    },
+    {
+      "prompt": "Điền: *The person ___ I trust most is my mother.*",
+      "options": [
+        "whom",
+        "which",
+        "whose"
+      ],
+      "answer": 0,
+      "explain": "I trust her → whom (hoặc who, hoặc bỏ)."
+    }
+  ],
+  "related": [
+    "relative-clauses",
+    "question-words"
+  ],
+  "book": {
+    "quick": [
+      "**who** ≈ *he/she* (chủ ngữ), **whom** ≈ *him/her* (tân ngữ).",
+      "Khi nói, dùng *who* gần như mọi lúc; sau giới từ thì viết *whom*: *to whom*."
+    ],
+    "faq": [
+      {
+        "q": "Dùng who thay whom có bị coi là sai không?",
+        "a": "Khi nói và viết thân mật thì không. Trong bài thi viết trang trọng, nên dùng *whom* sau giới từ."
+      },
+      {
+        "q": "To whom it may concern dùng khi nào?",
+        "a": "Mở đầu thư trang trọng khi không biết tên người nhận. Ngày nay *Dear Sir or Madam* hoặc tên phòng ban phổ biến hơn."
+      },
+      {
+        "q": "Whose khác whom thế nào?",
+        "a": "*whose* là «của ai»: *Whose bag is this?* Không liên quan đến *whom*."
+      },
+      {
+        "q": "Có thể bỏ whom không?",
+        "a": "Trong mệnh đề quan hệ tân ngữ thì được: *the woman (whom) I met*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – whom",
+        "url": "https://dictionary.cambridge.org/dictionary/english/whom"
+      },
+      {
+        "title": "Cambridge Dictionary – who",
+        "url": "https://dictionary.cambridge.org/dictionary/english/who"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

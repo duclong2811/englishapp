@@ -1,0 +1,152 @@
+{
+  "id": "good-vs-well",
+  "category": "words",
+  "title": "Good hay well: «tốt» hay «giỏi»?",
+  "summary": "Good là tính từ, đi với danh từ hoặc sau be, look, feel. Well là trạng từ, đi với động từ, và còn có nghĩa «khỏe». Vì sao speak English good là sai.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Tính từ và trạng từ",
+      "body": [],
+      "table": {
+        "head": [
+          "Từ",
+          "Loại",
+          "Đi với",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*good*",
+            "tính từ",
+            "danh từ; sau *be, look, feel, sound*",
+            "*a good singer; This soup is good.*"
+          ],
+          [
+            "*well*",
+            "trạng từ",
+            "động từ thường",
+            "*She sings well.*"
+          ]
+        ]
+      },
+      "easy": "Nói về người hay vật trông thế nào thì dùng *good*. Nói về cách làm một việc thì dùng *well*: hát hay là *sing well*."
+    },
+    {
+      "heading": "Lỗi speak English good",
+      "body": [
+        "Tiếng Việt nói «nói tiếng Anh giỏi», «làm tốt» mà không đổi chữ. Tiếng Anh phải đổi: động từ đi với **well**."
+      ],
+      "examples": [
+        {
+          "en": "He speaks English well.",
+          "vi": "Anh ấy nói tiếng Anh giỏi."
+        },
+        {
+          "en": "His English is good.",
+          "vi": "Tiếng Anh của anh ấy tốt.",
+          "note": "sau be → good"
+        },
+        {
+          "en": "You did well in the test.",
+          "vi": "Bạn làm bài kiểm tra tốt đấy."
+        }
+      ],
+      "tip": "Hỏi: tốt về cái gì? Về một vật → good. Về một việc làm → well.",
+      "easy": "*speak* là việc làm nên cần *well*. *English* là một thứ nên cần *good*: *good English*."
+    },
+    {
+      "heading": "I'm good hay I'm well?",
+      "body": [
+        "**well** còn là tính từ nghĩa «khỏe». *I'm well* = tôi khỏe (sức khỏe). **I'm good** = tôi ổn, rất phổ biến khi trả lời *How are you?*, nhất là ở Mỹ. Cả hai đều đúng."
+      ],
+      "points": [
+        "*I don't feel well* = tôi thấy không khỏe.",
+        "*I feel good* = tôi thấy vui, thấy ổn.",
+        "*I'm good, thanks* còn có nghĩa là từ chối: *More coffee? – I'm good, thanks.*"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *She plays the piano very ___.*",
+      "options": [
+        "good",
+        "well"
+      ],
+      "answer": 1,
+      "explain": "Plays là động từ thường."
+    },
+    {
+      "prompt": "Điền: *This pho smells ___.*",
+      "options": [
+        "well",
+        "good"
+      ],
+      "answer": 1,
+      "explain": "Smell (giác quan) + tính từ."
+    },
+    {
+      "prompt": "Bạn bị cảm. Chọn câu đúng.",
+      "options": [
+        "I don't feel well.",
+        "I don't feel good at.",
+        "I'm not well done."
+      ],
+      "answer": 0,
+      "explain": "Well = khỏe."
+    },
+    {
+      "prompt": "Câu nào đúng?",
+      "options": [
+        "He is a well driver.",
+        "He drives good.",
+        "He is a good driver."
+      ],
+      "answer": 2,
+      "explain": "Good đứng trước danh từ driver."
+    }
+  ],
+  "related": [
+    "adverbs-manner"
+  ],
+  "book": {
+    "quick": [
+      "**good** + danh từ hoặc sau *be/look/feel*: *a good idea*. **well** + động từ: *She sings well*.",
+      "*I'm well* = tôi khỏe; *I'm good* = tôi ổn. Cả hai đúng."
+    ],
+    "faq": [
+      {
+        "q": "I'm good có sai ngữ pháp không?",
+        "a": "Không. Đây là cách trả lời rất phổ biến cho *How are you?*. *I'm well* thiên về sức khỏe và hơi trang trọng hơn."
+      },
+      {
+        "q": "Good job hay well done?",
+        "a": "Cả hai đều là lời khen. *Well done* phổ biến ở Anh, *Good job* phổ biến ở Mỹ."
+      },
+      {
+        "q": "Feel good hay feel well?",
+        "a": "*feel good* = vui, dễ chịu. *feel well* = khỏe. *I don't feel well* thường nói khi bị ốm."
+      },
+      {
+        "q": "Well có phải chỉ là «tốt» không?",
+        "a": "Còn là từ đệm đầu câu: *Well, I'm not sure.* (À, tôi không chắc lắm.)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – good",
+        "url": "https://dictionary.cambridge.org/dictionary/english/good"
+      },
+      {
+        "title": "Cambridge Dictionary – well",
+        "url": "https://dictionary.cambridge.org/dictionary/english/well"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

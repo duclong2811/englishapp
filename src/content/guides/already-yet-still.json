@@ -1,0 +1,180 @@
+{
+  "id": "already-yet-still",
+  "category": "words",
+  "title": "Already, yet hay still: «rồi», «chưa», «vẫn»?",
+  "summary": "Already là «rồi» (sớm hơn mong đợi), yet là «chưa» trong câu phủ định và câu hỏi, still là «vẫn» (còn tiếp diễn). Vị trí trong câu là chỗ người Việt hay sai.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 5,
+  "sections": [
+    {
+      "heading": "Ba từ, ba vị trí",
+      "body": [],
+      "table": {
+        "head": [
+          "Từ",
+          "Nghĩa",
+          "Hay dùng trong",
+          "Vị trí"
+        ],
+        "rows": [
+          [
+            "*already*",
+            "rồi, đã… rồi",
+            "câu khẳng định",
+            "giữa câu: *I've already eaten.*"
+          ],
+          [
+            "*yet*",
+            "chưa; … chưa?",
+            "câu phủ định, câu hỏi",
+            "cuối câu: *I haven't eaten yet.*"
+          ],
+          [
+            "*still*",
+            "vẫn, vẫn còn",
+            "mọi loại câu",
+            "giữa câu: *I'm still hungry.*"
+          ]
+        ]
+      },
+      "easy": "«Ăn rồi» là *already*, «chưa ăn» là *not… yet*, «vẫn đói» là *still*. *yet* thích đứng cuối câu, hai từ kia đứng giữa."
+    },
+    {
+      "heading": "Đi với thì hiện tại hoàn thành",
+      "body": [
+        "*already* và *yet* thường đi với **hiện tại hoàn thành** khi nói về việc đến lúc này đã xong hay chưa. Ở Mỹ, người ta cũng hay dùng quá khứ đơn: *Did you eat yet?*"
+      ],
+      "examples": [
+        {
+          "en": "Have you finished your homework yet?",
+          "vi": "Con làm bài tập xong chưa?"
+        },
+        {
+          "en": "Yes, I've already finished it.",
+          "vi": "Rồi, con làm xong rồi."
+        },
+        {
+          "en": "No, I haven't finished it yet.",
+          "vi": "Chưa, con chưa làm xong."
+        }
+      ],
+      "easy": "Hỏi «xong chưa?» dùng *yet* ở cuối. Trả lời «xong rồi» dùng *already* ở giữa. Trả lời «chưa xong» dùng *not… yet*."
+    },
+    {
+      "heading": "Still và not yet khác nhau thế nào",
+      "body": [
+        "**still** nhìn vào việc **vẫn đang tiếp diễn**; **not yet** nhìn vào việc **chưa bắt đầu hoặc chưa xong** dù đã được mong đợi. Với phủ định, *still* đứng trước trợ động từ và mang ý sốt ruột."
+      ],
+      "examples": [
+        {
+          "en": "It's 10 a.m. and he's still sleeping.",
+          "vi": "10 giờ sáng rồi mà anh ấy vẫn còn ngủ."
+        },
+        {
+          "en": "He still hasn't replied to my email.",
+          "vi": "Anh ấy vẫn chưa trả lời email của tôi.",
+          "note": "sốt ruột hơn hasn't replied yet"
+        }
+      ],
+      "tip": "still đứng trước haven't/hasn't; yet đứng cuối câu.",
+      "easy": "*still* là còn đang kéo dài. *He still hasn't replied* nghĩa là đợi lâu lắm rồi mà vẫn chưa thấy trả lời."
+    },
+    {
+      "heading": "Lỗi hay gặp",
+      "body": [],
+      "points": [
+        "*I already have eaten* → *I have already eaten*.",
+        "*I didn't eat yet* (Mỹ chấp nhận) / *I haven't eaten yet* (chuẩn Anh).",
+        "*Have you eaten already?* cũng đúng, mang ý ngạc nhiên vì sớm quá.",
+        "*yet* đầu câu nghĩa là «tuy nhiên» trong văn viết: *Yet he refused.*"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *Is your brother ___ at university?*",
+      "options": [
+        "yet",
+        "still",
+        "already"
+      ],
+      "answer": 1,
+      "explain": "Vẫn đang học → still."
+    },
+    {
+      "prompt": "Điền: *I haven't booked the tickets ___.*",
+      "options": [
+        "yet",
+        "already",
+        "still"
+      ],
+      "answer": 0,
+      "explain": "Phủ định, cuối câu → yet."
+    },
+    {
+      "prompt": "Câu nào đúng vị trí?",
+      "options": [
+        "I already have paid.",
+        "I have already paid.",
+        "I have paid yet."
+      ],
+      "answer": 1,
+      "explain": "already đứng giữa have và phân từ."
+    },
+    {
+      "prompt": "Điền: *It's midnight and she ___ hasn't come home.*",
+      "options": [
+        "yet",
+        "already",
+        "still"
+      ],
+      "answer": 2,
+      "explain": "Vẫn chưa về, đứng trước hasn't → still."
+    }
+  ],
+  "related": [
+    "present-perfect-just-yet"
+  ],
+  "book": {
+    "quick": [
+      "**already** = rồi (câu khẳng định, giữa câu). **yet** = chưa (phủ định, câu hỏi, cuối câu). **still** = vẫn.",
+      "*I haven't eaten yet* (chưa ăn) khác *I still haven't eaten* (vẫn chưa ăn, đã muộn rồi)."
+    ],
+    "faq": [
+      {
+        "q": "Did you eat yet có sai không?",
+        "a": "Trong tiếng Anh Mỹ thân mật thì dùng được. Chuẩn Anh và bài thi nên dùng *Have you eaten yet?*"
+      },
+      {
+        "q": "Already có đứng cuối câu được không?",
+        "a": "Được, khi nói thân mật và nhấn sự bất ngờ: *Are you leaving already?*"
+      },
+      {
+        "q": "Not yet trả lời ngắn được không?",
+        "a": "Được. *Have you finished? – Not yet.* (Chưa.)"
+      },
+      {
+        "q": "Yet còn nghĩa nào khác?",
+        "a": "Trong văn viết, *yet* đầu mệnh đề nghĩa là «nhưng, tuy vậy»: *It was cheap, yet good.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – already",
+        "url": "https://dictionary.cambridge.org/dictionary/english/already"
+      },
+      {
+        "title": "Cambridge Dictionary – yet",
+        "url": "https://dictionary.cambridge.org/dictionary/english/yet"
+      },
+      {
+        "title": "Cambridge Dictionary – still",
+        "url": "https://dictionary.cambridge.org/dictionary/english/still"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

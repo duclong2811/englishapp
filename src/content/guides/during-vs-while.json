@@ -1,0 +1,159 @@
+{
+  "id": "during-vs-while",
+  "category": "words",
+  "title": "During hay while: «trong khi»?",
+  "summary": "During đi với danh từ (during the meeting), while đi với mệnh đề có chủ ngữ và động từ (while I was cooking). Người Việt hay dịch cả hai là «trong khi».",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Theo sau là gì?",
+      "body": [],
+      "table": {
+        "head": [
+          "Từ",
+          "Theo sau là",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*during*",
+            "danh từ / cụm danh từ",
+            "*during the holiday, during the film*"
+          ],
+          [
+            "*while*",
+            "mệnh đề (chủ ngữ + động từ)",
+            "*while we were eating*"
+          ]
+        ]
+      },
+      "easy": "Nhìn ngay chữ phía sau. Là một sự việc gọi bằng tên (*the film*) thì dùng *during*. Là cả một câu nhỏ có người làm (*we were eating*) thì dùng *while*."
+    },
+    {
+      "heading": "Ví dụ cặp đôi",
+      "body": [],
+      "examples": [
+        {
+          "en": "My phone rang during the meeting.",
+          "vi": "Điện thoại tôi đổ chuông trong cuộc họp."
+        },
+        {
+          "en": "My phone rang while I was in the meeting.",
+          "vi": "Điện thoại tôi đổ chuông khi tôi đang họp."
+        },
+        {
+          "en": "Don't use your phone while driving.",
+          "vi": "Đừng dùng điện thoại khi đang lái xe.",
+          "note": "while + V-ing, chủ ngữ ngầm hiểu"
+        }
+      ],
+      "tip": "while + V-ing được khi chủ ngữ hai vế giống nhau.",
+      "easy": "Cùng một ý, hai cách nói: *during the meeting* hoặc *while I was in the meeting*. Chọn theo chữ đứng sau."
+    },
+    {
+      "heading": "During khác for",
+      "body": [
+        "**during** trả lời «khi nào?», còn **for** trả lời «bao lâu?»."
+      ],
+      "points": [
+        "*while* còn nghĩa «trong khi đó, còn» để so sánh: *I like tea, while my wife prefers coffee.*",
+        "Không nói *during I was sleeping*."
+      ],
+      "examples": [
+        {
+          "en": "I stayed in Hue for a week.",
+          "vi": "Tôi ở Huế một tuần.",
+          "note": "bao lâu"
+        },
+        {
+          "en": "I visited the Citadel during my stay.",
+          "vi": "Tôi thăm Đại Nội trong thời gian ở đó.",
+          "note": "khi nào"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *Please be quiet ___ the exam.*",
+      "options": [
+        "while",
+        "during"
+      ],
+      "answer": 1,
+      "explain": "The exam là danh từ."
+    },
+    {
+      "prompt": "Điền: *Someone stole my bag ___ I was asleep.*",
+      "options": [
+        "during",
+        "while"
+      ],
+      "answer": 1,
+      "explain": "Theo sau là mệnh đề."
+    },
+    {
+      "prompt": "Điền: *We lived in Hanoi ___ two years.*",
+      "options": [
+        "for",
+        "during",
+        "while"
+      ],
+      "answer": 0,
+      "explain": "Bao lâu → for."
+    },
+    {
+      "prompt": "Câu nào đúng?",
+      "options": [
+        "During I was in Hue, it rained.",
+        "While my trip, it rained.",
+        "During my trip, it rained."
+      ],
+      "answer": 2,
+      "explain": "During + danh từ my trip."
+    }
+  ],
+  "related": [
+    "time-clauses",
+    "past-simple-vs-continuous"
+  ],
+  "book": {
+    "quick": [
+      "**during** + danh từ: *during the night*. **while** + mệnh đề: *while I was sleeping*.",
+      "Hỏi «bao lâu» dùng *for*, không phải *during*."
+    ],
+    "faq": [
+      {
+        "q": "During I was sleeping có đúng không?",
+        "a": "Không. Sau *during* là danh từ. Sửa thành *while I was sleeping* hoặc *during my sleep*."
+      },
+      {
+        "q": "While driving có thiếu chủ ngữ không?",
+        "a": "Không sai. Khi chủ ngữ hai vế giống nhau, có thể rút gọn: *Don't text while driving.*"
+      },
+      {
+        "q": "During three days có đúng không?",
+        "a": "Thường là *for three days* (bao lâu). Dùng *during* khi nói về một khoảng cụ thể: *during those three days*."
+      },
+      {
+        "q": "Whilst là gì?",
+        "a": "Cách viết của *while* trong tiếng Anh Anh, trang trọng hơn. Nghĩa giống hệt."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – during",
+        "url": "https://dictionary.cambridge.org/dictionary/english/during"
+      },
+      {
+        "title": "Cambridge Dictionary – while",
+        "url": "https://dictionary.cambridge.org/dictionary/english/while"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

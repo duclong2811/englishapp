@@ -1,0 +1,165 @@
+{
+  "id": "ago-vs-before",
+  "category": "words",
+  "title": "Ago hay before khi nói «trước đây»?",
+  "summary": "«Ba năm trước» là three years ago, không phải before three years. Ago tính từ hiện tại, before tính từ một mốc khác. Thêm cách dùng earlier và previously.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Ago tính từ bây giờ",
+      "body": [
+        "**ago** luôn đứng **sau** khoảng thời gian và tính lùi lại từ **lúc nói**. Đi với **quá khứ đơn**."
+      ],
+      "examples": [
+        {
+          "en": "I moved to Saigon three years ago.",
+          "vi": "Tôi chuyển vào Sài Gòn ba năm trước."
+        },
+        {
+          "en": "She called five minutes ago.",
+          "vi": "Cô ấy gọi cách đây năm phút."
+        }
+      ],
+      "easy": "*ago* giống như đứng ở hôm nay rồi nhìn lùi về sau lưng. Khoảng thời gian đứng trước, *ago* đứng sau: *two days ago*."
+    },
+    {
+      "heading": "Before tính từ một mốc khác",
+      "body": [
+        "**before** đứng trước một mốc (danh từ hoặc mệnh đề) và có nghĩa «trước khi / trước lúc». Khi đứng một mình cuối câu, *before* nghĩa là «trước đây, đã từng», đi với hiện tại hoàn thành. Khi kể lùi từ một mốc quá khứ, dùng *khoảng thời gian + before* với quá khứ hoàn thành."
+      ],
+      "examples": [
+        {
+          "en": "Wash your hands before dinner.",
+          "vi": "Rửa tay trước bữa tối."
+        },
+        {
+          "en": "I've seen this film before.",
+          "vi": "Tôi xem phim này rồi."
+        },
+        {
+          "en": "When I met him in 2020, he had left his job two years before.",
+          "vi": "Khi tôi gặp anh ấy năm 2020, anh ấy đã nghỉ việc hai năm trước đó."
+        }
+      ],
+      "tip": "ago: tính từ hôm nay. before: tính từ một mốc trong câu.",
+      "easy": "*before* cần một cột mốc: trước bữa tối, trước năm 2020. Không có mốc thì *before* chỉ còn nghĩa «trước đây rồi»."
+    },
+    {
+      "heading": "Lỗi dịch từ tiếng Việt",
+      "body": [],
+      "points": [
+        "*ago* không đi với hiện tại hoàn thành: không nói *I have met him two years ago*.",
+        "Văn trang trọng: *previously, earlier*: *as mentioned earlier*."
+      ],
+      "table": {
+        "head": [
+          "Tiếng Việt",
+          "Sai",
+          "Đúng"
+        ],
+        "rows": [
+          [
+            "ba năm trước",
+            "*before three years*",
+            "*three years ago*"
+          ],
+          [
+            "trước đây tôi sống ở Huế",
+            "*Before I lived in Hue.* (dễ hiểu nhầm)",
+            "*I used to live in Hue.*"
+          ],
+          [
+            "cách đây lâu rồi",
+            "*long time before*",
+            "*a long time ago*"
+          ]
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *I graduated two years ___.*",
+      "options": [
+        "before",
+        "ago",
+        "since"
+      ],
+      "answer": 1,
+      "explain": "Tính từ hiện tại → ago."
+    },
+    {
+      "prompt": "Điền: *Turn off the lights ___ you leave.*",
+      "options": [
+        "before",
+        "ago"
+      ],
+      "answer": 0,
+      "explain": "Trước khi + mệnh đề."
+    },
+    {
+      "prompt": "Câu nào đúng?",
+      "options": [
+        "I have visited Hoi An a year ago.",
+        "I visited Hoi An a year ago.",
+        "I visited Hoi An before a year."
+      ],
+      "answer": 1,
+      "explain": "ago + quá khứ đơn."
+    },
+    {
+      "prompt": "Điền: *Have you been to Japan ___?*",
+      "options": [
+        "ago",
+        "before",
+        "since"
+      ],
+      "answer": 1,
+      "explain": "Đứng cuối câu, nghĩa «trước đây» → before."
+    }
+  ],
+  "related": [
+    "past-simple-regular",
+    "used-to",
+    "present-perfect-vs-past"
+  ],
+  "book": {
+    "quick": [
+      "**ago** đứng sau khoảng thời gian, tính từ bây giờ: *three years ago*. **before** đứng trước một mốc: *before lunch*.",
+      "*ago* đi với quá khứ đơn, không đi với *have done*."
+    ],
+    "faq": [
+      {
+        "q": "Before three years có đúng không?",
+        "a": "Không, nếu ý là «ba năm trước». Nói *three years ago*."
+      },
+      {
+        "q": "Trước đây tôi làm giáo viên nói thế nào?",
+        "a": "*I used to be a teacher* hoặc *I was a teacher before*. *used to* nói rõ việc đó nay không còn."
+      },
+      {
+        "q": "Since và ago khác nhau thế nào?",
+        "a": "*since* + mốc, đi với hiện tại hoàn thành: *since 2020*. *ago* + khoảng, đi với quá khứ đơn: *five years ago*."
+      },
+      {
+        "q": "Ago có đi với thì hiện tại không?",
+        "a": "Không. *ago* chỉ một thời điểm đã qua nên dùng với quá khứ."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – ago",
+        "url": "https://dictionary.cambridge.org/dictionary/english/ago"
+      },
+      {
+        "title": "Cambridge Dictionary – before",
+        "url": "https://dictionary.cambridge.org/dictionary/english/before"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

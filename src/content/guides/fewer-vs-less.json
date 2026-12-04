@@ -1,0 +1,164 @@
+{
+  "id": "fewer-vs-less",
+  "category": "words",
+  "title": "Fewer hay less khi nói «ít hơn»?",
+  "summary": "Tiếng Việt chỉ có một chữ «ít hơn», tiếng Anh tách hai: fewer cho thứ đếm được, less cho thứ không đếm được. Kèm các trường hợp đặc biệt.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "So sánh nhanh",
+      "body": [],
+      "table": {
+        "head": [
+          "Từ",
+          "Đi với",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*fewer*",
+            "danh từ đếm được, số nhiều",
+            "*fewer cars, fewer people*"
+          ],
+          [
+            "*less*",
+            "danh từ không đếm được",
+            "*less water, less time*"
+          ]
+        ]
+      },
+      "easy": "Nếu bạn đếm được từng cái một (một xe, hai xe) thì dùng *fewer*. Nếu chỉ đong được (nước, thời gian) thì dùng *less*."
+    },
+    {
+      "heading": "Thử bằng many và much",
+      "body": [
+        "Mẹo dễ nhất: câu đó nói *many* hay *much*? Đi với *many* thì «ít hơn» là **fewer**; đi với *much* thì là **less**. Cặp ngược lại là *more* dùng cho cả hai."
+      ],
+      "examples": [
+        {
+          "en": "There are fewer students this year.",
+          "vi": "Năm nay có ít học sinh hơn."
+        },
+        {
+          "en": "I drink less coffee now.",
+          "vi": "Giờ tôi uống ít cà phê hơn."
+        },
+        {
+          "en": "We have fewer problems and less stress.",
+          "vi": "Chúng tôi ít chuyện rắc rối hơn và bớt căng thẳng hơn."
+        }
+      ],
+      "tip": "many students → fewer students; much coffee → less coffee.",
+      "easy": "Hỏi thử *many* hay *much*. *Many* đi với *fewer*, *much* đi với *less*. Giống một cặp bạn thân luôn đi chung."
+    },
+    {
+      "heading": "Tiền, thời gian, khoảng cách: dùng less",
+      "body": [
+        "Khi nói về một **khối lượng** tiền, thời gian, cân nặng hay quãng đường, người ta dùng **less** dù có con số: *less than 100,000 dong*, *less than two hours*, *less than 5 kilometres*. Ta nghĩ về tổng số, không đếm từng đồng hay từng phút."
+      ],
+      "examples": [
+        {
+          "en": "It costs less than 50,000 dong.",
+          "vi": "Nó giá chưa tới 50.000 đồng."
+        },
+        {
+          "en": "The trip takes less than three hours.",
+          "vi": "Chuyến đi mất chưa đến ba tiếng."
+        }
+      ],
+      "easy": "Ba tiếng là một khoảng thời gian, không phải ba cái riêng lẻ. Vì vậy nói *less than three hours*."
+    },
+    {
+      "heading": "Less trong đời thường",
+      "body": [
+        "Biển siêu thị ghi *10 items or less* rất quen, và người bản xứ nói *less people* khá nhiều. Trong lời nói hằng ngày điều này được chấp nhận, nhưng khi viết bài thi hoặc văn bản trang trọng, hãy dùng **fewer** với danh từ đếm được cho chắc."
+      ],
+      "points": [
+        "Viết trang trọng: *fewer people, fewer mistakes*.",
+        "Nói thân mật: nghe *less people* không phải là lạ."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *There are ___ cars on the road on Sunday.*",
+      "options": [
+        "fewer",
+        "less"
+      ],
+      "answer": 0,
+      "explain": "Cars đếm được, số nhiều."
+    },
+    {
+      "prompt": "Điền: *Try to use ___ sugar.*",
+      "options": [
+        "fewer",
+        "less"
+      ],
+      "answer": 1,
+      "explain": "Sugar không đếm được."
+    },
+    {
+      "prompt": "Điền: *The ticket costs ___ than 20 dollars.*",
+      "options": [
+        "fewer",
+        "less"
+      ],
+      "answer": 1,
+      "explain": "Tiền nói như một khoản tổng nên dùng less."
+    },
+    {
+      "prompt": "Câu nào hợp nhất cho một bài viết IELTS?",
+      "options": [
+        "Less people use buses now.",
+        "Fewer people use buses now.",
+        "Fewest people use buses now."
+      ],
+      "answer": 1,
+      "explain": "Văn viết trang trọng dùng fewer với people."
+    }
+  ],
+  "related": [
+    "how-much-many",
+    "quantifiers"
+  ],
+  "book": {
+    "quick": [
+      "**Fewer** + danh từ đếm được: *fewer people*. **Less** + danh từ không đếm được: *less money*.",
+      "Tiền, thời gian, quãng đường có con số vẫn dùng **less than**: *less than an hour*."
+    ],
+    "faq": [
+      {
+        "q": "Less people có sai không?",
+        "a": "Khi nói chuyện thân mật thì rất phổ biến. Khi viết bài thi hay văn bản trang trọng, hãy viết *fewer people*."
+      },
+      {
+        "q": "Less than 10 students hay fewer than 10 students?",
+        "a": "Học sinh được đếm từng người nên *fewer than 10 students* là chuẩn nhất."
+      },
+      {
+        "q": "Ngược lại của more là gì?",
+        "a": "*more* đi với cả hai loại danh từ. Đổi ý ngược lại thì chọn *fewer* (đếm được) hoặc *less* (không đếm được)."
+      },
+      {
+        "q": "Least và fewest khác nhau ra sao?",
+        "a": "Đây là dạng so sánh nhất: *the fewest mistakes* (đếm được), *the least time* (không đếm được)."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – fewer",
+        "url": "https://dictionary.cambridge.org/dictionary/english/fewer"
+      },
+      {
+        "title": "Cambridge Dictionary – less",
+        "url": "https://dictionary.cambridge.org/dictionary/english/less"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}
