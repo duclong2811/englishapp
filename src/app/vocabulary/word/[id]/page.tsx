@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clip, jsonLd, SITE_URL } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SaveButton } from "@/components/save-button";
@@ -15,7 +16,16 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/vocabulary/word/[id]">): Promise<Metadata> {
   const { getStudyWord } = await getVocabData();
   const word = getStudyWord((await params).id);
-  return { title: word ? word.headword : "Từ vựng" };
+  if (!word) return { title: "Từ vựng" };
+  const meaning = word.meanings.map((m) => m.vi).join("; ");
+  const example = word.examples[0];
+  return {
+    title: `${word.headword} nghĩa là gì? Phát âm, cách dùng và ví dụ`,
+    description: clip(
+      `${word.headword}${word.ipa ? ` /${word.ipa}/` : ""}: ${meaning}.${example ? ` Ví dụ: ${example.en} (${example.vi})` : ""} Từ vựng ${word.level} có phát âm và bài luyện.`,
+    ),
+    alternates: { canonical: `/vocabulary/word/${encodeURIComponent(word.id)}` },
+  };
 }
 
 const FORM_VI: Record<string, string> = {
@@ -38,6 +48,17 @@ export default async function WordPage({ params }: PageProps<"/vocabulary/word/[
 
   return (
     <article className="max-w-[42rem]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd({
+          "@type": "DefinedTerm",
+          name: word.headword,
+          description: word.meanings.map((m) => m.vi).join("; "),
+          inLanguage: "en",
+          url: `${SITE_URL}/vocabulary/word/${encodeURIComponent(word.id)}`,
+          inDefinedTermSet: { "@type": "DefinedTermSet", name: "Từ vựng tiếng Anh cho người Việt", url: `${SITE_URL}/vocabulary` },
+        })}
+      />
       <Link
         href="/vocabulary"
         className="inline-flex min-h-11 items-center text-ink-soft hover:text-accent focus-visible:outline-2 focus-visible:outline-accent"

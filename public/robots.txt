@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /account
+Disallow: /login
+Disallow: /flashcards/saved/
+Disallow: /ko/flashcards/saved/
+
+Sitemap: https://english.longfx.trade/sitemap.xml

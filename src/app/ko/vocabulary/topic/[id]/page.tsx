@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clip } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Illustration } from "@/components/illustration";
@@ -15,7 +16,13 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: PageProps<"/ko/vocabulary/topic/[id]">): Promise<Metadata> {
-  return { title: getKoTopic((await params).id)?.title ?? "Chủ đề" };
+  const t = getKoTopic((await params).id);
+  if (!t) return { title: "Chủ đề" };
+  return {
+    title: `Từ vựng tiếng Hàn chủ đề ${t.title.toLowerCase()}`,
+    description: clip(`${t.description} ${t.words.length} từ có nghĩa tiếng Việt, âm Hán Việt, cách đọc và câu ví dụ.`),
+    alternates: { canonical: `/ko/vocabulary/topic/${t.id}` },
+  };
 }
 
 export default async function KoTopicPage({ params }: PageProps<"/ko/vocabulary/topic/[id]">) {

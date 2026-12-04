@@ -5,7 +5,11 @@ import { SpeakingOverview } from "@/components/speaking/lesson-list";
 import { getLesson } from "@/lib/speaking/lessons";
 import { getVocabData } from "@/lib/vocab/data";
 
-export const metadata: Metadata = { title: "Luyện nói" };
+export const metadata: Metadata = {
+  title: "Luyện nói tiếng Anh với AI",
+  description: "Luyện nói tiếng Anh theo chủ đề: đóng vai hội thoại với AI, nhận dạng giọng nói và nhận xét bằng tiếng Việt.",
+  alternates: { canonical: "/speaking" },
+};
 
 export default async function SpeakingPage() {
   const { getTopics } = await getVocabData();

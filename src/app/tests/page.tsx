@@ -6,7 +6,11 @@ import { GRAMMAR_LEVELS } from "@/content/grammar/syllabus";
 import { TEST_LEVELS } from "@/lib/tests/build-bank";
 import { getVocabData } from "@/lib/vocab/data";
 
-export const metadata: Metadata = { title: "Kiểm tra" };
+export const metadata: Metadata = {
+  title: "Bài kiểm tra tiếng Anh theo cấp độ",
+  description: "Bài kiểm tra tiếng Anh từ A1 đến C2: từ vựng, ngữ pháp, nghe, viết và nói, chấm điểm ngay.",
+  alternates: { canonical: "/tests" },
+};
 
 export default async function TestsPage() {
   const { getTopics } = await getVocabData();

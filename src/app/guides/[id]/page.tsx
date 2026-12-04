@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clip, jsonLd, SITE_URL } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GuideQuiz } from "@/components/guides/guide-quiz";
@@ -18,7 +19,8 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/guides/[id]">): Promise<Metadata> {
   const g = getGuide((await params).id);
-  return { title: g?.title ?? "Cẩm nang", description: g?.summary };
+  if (!g) return { title: "Cẩm nang" };
+  return { title: g.title, description: clip(g.summary), alternates: { canonical: `/guides/${g.id}` } };
 }
 
 /** "Wrong → Right" examples: show the wrong one struck through and read only the right one aloud. */
@@ -38,6 +40,19 @@ export default async function GuidePage({ params }: PageProps<"/guides/[id]">) {
 
   return (
     <article className="mx-auto max-w-[42rem]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd({
+          "@type": "Article",
+          headline: g.title,
+          description: g.summary,
+          inLanguage: "vi",
+          url: `${SITE_URL}/guides/${g.id}`,
+          image: `${SITE_URL}/og.png`,
+          author: { "@type": "Organization", name: "Vở tiếng Anh", url: SITE_URL },
+          publisher: { "@type": "Organization", name: "Vở tiếng Anh", url: SITE_URL },
+        })}
+      />
       <Link href="/guides" className="back-link">
         Cẩm nang
       </Link>

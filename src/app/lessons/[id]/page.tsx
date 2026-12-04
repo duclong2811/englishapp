@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clip, jsonLd, SITE_URL } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LessonView } from "@/components/grammar/lesson-view";
@@ -12,7 +13,13 @@ export const dynamicParams = false;
 
 export async function generateMetadata({ params }: PageProps<"/lessons/[id]">): Promise<Metadata> {
   const { id } = await params;
-  return { title: (await getGrammarLesson(id))?.title ?? "Bài học" };
+  const lesson = await getGrammarLesson(id);
+  if (!lesson) return { title: "Bài học" };
+  return {
+    title: `${lesson.title} (ngữ pháp ${lesson.level})`,
+    description: clip(`${lesson.summary} Giải thích bằng tiếng Việt, ví dụ có phát âm, lỗi thường gặp và bài tập có chấm điểm.`),
+    alternates: { canonical: `/lessons/${lesson.id}` },
+  };
 }
 
 export default async function GrammarLessonPage({ params }: PageProps<"/lessons/[id]">) {
@@ -24,6 +31,21 @@ export default async function GrammarLessonPage({ params }: PageProps<"/lessons/
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd({
+          "@type": "LearningResource",
+          name: lesson.title,
+          description: lesson.summary,
+          inLanguage: "vi",
+          educationalLevel: lesson.level,
+          learningResourceType: "Bài học ngữ pháp",
+          teaches: lesson.title,
+          isAccessibleForFree: true,
+          url: `${SITE_URL}/lessons/${lesson.id}`,
+          provider: { "@type": "Organization", name: "Vở tiếng Anh", url: SITE_URL },
+        })}
+      />
       <Link href="/lessons" className="back-link">
         Bài học
       </Link>

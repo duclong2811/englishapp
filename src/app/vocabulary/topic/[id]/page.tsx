@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clip } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Illustration } from "@/components/illustration";
@@ -13,7 +14,12 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/vocabulary/topic/[id]">): Promise<Metadata> {
   const { getTopic } = await getVocabData();
   const topic = getTopic((await params).id);
-  return { title: topic ? topic.title : "Chủ đề" };
+  if (!topic) return { title: "Chủ đề" };
+  return {
+    title: `Từ vựng tiếng Anh chủ đề ${topic.title.toLowerCase()} (${topic.level})`,
+    description: clip(`${topic.description} ${topic.words.length} từ có nghĩa tiếng Việt, phát âm, ví dụ và bài luyện theo bộ.`),
+    alternates: { canonical: `/vocabulary/topic/${topic.id}` },
+  };
 }
 
 export default async function TopicPage({ params }: PageProps<"/vocabulary/topic/[id]">) {

@@ -4,7 +4,11 @@ import { KoreanVoiceNote } from "@/components/ko/ko-speak";
 import { HangulOverview } from "@/components/ko/hangul-overview";
 import { HANGUL_LESSONS } from "@/content/ko/hangul";
 
-export const metadata: Metadata = { title: "Bảng chữ Hangul" };
+export const metadata: Metadata = {
+  title: "Học bảng chữ Hangul tiếng Hàn",
+  description: "Học bảng chữ Hangul từ đầu: nguyên âm, phụ âm, ghép âm tiết và patchim, có nghe mẫu và bài luyện.",
+  alternates: { canonical: "/ko/hangul" },
+};
 
 export default function HangulPage() {
   const lessons = HANGUL_LESSONS.map((l) => ({

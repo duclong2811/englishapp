@@ -5,7 +5,11 @@ import { SyllabusList } from "@/components/grammar/syllabus-list";
 import { GRAMMAR_LEVELS } from "@/content/grammar/syllabus";
 import { getGrammarLessons, getSyllabus, GRAMMAR_LEVEL_IDS } from "@/lib/grammar/lessons";
 
-export const metadata: Metadata = { title: "Bài học" };
+export const metadata: Metadata = {
+  title: "Ngữ pháp tiếng Anh từ A1 đến C2",
+  description: "139 bài ngữ pháp tiếng Anh từ A1 đến C2, giải thích bằng tiếng Việt, có hội thoại mẫu, lỗi người Việt hay mắc và bài tập chấm điểm.",
+  alternates: { canonical: "/lessons" },
+};
 
 export default async function LessonsPage() {
   const summaries = new Map((await getGrammarLessons()).map(({ id, summary }) => [id, summary]));

@@ -1,5 +1,6 @@
 import { AiGuestNotice } from "@/components/account/ai-guest-notice";
 import type { Metadata } from "next";
+import { clip } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LessonView } from "@/components/speaking/lesson-view";
@@ -15,7 +16,13 @@ export const dynamicParams = false;
 
 export async function generateMetadata({ params }: PageProps<"/speaking/[id]">): Promise<Metadata> {
   const { id } = await params;
-  return { title: getLesson(id)?.title ?? "Luyện nói" };
+  const lesson = getLesson(id);
+  if (!lesson) return { title: "Luyện nói" };
+  return {
+    title: `Luyện nói tiếng Anh: ${lesson.title}`,
+    description: clip(`${lesson.summary} Đóng vai hội thoại với AI, có câu gợi ý và nhận xét bằng tiếng Việt.`),
+    alternates: { canonical: `/speaking/${id}` },
+  };
 }
 
 export default async function LessonPage({ params }: PageProps<"/speaking/[id]">) {

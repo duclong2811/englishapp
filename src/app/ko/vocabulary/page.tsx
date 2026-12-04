@@ -7,7 +7,11 @@ import { KoReviewLink } from "@/components/ko/ko-review-link";
 import { koCounts, koWords } from "@/lib/ko/vocab";
 import { KO_GRADES } from "@/lib/ko/vocab-schema";
 
-export const metadata: Metadata = { title: "Từ vựng" };
+export const metadata: Metadata = {
+  title: "Từ vựng tiếng Hàn theo cấp độ TOPIK",
+  description: "Từ vựng tiếng Hàn theo danh sách của Viện Quốc ngữ Hàn Quốc: nghĩa tiếng Việt, âm Hán Việt, cách đọc và câu ví dụ.",
+  alternates: { canonical: "/ko/vocabulary" },
+};
 
 const TOPIK: Record<string, string> = { A: "TOPIK 1–2", B: "TOPIK 3–4", C: "TOPIK 5–6" };
 

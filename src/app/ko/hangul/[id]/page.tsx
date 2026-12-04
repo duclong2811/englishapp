@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clip } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Explain } from "@/components/grammar/rich-text";
@@ -12,7 +13,8 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/ko/hangul/[id]">): Promise<Metadata> {
   const l = getHangulLesson((await params).id);
-  return { title: l?.title ?? "Bảng chữ Hangul", description: l?.summary };
+  if (!l) return { title: "Bảng chữ Hangul" };
+  return { title: `${l.title} – học bảng chữ Hangul`, description: clip(l.summary), alternates: { canonical: `/ko/hangul/${l.id}` } };
 }
 
 export default async function HangulLessonPage({ params }: PageProps<"/ko/hangul/[id]">) {

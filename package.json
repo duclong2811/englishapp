@@ -5,7 +5,7 @@
   "scripts": {
     "predev": "node tools/vocab/emit.mjs && node tools/grammar/emit.mjs",
     "dev": "next dev",
-    "prebuild": "node tools/vocab/emit.mjs && node tools/grammar/emit.mjs",
+    "prebuild": "node tools/vocab/emit.mjs && node tools/grammar/emit.mjs && node tools/seo/sitemap.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",

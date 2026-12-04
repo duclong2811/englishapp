@@ -5,6 +5,7 @@ import { SyncProvider } from "@/components/account/sync-provider";
 import { AppNav } from "@/components/app-nav";
 import { HabitCelebration } from "@/components/habit/habit-panel";
 import { PushQueue } from "@/components/account/push-queue";
+import { SITE_URL } from "@/lib/seo/site";
 import "./globals.css";
 
 const beVietnam = Be_Vietnam_Pro({
@@ -20,10 +21,20 @@ const literata = Literata({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: { default: "Vở tiếng Anh", template: "%s · Vở tiếng Anh" },
   description:
-    "Học tiếng Anh mỗi ngày: bài học, từ vựng và luyện nói với AI.",
+    "Học tiếng Anh miễn phí cho người Việt: ngữ pháp từ A1 đến C2, hơn 8.000 từ vựng có phát âm và ví dụ, luyện nói với AI và lộ trình cho người mất gốc.",
+  applicationName: "Vở tiếng Anh",
   appleWebApp: { capable: true, title: "Vở tiếng Anh", statusBarStyle: "default" },
+  // Pages set their own title and description; og:title and og:description fall back to them.
+  openGraph: {
+    type: "website",
+    siteName: "Vở tiếng Anh",
+    locale: "vi_VN",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Vở tiếng Anh: học tiếng Anh mỗi ngày" }],
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {

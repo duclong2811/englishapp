@@ -4,7 +4,11 @@ import { SwipeLink } from "@/components/habit/swipe-link";
 import { VocabOverview } from "@/components/vocab/vocab-overview";
 import { getVocabData } from "@/lib/vocab/data";
 
-export const metadata: Metadata = { title: "Từ vựng" };
+export const metadata: Metadata = {
+  title: "Từ vựng tiếng Anh theo chủ đề",
+  description: "Hơn 8.000 từ vựng tiếng Anh theo chủ đề và cấp độ CEFR, có nghĩa tiếng Việt, phiên âm, câu ví dụ, thẻ ghi nhớ và ôn tập ngắt quãng.",
+  alternates: { canonical: "/vocabulary" },
+};
 
 export default async function VocabularyPage() {
   const { getLevelCounts, getTopics } = await getVocabData();

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clip } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { KoLessonView } from "@/components/ko/ko-lesson-view";
@@ -11,7 +12,8 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/ko/grammar/[id]">): Promise<Metadata> {
   const l = getKoGrammarLesson((await params).id);
-  return { title: l?.title ?? "Ngữ pháp", description: l?.summary };
+  if (!l) return { title: "Ngữ pháp" };
+  return { title: `${l.title} – ngữ pháp tiếng Hàn sơ cấp`, description: clip(l.summary), alternates: { canonical: `/ko/grammar/${l.id}` } };
 }
 
 export default async function KoGrammarLessonPage({ params }: PageProps<"/ko/grammar/[id]">) {

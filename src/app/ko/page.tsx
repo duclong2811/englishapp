@@ -2,7 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeading } from "@/components/empty-state";
 
-export const metadata: Metadata = { title: "Tổng quan" };
+export const metadata: Metadata = {
+  title: { absolute: "Học tiếng Hàn cho người Việt" },
+  description: "Học tiếng Hàn miễn phí: bảng chữ Hangul, 925 từ vựng sơ cấp có âm Hán Việt, 32 bài ngữ pháp TOPIK 1–2 giải thích bằng tiếng Việt.",
+  alternates: { canonical: "/ko" },
+};
 
 /** Sino-Korean words read almost like their Hán Việt counterparts. */
 const SINO = [
