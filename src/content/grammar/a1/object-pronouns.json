@@ -1,8 +1,8 @@
 {
   "id": "object-pronouns",
   "level": "A1",
-  "title": "Me, him, her, us, them",
-  "summary": "I hay me, he hay him? Đại từ đứng sau động từ và giới từ, và câu trả lời ngắn “Me too”.",
+  "title": "I hay me? He hay him?",
+  "summary": "Dùng I, he, she khi nói ai làm việc gì; dùng me, him, her, us, them sau động từ hoặc giới từ.",
   "dialogue": [
     {
       "who": "A",
@@ -39,9 +39,9 @@
     {
       "part": "Chủ ngữ, tân ngữ",
       "heading": "I hay me? He hay him?",
-      "rule": "Đứng **trước** động từ (chủ ngữ) → I, he, she… Đứng **sau** động từ hoặc giới từ (tân ngữ) → **me, him, her, us, them**.",
+      "rule": "Khi {{dai-tu}} làm {{chu-ngu}} của việc làm, dùng *I, he, she…*; khi người ấy là {{tan-ngu}}, dùng **me, him, her, us, them**.",
       "body": [
-        "Tiếng Việt dùng một từ cho cả hai chỗ: “**Tôi** thích cô ấy” và “Cô ấy thích **tôi**”. Tiếng Anh đổi dạng theo vị trí: *I like her* / *She likes me*."
+        "Tiếng Việt có thể giữ nguyên “tôi” khi đổi chỗ. Tiếng Anh đổi *I* thành *me*: *I call her* là tôi gọi cô ấy; *She calls me* là cô ấy gọi tôi."
       ],
       "table": {
         "head": [
@@ -113,13 +113,16 @@
         ],
         "answer": 1,
         "explain": "Sau động từ love → tân ngữ me."
-      }
+      },
+      "easy": "Đổi chỗ hai bạn trong câu là đổi từ: *I help her* (mình giúp bạn ấy), còn *She helps me* (bạn ấy giúp mình)."
     },
     {
       "part": "Sau giới từ",
       "heading": "Sau giới từ cũng dùng me, him…",
-      "rule": "Sau **with, for, to, at, about, from…** luôn dùng tân ngữ: *with me, for her, to them*.",
-      "body": [],
+      "rule": "Sau {{gioi-tu}} như **with, for, to, at**, dùng **me, him, her, us, them**: *with me, for her, to them*.",
+      "body": [
+        "*Come with me* là “Đi cùng mình”. *Look at them* là “Nhìn họ kìa”. Sau *with* và *at*, chọn dạng ở cột bên phải của bảng trên."
+      ],
       "examples": [
         {
           "en": "Come with [[me]]!",
@@ -146,13 +149,16 @@
         ],
         "answer": 1,
         "explain": "Sau giới từ with → us."
-      }
+      },
+      "easy": "Trong câu *Come with me*, từ *with* giống cây cầu nối với “mình”; sau cây cầu ấy dùng *me*, không dùng *I*."
     },
     {
       "part": "Me too",
       "heading": "Trả lời ngắn: Me too!",
-      "rule": "Trả lời chỉ bằng một từ, người bản xứ dùng tân ngữ: *Who wants tea? Me!* / *I'm hungry. Me too!*",
-      "body": [],
+      "rule": "Trong lời đáp ngắn thân mật, thường nói **Me!**, **Me too!**; sau *It is* cũng thường nói **me**: *It’s me*.",
+      "body": [
+        "*I love pho. Me too!* là lời đáp tự nhiên trong trò chuyện. Nếu nói thành một câu đầy đủ, dùng *I* làm người thực hiện: *I love pho too.*"
+      ],
       "examples": [
         {
           "en": "Who's there? It's [[me]].",
@@ -173,7 +179,8 @@
         ],
         "answer": 1,
         "explain": "Câu trả lời ngắn → Me too."
-      }
+      },
+      "easy": "Bạn nói “Mình cũng thế!” với bạn bè: *Me too!* Khi có người gõ cửa hỏi ai đấy, bạn đáp *It’s me*."
     }
   ],
   "mistakes": [
@@ -358,5 +365,36 @@
       ],
       "explain": "Sau động từ know → him."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Khi người ấy **làm** việc, dùng *I/he/she*; khi việc hướng tới người ấy, dùng *me/him/her*: *She helps me.*",
+      "Sau từ nối vị trí như *with, for, to*, dùng *me/him/her/us/them*: *Come with us.*"
+    ],
+    "faq": [
+      {
+        "q": "Vì sao She helps me, không phải She helps I?",
+        "a": "Người giúp là *she*; người được giúp là *me*. Sau *helps*, dùng **me**."
+      },
+      {
+        "q": "Sau with dùng we hay us?",
+        "a": "Dùng **us**: *Come with us.* Sau *with*, *for* hay *to*, dùng dạng như *me, him, us*."
+      },
+      {
+        "q": "You và it có đổi dạng không?",
+        "a": "Không. *You* và *it* giữ nguyên ở cả hai chỗ: *You help me. I help you.*"
+      },
+      {
+        "q": "Me too có đúng không?",
+        "a": "Đúng khi đáp ngắn thân mật: *I like music. Me too!* Nếu viết một câu đủ, nói *I like music too.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Personal pronouns",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
