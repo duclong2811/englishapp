@@ -1,8 +1,8 @@
 {
   "id": "prepositions-place",
   "level": "A1",
-  "title": "Giới từ chỉ nơi chốn: in, on, under…",
-  "summary": "Nói đồ vật, con người ở đâu: in, on, under, next to, between, in front of, behind; và in, on, at với địa điểm.",
+  "title": "In, on, under: đồ vật ở đâu?",
+  "summary": "Chọn in, on, under và các từ chỉ vị trí khác để nói đồ vật hoặc người đang ở đâu.",
   "dialogue": [
     {
       "who": "A",
@@ -39,8 +39,10 @@
     {
       "part": "In, on, under",
       "heading": "In, on, under",
-      "rule": "**in** = ở trong; **on** = ở trên, chạm vào bề mặt; **under** = ở dưới.",
-      "body": [],
+      "rule": "Dùng {{gioi-tu}} **in** khi ở trong một chỗ, **on** khi ở trên bề mặt và **under** khi ở bên dưới.",
+      "body": [
+        "*The milk is in the fridge* nghĩa là sữa ở trong tủ lạnh. *The phone is on the table* nghĩa là điện thoại đặt trên mặt bàn."
+      ],
       "examples": [
         {
           "en": "The milk is [[in]] the fridge.",
@@ -72,13 +74,16 @@
         ],
         "answer": 0,
         "explain": "Trong túi quần (một không gian) → in."
-      }
+      },
+      "easy": "Hãy tưởng tượng cái hộp: bút ở trong hộp là *in the box*, nằm trên nắp là *on the box*, nằm dưới hộp là *under the box*."
     },
     {
       "part": "Vị trí khác",
       "heading": "Next to, between, behind, in front of",
       "rule": "**next to** = bên cạnh; **between** = ở giữa hai thứ; **behind** = phía sau; **in front of** = phía trước; **opposite** = đối diện; **near** = gần.",
-      "body": [],
+      "body": [
+        "*The bank is between the school and the park* nói ngân hàng ở giữa hai nơi. Khi dùng **between** theo cách này, nhớ nêu cả hai bên."
+      ],
       "table": {
         "head": [
           "Giới từ",
@@ -144,14 +149,15 @@
         ],
         "answer": 1,
         "explain": "Giữa hai thứ (the bank and the hotel) → between."
-      }
+      },
+      "easy": "Nhìn quanh lớp: bạn ngồi cạnh mình là *next to me*; cái bàn ở giữa hai ghế là *between two chairs*. Bạn chỉ cần xem vật đứng ở phía nào."
     },
     {
       "part": "Địa điểm",
       "heading": "In, on, at với địa điểm",
       "rule": "**in** + thành phố, đất nước, phòng; **on** + tên đường, tầng; **at** + một điểm cụ thể (at home, at work, at school, at the station).",
       "body": [
-        "Ba cụm cần thuộc lòng vì **không có the**: *at home*, *at work*, *at school*."
+        "*I live in Da Nang* dùng **in** vì Đà Nẵng là thành phố. Với nơi học hay nơi làm, học cả cụm *at school*, *at work*, *at home*; các cụm này không có *the*."
       ],
       "table": {
         "head": [
@@ -203,7 +209,8 @@
         ],
         "answer": 2,
         "explain": "At home, không có the."
-      }
+      },
+      "easy": "Nghĩ đến bản đồ: ở trong thành phố là *in Da Nang*, trên một tầng là *on the fifth floor*, còn ở điểm hẹn là *at the bus stop*."
     }
   ],
   "mistakes": [
@@ -398,5 +405,36 @@
       ],
       "explain": "Bên cạnh → next to."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Vật ở **trong** chỗ nào dùng *in* (*in the bag*); ở **trên** bề mặt dùng *on* (*on the table*); ở **dưới** dùng *under* (*under the bed*).",
+      "Với địa điểm lớn như thành phố dùng *in* (*in Da Nang*); với một điểm cụ thể dùng *at* (*at the bus stop*)."
+    ],
+    "faq": [
+      {
+        "q": "Tranh treo trên tường dùng in hay on?",
+        "a": "Dùng **on**: *The picture is on the wall.* Tranh nằm trên bề mặt tường."
+      },
+      {
+        "q": "At home có cần the không?",
+        "a": "Không. Nói *I am at home.* Học cả cụm *at home* để khỏi thêm *the*."
+      },
+      {
+        "q": "Ở giữa hai thứ nói thế nào?",
+        "a": "Dùng **between A and B**: *The shop is between the bank and the school.* Nêu đủ hai bên."
+      },
+      {
+        "q": "In Da Nang và at the bus stop khác gì?",
+        "a": "**In** đi với thành phố như *in Da Nang*. **At** chỉ điểm hẹn cụ thể như *at the bus stop*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Prepositions of place: in, on, at",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/prepositions-place"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
