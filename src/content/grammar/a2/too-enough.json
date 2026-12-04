@@ -39,7 +39,7 @@
     {
       "part": "Too",
       "heading": "Too + tính từ: quá (đến mức có vấn đề)",
-      "rule": "**too + tính từ** = quá…, **nhiều hơn mức cần**, gây ra vấn đề.",
+      "rule": "**Too** đứng trước {{tinh-tu|tính từ}} để nói một điều vượt mức phù hợp trong tình huống: *too hot to drink*.",
       "formula": [
         {
           "text": "[too] + adj"
@@ -52,7 +52,7 @@
         }
       ],
       "body": [
-        "Khác với **very**: *very hot* chỉ là rất nóng; *too hot* là nóng quá, không làm được gì đó. *The tea is very hot* (vẫn uống được), *The tea is too hot to drink* (không uống được)."
+        "*This coffee is too hot to drink* nghĩa là quá nóng để uống lúc này. *Too* không chỉ có nghĩa “rất”; nó cho biết mức ấy vượt điều bạn cần hoặc muốn."
       ],
       "examples": [
         {
@@ -79,12 +79,13 @@
         ],
         "answer": 0,
         "explain": "Mặn đến mức không ăn được → too."
-      }
+      },
+      "easy": "Cốc trà nóng đến mức chưa uống được: *The tea is too hot to drink*. Chữ *too* báo có vấn đề với mức nóng ấy."
     },
     {
       "part": "Enough",
       "heading": "Tính từ + enough, enough + danh từ",
-      "rule": "**enough** đứng **sau tính từ** (old enough) nhưng **trước danh từ** (enough money).",
+      "rule": "**Enough** đứng sau tính từ (*big enough*) nhưng đứng trước {{danh-tu|danh từ}} (*enough chairs*).",
       "formula": [
         {
           "text": "adj + [enough] (+ to V)"
@@ -94,7 +95,7 @@
         }
       ],
       "body": [
-        "Phủ định **not… enough** = không đủ, thường là cách nói nhẹ nhàng hơn *too*: *not big enough* ≈ *too small*."
+        "*The room isn’t big enough for a party* nói phòng chưa đủ rộng. *We don’t have enough chairs* nói số ghế chưa đủ."
       ],
       "examples": [
         {
@@ -121,13 +122,16 @@
         ],
         "answer": 0,
         "explain": "Enough đứng sau tính từ."
-      }
+      },
+      "easy": "Phòng đủ rộng: *big enough*. Ghế đủ cho mọi người: *enough chairs*. Hãy nhìn xem sau *enough* là đồ vật hay trước đó là từ tả."
     },
     {
       "part": "So sánh",
       "heading": "Too hay not enough?",
-      "rule": "Một ý có thể nói hai cách: **too + tính từ** hoặc **not + tính từ trái nghĩa + enough**.",
-      "body": [],
+      "rule": "Đôi khi cùng một tình huống có thể nói **too + tính từ** hoặc **not + tính từ trái nghĩa + enough**: *too small / not big enough*.",
+      "body": [
+        "*Too small* nhấn vào “quá nhỏ”; *not big enough* nhấn vào “chưa đủ lớn”. Cần đổi sang tính từ trái nghĩa để giữ cùng ý."
+      ],
       "examples": [
         {
           "en": "The shoes are [[too small]].",
@@ -153,7 +157,8 @@
         ],
         "answer": 0,
         "explain": "Quá ngắn = không đủ dài."
-      }
+      },
+      "easy": "Giày quá nhỏ: *The shoes are too small*. Đổi cách nói: *The shoes aren’t big enough*. Cả hai đều nói đôi giày không vừa."
     }
   ],
   "mistakes": [
@@ -343,5 +348,44 @@
       ],
       "explain": "Old enough + to V."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Too + tính từ** nghĩa là vượt mức phù hợp: *The coffee is too hot to drink*.",
+      "**Enough** đứng **sau tính từ** (*big enough*) nhưng **trước danh từ** (*enough chairs*)."
+    ],
+    "faq": [
+      {
+        "q": "Too hot có giống very hot không?",
+        "a": "Không hẳn. *Very hot* chỉ rất nóng; *too hot to drink* là nóng đến mức chưa uống được."
+      },
+      {
+        "q": "Nói enough big hay big enough?",
+        "a": "Dùng *big enough*: *The room is big enough*. Sau tính từ mới đặt *enough*."
+      },
+      {
+        "q": "Nói chairs enough hay enough chairs?",
+        "a": "Dùng *enough chairs*: *We have enough chairs*. Trước danh từ đặt *enough*."
+      },
+      {
+        "q": "Too small có giống not big enough không?",
+        "a": "Trong cảnh đôi giày không vừa, hai cách có thể cùng ý: *too small* hoặc *not big enough*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish Kids – Too big, too small",
+        "url": "https://learnenglishkids.britishcouncil.org/grammar-vocabulary/grammar-practice/too-big-too-small"
+      },
+      {
+        "title": "British Council LearnEnglish – Intensifiers",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/intensifiers"
+      },
+      {
+        "title": "British Council LearnEnglish – Quantifiers",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/quantifiers"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

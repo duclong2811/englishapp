@@ -39,13 +39,15 @@
     {
       "part": "Tính từ ngắn",
       "heading": "The + tính từ + -est",
-      "rule": "Tính từ **ngắn** → **the + adj-est**. Quy tắc chính tả giống so sánh hơn.",
+      "rule": "Muốn nói một thứ đứng đầu nhóm, dùng {{so-sanh-nhat}}: với tính từ ngắn, thường thêm **the + -est** như *the biggest*.",
       "formula": [
         {
           "text": "[the] + adj-[est]"
         }
       ],
-      "body": [],
+      "body": [
+        "*Fansipan is the highest mountain in Vietnam* so một ngọn núi với cả nhóm núi. *Big → biggest* gấp đôi *g*; *busy → busiest* đổi *y* thành *i*."
+      ],
       "table": {
         "head": [
           "Tính từ",
@@ -101,13 +103,16 @@
         ],
         "answer": 0,
         "explain": "Hot → the hottest; cần the."
-      }
+      },
+      "easy": "Trong ba cái hộp, cái này to nhất: *This is the biggest box*. Chữ *the* đi cùng dạng “nhất”."
     },
     {
       "part": "Tính từ dài",
       "heading": "The most + tính từ dài",
-      "rule": "Tính từ **dài** → **the most + tính từ**. Ít nhất → **the least + tính từ**.",
-      "body": [],
+      "rule": "Với nhiều tính từ dài, dùng **the most + tính từ**; nói ít nhất về một tính chất có thể dùng **the least + tính từ**.",
+      "body": [
+        "*Lan is the most helpful person in our team* nói Lan đứng đầu nhóm về sự giúp đỡ. *The least popular* nói món ít được thích nhất trong nhóm."
+      ],
       "examples": [
         {
           "en": "It's [[the most expensive]] restaurant in town.",
@@ -133,13 +138,16 @@
         ],
         "answer": 0,
         "explain": "Boring dài → the most boring."
-      }
+      },
+      "easy": "Trong ba quán, quán này đắt nhất: *It’s the most expensive restaurant*. Đặt *the most* trước *expensive*."
     },
     {
       "part": "Đặc biệt",
       "heading": "The best, the worst, the furthest",
-      "rule": "**good → the best**, **bad → the worst**, **far → the furthest**.",
-      "body": [],
+      "rule": "Các dạng cần nhớ riêng: **good → the best**, **bad → the worst**, **far → the farthest / the furthest**.",
+      "body": [
+        "*She’s the best teacher I’ve ever had* dùng *best* từ *good*. Với *far*, cả *the farthest* và *the furthest* đều gặp khi nói khoảng cách."
+      ],
       "examples": [
         {
           "en": "She's [[the best]] teacher I've ever had.",
@@ -161,14 +169,15 @@
         ],
         "answer": 0,
         "explain": "Good → the best."
-      }
+      },
+      "easy": "Trong lớp, bạn ấy làm tốt nhất: *She is the best*. Không nói *the goodest*."
     },
     {
       "part": "Đi kèm",
       "heading": "In, of và I've ever",
-      "rule": "Sau so sánh nhất: **in** + nơi chốn, nhóm (in the class); **of** + khoảng thời gian, số lượng (of the year, of all).",
+      "rule": "Sau so sánh nhất, thường dùng **in** với nơi hoặc nhóm (*in the class*), **of** với khoảng thời gian hoặc tập hợp (*of the year*, *of all*).",
       "body": [
-        "Hay gặp: *the best… I've ever…* = …nhất mà tôi từng… (dùng hiện tại hoàn thành)."
+        "*He’s the tallest student in the class* nói nhóm người trong lớp. *The coldest day of the year* so các ngày của năm. Cụm *I’ve ever had* dùng khi xét mọi trải nghiệm đến nay."
       ],
       "examples": [
         {
@@ -195,7 +204,8 @@
         ],
         "answer": 0,
         "explain": "My family là một nhóm → in."
-      }
+      },
+      "easy": "Bạn cao nhất trong lớp: *the tallest in the class*. Ngày lạnh nhất năm: *the coldest day of the year*."
     }
   ],
   "mistakes": [
@@ -391,5 +401,40 @@
       ],
       "explain": "Busy → the busiest; of the week."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nói **nhất trong một nhóm**: tính từ ngắn thường thêm **the + -est** (*the biggest*); tính từ dài dùng **the most** (*the most expensive*).",
+      "Các dạng riêng: *good → the best*, *bad → the worst*. Ví dụ: *This is the best day of the year*."
+    ],
+    "faq": [
+      {
+        "q": "Có nói the most biggest không?",
+        "a": "Không. *Big* đổi thành *the biggest*; không thêm *most*."
+      },
+      {
+        "q": "Tại sao có the trước biggest?",
+        "a": "Khi nói “to nhất” trong một nhóm, mẫu thường là *the biggest*: *This is the biggest room*."
+      },
+      {
+        "q": "In the class và of the year khác nhau thế nào?",
+        "a": "*In the class* chỉ nhóm học sinh trong lớp; *of the year* chỉ các ngày của năm."
+      },
+      {
+        "q": "Good thành goodest được không?",
+        "a": "Không. Dạng “tốt nhất” là *the best*: *She is the best teacher*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Comparative and superlative adjectives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives"
+      },
+      {
+        "title": "British Council LearnEnglish – Comparative adjectives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/comparative-adjectives"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
