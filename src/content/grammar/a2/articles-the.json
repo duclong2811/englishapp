@@ -1,7 +1,7 @@
 {
   "id": "articles-the",
   "level": "A2",
-  "title": "The hay không có mạo từ",
+  "title": "Khi nào dùng the, khi nào bỏ the?",
   "summary": "Khi nào dùng the, khi nào không dùng mạo từ: nói chung, nói riêng, tên riêng, bữa ăn, nơi chốn quen thuộc.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Nói chung",
       "heading": "Nói chung chung: không dùng the",
-      "rule": "Nói về sự vật **nói chung** (tất cả, bất kỳ) → **không dùng the**: danh từ **số nhiều** hoặc **không đếm được**.",
+      "rule": "Khi nói chung về {{danh-tu|sự vật}} số nhiều hoặc {{khong-dem-duoc|thứ không đếm được}}, thường không dùng {{mao-tu|mạo từ}} **the**: *I like dogs*, *I like music*.",
       "body": [
         "Người Việt hay thêm *the* vì nghĩ là *cái, con, những*. Nhưng *I like dogs* (tôi thích chó nói chung) không có the."
       ],
@@ -68,7 +68,8 @@
         ],
         "answer": 0,
         "explain": "Đồ cay nói chung → không có the."
-      }
+      },
+      "easy": "Bạn thích chó nói chung, không phải một con cụ thể? Nói *I like dogs*. Thích âm nhạc nói chung? Nói *I like music*."
     },
     {
       "part": "Nói riêng",
@@ -124,7 +125,8 @@
         ],
         "answer": 0,
         "explain": "Cả hai đều biết là đèn nào → the."
-      }
+      },
+      "easy": "Bạn nói “một con chó” lần đầu: *a dog*. Nhắc lại đúng con ấy: *the dog*. Người nghe đã biết bạn chỉ con nào rồi."
     },
     {
       "part": "Không dùng the",
@@ -182,14 +184,15 @@
         ],
         "answer": 0,
         "explain": "Bữa ăn → không có the."
-      }
+      },
+      "easy": "Nói tên người hay bữa ăn bình thường không cần *the*: *Lan is here*; *We have lunch*. Nhưng tên nước *the USA* có *the*."
     },
     {
       "part": "Nơi chốn",
       "heading": "Go to school, go to work, go home",
-      "rule": "**go to school / work / bed / hospital** (đúng mục đích) → không có the. **go home** → không có to.",
+      "rule": "Nói việc đi học, đi làm, đi ngủ: **go to school / work / bed**; nói về nhà: **go home**, không có *to*. Anh-Mỹ nói **go to the hospital**.",
       "body": [
-        "*Go to school* = đi học. *Go to the school* = đến trường vì việc khác (ví dụ họp phụ huynh)."
+        "*Go to school* là đi học; *go to the school* là đến tòa nhà trường vì việc khác. Với *hospital*, người Mỹ thường nói *go to the hospital*, kể cả khi đi khám hoặc chữa bệnh; *go to hospital* là cách Anh-Anh."
       ],
       "examples": [
         {
@@ -211,7 +214,8 @@
         ],
         "answer": 0,
         "explain": "Đi ngủ → go to bed."
-      }
+      },
+      "easy": "Đi học: *go to school*. Đi ngủ: *go to bed*. Về nhà: *go home*. Đi bệnh viện theo cách Mỹ: *go to the hospital*."
     }
   ],
   "mistakes": [
@@ -402,5 +406,48 @@
       ],
       "explain": "Cụ thể → the coffee."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nói chung, thường bỏ *the*: *I like cats*. Nói đến con mèo mà cả hai đã biết, dùng *the*: *The cat is sleeping*.",
+      "Tên người, bữa ăn thường bỏ *the*: *Lan has breakfast*. Nói về nhà dùng *go home*, không có *to*."
+    ],
+    "faq": [
+      {
+        "q": "I like the cats có sai không?",
+        "a": "Không nếu bạn chỉ một nhóm mèo cụ thể mà người nghe biết. Nói thích mèo nói chung thì dùng *I like cats*."
+      },
+      {
+        "q": "Vì sao a dog rồi lại the dog?",
+        "a": "Lần đầu người nghe chưa biết con nào: *a dog*. Khi nhắc lại cùng con ấy: *the dog*."
+      },
+      {
+        "q": "Có nói the Vietnam không?",
+        "a": "Thông thường không: *I live in Vietnam*. Nhưng nói *the USA* và *the Philippines*."
+      },
+      {
+        "q": "Đi bệnh viện có bỏ the không?",
+        "a": "Trong Anh-Mỹ thường nói *go to the hospital*. *Go to hospital* là cách Anh-Anh khi đi chữa bệnh."
+      },
+      {
+        "q": "Go to home có đúng không?",
+        "a": "Không. Nói *go home*: *I go home after school*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish — The definite article: the",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/definite-article"
+      },
+      {
+        "title": "British Council LearnEnglish — Specific and general determiners",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/specific-general-determiners"
+      },
+      {
+        "title": "Cambridge Dictionary — hospital (American English)",
+        "url": "https://dictionary.cambridge.org/us/dictionary/english/hospital"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

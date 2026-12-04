@@ -47,6 +47,7 @@
     "khuyet-thieu": { "term": "động từ khuyết thiếu", "short": "Từ nhỏ như *can* đi trước từ chỉ việc làm để thêm ý như «có thể». Ví dụ *I can swim* là «Mình biết bơi»." },
     "hien-tai-hoan-thanh": { "term": "hiện tại hoàn thành", "short": "Cách nói nối việc trước đây với bây giờ, dùng *have* hoặc *has* như trong *I’ve lost my keys*. Câu này cho biết lúc này mình không có chìa khóa." },
     "so-huu": {"term":"từ chỉ sở hữu", "short":"Từ cho biết đồ vật, người hay thứ gì đó gắn với ai. Ví dụ: *my bag* là cặp của tôi, *my sister* là chị hoặc em gái tôi."},
+    "dai-tu-so-huu": { "term": "đại từ sở hữu", "short": "Từ thay cho cả cụm chỉ đồ vật thuộc về ai. *This is my bag* (Đây là cặp tôi) có thể nói ngắn là *This is mine* (Đây là của tôi)." },
     "hien-tai-tiep-dien": { "term": "hiện tại tiếp diễn", "short": "Cách nói một việc đang diễn ra, dùng *am*, *is* hoặc *are* trước từ có đuôi *-ing*. Ví dụ *I’m reading* là «Mình đang đọc sách»." },
     "trang-tu-tan-suat": { "term": "trạng từ tần suất", "short": "Từ cho biết một việc xảy ra thường xuyên đến đâu. Ví dụ *I often walk* là «Mình thường đi bộ»." },
     "menh-lenh": { "term": "câu mệnh lệnh", "short": "Câu dùng để chỉ dẫn hoặc bảo ai làm gì. Ví dụ *Open your book* là «Mở sách ra»." }

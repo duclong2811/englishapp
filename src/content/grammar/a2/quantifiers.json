@@ -1,7 +1,7 @@
 {
   "id": "quantifiers",
   "level": "A2",
-  "title": "Much, many, a few, a little, a lot of",
+  "title": "Much, many, a few hay a little: dùng từ nào?",
   "summary": "Nói số lượng nhiều, ít với danh từ đếm được và không đếm được: many, much, a lot of, a few, a little, few, little.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Nhiều",
       "heading": "Many, much, a lot of",
-      "rule": "**many** + danh từ **đếm được** số nhiều. **much** + danh từ **không đếm được**. **a lot of** dùng được cho **cả hai**.",
+      "rule": "**Many** đi với {{dem-duoc|từ đếm được}} số nhiều; **much** đi với {{khong-dem-duoc|từ không đếm được}}; **a lot of** dùng với cả hai.",
       "body": [
         "Trong câu **khẳng định**, người bản xứ thường dùng **a lot of** (*I have a lot of friends*). **Much** và **many** hay dùng trong câu **phủ định** và **câu hỏi**."
       ],
@@ -92,7 +92,8 @@
         ],
         "answer": 0,
         "explain": "Milk không đếm được → much."
-      }
+      },
+      "easy": "Đếm được từng quả táo thì nói *many apples*. Nước không đếm từng giọt trong câu này: *much water*. *A lot of* đi được với cả hai."
     },
     {
       "part": "Ít",
@@ -124,15 +125,15 @@
         ],
         "answer": 0,
         "explain": "Salt không đếm được → a little."
-      }
+      },
+      "easy": "Có vài chiếc bánh thì nói *a few cakes*. Có một ít sữa thì nói *a little milk*. Cả hai đều cho thấy vẫn còn một chút để dùng."
     },
     {
       "part": "Few, little",
       "heading": "Few, little (không có a): rất ít, gần như không",
-      "rule": "**few / little** (không có **a**) = **rất ít, không đủ**, mang nghĩa **tiêu cực**.",
+      "rule": "Bỏ **a** trong **a few / a little** thường nhấn rằng số lượng **quá ít so với mong muốn**; *little* đứng một mình khá trang trọng, lời nói thường dùng *very little*.",
       "body": [
-        "So sánh: *I have a few friends* (tôi có vài người bạn, ổn). *I have few friends* (tôi có rất ít bạn, buồn).",
-        "Khi nói hằng ngày, người ta hay dùng *not many / not much* thay cho few / little."
+        "*A few* và *few* không có con số cố định: người nói tự đánh giá lượng đó đã đủ hay chưa. Trong lời nói thường ngày, *not many* và *not much* cũng rất hay dùng."
       ],
       "examples": [
         {
@@ -154,7 +155,8 @@
         ],
         "answer": 0,
         "explain": "Cô đơn → rất ít bạn → few."
-      }
+      },
+      "easy": "*A few friends* là có vài người bạn. *Few friends* nghe như bạn thấy số bạn ấy quá ít. Với nước, nói *a little water* hoặc *very little water*."
     },
     {
       "part": "Câu hỏi",
@@ -181,7 +183,8 @@
         ],
         "answer": 0,
         "explain": "Coffee không đếm được → how much."
-      }
+      },
+      "easy": "Đếm được bao nhiêu cuốn sách? Hỏi *How many books?* Hỏi lượng nước? Dùng *How much water?* Hỏi giá cũng dùng *How much?*"
     }
   ],
   "mistakes": [
@@ -372,5 +375,40 @@
       ],
       "explain": "Money → how much."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Đếm được từng cái: *many books*, *a few books*, *How many books?* Không đếm từng cái: *much water*, *a little water*, *How much water?*.",
+      "*A lot of* dùng được với cả hai: *a lot of books*, *a lot of water*."
+    ],
+    "faq": [
+      {
+        "q": "Có nói much friends được không?",
+        "a": "Không. *Friends* đếm được nên dùng *many friends* hoặc *a lot of friends*."
+      },
+      {
+        "q": "Few và a few khác nhau bao nhiêu người?",
+        "a": "Không có con số cố định. *A few friends* cho thấy người nói thấy vẫn có một số bạn; *few friends* nhấn rằng số bạn quá ít."
+      },
+      {
+        "q": "Nói little water có tự nhiên không?",
+        "a": "Có, nhưng nghe khá trang trọng. Trong lời nói thường ngày, *very little water* rõ và tự nhiên hơn."
+      },
+      {
+        "q": "How much dùng để hỏi giá được không?",
+        "a": "Được. *How much is this shirt?* nghĩa là “Áo này giá bao nhiêu?”"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish — Quantifiers",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/quantifiers"
+      },
+      {
+        "title": "British Council LearnEnglish — Few, a few, little and a bit of",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/quantifiers-few-a-few-little-a-bit"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
