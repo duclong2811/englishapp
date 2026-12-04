@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "If + hiện tại đơn, hiện tại đơn",
-      "rule": "Loại 0: **If + hiện tại đơn, hiện tại đơn**. Cả hai vế đều **hiện tại đơn**.",
+      "rule": "Với {{dieu-kien}} loại 0, mẫu cơ bản là if + {{hien-tai-don}}, rồi hiện tại đơn: *If you heat ice, it melts*.",
       "formula": [
         {
           "text": "[If] + S + V (hiện tại), S + V (hiện tại)"
@@ -49,7 +49,7 @@
         }
       ],
       "body": [
-        "Mệnh đề if đứng đầu thì có dấu phẩy; đứng sau thì không cần."
+        "*If you heat ice, it melts* không kể một lần làm đá tan cụ thể. Nó nói điều thường đúng mỗi khi điều kiện xảy ra."
       ],
       "examples": [
         {
@@ -72,14 +72,27 @@
         ],
         "answer": 0,
         "explain": "Điều luôn đúng → hiện tại đơn: get."
+      },
+      "easy": "Cứ làm nóng đá thì đá tan. *If you heat ice, it melts* nói điều xảy ra lặp lại như một quy tắc.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Điều kiện và kết quả lặp lại nhiều lần; đây là điều thường đúng, không phải lời đoán một ngày cụ thể.",
+        "events": [
+          {
+            "kind": "repeat",
+            "from": -0.75,
+            "to": 0.7,
+            "label": "mỗi lần làm nóng đá → đá tan"
+          }
+        ]
       }
     },
     {
       "part": "Cách dùng",
       "heading": "Sự thật, quy luật, thói quen",
-      "rule": "Dùng loại 0 cho điều **luôn luôn đúng** mỗi khi điều kiện xảy ra: sự thật, quy luật, thói quen.",
+      "rule": "Dùng loại 0 cho điều thường đúng mỗi khi điều kiện xảy ra, gồm quy luật và thói quen; trong nhiều câu có thể dùng **when** thay **if**.",
       "body": [
-        "Ở loại 0, **if** có nghĩa gần như **when** (mỗi khi). Bạn có thể thay if bằng when mà nghĩa không đổi."
+        "*If I drink coffee at night, I can’t sleep* là một thói quen lặp lại. Với thói quen như vậy, vế kết quả cũng có thể dùng *can/can’t*, không nhất thiết chỉ là hiện tại đơn."
       ],
       "examples": [
         {
@@ -107,13 +120,16 @@
         ],
         "answer": 0,
         "explain": "Thói quen luôn đúng → hiện tại đơn: cries."
-      }
+      },
+      "easy": "Cứ tối uống cà phê là bạn khó ngủ: *If I drink coffee at night, I can’t sleep*. Bạn đang nói về thói quen, không phải một tối riêng."
     },
     {
       "part": "Câu mệnh lệnh",
       "heading": "If + hiện tại đơn, mệnh lệnh",
-      "rule": "Đưa **lời khuyên, hướng dẫn**: **If + hiện tại đơn, + câu mệnh lệnh**.",
-      "body": [],
+      "rule": "Muốn chỉ dẫn khi điều kiện xảy ra, dùng if + hiện tại đơn, rồi câu {{menh-lenh}}: *If you feel sick, go home*.",
+      "body": [
+        "*If you don’t understand, ask me* là một lời hướng dẫn. Vế sau không kể điều luôn xảy ra mà nói người nghe nên làm gì."
+      ],
       "examples": [
         {
           "en": "[[If]] you feel sick, go home.",
@@ -135,7 +151,8 @@
         ],
         "answer": 0,
         "explain": "Lời nhắn, hướng dẫn → mệnh lệnh: tell."
-      }
+      },
+      "easy": "Bạn dặn bạn mình: “Nếu thấy mệt thì về nhà” — *If you feel sick, go home*. Vế sau là lời chỉ dẫn."
     }
   ],
   "mistakes": [
@@ -341,5 +358,36 @@
       ],
       "explain": "Lời khuyên → mệnh lệnh."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **if + hiện tại đơn, hiện tại đơn** cho điều thường đúng mỗi khi có điều kiện: *If you heat ice, it melts*.",
+      "Nếu vế sau là lời chỉ dẫn, dùng **if + hiện tại đơn, lời chỉ dẫn**: *If you feel sick, go home*."
+    ],
+    "faq": [
+      {
+        "q": "Loại 0 có phải chỉ dùng cho sự thật khoa học?",
+        "a": "Không. Còn dùng cho thói quen: *If I drink coffee at night, I can’t sleep*."
+      },
+      {
+        "q": "Có thể dùng when thay if không?",
+        "a": "Có trong nhiều câu nói điều thường xảy ra: *When it rains, the road gets wet*."
+      },
+      {
+        "q": "Sau if có dùng will trong mẫu này không?",
+        "a": "Không trong mẫu cơ bản. Nói *If you heat ice, it melts* để diễn tả điều thường đúng."
+      },
+      {
+        "q": "If you feel sick, go home có phải loại 0 không?",
+        "a": "Đó là mẫu điều kiện dùng để đưa lời chỉ dẫn. Vế sau là lời bảo làm gì, không phải một sự thật lặp lại."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Conditionals: zero, first and second",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

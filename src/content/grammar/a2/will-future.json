@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "Will + động từ nguyên mẫu",
-      "rule": "**will + V** (nguyên mẫu), giống nhau cho **mọi chủ ngữ**. Phủ định: **won't** (= will not).",
+      "rule": "Sau **will**, dùng {{v1}} giống nhau với mọi người: *I will go*, *she will go*. Phủ định là **will not / won’t**.",
       "formula": [
         {
           "text": "Chủ ngữ + [will] + V"
@@ -52,7 +52,7 @@
         }
       ],
       "body": [
-        "Khi nói thường rút gọn: *I'll, you'll, she'll, we'll, it'll*. Won't đọc /woʊnt/, khác với *want*."
+        "*She will be 30 next year* dùng *will be*. Không thêm *-s* vào từ sau *will*: *she will go*, không phải *she will goes*."
       ],
       "examples": [
         {
@@ -80,7 +80,8 @@
         ],
         "answer": 0,
         "explain": "Will + nguyên mẫu: call."
-      }
+      },
+      "easy": "Bạn nói “Mai mình sẽ đi”: *I will go tomorrow*. Đổi *I* thành *she* vẫn giữ *will go*."
     },
     {
       "part": "Dự đoán",
@@ -94,8 +95,7 @@
         "maybe"
       ],
       "body": [
-        "Phủ định thường nói *I don't think it will…* tự nhiên hơn *I think it won't…*.",
-        "Probably đứng **sau will** nhưng **trước won't**: *It will probably rain. It probably won't rain.*"
+        "*I think you will like this film* là người nói dự đoán. *Probably* chỉ điều có khả năng xảy ra, không biến dự đoán thành điều chắc chắn."
       ],
       "examples": [
         {
@@ -123,14 +123,15 @@
         ],
         "answer": 0,
         "explain": "Dự đoán với I'm sure → will pass."
-      }
+      },
+      "easy": "Chưa biết chắc ngày mai thế nào, bạn đoán: *I think it will rain*. Đây là ý bạn nghĩ, không phải lịch đã ghi."
     },
     {
       "part": "Quyết định",
       "heading": "Quyết định ngay lúc nói",
       "rule": "Quyết định **ngay lúc nói**, không có kế hoạch trước → **will**.",
       "body": [
-        "Đây là điểm khác với *going to* (đã định từ trước). Ví dụ ở quán: *I'll have a coffee* (bây giờ mới chọn)."
+        "*The phone’s ringing. I’ll answer it* cho thấy quyết định xuất hiện khi nghe chuông. Nếu đã định từ trước, bài sau sẽ dùng *be going to*."
       ],
       "examples": [
         {
@@ -157,13 +158,32 @@
         ],
         "answer": 0,
         "explain": "Quyết định ngay lúc nói → I'll buy."
+      },
+      "easy": "Điện thoại vừa reo, lúc đó bạn mới quyết định nhấc máy: *I’ll answer it*. Dùng *will* cho quyết định nảy ra ngay lúc nói.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Điện thoại reo bây giờ; quyết định “I’ll answer” nảy ra lúc này, việc nhấc máy diễn ra ngay sau đó.",
+        "events": [
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "nghe chuông, quyết định"
+          },
+          {
+            "kind": "point",
+            "from": 0.35,
+            "label": "nhấc máy"
+          }
+        ]
       }
     },
     {
       "part": "Hứa, đề nghị",
       "heading": "Lời hứa, đề nghị và nhờ",
       "rule": "Hứa → **I'll / I won't**. Đề nghị giúp → **Shall I…? / I'll…** Nhờ → **Will you…?**",
-      "body": [],
+      "body": [
+        "*I’ll call you every day* là lời hứa của người nói. *Will you help me?* là lời nhờ; thêm *please* khi muốn lịch sự hơn."
+      ],
       "examples": [
         {
           "en": "[[I'll]] call you every day, I promise.",
@@ -189,7 +209,8 @@
         ],
         "answer": 0,
         "explain": "Lời hứa phủ định → won't."
-      }
+      },
+      "easy": "Bạn hứa “Mình sẽ gọi”: *I’ll call you*. Muốn xin giúp, hỏi *Will you help me?*"
     }
   ],
   "mistakes": [
@@ -384,5 +405,40 @@
       ],
       "explain": "Who + do you think + will win."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **will + động từ gốc** khi quyết định ngay lúc nói (*I’ll answer it*), dự đoán theo ý mình (*I think it will rain*) hoặc hứa (*I’ll call*).",
+      "Sau **will** không thêm *-s*: *She will go*. Phủ định là *will not* hoặc *won’t*."
+    ],
+    "faq": [
+      {
+        "q": "Sau will, she có cần goes không?",
+        "a": "Không. Nói *She will go*. Sau *will*, động từ giữ dạng gốc."
+      },
+      {
+        "q": "Will và going to khác nhau khi nói dự định?",
+        "a": "Nếu vừa quyết định lúc nói, dùng *will*: *I’ll help you*. Dự định có từ trước thường dùng *going to*: *I’m going to visit Grandma*."
+      },
+      {
+        "q": "Will you help me là hỏi tương lai hay nhờ giúp?",
+        "a": "Trong ngữ cảnh bạn đang cần giúp, đó là lời nhờ: *Will you help me with this box?*"
+      },
+      {
+        "q": "Won’t viết đầy đủ thế nào?",
+        "a": "*Won’t* là *will not*: *I won’t be late* là “Mình sẽ không đến muộn”."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Will and would",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/will-would"
+      },
+      {
+        "title": "British Council LearnEnglish – Future forms",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-forms-will-be-going-present-continuous"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

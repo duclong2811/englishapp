@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "If + hiện tại đơn, will + V",
-      "rule": "Loại 1: **If + hiện tại đơn, will + V**. **Không** dùng will trong mệnh đề if.",
+      "rule": "Với {{dieu-kien}} loại 1, mẫu thường là if + {{hien-tai-don}}, rồi will + {{v1}}: *If it rains, I’ll stay home*.",
       "formula": [
         {
           "text": "[If] + S + V (hiện tại), S + [will] + V"
@@ -54,7 +54,7 @@
         }
       ],
       "body": [
-        "Tiếng Việt nói *nếu mai trời sẽ mưa*, nhưng tiếng Anh giữ mệnh đề if ở **hiện tại đơn** dù nói về tương lai. Chỉ vế kết quả có will."
+        "*If you study hard, you’ll pass the exam* nói về một khả năng và kết quả được dự đoán. Trong mẫu cơ bản này, sau *if* dùng hiện tại đơn dù ý nói tương lai."
       ],
       "examples": [
         {
@@ -76,6 +76,28 @@
         ],
         "answer": 0,
         "explain": "Mệnh đề if → hiện tại đơn: misses."
+      },
+      "easy": "Bạn chưa biết mai có mưa không. Bạn nói: *If it rains, I’ll stay home* — nếu mưa, mình sẽ ở nhà.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Bây giờ chưa biết điều kiện ngày mai có xảy ra không; nếu xảy ra, kết quả theo sau ở tương lai.",
+        "events": [
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "chưa biết"
+          },
+          {
+            "kind": "point",
+            "from": 0.5,
+            "label": "nếu trời mưa"
+          },
+          {
+            "kind": "point",
+            "from": 0.8,
+            "label": "sẽ ở nhà"
+          }
+        ]
       }
     },
     {
@@ -83,8 +105,7 @@
       "heading": "Điều có thể xảy ra và kết quả của nó",
       "rule": "Dùng loại 1 cho **tình huống có thật, có thể xảy ra** ở tương lai và **kết quả** của nó.",
       "body": [
-        "Khác loại 0 (luôn đúng): loại 1 nói về **một lần cụ thể** sắp tới. *If it rains tomorrow, I'll stay home* (mai cụ thể).",
-        "Vế kết quả cũng có thể dùng **can, might, mệnh lệnh**: *If you're free, call me.*"
+        "*If it’s sunny tomorrow, we’ll go to the beach* nói việc có thể xảy ra. Kết quả có thể dùng *can* nếu nói điều được phép hoặc có thể làm: *If you finish early, you can go home*."
       ],
       "examples": [
         {
@@ -112,13 +133,16 @@
         ],
         "answer": 0,
         "explain": "Một tình huống cụ thể ngày mai → I'll tell."
-      }
+      },
+      "easy": "Nếu mai nắng, cả nhà sẽ đi biển: *If it’s sunny tomorrow, we’ll go to the beach*. Chuyến đi tùy vào thời tiết."
     },
     {
       "part": "Unless",
       "heading": "Unless = if… not",
-      "rule": "**unless** = **if… not** (trừ khi, nếu không). Sau unless dùng câu **khẳng định**.",
-      "body": [],
+      "rule": "**Unless** thường có nghĩa “nếu không”: *I won’t go unless you come*. Tránh thêm **not** ngay sau **unless** khi chỉ muốn nói “nếu không”.",
+      "body": [
+        "*Unless we leave now, we’ll miss the train* nghĩa là “Nếu không đi bây giờ, chúng ta sẽ lỡ tàu”. Trong cách nói này, sau *unless* dùng câu khẳng định."
+      ],
       "examples": [
         {
           "en": "I won't go [[unless]] you come with me.",
@@ -139,13 +163,16 @@
         ],
         "answer": 0,
         "explain": "Không nghỉ thì không khỏe → unless you rest."
-      }
+      },
+      "easy": "Bạn chỉ đi khi có bạn đi cùng: *I won’t go unless you come*. Nghĩa là nếu bạn không đến, mình sẽ không đi."
     },
     {
       "part": "Câu hỏi",
       "heading": "Hỏi với câu điều kiện",
       "rule": "Câu hỏi: **What will you do if…?** Vế if vẫn là **hiện tại đơn**.",
-      "body": [],
+      "body": [
+        "*Will you come if I invite you?* hỏi về kết quả ở tương lai. Khi đảo thành câu hỏi, chỉ đưa *will* ra đầu vế chính; vế *if* vẫn dùng hiện tại đơn."
+      ],
       "examples": [
         {
           "en": "What [[will]] you do [[if]] it rains?",
@@ -166,7 +193,8 @@
         ],
         "answer": 0,
         "explain": "Vế if → hiện tại đơn."
-      }
+      },
+      "easy": "Bạn hỏi bạn mình: *What will you do if it rains?* — nếu trời mưa thì bạn sẽ làm gì? Sau *if* vẫn là *rains*."
     }
   ],
   "mistakes": [
@@ -371,5 +399,40 @@
       ],
       "explain": "If + have, will + call."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **if + hiện tại đơn, will + động từ gốc** cho khả năng tương lai và kết quả: *If it rains, I’ll stay home*.",
+      "Trong mẫu này, sau **if** không dùng *will*: *If she calls, I’ll answer*, không nói *if she will call*."
+    ],
+    "faq": [
+      {
+        "q": "Nói về ngày mai, sao sau if lại là hiện tại đơn?",
+        "a": "Đó là cách tạo mẫu điều kiện này: *If it rains tomorrow, I’ll stay home*. Từ *tomorrow* vẫn cho biết thời gian tương lai."
+      },
+      {
+        "q": "Có thể đổi vị trí hai vế không?",
+        "a": "Có. *If it rains, I’ll stay home* và *I’ll stay home if it rains* cùng nêu điều kiện và kết quả."
+      },
+      {
+        "q": "Unless nghĩa là gì?",
+        "a": "Thường là “nếu không”: *Unless we leave now, we’ll miss the train* nghĩa là nếu không đi ngay, chúng ta sẽ lỡ tàu."
+      },
+      {
+        "q": "Vế kết quả có luôn phải là will không?",
+        "a": "Không. *If you finish early, you can go home* dùng *can* để nói bạn có thể về."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Conditionals: zero, first and second",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second"
+      },
+      {
+        "title": "British Council LearnEnglish – Will and would",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/will-would"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
