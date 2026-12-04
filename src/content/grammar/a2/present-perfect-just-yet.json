@@ -1,7 +1,7 @@
 {
   "id": "present-perfect-just-yet",
   "level": "A2",
-  "title": "Just, already, yet",
+  "title": "Khi nào dùng just, already và yet với have/has?",
   "summary": "Nói việc vừa mới xảy ra, đã xong sớm hơn dự kiến hoặc chưa xong: just, already, yet.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Just",
       "heading": "Just: vừa mới",
-      "rule": "**have / has + just + V3** = vừa mới làm xong (rất gần lúc nói).",
+      "rule": "Trong {{hien-tai-hoan-thanh}}, **just** đứng sau *have/has*, trước {{qua-khu-phan-tu|dạng từ như finished}} để nói việc vừa xảy ra.",
       "formula": [
         {
           "text": "S + [have / has] + [just] + V3"
@@ -73,12 +73,29 @@
         ],
         "answer": 0,
         "explain": "Vừa mới sơn → just."
+      },
+      "easy": "Bạn vừa đóng vở sau khi làm bài xong. Khi bạn hỏi tới, nói *I’ve just finished*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Việc làm bài xong ở sát lúc bạn báo rằng mình vừa làm xong.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.18,
+            "label": "vừa làm bài xong"
+          },
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "lúc nói: I’ve just finished"
+          }
+        ]
       }
     },
     {
       "part": "Already",
       "heading": "Already: đã… rồi",
-      "rule": "**already** = đã xong rồi, thường **sớm hơn mong đợi**. Đứng giữa have/has và V3.",
+      "rule": "**Already** báo việc đã xảy ra trước lúc nói, đôi khi sớm hơn dự kiến. Vị trí thường gặp là sau *have/has*.",
       "body": [],
       "examples": [
         {
@@ -105,12 +122,13 @@
         ],
         "answer": 0,
         "explain": "Đã mua rồi → already."
-      }
+      },
+      "easy": "Bạn định giúp dọn bàn nhưng bạn mình đã dọn rồi. Bạn ấy nói *I’ve already set the table*."
     },
     {
       "part": "Yet",
       "heading": "Yet: chưa / … chưa?",
-      "rule": "**yet** dùng trong **câu hỏi** (… chưa?) và **câu phủ định** (chưa…), đứng **cuối câu**.",
+      "rule": "Trong mẫu hỏi «… chưa?» hoặc {{phu-dinh|nói «chưa…»}} ở bài này, thường đặt **yet** cuối câu.",
       "formula": [
         {
           "text": "[Have / Has] + S + V3 + … + [yet]?"
@@ -120,7 +138,7 @@
         }
       ],
       "body": [
-        "Yet cho thấy người nói chờ việc đó xảy ra. Không dùng yet trong câu khẳng định thông thường."
+        "*Yet* cho thấy người nói đang chờ việc xảy ra. Với mẫu đang học, hỏi *Has Lan arrived yet?* hoặc đáp *She hasn’t arrived yet*."
       ],
       "examples": [
         {
@@ -140,20 +158,21 @@
         }
       ],
       "check": {
-        "prompt": "Has the film started ___?",
+        "prompt": "Hỏi «Phim đã bắt đầu chưa?» với từ chỉ điều đang được chờ: Has the film started ___?",
         "options": [
           "yet",
           "already",
           "just"
         ],
         "answer": 0,
-        "explain": "Câu hỏi … chưa? → yet ở cuối câu."
-      }
+        "explain": "Yet hỏi phim đã bắt đầu chưa. Already sẽ thêm ý ngạc nhiên vì có thể phim đã bắt đầu sớm."
+      },
+      "easy": "Bạn đứng đợi bạn mình trước cổng và hỏi *Has Lan arrived yet?*. Nếu Lan vẫn chưa tới, đáp *She hasn’t arrived yet*."
     },
     {
       "part": "Tổng kết",
       "heading": "So sánh ba từ",
-      "rule": "**just** và **already** đứng **giữa** have và V3; **yet** đứng **cuối câu** hỏi hoặc phủ định.",
+      "rule": "Chọn theo điều muốn nhấn: **just** nhấn vừa mới, **already** nhấn đã xảy ra và **yet** hỏi hoặc nói về việc còn được chờ đợi.",
       "body": [],
       "table": {
         "head": [
@@ -172,7 +191,7 @@
           [
             "already",
             "đã… rồi",
-            "giữa have và V3",
+            "thường giữa have/has và V3, cũng có thể ở cuối",
             "I've already eaten."
           ],
           [
@@ -203,7 +222,8 @@
         ],
         "answer": 1,
         "explain": "Yet dùng trong câu phủ định hoặc câu hỏi."
-      }
+      },
+      "easy": "Hãy nghĩ đến ba câu khi cùng làm bài: *I’ve just finished* là vừa xong, *I’ve already finished* là xong rồi, *I haven’t finished yet* là chưa xong."
     }
   ],
   "mistakes": [
@@ -213,9 +233,9 @@
       "why": "Câu khẳng định dùng already, không dùng yet."
     },
     {
-      "wrong": "Have you yet eaten?",
+      "wrong": "Has you eaten yet?",
       "right": "Have you eaten yet?",
-      "why": "Yet đứng cuối câu."
+      "why": "Với you, mở câu hỏi bằng have."
     },
     {
       "wrong": "I just have arrived.",
@@ -228,18 +248,18 @@
       "why": "Sau has dùng V3: gone."
     },
     {
-      "wrong": "I didn't finish yet.",
-      "right": "I haven't finished yet.",
-      "why": "Yet thường đi với hiện tại hoàn thành: haven't + V3."
+      "wrong": "I haven’t finish my homework yet.",
+      "right": "I haven’t finished my homework yet.",
+      "why": "Sau haven’t dùng finished."
     }
   ],
   "exercises": [
     {
       "type": "choice",
-      "prompt": "Have you replied to the email ___?",
+      "prompt": "Hỏi «Bạn trả lời email chưa?» với yet hoặc từ phù hợp: Have you replied to the email ___?",
       "options": [
         "yet",
-        "already",
+        "still",
         "just"
       ],
       "answer": 0,
@@ -363,15 +383,15 @@
       "answers": [
         "Has he arrived yet?"
       ],
-      "explain": "Chỉ dùng yet trong câu hỏi … chưa?"
+      "explain": "Chọn một ý. Câu này hỏi «Đã đến chưa?» nên dùng yet."
     },
     {
       "type": "fix",
-      "sentence": "We haven't yet ordered the food.",
+      "sentence": "We haven't order the food yet.",
       "answers": [
         "We haven't ordered the food yet."
       ],
-      "explain": "Yet đứng cuối câu."
+      "explain": "Sau haven’t, dùng ordered. Trong mẫu này, yet đứng cuối."
     },
     {
       "type": "translate",
@@ -395,5 +415,32 @@
       ],
       "explain": "Phủ định + yet."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Just** nghĩa là «vừa mới»: *I’ve just finished*. **Already** nghĩa là «đã… rồi»: *I’ve already finished*. Đặt hai từ này sau *have/has* trong mẫu cơ bản.",
+      "Đặt **yet** ở cuối câu khi hỏi «… chưa?» hoặc nói «chưa…»: *Have you finished yet? I haven’t finished yet*."
+    ],
+    "faq": [
+      {
+        "q": "Already có thể đứng cuối câu không?",
+        "a": "Có. *I’ve finished already* cũng đúng. Cách dễ nhớ khi mới học là *I’ve already finished*."
+      },
+      {
+        "q": "Have you finished yet và Have you finished already khác nhau thế nào?",
+        "a": "*Yet* hỏi việc đã xong chưa. *Already* thường cho thấy người hỏi ngạc nhiên vì việc có thể đã xong sớm."
+      },
+      {
+        "q": "I just got home có đúng không?",
+        "a": "Có. Trong Anh-Mỹ, bạn thường nghe dạng quá khứ đơn như *I just got home*. Bài này luyện mẫu *I’ve just gotten home*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Present perfect: just, yet, still and already",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-just-yet-still-already"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

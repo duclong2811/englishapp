@@ -44,6 +44,7 @@
     "qua-khu-tiep-dien": { "term": "quá khứ tiếp diễn", "short": "Dạng *was/were* rồi đến từ có đuôi *-ing*, cho biết việc đang diễn ra lúc đó. Ví dụ *I was reading* là «Lúc ấy mình đang đọc sách»." },
     "dao-ngu": { "term": "đảo ngữ", "short": "Đổi vị trí của các từ trong câu. Ví dụ đưa *had* lên trước *I* trong *Never had I seen so many kites* để nhấn «chưa bao giờ»." },
     "chu-dong": { "term": "câu chủ động", "short": "Câu thường nói người hoặc vật làm việc gì trước. Ví dụ *Lan opened the door* là «Lan mở cửa»." },
-    "khuyet-thieu": { "term": "động từ khuyết thiếu", "short": "Từ nhỏ như *can* đi trước từ chỉ việc làm để thêm ý như «có thể». Ví dụ *I can swim* là «Mình biết bơi»." }
+    "khuyet-thieu": { "term": "động từ khuyết thiếu", "short": "Từ nhỏ như *can* đi trước từ chỉ việc làm để thêm ý như «có thể». Ví dụ *I can swim* là «Mình biết bơi»." },
+    "hien-tai-hoan-thanh": { "term": "hiện tại hoàn thành", "short": "Cách nói nối việc trước đây với bây giờ, dùng *have* hoặc *has* như trong *I’ve lost my keys*. Câu này cho biết lúc này mình không có chìa khóa." }
   }
 }

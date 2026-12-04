@@ -1,7 +1,7 @@
 {
   "id": "present-perfect-for-since",
   "level": "A2",
-  "title": "For và since: how long",
+  "title": "Dùng for hay since khi việc vẫn tiếp tục đến nay?",
   "summary": "Nói việc bắt đầu trong quá khứ và vẫn còn đến nay: How long…?, for + khoảng thời gian, since + mốc.",
   "dialogue": [
     {
@@ -39,10 +39,9 @@
     {
       "part": "Cách dùng",
       "heading": "Việc bắt đầu trong quá khứ, vẫn còn bây giờ",
-      "rule": "Việc **bắt đầu trong quá khứ** và **vẫn tiếp tục đến nay** → hiện tại hoàn thành + **for / since**.",
+      "rule": "Dùng {{hien-tai-hoan-thanh}} với **for/since** khi muốn nói việc bắt đầu trước đây và vẫn đúng đến nay.",
       "body": [
-        "Tiếng Việt nói *Tôi sống ở đây năm năm rồi* bằng động từ không đổi. Tiếng Anh không dùng hiện tại đơn (*I live here for five years* là sai) mà phải dùng **have lived**.",
-        "Câu hỏi: **How long + have / has + S + V3?** = … bao lâu rồi?"
+        "Mẫu *have/has* + {{qua-khu-phan-tu|dạng từ như lived hoặc had}} nối khoảng trước đây với bây giờ. *I’ve lived here for two years* là «Mình sống ở đây hai năm rồi»."
       ],
       "examples": [
         {
@@ -62,7 +61,7 @@
         }
       ],
       "check": {
-        "prompt": "I ___ this phone for two years.",
+        "prompt": "Vẫn đang dùng điện thoại này: I ___ this phone for two years.",
         "options": [
           "have had",
           "have",
@@ -70,14 +69,15 @@
         ],
         "answer": 0,
         "explain": "Có từ hai năm trước đến nay → have had."
-      }
+      },
+      "easy": "Bạn đã dùng chiếc xe đạp này hai năm và vẫn đi nó hôm nay. Hãy nói *I’ve had this bike for two years*."
     },
     {
       "part": "For hay since",
       "heading": "For + khoảng thời gian, since + mốc thời gian",
-      "rule": "**for** + **khoảng** thời gian (bao lâu). **since** + **mốc** thời gian (từ khi nào).",
+      "rule": "Dùng **for** với độ dài, **since** với mốc bắt đầu.",
       "body": [
-        "Mẹo: hỏi *bao lâu?* thì dùng **for**; hỏi *từ bao giờ?* thì dùng **since**. Sau since có thể là cả một mệnh đề quá khứ: *since I moved here*."
+        "Mốc có thể là tháng, ngày hoặc một việc đã xảy ra: *since May*, *since Monday*, *since I moved here*."
       ],
       "table": {
         "head": [
@@ -116,7 +116,7 @@
         },
         {
           "en": "I haven't seen him [[since]] we left school.",
-          "vi": "Tôi không gặp cậu ấy từ khi ra trường.",
+          "vi": "Từ khi ra trường đến giờ tôi chưa gặp lại cậu ấy.",
           "why": "Since + mệnh đề quá khứ (we left school)."
         }
       ],
@@ -128,12 +128,30 @@
         ],
         "answer": 0,
         "explain": "2010 là mốc → since."
+      },
+      "easy": "Trên lịch, chỉ mốc là *since May*. Nếu đếm thời gian đã qua, nói *for two months*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Since chỉ điểm bắt đầu, còn for đo độ dài từ điểm đó đến bây giờ trong ví dụ.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.65,
+            "label": "since May: từ tháng Năm"
+          },
+          {
+            "kind": "span",
+            "from": -0.65,
+            "to": 0,
+            "label": "for two months: hai tháng"
+          }
+        ]
       }
     },
     {
       "part": "Câu hỏi, phủ định",
       "heading": "How long và haven't… for / since",
-      "rule": "Phủ định với for/since = **đã lâu không** làm gì: *I haven't seen her for a year.*",
+      "rule": "Dùng **How long** để hỏi «bao lâu rồi?». Trong {{phu-dinh|câu có «không»}}, *for/since* có thể nói suốt khoảng đó việc chưa xảy ra.",
       "body": [],
       "examples": [
         {
@@ -160,7 +178,8 @@
         ],
         "answer": 0,
         "explain": "Ages (rất lâu) là khoảng thời gian → for."
-      }
+      },
+      "easy": "Muốn biết bạn mình nuôi mèo được bao lâu, hỏi *How long have you had your cat?*. Nếu cả tháng chưa gặp bạn, nói *I haven’t seen you for a month*."
     }
   ],
   "mistakes": [
@@ -187,7 +206,7 @@
     {
       "wrong": "I am a teacher since 2018.",
       "right": "I have been a teacher since 2018.",
-      "why": "Since + mốc → have been."
+      "why": "Vẫn đang làm giáo viên từ năm 2018 đến nay, nên dùng have been."
     }
   ],
   "exercises": [
@@ -279,7 +298,7 @@
         "have had",
         "'ve had"
       ],
-      "explain": "Since + mệnh đề → have had."
+      "explain": "Dùng have had vì người nói vẫn làm công việc đó từ khi tốt nghiệp đến nay."
     },
     {
       "type": "order",
@@ -314,7 +333,7 @@
       "answers": [
         "I have worked here since 2019."
       ],
-      "explain": "Since + mốc → hiện tại hoàn thành."
+      "explain": "Việc bắt đầu năm 2019 và vẫn tiếp tục, nên dùng have worked."
     },
     {
       "type": "fix",
@@ -352,5 +371,32 @@
       ],
       "explain": "Have known + since + mốc."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **for + khoảng thời gian** hoặc **since + mốc bắt đầu**: *I’ve lived here for two years* hoặc *I’ve lived here since May*.",
+      "Hỏi thời gian tính tới bây giờ bằng **How long + have/has…?**: *How long have you lived here?*"
+    ],
+    "faq": [
+      {
+        "q": "Có thể nói since I was ten không?",
+        "a": "Có. *Since I was ten* cho biết điểm bắt đầu: từ hồi mình mười tuổi."
+      },
+      {
+        "q": "Nếu tôi đã chuyển đi thì có thể dùng for không?",
+        "a": "Có. *I lived there for two years* nói khoảng hai năm đã qua. *For* chỉ độ dài, còn dạng của câu giúp biết việc đã kết thúc hay chưa."
+      },
+      {
+        "q": "Có thể trả lời câu How long bằng Since May không?",
+        "a": "Có. *Since May* cho biết mốc bắt đầu. Bạn cũng có thể trả lời bằng độ dài như *For two months*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Present perfect",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
