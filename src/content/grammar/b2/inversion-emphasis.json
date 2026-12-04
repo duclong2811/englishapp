@@ -1,7 +1,7 @@
 {
   "id": "inversion-emphasis",
   "level": "B2",
-  "title": "Đảo ngữ nhấn mạnh: Never have I, Not only",
+  "title": "Never have I… và Not only…: đảo ngữ để nhấn mạnh",
   "summary": "Đưa trạng từ phủ định lên đầu và đảo trợ động từ: Never have I…, Not only… but also, Hardly… when, Only then…",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Never, rarely",
       "heading": "Never / Rarely / Seldom + trợ động từ + S",
-      "rule": "Đưa **never, rarely, seldom, little** lên đầu câu → **đảo trợ động từ lên trước chủ ngữ** như câu hỏi. Văn trang trọng, kể chuyện.",
+      "rule": "Đưa **never, rarely, seldom, little** lên đầu câu → **đảo {{tro-dong-tu}} lên trước {{chu-ngu}}** như câu hỏi. Văn trang trọng, kể chuyện.",
       "formula": [
         {
           "text": "[Never] + [have / do / did] + S + V…"
@@ -72,7 +72,8 @@
         ],
         "answer": 0,
         "explain": "Never đầu câu → đảo: have I eaten."
-      }
+      },
+      "easy": "Bình thường nói *I have never seen snow*. Muốn nhấn thật mạnh trong bài viết, đưa *Never* lên đầu: *Never have I seen snow*."
     },
     {
       "part": "Not only",
@@ -100,7 +101,8 @@
         ],
         "answer": 0,
         "explain": "Not only đầu câu → đảo: was she."
-      }
+      },
+      "easy": "Đưa *Not only* lên đầu thì đổi chỗ hai từ ở vế đầu: *Not only did she sing, but she also danced*."
     },
     {
       "part": "Hardly, only",
@@ -133,7 +135,8 @@
         ],
         "answer": 0,
         "explain": "No sooner … than."
-      }
+      },
+      "easy": "*Hardly had I sat down when the phone rang* kể rằng tôi vừa ngồi xuống thì điện thoại reo. Đây là cách viết trang trọng; nói thường ngày dùng *As soon as I sat down…*."
     }
   ],
   "mistakes": [
@@ -328,5 +331,32 @@
       ],
       "explain": "Hardly … when / No sooner … than."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Khi đưa *never* lên đầu để nhấn mạnh, đổi thứ tự giống câu hỏi: *Never have I seen this before*.",
+      "Mẫu này chủ yếu gặp trong văn trang trọng hoặc văn kể; khi nói thường ngày, *I have never seen this before* tự nhiên hơn."
+    ],
+    "faq": [
+      {
+        "q": "Có nên dùng đảo ngữ trong hội thoại hằng ngày không?",
+        "a": "Thường không cần. *I have never seen it* dễ dùng hơn *Never have I seen it*."
+      },
+      {
+        "q": "Vì sao có *did* trong *Not only did she sing*?",
+        "a": "Khi đưa *not only* lên đầu, câu đổi thứ tự như câu hỏi. Với việc đã xảy ra, dùng *did* rồi đến *sing* ở dạng gốc."
+      },
+      {
+        "q": "*Hardly… when* và *No sooner… than* khác gì?",
+        "a": "Cả hai nói việc sau xảy ra ngay sau việc trước. Đi theo đúng cặp: *hardly… when* và *no sooner… than*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Inversion",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/inversion"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }
