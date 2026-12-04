@@ -1,0 +1,1195 @@
+{
+  "batch": 10,
+  "phrases": [
+    {
+      "id": "quy-khach-di-may-nguoi-a",
+      "vi": "Quý khách đi mấy người ạ?",
+      "en": "How many people?",
+      "alts": [
+        {
+          "en": "Table for how many?",
+          "note": "lịch sự, quen thuộc"
+        }
+      ],
+      "note": "Nhân viên hỏi khi khách vào. Lịch sự hơn: *Table for how many?*",
+      "reply": {
+        "en": "Three, please.",
+        "vi": "Ba người."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "moi-quy-khach-ngoi",
+      "vi": "Mời quý khách ngồi",
+      "en": "Please have a seat.",
+      "alts": [
+        {
+          "en": "Right this way, please.",
+          "note": "mời đi lối này"
+        },
+        {
+          "en": "Please take a seat.",
+          "note": "cũng tự nhiên"
+        }
+      ],
+      "note": "Mời khách ngồi. Chỉ chỗ: *Right this way, please.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "quy-khach-da-san-sang-goi-mon-chua-a",
+      "vi": "Quý khách đã sẵn sàng gọi món chưa ạ?",
+      "en": "Are you ready to order?",
+      "alts": [
+        {
+          "en": "Can I take your order?",
+          "note": "để tôi ghi món"
+        }
+      ],
+      "note": "Câu nhân viên phục vụ hỏi khi khách đã xem thực đơn.",
+      "reply": {
+        "en": "Could we have a few more minutes?",
+        "vi": "Cho chúng tôi thêm vài phút nhé."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "mon-cua-quy-khach-day-a",
+      "vi": "Món của quý khách đây ạ",
+      "en": "Here's your order.",
+      "alts": [
+        {
+          "en": "Here you are.",
+          "note": "ngắn gọn"
+        },
+        {
+          "en": "Enjoy!",
+          "note": "chúc ngon miệng"
+        }
+      ],
+      "note": "Đặt món lên bàn. Nói tên món: *Here's your phở.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "quy-khach-can-gi-them-khong-a",
+      "vi": "Quý khách cần gì thêm không ạ?",
+      "en": "Can I get you anything else?",
+      "alts": [
+        {
+          "en": "Is everything OK with your meal?",
+          "note": "hỏi món ăn có ổn không"
+        }
+      ],
+      "note": "Hỏi thêm sau khi mang món.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "xin-loi-mon-nay-het-roi-a",
+      "vi": "Xin lỗi, món này hết rồi ạ",
+      "en": "Sorry, we're out of that today.",
+      "alts": [
+        {
+          "en": "I'm afraid that's sold out.",
+          "note": "lịch sự hơn"
+        }
+      ],
+      "note": "Gợi ý món khác: *Can I suggest the chicken instead?*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating"
+    },
+    {
+      "id": "vui-long-cho-mot-chut-a",
+      "vi": "Vui lòng chờ một chút ạ",
+      "en": "It'll just be a few minutes.",
+      "alts": [
+        {
+          "en": "Sorry for the wait.",
+          "note": "xin lỗi đã để chờ"
+        }
+      ],
+      "note": "Báo khách chờ món. Xin lỗi chờ lâu: *Sorry for the wait.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "quy-khach-thanh-toan-bang-gi-a",
+      "vi": "Quý khách thanh toán bằng gì ạ?",
+      "en": "How would you like to pay?",
+      "alts": [
+        {
+          "en": "Cash or card?",
+          "note": "ngắn gọn"
+        }
+      ],
+      "note": "Hỏi cách thanh toán.",
+      "reply": {
+        "en": "By card, please.",
+        "vi": "Bằng thẻ."
+      },
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating"
+    },
+    {
+      "id": "chao-mung-quy-khach",
+      "vi": "Chào mừng quý khách",
+      "en": "Welcome! How can I help you?",
+      "alts": [
+        {
+          "en": "Good evening. Checking in?",
+          "note": "hỏi luôn có nhận phòng không"
+        }
+      ],
+      "note": "Lễ tân chào khách đến. Câu này mở lời rất tự nhiên.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel"
+    },
+    {
+      "id": "cho-toi-xem-ho-chieu",
+      "vi": "Cho tôi xem hộ chiếu",
+      "en": "May I see your passport, please?",
+      "alts": [
+        {
+          "en": "Could I have your ID, please?",
+          "note": "giấy tờ tùy thân"
+        }
+      ],
+      "note": "Lễ tân hỏi giấy tờ khi nhận phòng.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "travel",
+      "lesson": "might-may"
+    },
+    {
+      "id": "phong-cua-quy-khach-o-tang-nam",
+      "vi": "Phòng của quý khách ở tầng năm",
+      "en": "Your room is on the fifth floor.",
+      "alts": [
+        {
+          "en": "The lift is on your left.",
+          "note": "thang máy bên trái, kiểu Anh"
+        }
+      ],
+      "note": "Tầng trệt ở Anh: *ground floor*; ở Mỹ: *first floor*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel"
+    },
+    {
+      "id": "bua-sang-phuc-vu-tu-6-den-10-gio",
+      "vi": "Bữa sáng phục vụ từ 6 đến 10 giờ",
+      "en": "Breakfast is served from six to ten.",
+      "alts": [
+        {
+          "en": "Breakfast is from 6 to 10 in the restaurant.",
+          "note": "đơn giản hơn"
+        }
+      ],
+      "note": "Câu bị động hay dùng trong thông báo của khách sạn.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "travel",
+      "lesson": "passive-basics"
+    },
+    {
+      "id": "chuc-quy-khach-mot-ky-nghi-vui-ve",
+      "vi": "Chúc quý khách một kỳ nghỉ vui vẻ",
+      "en": "Enjoy your stay!",
+      "alts": [
+        {
+          "en": "Let us know if you need anything.",
+          "note": "cần gì cứ báo"
+        }
+      ],
+      "note": "Câu lễ tân nói khi đưa chìa khóa phòng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel"
+    },
+    {
+      "id": "anh-chi-can-tim-gi-a",
+      "vi": "Anh chị cần tìm gì ạ?",
+      "en": "Can I help you find anything?",
+      "alts": [
+        {
+          "en": "Are you looking for anything in particular?",
+          "note": "tìm gì cụ thể không"
+        }
+      ],
+      "note": "Nhân viên mời khách. *Can I help you?* nghe hơi thẳng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "shopping"
+    },
+    {
+      "id": "cai-nay-dang-ban-chay-nhat",
+      "vi": "Cái này đang bán chạy nhất",
+      "en": "This is our best-seller.",
+      "alts": [
+        {
+          "en": "This one's really popular.",
+          "note": "món này được ưa chuộng"
+        }
+      ],
+      "note": "Giới thiệu món bán chạy.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "shopping",
+      "lesson": "superlatives"
+    },
+    {
+      "id": "anh-chi-mac-rat-hop",
+      "vi": "Anh chị mặc rất hợp",
+      "en": "It really suits you.",
+      "alts": [
+        {
+          "en": "That colour looks great on you.",
+          "note": "màu này hợp với bạn"
+        }
+      ],
+      "note": "*suit* = hợp (màu, kiểu). *fit* = vừa (cỡ).",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "shopping"
+    },
+    {
+      "id": "phong-thu-do-o-ben-kia",
+      "vi": "Phòng thử đồ ở bên kia",
+      "en": "The fitting rooms are over there.",
+      "alts": [
+        {
+          "en": "You can try it on over there.",
+          "note": "thử ở đằng kia"
+        }
+      ],
+      "note": "Chỉ đường cho khách thử đồ.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "shopping"
+    },
+    {
+      "id": "co-can-toi-goi-qua-khong-a",
+      "vi": "Có cần tôi gói quà không ạ?",
+      "en": "Would you like it gift-wrapped?",
+      "alts": [
+        {
+          "en": "Is it a gift?",
+          "note": "có phải quà không"
+        }
+      ],
+      "note": "Hỏi gói quà cho khách.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "cam-on-quy-khach-hen-gap-lai",
+      "vi": "Cảm ơn quý khách, hẹn gặp lại",
+      "en": "Thank you, come again!",
+      "alts": [
+        {
+          "en": "Thanks for shopping with us!",
+          "note": "cảm ơn đã mua hàng"
+        },
+        {
+          "en": "Have a great day!",
+          "note": "chúc ngày tốt lành"
+        }
+      ],
+      "note": "Chào khách khi ra về.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "shopping"
+    },
+    {
+      "id": "chung-ta-bat-dau-nhe",
+      "vi": "Chúng ta bắt đầu nhé",
+      "en": "Shall we get started?",
+      "alts": [
+        {
+          "en": "Let's get started.",
+          "note": "dứt khoát hơn"
+        }
+      ],
+      "note": "Mở đầu cuộc họp lịch sự.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "work"
+    },
+    {
+      "id": "hom-nay-toi-se-trinh-bay-ve",
+      "vi": "Hôm nay tôi sẽ trình bày về",
+      "en": "Today I'm going to talk about…",
+      "alts": [
+        {
+          "en": "In this presentation, I'll cover…",
+          "note": "trang trọng hơn"
+        }
+      ],
+      "note": "Mở đầu bài thuyết trình.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work",
+      "lesson": "going-to"
+    },
+    {
+      "id": "moi-moi-nguoi-dat-cau-hoi",
+      "vi": "Mời mọi người đặt câu hỏi",
+      "en": "Does anyone have any questions?",
+      "alts": [
+        {
+          "en": "I'm happy to take any questions.",
+          "note": "sẵn sàng trả lời"
+        }
+      ],
+      "note": "Cuối buổi thuyết trình.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "work"
+    },
+    {
+      "id": "cau-hoi-hay-day",
+      "vi": "Câu hỏi hay đấy",
+      "en": "That's a good question.",
+      "alts": [
+        {
+          "en": "Great question.",
+          "note": "ngắn gọn"
+        }
+      ],
+      "note": "Mua thêm thời gian suy nghĩ trước khi trả lời.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "toi-se-tra-loi-sau-buoi-hop",
+      "vi": "Tôi sẽ trả lời sau buổi họp",
+      "en": "Can I get back to you on that after the meeting?",
+      "alts": [
+        {
+          "en": "Let me look into that and get back to you.",
+          "note": "để tôi tìm hiểu"
+        }
+      ],
+      "note": "Khi chưa có câu trả lời ngay.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "ai-ghi-bien-ban",
+      "vi": "Ai ghi biên bản?",
+      "en": "Who's taking notes?",
+      "alts": [
+        {
+          "en": "Who's taking the minutes?",
+          "note": "trang trọng"
+        }
+      ],
+      "note": "Biên bản họp: *the minutes*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "chung-ta-sang-phan-tiep-theo",
+      "vi": "Chúng ta sang phần tiếp theo",
+      "en": "Let's move on.",
+      "alts": [
+        {
+          "en": "Moving on to the next point,",
+          "note": "chuyển sang ý sau"
+        }
+      ],
+      "note": "Chuyển chủ đề trong cuộc họp.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "tom-lai",
+      "vi": "Tóm lại",
+      "en": "To sum up,",
+      "alts": [
+        {
+          "en": "In short,",
+          "note": "ngắn gọn lại"
+        },
+        {
+          "en": "To wrap up,",
+          "note": "để kết thúc"
+        }
+      ],
+      "note": "Kết luận phần trình bày.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "chung-ta-het-gio-roi",
+      "vi": "Chúng ta hết giờ rồi",
+      "en": "We're running out of time.",
+      "alts": [
+        {
+          "en": "We're out of time.",
+          "note": "đã hết giờ"
+        }
+      ],
+      "note": "Nhắc cuộc họp sắp hết giờ.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "ai-dong-y-thi-gio-tay",
+      "vi": "Ai đồng ý thì giơ tay",
+      "en": "Can I have a show of hands?",
+      "alts": [
+        {
+          "en": "Hands up if you agree.",
+          "note": "thân mật hơn"
+        }
+      ],
+      "note": "Biểu quyết nhanh trong cuộc họp.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "toi-co-the-bo-sung-mot-y-khong",
+      "vi": "Tôi có thể bổ sung một ý không?",
+      "en": "Can I add something?",
+      "alts": [
+        {
+          "en": "If I could just add,",
+          "note": "trang trọng"
+        }
+      ],
+      "note": "Xin phát biểu thêm một ý trong buổi họp.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "ban-co-the-noi-ro-hon-khong",
+      "vi": "Bạn có thể nói rõ hơn không?",
+      "en": "Could you elaborate on that?",
+      "alts": [
+        {
+          "en": "What exactly do you mean?",
+          "note": "chính xác ý bạn là gì"
+        }
+      ],
+      "note": "Xin giải thích thêm trong buổi họp.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "kinh-gui-anh-chi",
+      "vi": "Kính gửi anh chị",
+      "en": "Dear Sir or Madam,",
+      "alts": [
+        {
+          "en": "To whom it may concern,",
+          "note": "rất trang trọng"
+        },
+        {
+          "en": "Hi Lan,",
+          "note": "thân mật"
+        }
+      ],
+      "note": "Mở đầu thư khi không biết tên người nhận. Biết tên: *Dear Ms Lan,*",
+      "register": "formal",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "tran-trong",
+      "vi": "Trân trọng",
+      "en": "Best regards,",
+      "alts": [
+        {
+          "en": "Kind regards,",
+          "note": "kiểu Anh"
+        },
+        {
+          "en": "Yours sincerely,",
+          "note": "thư rất trang trọng"
+        }
+      ],
+      "note": "Cuối email công việc. Thân mật: *Best,* hoặc *Thanks,*",
+      "register": "formal",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "toi-viet-thu-nay-de-hoi-ve",
+      "vi": "Tôi viết thư này để hỏi về",
+      "en": "I'm writing to ask about…",
+      "alts": [
+        {
+          "en": "I'm writing regarding…",
+          "note": "trang trọng hơn"
+        }
+      ],
+      "note": "Câu mở đầu nêu lý do viết thư.",
+      "register": "formal",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "vui-long-xem-thong-tin-ben-duoi",
+      "vi": "Vui lòng xem thông tin bên dưới",
+      "en": "Please see below.",
+      "alts": [
+        {
+          "en": "Details are below.",
+          "note": "ngắn gọn"
+        }
+      ],
+      "note": "Dẫn người đọc xuống nội dung chi tiết.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "neu-co-cau-hoi-dung-ngan-ngai-lien-he",
+      "vi": "Nếu có câu hỏi, đừng ngần ngại liên hệ",
+      "en": "If you have any questions, please let me know.",
+      "alts": [
+        {
+          "en": "Feel free to reach out with any questions.",
+          "note": "thân thiện"
+        }
+      ],
+      "note": "Câu kết email lịch sự.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "hay-gioi-thieu-ve-ban-than",
+      "vi": "Hãy giới thiệu về bản thân",
+      "en": "Tell me about yourself.",
+      "alts": [
+        {
+          "en": "Could you walk me through your CV?",
+          "note": "nói qua về CV"
+        }
+      ],
+      "note": "Câu mở đầu phỏng vấn. Trả lời ngắn: học vấn, kinh nghiệm, lý do ứng tuyển.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "diem-manh-cua-ban-la-gi",
+      "vi": "Điểm mạnh của bạn là gì?",
+      "en": "What are your strengths?",
+      "alts": [
+        {
+          "en": "What would you say is your greatest strength?",
+          "note": "trang trọng"
+        }
+      ],
+      "note": "Điểm yếu: *weaknesses*. Nêu kèm ví dụ cụ thể.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "tai-sao-ban-muon-lam-o-day",
+      "vi": "Tại sao bạn muốn làm ở đây?",
+      "en": "Why do you want to work here?",
+      "alts": [
+        {
+          "en": "What attracted you to this role?",
+          "note": "điều gì thu hút bạn"
+        }
+      ],
+      "note": "Trả lời bằng điều bạn biết về công ty.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "khi-nao-toi-co-the-bat-dau",
+      "vi": "Khi nào tôi có thể bắt đầu?",
+      "en": "When would I start?",
+      "alts": [
+        {
+          "en": "What are the next steps?",
+          "note": "bước tiếp theo là gì"
+        }
+      ],
+      "note": "Hỏi cuối buổi phỏng vấn.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "toi-rat-mong-duoc-lam-viec-o-day",
+      "vi": "Tôi rất mong được làm việc ở đây",
+      "en": "I'd love to be part of the team.",
+      "alts": [
+        {
+          "en": "I'm very interested in this position.",
+          "note": "rất quan tâm vị trí này"
+        }
+      ],
+      "note": "Thể hiện mong muốn ở cuối buổi phỏng vấn.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "cuoi-tuan-ban-co-lam-gi-vui-khong",
+      "vi": "Cuối tuần bạn có làm gì vui không?",
+      "en": "Did you do anything fun this weekend?",
+      "alts": [
+        {
+          "en": "How was your weekend?",
+          "note": "cuối tuần thế nào"
+        }
+      ],
+      "note": "Câu chuyện phiếm sáng thứ Hai.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "work",
+      "lesson": "past-simple-questions"
+    },
+    {
+      "id": "di-an-trua-voi-toi-khong",
+      "vi": "Đi ăn trưa với tôi không?",
+      "en": "Want to have lunch with me?",
+      "alts": [
+        {
+          "en": "Are you free for lunch?",
+          "note": "trưa nay rảnh không"
+        }
+      ],
+      "note": "Rủ đồng nghiệp đi ăn.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "work"
+    },
+    {
+      "id": "chuc-mung-sinh-nhat-sep",
+      "vi": "Chúc mừng sinh nhật sếp",
+      "en": "Happy birthday, boss!",
+      "alts": [
+        {
+          "en": "Happy birthday! Hope you have a great day.",
+          "note": "trung tính"
+        }
+      ],
+      "note": "Thân mật, chỉ nói khi quan hệ với sếp thoải mái.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "work"
+    },
+    {
+      "id": "toi-moi-ca-phong-uong-tra-sua",
+      "vi": "Tôi mời cả phòng uống trà sữa",
+      "en": "Bubble tea's on me today!",
+      "alts": [
+        {
+          "en": "I'm buying everyone bubble tea.",
+          "note": "tôi mua cho mọi người"
+        }
+      ],
+      "note": "*bubble tea* = trà sữa trân châu.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "work"
+    },
+    {
+      "id": "hom-nay-la-ngay-cuoi-cua-toi",
+      "vi": "Hôm nay là ngày cuối của tôi",
+      "en": "Today's my last day.",
+      "alts": [
+        {
+          "en": "I'm going to miss you all.",
+          "note": "tôi sẽ nhớ mọi người"
+        }
+      ],
+      "note": "Chia tay đồng nghiệp khi nghỉ việc.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "toi-xin-phep-nop-bai",
+      "vi": "Tôi xin phép nộp bài",
+      "en": "Here's my assignment.",
+      "alts": [
+        {
+          "en": "I'd like to hand this in.",
+          "note": "trang trọng"
+        }
+      ],
+      "note": "Nộp bài cho thầy cô.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study"
+    },
+    {
+      "id": "bai-nay-tinh-bao-nhieu-diem",
+      "vi": "Bài này tính bao nhiêu điểm?",
+      "en": "How many marks is this worth?",
+      "alts": [
+        {
+          "en": "Does this count towards our grade?",
+          "note": "có tính vào điểm không"
+        }
+      ],
+      "note": "Hỏi điểm của câu hỏi hoặc bài tập.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-muon-hoi-ve-diem-cua-toi",
+      "vi": "Tôi muốn hỏi về điểm của tôi",
+      "en": "I'd like to ask about my grade.",
+      "alts": [
+        {
+          "en": "Could my exam be re-marked?",
+          "note": "xin phúc khảo"
+        }
+      ],
+      "note": "Phúc khảo: *Could my paper be re-marked?*",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "nhom-minh-chia-viec-nhe",
+      "vi": "Nhóm mình chia việc nhé",
+      "en": "Let's divide the work.",
+      "alts": [
+        {
+          "en": "Who's doing which part?",
+          "note": "ai làm phần nào"
+        }
+      ],
+      "note": "Chia phần việc khi làm bài tập nhóm.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "toi-phai-thuyet-trinh",
+      "vi": "Tôi phải thuyết trình",
+      "en": "I have to give a presentation.",
+      "alts": [
+        {
+          "en": "I'm presenting tomorrow.",
+          "note": "mai tôi thuyết trình"
+        }
+      ],
+      "note": "*give/make a presentation* = thuyết trình.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study",
+      "lesson": "must-have-to"
+    },
+    {
+      "id": "phien-ban-ky-vao-day",
+      "vi": "Phiền bạn ký vào đây",
+      "en": "Could you sign here, please?",
+      "alts": [
+        {
+          "en": "Just sign at the bottom.",
+          "note": "ký ở cuối trang"
+        }
+      ],
+      "note": "Đưa giấy tờ cần chữ ký.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "ban-dien-vao-mau-nay-giup-toi",
+      "vi": "Bạn điền vào mẫu này giúp tôi",
+      "en": "Could you fill in this form?",
+      "alts": [
+        {
+          "en": "Please fill out this form.",
+          "note": "kiểu Mỹ"
+        }
+      ],
+      "note": "Người Mỹ: *fill out*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "requests"
+    },
+    {
+      "id": "ban-co-the-noi-lai-ten-khong",
+      "vi": "Bạn có thể nói lại tên không?",
+      "en": "Could you say your name again?",
+      "alts": [
+        {
+          "en": "Sorry, what was your name again?",
+          "note": "xin lỗi, tên bạn là gì nhỉ"
+        }
+      ],
+      "note": "Hỏi lại tên khi nghe không rõ, không thất lễ.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "cho-toi-xin-email-cua-ban",
+      "vi": "Cho tôi xin email của bạn",
+      "en": "Could I have your email address?",
+      "alts": [
+        {
+          "en": "What's your email?",
+          "note": "ngắn gọn"
+        }
+      ],
+      "note": "Đọc email: *@* là *at*, *.* là *dot*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "vui-long-xep-hang",
+      "vi": "Vui lòng xếp hàng",
+      "en": "Please queue here.",
+      "alts": [
+        {
+          "en": "Please wait in line.",
+          "note": "kiểu Mỹ"
+        }
+      ],
+      "note": "Người Mỹ: *line up*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "requests",
+      "also": [
+        "Xếp hàng giúp tôi"
+      ]
+    },
+    {
+      "id": "toi-co-mot-gop-y-nho",
+      "vi": "Tôi có một góp ý nhỏ",
+      "en": "I have a small suggestion.",
+      "alts": [
+        {
+          "en": "Could I make a suggestion?",
+          "note": "cho tôi góp ý"
+        }
+      ],
+      "note": "Góp ý nhẹ nhàng trong công việc.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions"
+    },
+    {
+      "id": "theo-toi-can-sua-phan-nay",
+      "vi": "Theo tôi cần sửa phần này",
+      "en": "I think this part needs work.",
+      "alts": [
+        {
+          "en": "This part could be improved.",
+          "note": "phần này có thể tốt hơn"
+        }
+      ],
+      "note": "Chê nhẹ nhàng, không nặng nề.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "y-tuong-hay-nhung-hoi-kho-lam",
+      "vi": "Ý tưởng hay, nhưng hơi khó làm",
+      "en": "It's a great idea, but it might be hard to do.",
+      "alts": [
+        {
+          "en": "I like it, but I'm not sure it's practical.",
+          "note": "thực tế không"
+        }
+      ],
+      "note": "Khen trước, góp ý sau.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions"
+    },
+    {
+      "id": "ban-da-lam-rat-tot",
+      "vi": "Bạn đã làm rất tốt",
+      "en": "You did a great job.",
+      "alts": [
+        {
+          "en": "Well done!",
+          "note": "giỏi lắm"
+        }
+      ],
+      "note": "Khen sau khi hoàn thành việc.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "opinions"
+    },
+    {
+      "id": "cam-on-quy-khach-da-cho",
+      "vi": "Cảm ơn quý khách đã chờ",
+      "en": "Thank you for waiting.",
+      "alts": [
+        {
+          "en": "Thanks for your patience.",
+          "note": "lịch sự"
+        }
+      ],
+      "note": "Nhân viên nói khi quay lại với khách.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "chung-toi-xin-loi-vi-su-co-nay",
+      "vi": "Chúng tôi xin lỗi vì sự cố này",
+      "en": "We're sorry about this.",
+      "alts": [
+        {
+          "en": "We'll sort it out right away.",
+          "note": "giải quyết ngay"
+        }
+      ],
+      "note": "Xin lỗi khách hàng. Kèm cách giải quyết: *We'll fix it right away.*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "cam-on-gop-y-cua-quy-khach",
+      "vi": "Cảm ơn góp ý của quý khách",
+      "en": "Thank you for your feedback.",
+      "alts": [
+        {
+          "en": "We appreciate your feedback.",
+          "note": "trang trọng"
+        }
+      ],
+      "note": "Đáp lại lời phàn nàn hoặc góp ý.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "xin-chao-toi-co-the-giup-gi",
+      "vi": "Xin chào, tôi có thể giúp gì?",
+      "en": "Hello, how can I help you?",
+      "alts": [
+        {
+          "en": "Good morning, ABC Company. How may I help you?",
+          "note": "kèm tên công ty"
+        }
+      ],
+      "note": "Nhân viên tổng đài mở lời.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "anh-chi-vui-long-cho-may",
+      "vi": "Anh chị vui lòng chờ máy",
+      "en": "Could you hold, please?",
+      "alts": [
+        {
+          "en": "Please hold. I'll transfer you.",
+          "note": "chờ, tôi chuyển máy"
+        }
+      ],
+      "note": "Đặt khách chờ trên điện thoại.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "toi-se-chuyen-may-cho-anh-ay",
+      "vi": "Tôi sẽ chuyển máy cho anh ấy",
+      "en": "I'll put you through.",
+      "alts": [
+        {
+          "en": "Let me transfer you.",
+          "note": "để tôi chuyển máy"
+        }
+      ],
+      "note": "*put through* = nối máy.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "phone"
+    },
+    {
+      "id": "anh-ay-khong-co-o-day",
+      "vi": "Anh ấy không có ở đây",
+      "en": "I'm afraid he's not available right now.",
+      "alts": [
+        {
+          "en": "Can I take a message?",
+          "note": "tôi ghi lại lời nhắn nhé"
+        }
+      ],
+      "note": "Lịch sự hơn *He's not here.*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "toi-bi-ap-luc-cong-viec",
+      "vi": "Tôi bị áp lực công việc",
+      "en": "I'm stressed about work.",
+      "alts": [
+        {
+          "en": "Work has been really stressful lately.",
+          "note": "dạo này căng thẳng"
+        }
+      ],
+      "note": "Kể với bạn bè về công việc.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-rat-hai-long",
+      "vi": "Tôi rất hài lòng",
+      "en": "I'm really happy with it.",
+      "alts": [
+        {
+          "en": "I'm very satisfied.",
+          "note": "trang trọng"
+        }
+      ],
+      "note": "Đánh giá tích cực. Trang trọng: *I'm very satisfied.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-thay-kiet-suc",
+      "vi": "Tôi thấy kiệt sức",
+      "en": "I'm burnt out.",
+      "alts": [
+        {
+          "en": "I need a holiday.",
+          "note": "cần đi nghỉ"
+        }
+      ],
+      "note": "*burnout* = kiệt sức vì làm việc quá nhiều.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-bi-dau-vai-gay",
+      "vi": "Tôi bị đau vai gáy",
+      "en": "I have a stiff neck.",
+      "alts": [
+        {
+          "en": "My shoulders are really tense.",
+          "note": "vai mỏi căng"
+        }
+      ],
+      "note": "Ngồi máy tính lâu: *from sitting at the computer*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "toi-phai-di-kham-mat",
+      "vi": "Tôi phải đi khám mắt",
+      "en": "I need to get my eyes checked.",
+      "alts": [
+        {
+          "en": "I need an eye test.",
+          "note": "kiểu Anh"
+        }
+      ],
+      "note": "*get + vật + V3* = đem đi kiểm tra.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health",
+      "lesson": "have-something-done"
+    },
+    {
+      "id": "toi-ngu-khong-du-giac",
+      "vi": "Tôi ngủ không đủ giấc",
+      "en": "I'm not getting enough sleep.",
+      "alts": [
+        {
+          "en": "I'm sleep-deprived.",
+          "note": "thiếu ngủ nghiêm trọng"
+        }
+      ],
+      "note": "Kể tình trạng thiếu ngủ kéo dài với bác sĩ, bạn bè.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health",
+      "lesson": "too-enough"
+    },
+    {
+      "id": "toi-di-lam-bang-xe-may",
+      "vi": "Tôi đi làm bằng xe máy",
+      "en": "I ride a motorbike to work.",
+      "alts": [
+        {
+          "en": "I take the bus to work.",
+          "note": "đi xe buýt"
+        }
+      ],
+      "note": "Đi xe buýt: *I take the bus*. Đi bộ: *I walk*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "present-simple"
+    },
+    {
+      "id": "toi-thuc-day-luc-6-gio",
+      "vi": "Tôi thức dậy lúc 6 giờ",
+      "en": "I get up at six.",
+      "alts": [
+        {
+          "en": "I usually wake up at six.",
+          "note": "thường dậy lúc sáu giờ"
+        }
+      ],
+      "note": "*get up* = rời giường; *wake up* = tỉnh giấc.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "prepositions-time"
+    },
+    {
+      "id": "toi-di-cho-moi-sang",
+      "vi": "Tôi đi chợ mỗi sáng",
+      "en": "I go to the market every morning.",
+      "alts": [
+        {
+          "en": "I shop for food every morning.",
+          "note": "mua đồ ăn mỗi sáng"
+        }
+      ],
+      "note": "Thói quen dùng hiện tại đơn.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "present-simple"
+    }
+  ]
+}
