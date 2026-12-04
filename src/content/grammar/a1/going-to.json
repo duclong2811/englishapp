@@ -98,12 +98,17 @@
       "easy": "Bạn đã định mai đi thăm bà? Nói *I am going to visit Grandma tomorrow*. Đừng bỏ *am* hoặc *to*.",
       "diagram": {
         "type": "timeline",
-        "caption": "Dự định có từ bây giờ; việc thăm bà nằm ở ngày mai.",
+        "caption": "Dự định đã có từ trước hoặc ngay bây giờ; việc thăm bà sẽ diễn ra ngày mai.",
         "events": [
           {
             "kind": "point",
-            "from": 0.55,
-            "label": "visit Grandma tomorrow"
+            "from": 0,
+            "label": "bây giờ: đã có dự định"
+          },
+          {
+            "kind": "point",
+            "from": 0.6,
+            "label": "ngày mai: thăm bà"
           }
         ]
       }
