@@ -39,7 +39,7 @@
     {
       "part": "Người + to V",
       "heading": "Tell, ask, advise, remind + người + to V",
-      "rule": "Kể lại **mệnh lệnh, lời nhờ, lời khuyên, lời nhắc**: **động từ + người + to V**. Phủ định: **not to V**.",
+      "rule": "Kể lại **mệnh lệnh, lời nhờ, lời khuyên, lời nhắc**: **động từ + người + {{to-v|to V}}**. Phủ định: **not to V**.",
       "formula": [
         {
           "text": "S + [told / asked / advised / reminded] + người + [to V]"
@@ -101,7 +101,8 @@
         ],
         "answer": 0,
         "explain": "Asked + me + to V."
-      }
+      },
+      "easy": "Ai bảo ai làm gì: *told / asked / advised / reminded* + người + *to* + động từ. Bảo đừng làm thì thêm *not* trước *to*: *He told me not to be late.*"
     },
     {
       "part": "To V không có người",
@@ -134,7 +135,8 @@
         ],
         "answer": 0,
         "explain": "Agree + to V."
-      }
+      },
+      "easy": "Ở đây chính người nói sẽ làm việc đó, nên không có người khác chen vào giữa: *He promised to call me*, không phải *promised me to call*."
     },
     {
       "part": "Lưu ý",
@@ -161,7 +163,8 @@
         ],
         "answer": 1,
         "explain": "Suggest + V-ing, không dùng suggest me to."
-      }
+      },
+      "easy": "*suggest* không đi theo mẫu *người + to*. Rủ cùng làm: *He suggested taking a taxi.* Có người làm: *She suggested that we leave early.*"
     }
   ],
   "mistakes": [
@@ -365,5 +368,36 @@
       ],
       "explain": "Reminded + me + (not) to V."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Kể lại lời bảo, lời nhờ, lời khuyên: **tell / ask / advise / remind + người + to V** (*not to V* khi bảo đừng làm).",
+      "Lời hứa, đề nghị giúp, từ chối: **promise / offer / refuse + to V**. **suggest** đi với **V-ing** hoặc **that + câu**."
+    ],
+    "faq": [
+      {
+        "q": "He told me don't be late sai ở đâu?",
+        "a": "Câu gián tiếp không giữ *don't*. Viết *He told me not to be late.*"
+      },
+      {
+        "q": "Sao không viết She said me to wait?",
+        "a": "*say* không có mẫu *người + to V*. Dùng *She told me to wait* hoặc *She asked me to wait*."
+      },
+      {
+        "q": "Suggest someone to do có đúng không?",
+        "a": "Không. Viết *He suggested (that) I see a doctor* hoặc *He suggested seeing a doctor*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Reported speech: reporting verbs",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-reporting-verbs"
+      },
+      {
+        "title": "British Council LearnEnglish – Reported speech: questions",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

@@ -61,7 +61,8 @@
         ],
         "answer": 0,
         "explain": "Khả năng chung → could."
-      }
+      },
+      "easy": "*could* nói về điều mình **biết làm** trong một khoảng thời gian dài trước đây: *When I was five, I could swim.*"
     },
     {
       "part": "Một lần cụ thể",
@@ -96,7 +97,8 @@
         ],
         "answer": 0,
         "explain": "Một lần cụ thể làm được → was able to."
-      }
+      },
+      "easy": "Kể **một lần** đã làm được, nhất là việc khó, thì dùng *was able to* hoặc *managed to*: *The exam was hard, but I managed to finish it.* Lần đó không làm được thì *couldn't* vẫn đúng."
     },
     {
       "part": "Thì khác",
@@ -123,7 +125,8 @@
         ],
         "answer": 0,
         "explain": "Tương lai → will be able to."
-      }
+      },
+      "easy": "*can* không đứng sau *will* hay *have*. Khi cần các thì đó, thay bằng *be able to*: *I'll be able to help*, *I haven't been able to sleep*."
     }
   ],
   "mistakes": [
@@ -333,5 +336,36 @@
       ],
       "explain": "Một lần cụ thể → managed to / was able to."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Biết làm trong quá khứ nói chung: **could**. Làm được **một lần cụ thể**: **was / were able to** hoặc **managed to**.",
+      "Ở thì tương lai, hoàn thành: dùng **be able to** (*will be able to*, *have been able to*)."
+    ],
+    "faq": [
+      {
+        "q": "The test was hard but I could pass it sai vì sao?",
+        "a": "Đây là một lần cụ thể đã làm được, nên dùng *I was able to pass it* hoặc *I managed to pass it*."
+      },
+      {
+        "q": "Một lần không làm được thì sao?",
+        "a": "*couldn't* dùng được cho cả một lần: *I couldn't open the door.* Cũng có thể nói *wasn't able to* hoặc *didn't manage to*."
+      },
+      {
+        "q": "I will can come có đúng không?",
+        "a": "Không. Hai từ như *will* và *can* không đứng cạnh nhau. Viết *I will be able to come*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Past ability",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/past-ability"
+      },
+      {
+        "title": "British Council LearnEnglish – can and could",
+        "url": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/can-could"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

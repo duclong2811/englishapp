@@ -39,7 +39,7 @@
     {
       "part": "Tiếc nuối",
       "heading": "Should have + V3: lẽ ra nên",
-      "rule": "**should have + V3** = lẽ ra **nên** làm (nhưng đã không làm). **shouldn't have + V3** = lẽ ra **không nên** làm (nhưng đã làm).",
+      "rule": "**should have + {{v3}}** = lẽ ra **nên** làm (nhưng đã không làm). **shouldn't have + V3** = lẽ ra **không nên** làm (nhưng đã làm).",
       "formula": [
         {
           "text": "S + [should have] + V3"
@@ -77,7 +77,8 @@
         ],
         "answer": 0,
         "explain": "Tiếc chuyện đã qua → should have + V3."
-      }
+      },
+      "easy": "Nhìn lại chuyện đã qua và thấy tiếc: *I should have left earlier* (mình đã không đi sớm, nên lỡ tàu). Làm rồi mới thấy sai: *I shouldn't have eaten so much.*"
     },
     {
       "part": "Khả năng",
@@ -105,7 +106,8 @@
         ],
         "answer": 0,
         "explain": "Đã có khả năng chở → could have."
-      }
+      },
+      "easy": "*could have* = đã có cơ hội hoặc có khả năng nhưng không xảy ra: *You could have called me* (sao không gọi?). *You could have fallen* = suýt nữa thì ngã."
     },
     {
       "part": "Đoán quá khứ",
@@ -158,7 +160,8 @@
         ],
         "answer": 0,
         "explain": "Đỗ dễ → chắc chắn không khó → can't have."
-      }
+      },
+      "easy": "Giống cách đoán ở hiện tại, nhưng thêm *have* + V3 để lùi về quá khứ: *must have rained* (chắc đã mưa), *can't have seen* (chắc đã không thấy)."
     }
   ],
   "mistakes": [
@@ -348,5 +351,32 @@
       ],
       "explain": "Must have + V3."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nói về chuyện đã qua: **should have V3** (lẽ ra nên), **could have V3** (đã có thể), **must / might / can't have V3** (đoán chuyện đã xảy ra).",
+      "Sau *have* luôn là dạng thứ ba (V3)."
+    ],
+    "faq": [
+      {
+        "q": "Should of có đúng không?",
+        "a": "Không. *should've* đọc nghe giống *should of*, nhưng phải viết *should have* hoặc *should've*."
+      },
+      {
+        "q": "I should study harder last year sai ở đâu?",
+        "a": "Nói về chuyện đã qua thì cần *have* + V3: *I should have studied harder last year.*"
+      },
+      {
+        "q": "mustn't have và can't have dùng cái nào?",
+        "a": "Đoán «chắc chắn đã không» thì dùng *can't have*: *She can't have seen us.* Không dùng *mustn't have* cho nghĩa này."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Modals: deductions about the past",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

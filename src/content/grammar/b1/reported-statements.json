@@ -39,7 +39,7 @@
     {
       "part": "Say, tell",
       "heading": "Say và tell",
-      "rule": "**say (that) + câu**; **tell + người + (that) + câu**. Tell **luôn có người nghe** ngay sau.",
+      "rule": "**say (that) + câu**; **tell + người + (that) + câu**. Tell **luôn có người nghe** ngay sau. Đây là cách mở đầu {{gian-tiep|câu gián tiếp}}.",
       "formula": [
         {
           "text": "S + [said] + (that) + câu"
@@ -77,7 +77,8 @@
         ],
         "answer": 0,
         "explain": "Có người nghe (me) ngay sau → told."
-      }
+      },
+      "easy": "*say* chỉ cần lời nói: *He said he was tired.* *tell* phải nói **với ai**: *He told me he was tired.* Không có *said me* và không có *told that* thiếu người nghe."
     },
     {
       "part": "Lùi thì",
@@ -144,7 +145,8 @@
         ],
         "answer": 0,
         "explain": "Can → could."
-      }
+      },
+      "easy": "Lúc kể lại thì lời nói đã thuộc về quá khứ, nên động từ lùi một bước: *am* → *was*, *will* → *would*, *can* → *could*. Nếu điều đó đến giờ vẫn đúng, có thể giữ nguyên."
     },
     {
       "part": "Đổi từ",
@@ -204,7 +206,8 @@
         ],
         "answer": 0,
         "explain": "Kể lại sau đó → today thành that day."
-      }
+      },
+      "easy": "Đứng ở chỗ người kể mà nghĩ: *I* của Lan thành *she*, *tomorrow* của hôm qua giờ là *the next day*, *here* ở chỗ khác thành *there*."
     }
   ],
   "mistakes": [
@@ -404,5 +407,32 @@
       ],
       "explain": "Told me + had seen."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Kể lại lời nói: **said (that)…** hoặc **told + người + (that)…**, động từ thường **lùi một thì**: *\"I'm tired.\" → She said she was tired.*",
+      "Nhớ đổi **đại từ** và **từ chỉ thời gian, nơi chốn** cho hợp lúc kể."
+    ],
+    "faq": [
+      {
+        "q": "She said me sai vì sao?",
+        "a": "*say* không đi thẳng với người nghe. Viết *She told me…* hoặc *She said to me…*."
+      },
+      {
+        "q": "Lúc nào không cần lùi thì?",
+        "a": "Khi điều được kể vẫn còn đúng lúc nói: *He said he lives in Hanoi* (giờ vẫn sống ở đó). Lùi thì cũng không sai."
+      },
+      {
+        "q": "Có bắt buộc viết that không?",
+        "a": "Không. *She said (that) she was tired* đều đúng. Khi nói chuyện, người ta thường bỏ *that*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Reported speech: statements",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-statements"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

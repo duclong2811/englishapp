@@ -39,7 +39,7 @@
     {
       "part": "Câu hỏi Yes/No",
       "heading": "Asked if / whether",
-      "rule": "Câu hỏi **Yes/No** → **asked (+ người) + if / whether + chủ ngữ + động từ**, không có trợ động từ do/did.",
+      "rule": "Câu hỏi **Yes/No** → **asked (+ người) + if / whether + {{chu-ngu}} + {{dong-tu}}**, không có {{tro-dong-tu}} do/did.",
       "formula": [
         {
           "text": "\"Are you tired?\" → She asked [if] I [was] tired."
@@ -75,7 +75,8 @@
         ],
         "answer": 0,
         "explain": "Bỏ do, lùi thì → spoke."
-      }
+      },
+      "easy": "Câu hỏi trả lời có/không thì nối bằng *if* (hoặc *whether*), rồi viết như câu kể bình thường: *\"Are you ready?\"* → *She asked if I was ready.*"
     },
     {
       "part": "Câu hỏi Wh-",
@@ -118,7 +119,8 @@
         ],
         "answer": 0,
         "explain": "Bỏ do, lùi thì → wanted."
-      }
+      },
+      "easy": "Giữ nguyên chữ hỏi (*where, why, what…*), rồi viết **người trước, động từ sau** như câu kể: *He asked where I was going*, không phải *where was I going*."
     },
     {
       "part": "Lưu ý",
@@ -145,7 +147,8 @@
         ],
         "answer": 0,
         "explain": "Câu gián tiếp: chủ ngữ trước động từ, dấu chấm."
-      }
+      },
+      "easy": "Câu gián tiếp là một câu kể, không còn là câu hỏi nữa, nên kết thúc bằng dấu chấm."
     }
   ],
   "mistakes": [
@@ -340,5 +343,32 @@
       ],
       "explain": "Asked + if + could."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Kể lại câu hỏi: **asked + if/whether** (câu có/không) hoặc **asked + từ để hỏi**, sau đó là **chủ ngữ + động từ** như câu kể.",
+      "Không dùng do/did, không đảo động từ, cuối câu là dấu chấm."
+    ],
+    "faq": [
+      {
+        "q": "She asked me where did I live sai ở đâu?",
+        "a": "Bỏ *did* và để *I* đứng trước động từ: *She asked me where I lived.*"
+      },
+      {
+        "q": "if và whether khác nhau không?",
+        "a": "Gần như cùng nghĩa. *if* hay dùng khi nói; *whether* trang trọng hơn và hay đi với *or not*: *whether or not I was coming*."
+      },
+      {
+        "q": "Dùng từ nào ngoài asked?",
+        "a": "Có thể dùng *wanted to know* hoặc *wondered*: *He wanted to know what time it was.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Reported speech: questions",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

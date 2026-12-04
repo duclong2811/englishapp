@@ -39,7 +39,7 @@
     {
       "part": "Mức chắc chắn",
       "heading": "Must, might, can't + V",
-      "rule": "Đoán về hiện tại: **must** = chắc chắn đúng; **might / may / could** = có thể; **can't** = chắc chắn không.",
+      "rule": "Đoán về hiện tại bằng {{khuyet-thieu|động từ khuyết thiếu}}: **must** = chắc chắn đúng; **might / may / could** = có thể; **can't** = chắc chắn không.",
       "body": [
         "Đây không phải *must* = phải (nghĩa vụ) bạn học ở A2. Ở đây **must** là *chắc hẳn*, dựa trên **dấu hiệu** mình thấy.",
         "Đối nghĩa của must (chắc chắn) là **can't**, không phải *mustn't*. *Mustn't* nghĩa là *cấm*."
@@ -94,7 +94,8 @@
         ],
         "answer": 0,
         "explain": "Không chắc → might."
-      }
+      },
+      "easy": "Nhìn dấu hiệu rồi đoán. Gần như chắc đúng: *must*. Chưa biết, có thể: *might*. Gần như chắc sai: *can't*. Sau ba từ này luôn là động từ gốc."
     },
     {
       "part": "Đang diễn ra",
@@ -121,7 +122,8 @@
         ],
         "answer": 0,
         "explain": "Nghe thấy tiếng đàn → chắc chắn → must."
-      }
+      },
+      "easy": "Đoán việc **đang** diễn ra thì thêm *be* + V-ing: *The lights are on. They must be watching TV.*"
     },
     {
       "part": "So sánh",
@@ -148,7 +150,8 @@
         ],
         "answer": 0,
         "explain": "Đoán chắc chắn không đúng → can't."
-      }
+      },
+      "easy": "*can't be* là đoán: «không thể là thế». *mustn't* là cấm: «không được làm». Đoán ai đó không ở nhà thì nói *He can't be at home*."
     }
   ],
   "mistakes": [
@@ -342,5 +345,32 @@
       ],
       "explain": "Might / may / could + be."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Đoán điều đúng hay không ở hiện tại: **must** (chắc là có), **might / may / could** (có thể), **can't** (chắc là không) + **V gốc**.",
+      "Đoán việc đang diễn ra: **must / might / can't + be + V-ing**."
+    ],
+    "faq": [
+      {
+        "q": "Sao không nói He mustn't be at home khi đoán?",
+        "a": "*mustn't* nghĩa là cấm, không dùng để đoán. Đoán ngược của *must* là *can't*: *He can't be at home.*"
+      },
+      {
+        "q": "might, may, could khác nhau thế nào khi đoán?",
+        "a": "Nghĩa gần như giống nhau. *may* trang trọng hơn một chút; *might* hay gặp nhất khi nói."
+      },
+      {
+        "q": "She must to be tired sai vì sao?",
+        "a": "Sau *must* không có *to*: *She must be tired.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Modals: deductions about the present",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-present"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

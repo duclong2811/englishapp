@@ -52,6 +52,7 @@
     "trang-tu-tan-suat": { "term": "trạng từ tần suất", "short": "Từ cho biết một việc xảy ra thường xuyên đến đâu. Ví dụ *I often walk* là «Mình thường đi bộ»." },
     "menh-lenh": { "term": "câu mệnh lệnh", "short": "Câu dùng để chỉ dẫn hoặc bảo ai làm gì. Ví dụ *Open your book* là «Mở sách ra»." },
     "qua-khu-hoan-thanh": {"term": "quá khứ hoàn thành", "short": "Dạng *had* + dạng thứ ba của động từ, nói việc đã xảy ra **trước** một việc khác trong quá khứ. Ví dụ *The train had left when I arrived* là «Tàu đã đi trước khi mình tới»."},
-    "trang-thai": {"term": "động từ chỉ trạng thái", "short": "Động từ nói điều đang có hoặc đang đúng, không phải một hành động: *be*, *have* (có), *know*, *like*, *live*. Ví dụ *I know him*."}
+    "trang-thai": {"term": "động từ chỉ trạng thái", "short": "Động từ nói điều đang có hoặc đang đúng, không phải một hành động: *be*, *have* (có), *know*, *like*, *live*. Ví dụ *I know him*."},
+    "gian-tiep": {"term": "câu gián tiếp", "short": "Cách kể lại lời người khác bằng lời của mình, không dùng ngoặc kép. *\"I'm tired,\" Lan said* thành *Lan said she was tired*."}
   }
 }
