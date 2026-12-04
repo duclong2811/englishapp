@@ -1,7 +1,7 @@
 {
   "id": "gerund-vs-infinitive",
   "category": "grammar",
-  "title": "Sau động từ, chọn V-ing hay to V?",
+  "title": "Sau động từ, chọn -ing hay to + từ gốc?",
   "summary": "Học theo cụm động từ và nhận ra những trường hợp đổi dạng sẽ đổi nghĩa, như stop doing và stop to do.",
   "levels": [
     "B1",
@@ -10,9 +10,9 @@
   "minutes": 4,
   "sections": [
     {
-      "heading": "Học cả động từ và dạng theo sau",
+      "heading": "Học theo cặp từ",
       "body": [
-        "Sau những động từ như **enjoy** và **finish**, thường dùng **V-ing**. Sau **decide** và **hope**, thường dùng **to + động từ gốc**. Hãy học từng cụm thay vì đoán dạng chỉ từ bản dịch tiếng Việt."
+        "Nhìn {{dong-tu}} đứng trước: *enjoy/finish* đi với {{v-ing}}, còn *decide/hope* đi với {{to-v}}. Hãy học theo cặp thay vì chọn theo bản dịch."
       ],
       "examples": [
         {
@@ -23,12 +23,13 @@
           "en": "We decided to take the bus.",
           "vi": "Chúng tôi quyết định đi xe buýt."
         }
-      ]
+      ],
+      "easy": "Khi kể mình thích vẽ, nói *I enjoy drawing*. Khi báo đã quyết định vẽ, nói *I decided to draw*."
     },
     {
       "heading": "Có lúc dùng được cả hai dạng",
       "body": [
-        "Sau **start**, bạn thường có thể dùng cả *V-ing* lẫn *to V* với nghĩa bắt đầu. Việc một động từ chấp nhận hai dạng không có nghĩa là động từ khác cũng vậy."
+        "Sau *start*, hai dạng thường đều dùng được với nghĩa bắt đầu. Các từ khác có thể có mẫu riêng."
       ],
       "examples": [
         {
@@ -39,12 +40,14 @@
           "en": "It started to rain.",
           "vi": "Trời bắt đầu mưa."
         }
-      ]
+      ],
+      "easy": "Trời bắt đầu mưa khi bạn đang ở sân. Bạn có thể kể *It started raining* hoặc *It started to rain*."
     },
     {
       "heading": "Nâng cao (B2) — đổi dạng sau stop và remember",
       "body": [
-        "**Stop + V-ing** nói bạn ngừng chính việc đó. Với **stop + to V**, bạn dừng một việc khác để làm việc mới. **Remember + V-ing** nói nhớ lại việc đã làm, còn **remember + to V** nói nhớ việc cần làm."
+        "Với *stop + -ing*, bạn ngừng chính việc đó. Với *stop + to V*, bạn ngừng việc đang làm để làm việc khác.",
+        "*Remember + -ing* chỉ việc bạn nhớ lại. *Remember + to V* chỉ việc bạn cần nhớ thực hiện."
       ],
       "examples": [
         {
@@ -64,7 +67,29 @@
           "vi": "Nhớ khóa cửa nhé."
         }
       ],
-      "tip": "Khi thấy *stop*, thử hỏi «dừng việc gì?» hay «dừng lại để làm gì?»."
+      "tip": "Sau *stop*, hỏi mình «thôi làm việc gì?» hay «dừng lại để làm việc gì?» rồi chọn dạng.",
+      "easy": "Đang đi bộ, bạn dừng chân để nói chuyện: *I stopped to talk*. Muốn kể mình thôi nói, dùng *I stopped talking*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Khi nhớ lại, việc khóa cửa đã xảy ra. Khi nghe lời nhắc, việc khóa cửa còn ở phía sau.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.65,
+            "label": "đã khóa cửa"
+          },
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "nhớ lại hoặc nghe nhắc"
+          },
+          {
+            "kind": "point",
+            "from": 0.65,
+            "label": "khóa sau lời nhắc"
+          }
+        ]
+      }
     }
   ],
   "quiz": [
@@ -111,5 +136,36 @@
   ],
   "related": [
     "verb-ing-to"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Học theo cụm: **enjoy/finish + -ing**, như *I enjoy drawing*, còn **decide/hope + to + từ gốc**, như *We decided to walk*.",
+      "Có từ cho phép cả hai dạng, như *start*. Sau *stop* và *remember*, đổi dạng có thể đổi nghĩa."
+    ],
+    "faq": [
+      {
+        "q": "Viết enjoy to draw có được không?",
+        "a": "Khi nói thích làm gì, dùng *enjoy drawing*. Học cả cụm *enjoy + -ing*."
+      },
+      {
+        "q": "Start reading và start to read có khác nhau không?",
+        "a": "Trong *I started reading* và *I started to read*, cả hai đều nói mình bắt đầu đọc."
+      },
+      {
+        "q": "Làm sao nói «nhớ gửi tin nhắn nhé»?",
+        "a": "Nói *Remember to send the message*. Bạn đang nhắc việc cần làm."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Verbs followed by -ing or infinitive",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/verbs-followed-ing-or-infinitive"
+      },
+      {
+        "title": "British Council LearnEnglish – Verbs followed by -ing or infinitive to change meaning",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/verbs-followed-ing-or-infinitive-change-meaning"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

@@ -1,7 +1,7 @@
 {
   "id": "if-types-compared",
   "category": "grammar",
-  "title": "Chọn câu điều kiện theo điều bạn muốn nói",
+  "title": "Câu điều kiện loại 0, 1, 2 và 3 dùng khi nào?",
   "summary": "Phân biệt điều thường đúng, khả năng tương lai, giả định hiện tại và tình huống trái với quá khứ.",
   "levels": [
     "B1",
@@ -12,7 +12,7 @@
     {
       "heading": "Điều thường đúng hay khả năng sắp tới?",
       "body": [
-        "Với **loại 0**, một mẫu thường gặp là *if* + hiện tại đơn và kết quả cũng ở hiện tại đơn. Với **loại 1**, một mẫu thường gặp là *if* + hiện tại đơn và kết quả dùng *will* + động từ gốc."
+        "{{dieu-kien|Câu có if}} nối điều kiện với kết quả. Loại 0 thường dùng {{hien-tai-don}} ở cả hai phần. Loại 1 thường dùng hiện tại đơn sau *if* và *will* + {{v1|từ gốc}} ở phần kết quả."
       ],
       "examples": [
         {
@@ -24,37 +24,40 @@
           "en": "If it rains tomorrow, we'll stay home.",
           "vi": "Nếu ngày mai trời mưa, chúng tôi sẽ ở nhà."
         }
-      ]
+      ],
+      "easy": "Kể điều thường xảy ra thì nghĩ đến lần nào cũng vậy. Nếu đang tính riêng cho buổi đi chơi ngày mai, nói *If it rains tomorrow, we’ll stay home*."
     },
     {
       "heading": "Giả sử hiện tại hoặc tương lai khác đi",
       "body": [
-        "Với **loại 2**, thường dùng *if* + quá khứ đơn và *would* + động từ gốc. Dạng quá khứ ở đây giúp đặt tình huống vào giả định, chẳng hạn tưởng tượng mình có thứ hiện chưa có."
+        "Loại 2 thường dùng {{qua-khu-don}} sau *if* và *would* + từ gốc ở phần kết quả. Dạng *had* tạo tình huống giả định ở hiện tại hoặc tương lai."
       ],
       "examples": [
         {
-          "en": "If I had a bike, I would ride to work.",
-          "vi": "Nếu có xe đạp, tôi sẽ đạp xe đi làm.",
-          "note": "Người nói đang hình dung một tình huống khác với hiện tại."
+          "en": "If I had a bike, I would ride to school.",
+          "vi": "Nếu có xe đạp, mình sẽ đạp xe đi học.",
+          "note": "Bạn đang tưởng tượng mình có xe."
         }
-      ]
+      ],
+      "easy": "Chưa có xe đạp nhưng bạn thử tưởng tượng mình đạp xe đi học: *If I had a bike, I would ride to school*."
     },
     {
       "heading": "Đổi một việc đã qua trong tưởng tượng",
       "body": [
-        "Với **loại 3**, một mẫu thường gặp là *if* + *had* + dạng quá khứ phân từ, rồi *would have* + dạng quá khứ phân từ. Bạn dùng mẫu này để hình dung kết quả khác trong quá khứ."
+        "Loại 3 thường dùng *if + had* + {{qua-khu-phan-tu}}, rồi *would have* + quá khứ phân từ. Cả điều kiện lẫn kết quả được hình dung ở quá khứ."
       ],
       "examples": [
         {
           "en": "If we had left earlier, we would have caught the bus.",
           "vi": "Nếu đi sớm hơn, chúng ta đã kịp xe buýt."
         }
-      ]
+      ],
+      "easy": "Bạn đã lỡ xe buýt và chỉ có thể tưởng tượng lại: *If we had left earlier, we would have caught the bus*."
     },
     {
       "heading": "Nâng cao (B2) — điều kiện quá khứ, kết quả hiện tại",
       "body": [
-        "Hai vế có thể nói về hai thời điểm khác nhau. Xác định riêng **lúc có điều kiện** và **lúc có kết quả** rồi chọn dạng cho mỗi vế."
+        "Xác định riêng lúc có điều kiện và lúc có kết quả. Trong ví dụ, điều kiện nằm ở quá khứ, còn kết quả giả định nằm ở hiện tại."
       ],
       "examples": [
         {
@@ -62,7 +65,24 @@
           "vi": "Nếu trước đây tôi để dành nhiều tiền hơn, giờ tôi đã có thể mua xe đạp."
         }
       ],
-      "tip": "Tìm các dấu hiệu như *earlier* (sớm hơn) và *now* (bây giờ) để xác định thời điểm của từng vế."
+      "tip": "Khoanh từ chỉ lúc như *earlier* hoặc *now* rồi hỏi riêng «điều kiện lúc nào?» và «kết quả lúc nào?».",
+      "easy": "Tiền lẽ ra để dành từ trước, còn chiếc xe đạp thì muốn mua bây giờ: *If I had saved more, I could buy a bike now*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Việc để dành tiền được hình dung ở quá khứ, còn khả năng mua xe là ở hiện tại.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.7,
+            "label": "trước đây: để dành tiền"
+          },
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "bây giờ: có thể mua xe"
+          }
+        ]
+      }
     }
   ],
   "quiz": [
@@ -87,11 +107,11 @@
       "explain": "Câu dùng hiện tại đơn trong vế if và will cho kết quả tương lai."
     },
     {
-      "prompt": "Người nói hiện không có xe đạp và đang hình dung việc đi làm, nên chọn câu nào?",
+      "prompt": "Người nói hiện không có xe đạp và đang hình dung việc đi học, nên chọn câu nào?",
       "options": [
-        "If I have a bike, I will ride to work tomorrow.",
-        "If I had bought a bike, I would have ridden to work yesterday.",
-        "If I had a bike, I would ride to work."
+        "If I have a bike, I will ride to school tomorrow.",
+        "If I had bought a bike, I would have ridden to school yesterday.",
+        "If I had a bike, I would ride to school."
       ],
       "answer": 2,
       "explain": "Had và would ride đặt điều kiện và kết quả vào tình huống giả định ở hiện tại."
@@ -113,5 +133,36 @@
     "second-conditional",
     "third-conditional",
     "mixed-conditionals"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Loại 0** nói điều thường đúng: *If I skip lunch, I get hungry*. **Loại 1** nói một khả năng thực tế sắp tới: *If it rains, I’ll stay home*.",
+      "**Loại 2** hình dung hiện tại hay tương lai khác đi: *If I had a bike, I would ride to school*. **Loại 3** hình dung việc đã qua khác đi: *If I had left earlier, I would have caught the bus*."
+    ],
+    "faq": [
+      {
+        "q": "Có cần đặt if ở đầu câu không?",
+        "a": "Không. *We’ll stay home if it rains* giữ cùng ý với *If it rains, we’ll stay home*."
+      },
+      {
+        "q": "If I had a bike có phải là đang kể từng có xe không?",
+        "a": "Trong *If I had a bike, I would ride to school*, người nói đang tưởng tượng mình có xe. *Had* ở đây không kể lại chuyện đã qua."
+      },
+      {
+        "q": "Vì sao có now mà vẫn thấy if I had saved?",
+        "a": "Trong *If I had saved more, I could buy it now*, việc để dành tiền thuộc quá khứ. Việc mua là kết quả tưởng tượng ở hiện tại."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Conditionals: zero, first and second",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second"
+      },
+      {
+        "title": "British Council LearnEnglish – Conditionals: third and mixed",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

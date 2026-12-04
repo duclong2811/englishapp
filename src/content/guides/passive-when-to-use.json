@@ -12,7 +12,7 @@
     {
       "heading": "Chọn điều bạn muốn đưa lên đầu câu",
       "body": [
-        "Câu **chủ động** thường đặt người hoặc vật thực hiện hành động làm chủ ngữ. Câu **bị động** có thể đưa đối tượng nhận hành động lên đầu câu, chẳng hạn khi bạn đang nói về đồ vật đó hoặc chưa biết ai đã làm."
+        "Trong {{chu-dong|câu chủ động}}, người làm thường đứng trước. Với {{bi-dong|câu bị động}}, đưa thứ chịu tác động lên làm {{chu-ngu}}."
       ],
       "examples": [
         {
@@ -23,12 +23,13 @@
           "en": "The window was broken last night.",
           "vi": "Cửa sổ bị vỡ đêm qua."
         }
-      ]
+      ],
+      "easy": "Bạn muốn cả nhà chú ý đến cái cửa sổ vừa vỡ, nên nhắc cửa sổ trước: *The window was broken*."
     },
     {
       "heading": "Đổi dạng be để giữ đúng thời điểm",
       "body": [
-        "Mẫu cơ bản của câu bị động là **be + dạng quá khứ phân từ**. Dạng của **be** cho biết thì và hòa hợp với chủ ngữ. Với động từ khuyết thiếu, dùng dạng như **can be + dạng quá khứ phân từ**."
+        "Ghép {{to-be|be}} với {{qua-khu-phan-tu|dạng từ như locked hoặc opened}}. Đổi *be* theo người, vật và {{thi|thời điểm}} trong câu. Sau {{khuyet-thieu|từ như can}}, dùng *be* nguyên dạng: *can be opened*."
       ],
       "examples": [
         {
@@ -43,12 +44,30 @@
           "en": "The door can be opened from inside.",
           "vi": "Cửa có thể được mở từ bên trong."
         }
-      ]
+      ],
+      "easy": "Khi kể lịch khóa cổng mỗi tối, dùng *are locked*. Khi kể riêng chuyện tối qua, dùng *were locked*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Hai hàng phân biệt một lần hôm qua với lịch khóa cổng mỗi tối.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.7,
+            "label": "hôm qua: were locked"
+          },
+          {
+            "kind": "repeat",
+            "from": -0.95,
+            "to": 0.8,
+            "label": "mỗi tối: are locked"
+          }
+        ]
+      }
     },
     {
       "heading": "Nâng cao (B2) — khi nào nêu người làm?",
       "body": [
-        "Dùng **by** khi người thực hiện là thông tin đáng nêu. Nếu câu vốn nhằm kể ai làm gì và người ấy là trọng tâm, chủ động thường gọn hơn. Không cần đưa một cụm như *by someone* vào câu chỉ để lấp chỗ."
+        "Dùng *by* khi người làm là thông tin đáng nêu. Nếu điều chính là kể chị mình đã làm gì, viết *My sister painted three pictures*."
       ],
       "examples": [
         {
@@ -60,7 +79,8 @@
           "vi": "Tuần trước chị tôi vẽ ba bức tranh."
         }
       ],
-      "tip": "Khi đọc lại, xem chủ ngữ có đúng là người hoặc vật bạn muốn người nghe chú ý trước không."
+      "tip": "Đọc phần đầu câu. Nếu muốn người nghe chú ý vào chiếc cửa, đặt *the door* ở đầu và chọn dạng *be* thích hợp.",
+      "easy": "Bạn đang ngắm tranh rồi mới muốn nói ai vẽ: *The picture was painted by my sister*."
     }
   ],
   "quiz": [
@@ -108,5 +128,32 @@
   "related": [
     "passive-basics",
     "passive-more"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **be + dạng như broken, made, opened** khi muốn nói trước về thứ chịu tác động: *The window was broken last night*.",
+      "Đổi dạng **be** để giữ đúng thời điểm. Chỉ thêm **by + người làm** khi thông tin đó đáng nêu: *The card was made by Lan*."
+    ],
+    "faq": [
+      {
+        "q": "Không biết ai làm vỡ thì câu có đủ ý không?",
+        "a": "Có. *The glass was broken* nói cái cốc bị vỡ. Bạn có thể dừng ở đó nếu không biết ai làm."
+      },
+      {
+        "q": "Có phải lúc nào cũng dịch là «bị» không?",
+        "a": "Không. *The books were given to our class* tự nhiên hơn khi dịch «Lớp mình được tặng sách»."
+      },
+      {
+        "q": "Sau can có bỏ be được không?",
+        "a": "Trong mẫu này, giữ *be*: *The window can be opened*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Passives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
