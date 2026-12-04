@@ -34,4 +34,6 @@ When asked to build the study streak, reminders, push notifications or the "Lư�
 
 When asked to add sign-in with Google, follow `docs/google-login-brief.md` exactly.
 
+When asked to write Tra câu phrases ("Tra câu", `/cau`), follow `docs/phrases-brief.md` exactly: one batch of 100 phrases per file in `src/content/phrases/vi/`, registered in `src/content/phrases/vi/index.ts`; keep `npm test` green, work on your own branch and open a pull request into `ccr-2f80a8be-hdts76`.
+
 When asked to upgrade lessons or guides to the textbook-page standard, follow `docs/page-standard.md` exactly (with the grammar or guide brief for everything else).

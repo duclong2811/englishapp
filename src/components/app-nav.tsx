@@ -95,6 +95,18 @@ export const NAV_ITEMS: NavItem[] = [
       </svg>
     ),
   },
+  {
+    href: "/cau",
+    label: "Tra câu",
+    sidebarOnly: true,
+    icon: (
+      <svg {...iconProps}>
+        <path d="M4 5h11a2 2 0 0 1 2 2v4M4 5v10l3-2h4" />
+        <circle cx="16.5" cy="16.5" r="3.5" />
+        <path d="M19 19l2.5 2.5" />
+      </svg>
+    ),
+  },
 ];
 
 /** Korean is being built: only its overview page exists so far. */

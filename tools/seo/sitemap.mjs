@@ -13,7 +13,7 @@ const files = async (dir, pattern) => (await readdir(new URL(dir, root))).filter
 /** Paths of the public pages, most important first. */
 export async function sitemapPaths() {
   const paths = [
-    "/", "/lessons", "/vocabulary", "/foundation", "/guides", "/speaking", "/tests", "/flashcards",
+    "/", "/lessons", "/vocabulary", "/foundation", "/guides", "/cau", "/speaking", "/tests", "/flashcards",
     "/ko", "/ko/hangul", "/ko/grammar", "/ko/vocabulary", "/ko/vocabulary/a", "/privacy", "/terms",
   ];
 
@@ -24,6 +24,15 @@ export async function sitemapPaths() {
   }
 
   for (const f of await files("src/content/guides/", /\.json$/)) paths.push(`/guides/${(await json(`src/content/guides/${f}`)).id}`);
+
+  const topics = new Set();
+  for (const f of await files("src/content/phrases/vi/", /^batch-\d+\.json$/)) {
+    for (const p of (await json(`src/content/phrases/vi/${f}`)).phrases) {
+      topics.add(p.topic);
+      paths.push(`/cau/${p.id}`);
+    }
+  }
+  for (const t of topics) paths.push(`/cau/chu-de/${t}`);
 
   for (const f of await files("src/content/speaking/lessons/", /\.json$/)) paths.push(`/speaking/${(await json(`src/content/speaking/lessons/${f}`)).topic}`);
 

@@ -1,0 +1,1482 @@
+{
+  "batch": 1,
+  "phrases": [
+    {
+      "id": "dao-nay-ban-the-nao",
+      "vi": "Dạo này bạn thế nào?",
+      "en": "How have you been?",
+      "alts": [
+        {
+          "en": "How's it going?",
+          "note": "thân mật, gặp thường xuyên"
+        },
+        {
+          "en": "What have you been up to?",
+          "note": "hỏi dạo này bận làm gì"
+        }
+      ],
+      "note": "Dùng khi lâu rồi mới gặp lại. Gặp hằng ngày thì chỉ cần *How are you?* hoặc *How's it going?*",
+      "reply": {
+        "en": "Pretty good, thanks. And you?",
+        "vi": "Cũng ổn, cảm ơn. Còn bạn?"
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings",
+      "also": [
+        "Dạo này sao rồi",
+        "Lâu rồi không gặp, khỏe không"
+      ],
+      "lesson": "present-perfect-experience"
+    },
+    {
+      "id": "lau-lam-roi-khong-gap",
+      "vi": "Lâu lắm rồi không gặp",
+      "en": "It's been ages!",
+      "alts": [
+        {
+          "en": "Long time no see!",
+          "note": "rất thân mật"
+        },
+        {
+          "en": "It's been a long time.",
+          "note": "trung tính"
+        }
+      ],
+      "note": "Câu reo lên khi gặp lại người quen sau thời gian dài. *Long time no see* cũng phổ biến nhưng thân mật hơn.",
+      "reply": {
+        "en": "I know! How are you?",
+        "vi": "Đúng thế! Bạn khỏe không?"
+      },
+      "register": "informal",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "rat-vui-duoc-gap-ban",
+      "vi": "Rất vui được gặp bạn",
+      "en": "Nice to meet you.",
+      "alts": [
+        {
+          "en": "Pleased to meet you.",
+          "note": "lịch sự hơn một chút"
+        },
+        {
+          "en": "It's a pleasure to meet you.",
+          "note": "trang trọng"
+        }
+      ],
+      "note": "Chỉ dùng lần **đầu tiên** gặp ai. Gặp lại người quen thì nói *Nice to see you*.",
+      "reply": {
+        "en": "Nice to meet you too.",
+        "vi": "Mình cũng rất vui được gặp bạn."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "rat-vui-duoc-gap-lai-ban",
+      "vi": "Rất vui được gặp lại bạn",
+      "en": "Nice to see you again.",
+      "alts": [
+        {
+          "en": "Good to see you!",
+          "note": "thân mật, hay dùng khi chào"
+        }
+      ],
+      "note": "Dùng *see* cho người đã quen. *Nice to meet you again* nghe như bạn quên mất là đã gặp họ rồi.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "ban-ten-la-gi",
+      "vi": "Bạn tên là gì?",
+      "en": "What's your name?",
+      "alts": [
+        {
+          "en": "Sorry, I didn't catch your name.",
+          "note": "khi quên hoặc nghe không rõ tên"
+        },
+        {
+          "en": "I'm Lan, by the way.",
+          "note": "tự giới thiệu để người kia nói tên mình"
+        }
+      ],
+      "note": "Hỏi thẳng như vậy hợp với trẻ em hoặc khi đang điền giấy tờ. Với người lớn mới gặp, tự giới thiệu trước rồi hỏi lại sẽ tự nhiên hơn.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings",
+      "also": [
+        "Tên bạn là gì"
+      ]
+    },
+    {
+      "id": "toi-xin-tu-gioi-thieu",
+      "vi": "Tôi xin tự giới thiệu",
+      "en": "Let me introduce myself.",
+      "alts": [
+        {
+          "en": "Hi, I'm Minh.",
+          "note": "thường ngày"
+        },
+        {
+          "en": "Allow me to introduce myself.",
+          "note": "rất trang trọng"
+        }
+      ],
+      "note": "Dùng trước một nhóm người hoặc trong buổi họp. Gặp một người thì chỉ cần *Hi, I'm Minh.*",
+      "register": "formal",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "ban-tu-dau-den",
+      "vi": "Bạn từ đâu đến?",
+      "en": "Where are you from?",
+      "note": "Hỏi quê hoặc quốc tịch. Muốn hỏi đang sống ở đâu thì dùng *Where do you live?*",
+      "reply": {
+        "en": "I'm from Vietnam, from Da Nang.",
+        "vi": "Mình đến từ Việt Nam, ở Đà Nẵng."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings",
+      "also": [
+        "Bạn là người nước nào",
+        "Quê bạn ở đâu"
+      ],
+      "lesson": "question-words"
+    },
+    {
+      "id": "ban-lam-nghe-gi",
+      "vi": "Bạn làm nghề gì?",
+      "en": "What do you do?",
+      "alts": [
+        {
+          "en": "What do you do for a living?",
+          "note": "rõ nghĩa hơn"
+        },
+        {
+          "en": "What line of work are you in?",
+          "note": "lịch sự, hay dùng trong công việc"
+        }
+      ],
+      "note": "Câu hỏi về nghề rất phổ biến khi làm quen. Tránh dịch từng chữ thành *What is your job?*, nghe hơi cứng.",
+      "reply": {
+        "en": "I'm a nurse. How about you?",
+        "vi": "Mình là y tá. Còn bạn?"
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings",
+      "also": [
+        "Bạn làm công việc gì"
+      ],
+      "lesson": "present-simple-questions"
+    },
+    {
+      "id": "chao-buoi-sang",
+      "vi": "Chào buổi sáng",
+      "en": "Good morning.",
+      "alts": [
+        {
+          "en": "Morning!",
+          "note": "thân mật"
+        }
+      ],
+      "note": "Dùng đến khoảng 12 giờ trưa. Khi gặp bạn bè có thể chỉ nói *Morning!*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "chuc-ngu-ngon",
+      "vi": "Chúc ngủ ngon",
+      "en": "Good night.",
+      "alts": [
+        {
+          "en": "Sleep well.",
+          "note": "thân mật, với người nhà"
+        },
+        {
+          "en": "Sweet dreams.",
+          "note": "với trẻ em, người yêu"
+        }
+      ],
+      "note": "Chỉ dùng khi chia tay buổi tối hoặc đi ngủ, không dùng để chào khi gặp nhau.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "hen-gap-lai",
+      "vi": "Hẹn gặp lại",
+      "en": "See you later.",
+      "alts": [
+        {
+          "en": "See you!",
+          "note": "thân mật"
+        },
+        {
+          "en": "See you soon.",
+          "note": "sắp gặp lại"
+        },
+        {
+          "en": "Take care.",
+          "note": "chào kèm lời chúc giữ gìn sức khỏe"
+        }
+      ],
+      "note": "*See you later* dùng được cả khi không hẹn giờ gặp lại cụ thể. Có ngày hẹn rồi thì nói *See you on Friday.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings",
+      "also": [
+        "Gặp lại sau nhé",
+        "Bye nhé"
+      ]
+    },
+    {
+      "id": "toi-phai-di-day",
+      "vi": "Tôi phải đi đây",
+      "en": "I'd better get going.",
+      "alts": [
+        {
+          "en": "I have to go now.",
+          "note": "thẳng hơn"
+        },
+        {
+          "en": "I'm off.",
+          "note": "rất thân mật"
+        }
+      ],
+      "note": "Cách báo mình sắp đi một cách lịch sự, không đột ngột. Người nghe hiểu ngay là cuộc trò chuyện sắp kết thúc.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings",
+      "also": [
+        "Mình đi trước nhé",
+        "Tôi phải về đây"
+      ]
+    },
+    {
+      "id": "cho-toi-gui-loi-hoi-tham-gia-dinh-ban",
+      "vi": "Cho tôi gửi lời hỏi thăm gia đình bạn",
+      "en": "Say hi to your family for me.",
+      "alts": [
+        {
+          "en": "Give my regards to your parents.",
+          "note": "trang trọng, với người lớn"
+        }
+      ],
+      "note": "Câu chào kèm theo lúc chia tay. Trang trọng hơn thì *Please give my regards to your family.*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "ban-bao-nhieu-tuoi",
+      "vi": "Bạn bao nhiêu tuổi?",
+      "en": "How old are you?",
+      "alts": [
+        {
+          "en": "Do you mind if I ask how old you are?",
+          "note": "khi thật sự cần biết"
+        }
+      ],
+      "note": "Hỏi tuổi người lớn mới quen là bất lịch sự trong văn hóa Anh, Mỹ. Chỉ hỏi trẻ em hoặc khi thật cần.",
+      "reply": {
+        "en": "I'm twenty-five.",
+        "vi": "Mình 25 tuổi."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings",
+      "lesson": "be-present"
+    },
+    {
+      "id": "ban-co-khoe-khong",
+      "vi": "Bạn có khỏe không?",
+      "en": "How are you?",
+      "alts": [
+        {
+          "en": "How are you doing?",
+          "note": "tự nhiên, kiểu Mỹ"
+        },
+        {
+          "en": "You alright?",
+          "note": "rất thân mật, kiểu Anh"
+        }
+      ],
+      "note": "Thường chỉ là câu chào. Người nghe trả lời ngắn rồi hỏi lại, không kể chi tiết sức khỏe.",
+      "reply": {
+        "en": "Fine, thanks. And you?",
+        "vi": "Khỏe, cảm ơn. Còn bạn?"
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "minh-cung-binh-thuong",
+      "vi": "Mình cũng bình thường",
+      "en": "Not bad.",
+      "alts": [
+        {
+          "en": "Can't complain.",
+          "note": "ổn, không có gì phải phàn nàn"
+        },
+        {
+          "en": "So-so.",
+          "note": "bình thường, không vui lắm"
+        }
+      ],
+      "note": "Câu trả lời tự nhiên nhất cho *How are you?* khi mọi thứ ổn. *I'm fine, thank you, and you?* đúng nhưng nghe như học thuộc.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings",
+      "also": [
+        "Cũng ổn",
+        "Bình thường thôi"
+      ]
+    },
+    {
+      "id": "rat-vui-duoc-lam-quen",
+      "vi": "Rất vui được làm quen",
+      "en": "It was nice meeting you.",
+      "alts": [
+        {
+          "en": "It was great to meet you.",
+          "note": "nhiệt tình hơn"
+        }
+      ],
+      "note": "Nói lúc **chia tay** sau lần gặp đầu. Lúc mới gặp thì dùng *Nice to meet you.*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "ban-den-viet-nam-lau-chua",
+      "vi": "Bạn đến Việt Nam lâu chưa?",
+      "en": "How long have you been in Vietnam?",
+      "note": "Hỏi người nước ngoài đã ở đây bao lâu. Dùng hiện tại hoàn thành vì họ vẫn đang ở Việt Nam.",
+      "reply": {
+        "en": "About two years now.",
+        "vi": "Khoảng hai năm rồi."
+      },
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings",
+      "lesson": "present-perfect-for-since"
+    },
+    {
+      "id": "cam-on-ban-rat-nhieu",
+      "vi": "Cảm ơn bạn rất nhiều",
+      "en": "Thank you so much.",
+      "alts": [
+        {
+          "en": "Thanks a lot.",
+          "note": "thân mật"
+        },
+        {
+          "en": "I really appreciate it.",
+          "note": "nhấn mạnh sự biết ơn"
+        },
+        {
+          "en": "Cheers!",
+          "note": "rất thân mật, kiểu Anh"
+        }
+      ],
+      "note": "Mạnh hơn *Thanks* một chút, dùng được với mọi người.",
+      "reply": {
+        "en": "You're welcome.",
+        "vi": "Không có gì."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "khong-co-gi",
+      "vi": "Không có gì",
+      "en": "You're welcome.",
+      "alts": [
+        {
+          "en": "No problem.",
+          "note": "thân mật"
+        },
+        {
+          "en": "My pleasure.",
+          "note": "lịch sự, như nhân viên phục vụ"
+        },
+        {
+          "en": "Don't mention it.",
+          "note": "việc nhỏ thôi mà"
+        }
+      ],
+      "note": "Đáp lại lời cảm ơn. Với việc nhỏ, *No problem* hoặc *Sure* nghe tự nhiên hơn khi nói chuyện.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry",
+      "also": [
+        "Không có chi",
+        "Đừng khách sáo"
+      ]
+    },
+    {
+      "id": "cam-on-ban-da-giup-do",
+      "vi": "Cảm ơn bạn đã giúp đỡ",
+      "en": "Thanks for your help.",
+      "alts": [
+        {
+          "en": "Thanks for helping me out.",
+          "note": "thân mật"
+        },
+        {
+          "en": "I'm grateful for your help.",
+          "note": "trang trọng"
+        }
+      ],
+      "note": "Sau *for* là danh từ hoặc V-ing: *Thanks for helping me.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry",
+      "lesson": "verb-ing-to"
+    },
+    {
+      "id": "xin-loi-vi-den-muon",
+      "vi": "Xin lỗi vì đến muộn",
+      "en": "Sorry I'm late.",
+      "alts": [
+        {
+          "en": "Sorry for being late.",
+          "note": "cũng đúng"
+        },
+        {
+          "en": "I apologise for the delay.",
+          "note": "trang trọng, trong email"
+        }
+      ],
+      "note": "Câu xin lỗi ngắn tự nhiên nhất. Trong công việc nên thêm lý do ngắn gọn.",
+      "reply": {
+        "en": "No worries, we've just started.",
+        "vi": "Không sao, mọi người vừa mới bắt đầu thôi."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry",
+      "also": [
+        "Xin lỗi tôi đến trễ",
+        "Xin lỗi vì tới muộn"
+      ]
+    },
+    {
+      "id": "khong-sao-dau",
+      "vi": "Không sao đâu",
+      "en": "No worries.",
+      "alts": [
+        {
+          "en": "That's OK.",
+          "note": "trung tính"
+        },
+        {
+          "en": "It's fine, really.",
+          "note": "trấn an người kia"
+        },
+        {
+          "en": "Never mind.",
+          "note": "chuyện nhỏ, bỏ qua đi"
+        }
+      ],
+      "note": "Đáp lại khi ai đó xin lỗi hoặc cảm ơn. *That's OK* cũng dùng được mọi lúc.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "thanks-sorry",
+      "also": [
+        "Không có gì đâu",
+        "Không sao cả"
+      ]
+    },
+    {
+      "id": "xin-loi-toi-khong-co-y",
+      "vi": "Xin lỗi, tôi không cố ý",
+      "en": "Sorry, I didn't mean to.",
+      "alts": [
+        {
+          "en": "It was an accident.",
+          "note": "nhấn mạnh là vô tình"
+        }
+      ],
+      "note": "Dùng khi lỡ làm gì đó không hay. Có thể nói rõ hơn: *I didn't mean to hurt you.*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "cho-toi-xin-loi-cho-qua-mot-chut",
+      "vi": "Cho tôi xin lỗi, cho qua một chút",
+      "en": "Excuse me.",
+      "note": "*Excuse me* dùng **trước** khi làm phiền (xin đường, hỏi thăm). *Sorry* dùng **sau** khi đã lỡ va vào ai.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry",
+      "also": [
+        "Xin lỗi cho tôi đi qua",
+        "Làm ơn cho qua"
+      ]
+    },
+    {
+      "id": "toi-thanh-that-xin-loi",
+      "vi": "Tôi thành thật xin lỗi",
+      "en": "I'm really sorry.",
+      "alts": [
+        {
+          "en": "I sincerely apologise.",
+          "note": "rất trang trọng, văn viết"
+        },
+        {
+          "en": "I can't apologise enough.",
+          "note": "rất áy náy"
+        }
+      ],
+      "note": "Dùng khi lỗi lớn hơn chuyện nhỏ thường ngày. Trong thư, có thể viết *I sincerely apologise.*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "lam-phien-ban-qua",
+      "vi": "Làm phiền bạn quá",
+      "en": "Sorry to bother you.",
+      "alts": [
+        {
+          "en": "Sorry to trouble you.",
+          "note": "lịch sự hơn"
+        },
+        {
+          "en": "I hope I'm not disturbing you.",
+          "note": "trang trọng"
+        }
+      ],
+      "note": "Nói **trước** khi nhờ hoặc hỏi ai đang bận.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry",
+      "also": [
+        "Xin lỗi đã làm phiền"
+      ]
+    },
+    {
+      "id": "ban-tot-qua",
+      "vi": "Bạn tốt quá",
+      "en": "That's very kind of you.",
+      "alts": [
+        {
+          "en": "You're so kind.",
+          "note": "thân mật"
+        },
+        {
+          "en": "That's really thoughtful.",
+          "note": "khen người kia chu đáo"
+        }
+      ],
+      "note": "Đáp lại khi ai đó giúp hoặc tặng gì. Lịch sự mà vẫn ấm áp.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry",
+      "also": [
+        "Bạn thật tốt bụng"
+      ]
+    },
+    {
+      "id": "cam-on-truoc-nhe",
+      "vi": "Cảm ơn trước nhé",
+      "en": "Thanks in advance.",
+      "alts": [
+        {
+          "en": "I'd appreciate any help.",
+          "note": "nhẹ nhàng hơn"
+        }
+      ],
+      "note": "Hay dùng ở cuối email nhờ việc. Một số người thấy hơi ép, nên trong thư trang trọng có thể viết *I'd be grateful for your help.*",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "toi-xin-loi-vi-su-bat-tien-nay",
+      "vi": "Tôi xin lỗi vì sự bất tiện này",
+      "en": "Sorry for the inconvenience.",
+      "alts": [
+        {
+          "en": "We apologise for any inconvenience.",
+          "note": "thông báo chính thức"
+        }
+      ],
+      "note": "Câu quen thuộc khi một dịch vụ gặp trục trặc hoặc phải đổi lịch.",
+      "register": "formal",
+      "level": "B1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "loi-cua-toi",
+      "vi": "Lỗi của tôi",
+      "en": "My bad.",
+      "alts": [
+        {
+          "en": "That was my mistake.",
+          "note": "trung tính"
+        },
+        {
+          "en": "It's my fault.",
+          "note": "nhận trách nhiệm rõ ràng"
+        }
+      ],
+      "note": "Nhận lỗi nhỏ một cách thân mật, kiểu Mỹ. Trong công việc nên nói *That was my mistake.*",
+      "register": "informal",
+      "level": "A1",
+      "topic": "thanks-sorry",
+      "also": [
+        "Tại tôi",
+        "Do tôi cả"
+      ]
+    },
+    {
+      "id": "cam-on-da-moi",
+      "vi": "Cảm ơn đã mời",
+      "en": "Thanks for inviting me.",
+      "alts": [
+        {
+          "en": "Thanks for having me.",
+          "note": "nói khi đang ở nhà chủ hoặc lúc ra về"
+        }
+      ],
+      "note": "Nói khi đến dự hoặc khi trả lời lời mời. Nếu không đến được, thêm *but I'm afraid I can't make it.*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "bo-qua-cho-toi-nhe",
+      "vi": "Bỏ qua cho tôi nhé",
+      "en": "Please forgive me.",
+      "alts": [
+        {
+          "en": "Sorry about that.",
+          "note": "chuyện nhỏ"
+        },
+        {
+          "en": "I hope you can forgive me.",
+          "note": "chân thành"
+        }
+      ],
+      "note": "Nghe khá nặng, dùng với chuyện thật sự nghiêm trọng hoặc với người thân. Chuyện nhỏ thì *Sorry about that* là đủ.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry",
+      "also": [
+        "Tha lỗi cho tôi"
+      ]
+    },
+    {
+      "id": "cam-on-ban-da-cho",
+      "vi": "Cảm ơn bạn đã chờ",
+      "en": "Thanks for waiting.",
+      "alts": [
+        {
+          "en": "Thank you for your patience.",
+          "note": "trang trọng, dịch vụ khách hàng"
+        }
+      ],
+      "note": "Dùng thay cho *Sorry I'm late* khi muốn nói tích cực hơn.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "may-gio-roi",
+      "vi": "Mấy giờ rồi?",
+      "en": "What time is it?",
+      "alts": [
+        {
+          "en": "Do you have the time?",
+          "note": "lịch sự, hỏi người lạ"
+        },
+        {
+          "en": "What's the time?",
+          "note": "kiểu Anh"
+        }
+      ],
+      "note": "Hỏi người lạ thì mở đầu bằng *Excuse me, do you know what time it is?*",
+      "reply": {
+        "en": "It's half past seven.",
+        "vi": "Bảy rưỡi rồi."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "also": [
+        "Bây giờ là mấy giờ"
+      ]
+    },
+    {
+      "id": "toi-ve-roi-day",
+      "vi": "Tôi về rồi đây",
+      "en": "I'm home!",
+      "note": "Câu quen thuộc khi bước vào nhà. Người trong nhà hay đáp *Welcome back!* hoặc *Hi, how was your day?*",
+      "reply": {
+        "en": "Hi! How was your day?",
+        "vi": "Chào con! Hôm nay thế nào?"
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "also": [
+        "Con về rồi",
+        "Mình về rồi nè"
+      ]
+    },
+    {
+      "id": "hom-nay-cua-ban-the-nao",
+      "vi": "Hôm nay của bạn thế nào?",
+      "en": "How was your day?",
+      "alts": [
+        {
+          "en": "How did your day go?",
+          "note": "cũng tự nhiên"
+        }
+      ],
+      "note": "Câu hỏi thăm buổi tối trong gia đình, giữa vợ chồng, bạn cùng nhà.",
+      "reply": {
+        "en": "Pretty busy, but OK.",
+        "vi": "Khá bận, nhưng ổn."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "was-were"
+    },
+    {
+      "id": "den-gio-di-ngu-roi",
+      "vi": "Đến giờ đi ngủ rồi",
+      "en": "It's time for bed.",
+      "alts": [
+        {
+          "en": "Time for bed!",
+          "note": "ngắn gọn"
+        },
+        {
+          "en": "It's bedtime.",
+          "note": "với trẻ em"
+        }
+      ],
+      "note": "Cha mẹ hay nói với con. Sau *time* có thể dùng *to + động từ*: *It's time to go to bed.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "tat-den-giup-toi-voi",
+      "vi": "Tắt đèn giúp tôi với",
+      "en": "Can you turn off the light?",
+      "alts": [
+        {
+          "en": "Could you switch off the light?",
+          "note": "lịch sự hơn, kiểu Anh"
+        }
+      ],
+      "note": "*turn off* cho đèn, quạt, tivi. Ngược lại là *turn on*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "also": [
+        "Tắt đèn đi"
+      ],
+      "lesson": "could-requests"
+    },
+    {
+      "id": "com-chin-chua",
+      "vi": "Cơm chín chưa?",
+      "en": "Is dinner ready?",
+      "note": "Người Anh, Mỹ nói theo bữa: *breakfast, lunch, dinner*. Không cần dịch từng chữ «cơm».",
+      "reply": {
+        "en": "Almost. Five more minutes.",
+        "vi": "Sắp rồi. Năm phút nữa."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "also": [
+        "Có cơm chưa",
+        "Ăn cơm được chưa"
+      ]
+    },
+    {
+      "id": "toi-dang-ban-mot-chut",
+      "vi": "Tôi đang bận một chút",
+      "en": "I'm a bit busy right now.",
+      "alts": [
+        {
+          "en": "I'm in the middle of something.",
+          "note": "đang dở tay việc gì"
+        }
+      ],
+      "note": "Từ chối nhẹ nhàng. Thêm *Can I call you back?* nếu đang nghe điện thoại.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "present-continuous"
+    },
+    {
+      "id": "nhanh-len-muon-roi",
+      "vi": "Nhanh lên, muộn rồi",
+      "en": "Hurry up, we're late!",
+      "alts": [
+        {
+          "en": "Come on, we'll be late!",
+          "note": "thân mật"
+        },
+        {
+          "en": "Get a move on!",
+          "note": "rất thân mật"
+        }
+      ],
+      "note": "Câu giục giã quen thuộc mỗi sáng. Nhẹ nhàng hơn: *We need to go now.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "also": [
+        "Nhanh lên kẻo muộn"
+      ]
+    },
+    {
+      "id": "toi-quen-mang-chia-khoa",
+      "vi": "Tôi quên mang chìa khóa",
+      "en": "I forgot my keys.",
+      "alts": [
+        {
+          "en": "I left my keys at home.",
+          "note": "nói rõ để quên ở đâu"
+        }
+      ],
+      "note": "Muốn nói để quên ở đâu thì dùng *leave*: *I left my keys at home.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "past-simple-irregular"
+    },
+    {
+      "id": "hom-nay-troi-nong-qua",
+      "vi": "Hôm nay trời nóng quá",
+      "en": "It's so hot today.",
+      "alts": [
+        {
+          "en": "It's boiling today!",
+          "note": "nóng như thiêu"
+        },
+        {
+          "en": "It's really humid.",
+          "note": "nóng ẩm"
+        }
+      ],
+      "note": "Nói về thời tiết để mở đầu câu chuyện rất phổ biến. Có thể hỏi thêm *Isn't it?* để người kia đáp lời.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "troi-sap-mua-roi",
+      "vi": "Trời sắp mưa rồi",
+      "en": "It looks like it's going to rain.",
+      "alts": [
+        {
+          "en": "It might rain later.",
+          "note": "chưa chắc"
+        }
+      ],
+      "note": "Dùng *going to* vì đã có dấu hiệu (mây đen).",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily",
+      "also": [
+        "Hình như sắp mưa"
+      ],
+      "lesson": "going-to"
+    },
+    {
+      "id": "de-toi-lam-cho",
+      "vi": "Để tôi làm cho",
+      "en": "Let me do it.",
+      "alts": [
+        {
+          "en": "I'll do it.",
+          "note": "quyết định ngay"
+        },
+        {
+          "en": "Leave it to me.",
+          "note": "cứ để tôi lo"
+        }
+      ],
+      "note": "Nói khi muốn nhận làm giúp. Với đồ nặng: *Let me help you with that.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "also": [
+        "Để mình làm",
+        "Để đó tôi làm"
+      ],
+      "lesson": "will-future"
+    },
+    {
+      "id": "can-than",
+      "vi": "Cẩn thận!",
+      "en": "Watch out!",
+      "alts": [
+        {
+          "en": "Be careful!",
+          "note": "dặn trước"
+        },
+        {
+          "en": "Mind your head!",
+          "note": "coi chừng đụng đầu, kiểu Anh"
+        }
+      ],
+      "note": "Cảnh báo nguy hiểm ngay lập tức. *Be careful* dùng để dặn trước.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "also": [
+        "Coi chừng",
+        "Cẩn thận đấy"
+      ]
+    },
+    {
+      "id": "toi-ra-ngoai-mot-lat",
+      "vi": "Tôi ra ngoài một lát",
+      "en": "I'm just popping out.",
+      "alts": [
+        {
+          "en": "I'm going out for a bit.",
+          "note": "trung tính"
+        },
+        {
+          "en": "I'll be right back.",
+          "note": "quay lại ngay"
+        }
+      ],
+      "note": "Báo đi ra ngoài một chút rồi về, kiểu Anh. Nói đơn giản hơn: *I'm going out for a bit.*",
+      "register": "informal",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "dung-quen-tat-bep",
+      "vi": "Đừng quên tắt bếp",
+      "en": "Don't forget to turn off the stove.",
+      "alts": [
+        {
+          "en": "Remember to turn off the stove.",
+          "note": "nhắc tích cực hơn"
+        }
+      ],
+      "note": "Sau *forget* dùng *to + động từ* cho việc **cần làm**.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily",
+      "lesson": "gerund-infinitive-meaning"
+    },
+    {
+      "id": "toi-buon-ngu-qua",
+      "vi": "Tôi buồn ngủ quá",
+      "en": "I'm so sleepy.",
+      "alts": [
+        {
+          "en": "I can barely keep my eyes open.",
+          "note": "buồn ngủ díp mắt"
+        }
+      ],
+      "note": "*sleepy* là buồn ngủ, *tired* là mệt. Mệt rã rời thì *I'm exhausted.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "also": [
+        "Buồn ngủ quá"
+      ]
+    },
+    {
+      "id": "hom-nay-la-thu-may",
+      "vi": "Hôm nay là thứ mấy?",
+      "en": "What day is it today?",
+      "note": "Hỏi ngày trong tháng thì dùng *What's the date today?*",
+      "reply": {
+        "en": "It's Thursday.",
+        "vi": "Thứ Năm."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "also": [
+        "Hôm nay thứ mấy"
+      ]
+    },
+    {
+      "id": "toi-dang-tren-duong-ve",
+      "vi": "Tôi đang trên đường về",
+      "en": "I'm on my way home.",
+      "alts": [
+        {
+          "en": "I'm heading home.",
+          "note": "cũng tự nhiên"
+        }
+      ],
+      "note": "Nhắn tin báo đang về. *on my way* = đang đi tới.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "also": [
+        "Đang về đây"
+      ]
+    },
+    {
+      "id": "cho-toi-xem-thuc-don",
+      "vi": "Cho tôi xem thực đơn",
+      "en": "Can I see the menu, please?",
+      "alts": [
+        {
+          "en": "Could we have the menu, please?",
+          "note": "lịch sự hơn"
+        }
+      ],
+      "note": "Ở nhà hàng, thêm *please* ở cuối là đủ lịch sự.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating",
+      "lesson": "could-requests"
+    },
+    {
+      "id": "cho-toi-goi-mon",
+      "vi": "Cho tôi gọi món",
+      "en": "Can I order, please?",
+      "alts": [
+        {
+          "en": "We're ready to order.",
+          "note": "báo cho nhân viên biết"
+        }
+      ],
+      "note": "Thường nhân viên sẽ hỏi *Are you ready to order?* Bạn chỉ cần trả lời *Yes, I'd like…*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "cho-toi-mot-ly-ca-phe-sua-da",
+      "vi": "Cho tôi một ly cà phê sữa đá",
+      "en": "I'd like an iced coffee with milk, please.",
+      "alts": [
+        {
+          "en": "Can I get an iced latte?",
+          "note": "kiểu Mỹ"
+        }
+      ],
+      "note": "*I'd like* lịch sự hơn *I want* khi gọi món.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating",
+      "also": [
+        "Một cà phê sữa đá"
+      ],
+      "lesson": "would-like"
+    },
+    {
+      "id": "tinh-tien-giup-toi",
+      "vi": "Tính tiền giúp tôi",
+      "en": "Can I have the bill, please?",
+      "alts": [
+        {
+          "en": "Could we get the check, please?",
+          "note": "kiểu Mỹ"
+        }
+      ],
+      "note": "Người Anh nói *bill*, người Mỹ nói *check*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating",
+      "also": [
+        "Cho tôi thanh toán",
+        "Tính tiền đi em"
+      ]
+    },
+    {
+      "id": "hom-nay-toi-moi",
+      "vi": "Hôm nay tôi mời",
+      "en": "It's on me today.",
+      "alts": [
+        {
+          "en": "This one's on me.",
+          "note": "lần này tôi trả"
+        },
+        {
+          "en": "My treat.",
+          "note": "thân mật"
+        }
+      ],
+      "note": "Nói khi muốn trả tiền cho cả nhóm.",
+      "register": "informal",
+      "level": "A2",
+      "topic": "eating",
+      "also": [
+        "Để tôi trả",
+        "Tôi bao"
+      ]
+    },
+    {
+      "id": "chia-deu-nhe",
+      "vi": "Chia đều nhé",
+      "en": "Let's split the bill.",
+      "alts": [
+        {
+          "en": "Shall we split it?",
+          "note": "hỏi ý kiến"
+        },
+        {
+          "en": "Let's go Dutch.",
+          "note": "mỗi người tự trả phần mình"
+        }
+      ],
+      "note": "Đề nghị mỗi người trả một phần. *go Dutch* cũng có nghĩa tương tự.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating",
+      "also": [
+        "Chia tiền nhé",
+        "Mỗi người trả một phần"
+      ]
+    },
+    {
+      "id": "mon-nay-ngon-qua",
+      "vi": "Món này ngon quá",
+      "en": "This is delicious.",
+      "alts": [
+        {
+          "en": "This is so good!",
+          "note": "thân mật"
+        },
+        {
+          "en": "It's really tasty.",
+          "note": "cũng tự nhiên"
+        }
+      ],
+      "note": "*delicious* đã rất mạnh. Không nói *very delicious*; dùng *really delicious* hoặc *absolutely delicious*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "toi-no-roi",
+      "vi": "Tôi no rồi",
+      "en": "I'm full.",
+      "alts": [
+        {
+          "en": "I couldn't eat another bite.",
+          "note": "no căng"
+        },
+        {
+          "en": "I'm stuffed.",
+          "note": "rất thân mật"
+        }
+      ],
+      "note": "Từ chối thêm đồ ăn một cách lịch sự: *I'm full, thanks. It was lovely.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "moi-moi-nguoi-an",
+      "vi": "Mời mọi người ăn",
+      "en": "Let's eat!",
+      "alts": [
+        {
+          "en": "Dig in!",
+          "note": "thân mật, mời bắt đầu ăn"
+        },
+        {
+          "en": "Help yourself.",
+          "note": "cứ tự nhiên lấy"
+        }
+      ],
+      "note": "Tiếng Anh không có câu mời ăn cố định như tiếng Việt. Khi bắt đầu bữa, người ta thường nói *Let's eat!* hoặc *Dig in!*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating",
+      "also": [
+        "Mời cả nhà ăn cơm"
+      ]
+    },
+    {
+      "id": "cu-tu-nhien-nhe",
+      "vi": "Cứ tự nhiên nhé",
+      "en": "Help yourself.",
+      "alts": [
+        {
+          "en": "Make yourself at home.",
+          "note": "cứ tự nhiên như ở nhà"
+        }
+      ],
+      "note": "Mời khách tự lấy đồ ăn, đồ uống. Đáp lại: *Thanks!*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating"
+    },
+    {
+      "id": "mon-nay-co-cay-khong",
+      "vi": "Món này có cay không?",
+      "en": "Is this spicy?",
+      "note": "*spicy* là cay. *hot* cũng có nghĩa cay nhưng dễ nhầm với nóng.",
+      "reply": {
+        "en": "Just a little.",
+        "vi": "Chỉ hơi cay thôi."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "toi-khong-an-duoc-hanh",
+      "vi": "Tôi không ăn được hành",
+      "en": "I can't eat onions.",
+      "alts": [
+        {
+          "en": "I'm allergic to peanuts.",
+          "note": "bị dị ứng"
+        },
+        {
+          "en": "No onions, please.",
+          "note": "dặn khi gọi món"
+        }
+      ],
+      "note": "Dị ứng thì nói *I'm allergic to…*; không thích thì *I don't eat…*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "cho-it-da-thoi",
+      "vi": "Cho ít đá thôi",
+      "en": "Less ice, please.",
+      "alts": [
+        {
+          "en": "Just a little ice, please.",
+          "note": "cũng tự nhiên"
+        }
+      ],
+      "note": "Không lấy đá thì nói *No ice, please.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating",
+      "also": [
+        "Ít đá",
+        "Không đá"
+      ]
+    },
+    {
+      "id": "mang-ve-nhe",
+      "vi": "Mang về nhé",
+      "en": "Can I get it to go?",
+      "alts": [
+        {
+          "en": "Takeaway, please.",
+          "note": "kiểu Anh"
+        }
+      ],
+      "note": "*to go* (Mỹ), *to take away* (Anh). Ăn tại quán thì *for here* / *to eat in*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating",
+      "also": [
+        "Gói mang đi",
+        "Cho tôi mang về"
+      ]
+    },
+    {
+      "id": "ban-cho-hai-nguoi",
+      "vi": "Bàn cho hai người",
+      "en": "A table for two, please.",
+      "alts": [
+        {
+          "en": "I have a reservation for two.",
+          "note": "đã đặt bàn"
+        }
+      ],
+      "note": "Nói ngay khi vào nhà hàng. Đã đặt trước thì *I have a reservation under Lan.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "toi-doi-qua",
+      "vi": "Tôi đói quá",
+      "en": "I'm starving.",
+      "alts": [
+        {
+          "en": "I'm hungry.",
+          "note": "trung tính"
+        }
+      ],
+      "note": "Nghĩa đen là chết đói, nhưng người ta dùng để nói đói lắm.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "eating",
+      "also": [
+        "Đói bụng quá"
+      ]
+    },
+    {
+      "id": "ban-muon-uong-gi",
+      "vi": "Bạn muốn uống gì?",
+      "en": "What would you like to drink?",
+      "alts": [
+        {
+          "en": "Can I get you something to drink?",
+          "note": "mời khách"
+        }
+      ],
+      "note": "Câu hỏi lịch sự khi mời khách hoặc của nhân viên phục vụ.",
+      "reply": {
+        "en": "Just water, please.",
+        "vi": "Cho mình nước lọc thôi."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating",
+      "lesson": "would-like"
+    },
+    {
+      "id": "mon-nay-la-gi-vay",
+      "vi": "Món này là gì vậy?",
+      "en": "What's in this?",
+      "alts": [
+        {
+          "en": "What's this dish called?",
+          "note": "hỏi tên món"
+        }
+      ],
+      "note": "Hỏi thành phần món ăn. Hỏi tên món thì *What's this called?*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "cho-toi-them-mot-bat-nua",
+      "vi": "Cho tôi thêm một bát nữa",
+      "en": "Can I have another bowl, please?",
+      "alts": [
+        {
+          "en": "Could I have seconds?",
+          "note": "xin thêm phần nữa"
+        }
+      ],
+      "note": "Với người nhà, có thể chỉ nói *Can I have some more?*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating",
+      "also": [
+        "Thêm bát nữa"
+      ]
+    },
+    {
+      "id": "ban-co-an-chay-khong",
+      "vi": "Bạn có ăn chay không?",
+      "en": "Are you vegetarian?",
+      "note": "*vegetarian* không ăn thịt cá; *vegan* không ăn mọi sản phẩm từ động vật.",
+      "reply": {
+        "en": "No, I eat everything.",
+        "vi": "Không, mình ăn được hết."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "do-an-hoi-nguoi",
+      "vi": "Đồ ăn hơi nguội",
+      "en": "The food is a bit cold.",
+      "alts": [
+        {
+          "en": "Excuse me, this is cold. Could you heat it up?",
+          "note": "nhờ hâm lại"
+        }
+      ],
+      "note": "Phàn nàn lịch sự với nhân viên, thêm *Could you warm it up?*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating"
+    },
+    {
+      "id": "toi-da-an-roi",
+      "vi": "Tôi đã ăn rồi",
+      "en": "I've already eaten.",
+      "alts": [
+        {
+          "en": "I just ate.",
+          "note": "kiểu Mỹ"
+        }
+      ],
+      "note": "Dùng hiện tại hoàn thành vì việc đã ăn ảnh hưởng tới bây giờ (không đói).",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating",
+      "lesson": "present-perfect-just-yet"
+    },
+    {
+      "id": "chuc-ngon-mieng",
+      "vi": "Chúc ngon miệng",
+      "en": "Enjoy your meal.",
+      "alts": [
+        {
+          "en": "Bon appétit!",
+          "note": "mượn từ tiếng Pháp, dùng cả trong tiếng Anh"
+        }
+      ],
+      "note": "Nhân viên phục vụ hay nói khi mang món ra. Người Anh không có thói quen nói câu này trước bữa ăn ở nhà.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "di-an-trua-khong",
+      "vi": "Đi ăn trưa không?",
+      "en": "Do you want to grab lunch?",
+      "alts": [
+        {
+          "en": "Shall we have lunch together?",
+          "note": "lịch sự hơn"
+        },
+        {
+          "en": "Fancy some lunch?",
+          "note": "kiểu Anh"
+        }
+      ],
+      "note": "*grab* = ăn nhanh, rủ thân mật.",
+      "register": "informal",
+      "level": "A2",
+      "topic": "eating",
+      "also": [
+        "Đi ăn trưa nhé"
+      ]
+    },
+    {
+      "id": "ban-co-muon-an-them-khong",
+      "vi": "Bạn có muốn ăn thêm không?",
+      "en": "Would you like some more?",
+      "note": "Mời khách ăn thêm. Khách từ chối: *No, thanks. I'm full.*",
+      "reply": {
+        "en": "Yes, please. It's lovely.",
+        "vi": "Có, cảm ơn. Ngon lắm."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    }
+  ]
+}

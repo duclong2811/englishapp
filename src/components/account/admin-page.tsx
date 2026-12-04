@@ -67,6 +67,10 @@ export function AdminPage() {
             <Link href="/admin/word-images" className="font-medium text-accent hover:underline">
               Duyệt hình từ vựng →
             </Link>
+            <span className="mx-3 text-ink-soft">·</span>
+            <Link href="/admin/phrases" className="font-medium text-accent hover:underline">
+              Duyệt Tra câu →
+            </Link>
           </p>
           <StatsPanel />
           <UsersPanel selfId={selfId} />

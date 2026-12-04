@@ -3,13 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "predev": "node tools/vocab/emit.mjs && node tools/grammar/emit.mjs",
+    "predev": "node tools/vocab/emit.mjs && node tools/grammar/emit.mjs && node tools/phrases/emit.mjs",
     "dev": "next dev",
-    "prebuild": "node tools/vocab/emit.mjs && node tools/grammar/emit.mjs && node tools/seo/sitemap.mjs",
+    "prebuild": "node tools/vocab/emit.mjs && node tools/grammar/emit.mjs && node tools/phrases/emit.mjs && node tools/seo/sitemap.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "pretest": "node tools/vocab/emit.mjs && node tools/grammar/emit.mjs",
+    "pretest": "node tools/vocab/emit.mjs && node tools/grammar/emit.mjs && node tools/phrases/emit.mjs",
     "test": "next typegen && tsc --noEmit && vitest run",
     "vocab:fetch": "bash tools/vocab/fetch.sh",
     "vocab:build": "python3 -I tools/vocab/build.py",
@@ -20,7 +20,8 @@
     "images": "node tools/vocab/images.mjs",
     "ko:vocab:next": "node tools/ko/next-batch.mjs",
     "ko:vocab:base": "node tools/ko/build-base.mjs",
-    "ko:topics:left": "node tools/ko/topic-words.mjs"
+    "ko:topics:left": "node tools/ko/topic-words.mjs",
+    "phrases:list": "node tools/phrases/list.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",
