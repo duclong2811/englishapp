@@ -1,0 +1,839 @@
+{
+  "batch": 20,
+  "phrases": [
+    {
+      "id": "bai-nay-dang-viral",
+      "vi": "Bài này đang viral",
+      "en": "This post has gone viral.",
+      "alts": [
+        {
+          "en": "It's all over social media.",
+          "note": "khắp mạng xã hội"
+        }
+      ],
+      "note": "*go viral* = lan truyền chóng mặt trên mạng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "phone",
+      "also": [
+        "Bài này đang hot"
+      ]
+    },
+    {
+      "id": "like-va-share-giup-minh-nhe",
+      "vi": "Like và share giúp mình nhé",
+      "en": "Please like and share!",
+      "alts": [
+        {
+          "en": "Could you share this for me?",
+          "note": "chia sẻ giúp mình"
+        }
+      ],
+      "note": "Câu quen thuộc khi nhờ bạn bè ủng hộ bài đăng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "toi-dang-livestream",
+      "vi": "Tôi đang livestream",
+      "en": "I'm going live.",
+      "alts": [
+        {
+          "en": "I'm streaming now.",
+          "note": "đang phát sóng"
+        }
+      ],
+      "note": "*go live* = phát trực tiếp.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "toi-bi-lua-dao-qua-mang",
+      "vi": "Tôi bị lừa đảo qua mạng",
+      "en": "I got scammed online.",
+      "alts": [
+        {
+          "en": "I think it's a scam.",
+          "note": "chắc là lừa đảo"
+        }
+      ],
+      "note": "*scam* = lừa đảo. Báo cáo: *report it to the bank*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "phone",
+      "lesson": "passive-basics"
+    },
+    {
+      "id": "dung-bam-vao-duong-link-la",
+      "vi": "Đừng bấm vào đường link lạ",
+      "en": "Don't click on suspicious links.",
+      "alts": [
+        {
+          "en": "It might be a phishing email.",
+          "note": "có thể là email lừa đảo"
+        }
+      ],
+      "note": "Cảnh báo an toàn mạng. *suspicious* = đáng ngờ.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "phone"
+    },
+    {
+      "id": "bat-xac-thuc-hai-buoc-di",
+      "vi": "Bật xác thực hai bước đi",
+      "en": "Turn on two-factor authentication.",
+      "alts": [
+        {
+          "en": "Set up 2FA.",
+          "note": "cài xác thực hai bước"
+        }
+      ],
+      "note": "Bảo mật tài khoản. Viết tắt: *2FA*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "phone"
+    },
+    {
+      "id": "toi-het-dung-luong-4g",
+      "vi": "Tôi hết dung lượng 4G",
+      "en": "I've run out of data.",
+      "alts": [
+        {
+          "en": "I'm out of mobile data.",
+          "note": "hết data"
+        }
+      ],
+      "note": "*data* = dung lượng mạng di động.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "ung-dung-bi-loi",
+      "vi": "Ứng dụng bị lỗi",
+      "en": "The app keeps crashing.",
+      "alts": [
+        {
+          "en": "The app isn't working.",
+          "note": "ứng dụng không chạy"
+        }
+      ],
+      "note": "*crash* = bị thoát, bị lỗi.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "tat-may-di-bat-lai-xem",
+      "vi": "Tắt máy đi bật lại xem",
+      "en": "Have you tried turning it off and on again?",
+      "alts": [
+        {
+          "en": "Try restarting it.",
+          "note": "thử khởi động lại"
+        }
+      ],
+      "note": "Lời khuyên kinh điển khi máy móc trục trặc.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "toi-khong-co-mang-xa-hoi",
+      "vi": "Tôi không có mạng xã hội",
+      "en": "I'm not on social media.",
+      "alts": [
+        {
+          "en": "I deleted my Facebook.",
+          "note": "đã xóa Facebook"
+        }
+      ],
+      "note": "*be on* + mạng xã hội = có dùng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "ban-co-xem-tin-nhan-nhom-khong",
+      "vi": "Bạn có xem tin nhắn nhóm không?",
+      "en": "Did you see the group chat?",
+      "alts": [
+        {
+          "en": "Check the group chat.",
+          "note": "xem nhóm chat đi"
+        }
+      ],
+      "note": "Nhắc bạn đọc tin trong nhóm.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "dung-dang-anh-toi-len-mang",
+      "vi": "Đừng đăng ảnh tôi lên mạng",
+      "en": "Please don't post that photo of me.",
+      "alts": [
+        {
+          "en": "Can you delete that photo?",
+          "note": "xóa ảnh đó được không"
+        }
+      ],
+      "note": "Tôn trọng quyền riêng tư của người khác.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "nhan-toi-qua-messenger",
+      "vi": "Nhắn tôi qua Messenger",
+      "en": "Message me on Messenger.",
+      "alts": [
+        {
+          "en": "DM me.",
+          "note": "nhắn riêng, tiếng lóng"
+        }
+      ],
+      "note": "Dùng tên ứng dụng với *on*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "mat-khau-phai-co-chu-hoa-va-so",
+      "vi": "Mật khẩu phải có chữ hoa và số",
+      "en": "The password needs a capital letter and a number.",
+      "alts": [
+        {
+          "en": "It needs at least eight characters.",
+          "note": "ít nhất tám ký tự"
+        }
+      ],
+      "note": "Ký tự đặc biệt: *a special character*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "phone"
+    },
+    {
+      "id": "may-tinh-chay-cham-qua",
+      "vi": "Máy tính chạy chậm quá",
+      "en": "My computer is so slow.",
+      "alts": [
+        {
+          "en": "It takes forever to load.",
+          "note": "tải mãi không xong"
+        }
+      ],
+      "note": "Bị đơ: *It keeps freezing.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "cho-toi-mot-coc-tra-sua",
+      "vi": "Cho tôi một cốc trà sữa",
+      "en": "One bubble tea, please.",
+      "alts": [
+        {
+          "en": "Can I get a milk tea with tapioca pearls?",
+          "note": "trà sữa trân châu"
+        }
+      ],
+      "note": "Chọn độ ngọt: *50% sugar*; đá: *less ice*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "mon-nay-hop-voi-bia",
+      "vi": "Món này hợp với bia",
+      "en": "This goes well with beer.",
+      "alts": [
+        {
+          "en": "It's the perfect beer snack.",
+          "note": "món nhắm bia hoàn hảo"
+        }
+      ],
+      "note": "*go well with* = hợp với.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "eating"
+    },
+    {
+      "id": "cho-toi-xin-muong",
+      "vi": "Cho tôi xin muỗng",
+      "en": "Could I have a spoon?",
+      "alts": [
+        {
+          "en": "Could I get a knife and fork?",
+          "note": "dao và nĩa"
+        }
+      ],
+      "note": "Người Anh, Mỹ đều nói *spoon*; *muỗng* và *thìa* là một.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "toi-goi-do-an-ve-nha",
+      "vi": "Tôi gọi đồ ăn về nhà",
+      "en": "I'm ordering takeaway.",
+      "alts": [
+        {
+          "en": "Let's order in tonight.",
+          "note": "tối nay gọi đồ ăn về"
+        }
+      ],
+      "note": "Người Mỹ: *takeout*. Giao đồ ăn: *food delivery*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "cai-nay-con-an-duoc-khong",
+      "vi": "Cái này còn ăn được không?",
+      "en": "Is this still OK to eat?",
+      "alts": [
+        {
+          "en": "I think the milk has gone off.",
+          "note": "sữa hỏng rồi"
+        }
+      ],
+      "note": "Hỏi đồ ăn để lâu. Hỏng: *gone off* (Anh) / *gone bad* (Mỹ).",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating"
+    },
+    {
+      "id": "toi-khong-an-hai-san",
+      "vi": "Tôi không ăn hải sản",
+      "en": "I don't eat seafood.",
+      "alts": [
+        {
+          "en": "I'm not a big seafood fan.",
+          "note": "không thích hải sản lắm"
+        }
+      ],
+      "note": "Nói rõ trước khi gọi món hoặc khi được mời ăn.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "mon-an-hoi-nhieu-dau-mo",
+      "vi": "Món ăn hơi nhiều dầu mỡ",
+      "en": "It's a bit greasy.",
+      "alts": [
+        {
+          "en": "It's too oily for me.",
+          "note": "nhiều dầu quá"
+        }
+      ],
+      "note": "*greasy* = nhiều dầu mỡ.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "eating"
+    },
+    {
+      "id": "an-toi-o-ngoai-nhe",
+      "vi": "Ăn tối ở ngoài nhé",
+      "en": "Let's eat out tonight.",
+      "alts": [
+        {
+          "en": "Shall we go out for dinner?",
+          "note": "đi ăn tối ngoài nhé"
+        }
+      ],
+      "note": "*eat out* = ăn ở ngoài; *eat in* = ăn ở nhà.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "toi-dat-mon-qua-ung-dung",
+      "vi": "Tôi đặt món qua ứng dụng",
+      "en": "I ordered through the app.",
+      "alts": [
+        {
+          "en": "It's on its way.",
+          "note": "đang giao"
+        }
+      ],
+      "note": "Đặt đồ ăn qua Grab, ShopeeFood.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "banh-mi-nay-gion-qua",
+      "vi": "Bánh mì này giòn quá",
+      "en": "This bread is so crispy.",
+      "alts": [
+        {
+          "en": "It's crunchy on the outside and soft inside.",
+          "note": "ngoài giòn trong mềm"
+        }
+      ],
+      "note": "*crispy* = giòn; *chewy* = dai; *soft* = mềm.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "toi-dang-ngam-thoi",
+      "vi": "Tôi đang ngắm thôi",
+      "en": "I'm just window-shopping.",
+      "alts": [
+        {
+          "en": "I'm not buying anything today.",
+          "note": "hôm nay không mua gì"
+        }
+      ],
+      "note": "*window-shopping* = đi xem hàng mà không mua.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "mua-online-re-hon",
+      "vi": "Mua online rẻ hơn",
+      "en": "It's cheaper online.",
+      "alts": [
+        {
+          "en": "I found it for less online.",
+          "note": "trên mạng rẻ hơn"
+        }
+      ],
+      "note": "So sánh giá online và cửa hàng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "shopping",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "cai-nay-co-dang-mua-khong",
+      "vi": "Cái này có đáng mua không?",
+      "en": "Is it worth buying?",
+      "alts": [
+        {
+          "en": "Would you recommend it?",
+          "note": "bạn có khuyên mua không"
+        }
+      ],
+      "note": "*worth* + V-ing = đáng làm gì. Hỏi bạn bè trước khi mua.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "toi-san-sale",
+      "vi": "Tôi săn sale",
+      "en": "I love hunting for bargains.",
+      "alts": [
+        {
+          "en": "I always wait for the sales.",
+          "note": "luôn chờ giảm giá"
+        }
+      ],
+      "note": "Ngày hội mua sắm: *Black Friday*, *11.11*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "do-nay-hang-hieu",
+      "vi": "Đồ này hàng hiệu",
+      "en": "It's designer.",
+      "alts": [
+        {
+          "en": "It's a designer bag.",
+          "note": "túi hàng hiệu"
+        }
+      ],
+      "note": "*designer* = hàng hiệu. Hàng nhái: *a knock-off*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "toi-mua-theo-combo",
+      "vi": "Tôi mua theo combo",
+      "en": "I got it as part of a bundle.",
+      "alts": [
+        {
+          "en": "It was a two-for-one deal.",
+          "note": "mua một tặng một"
+        }
+      ],
+      "note": "*bundle* / *combo* = mua theo gói.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "toi-bi-mua-nham-size",
+      "vi": "Tôi bị mua nhầm size",
+      "en": "I bought the wrong size.",
+      "alts": [
+        {
+          "en": "Can I swap it for a smaller one?",
+          "note": "đổi cỡ nhỏ hơn"
+        }
+      ],
+      "note": "Đổi size: *Can I exchange it for a medium?*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "shopping",
+      "lesson": "past-simple-irregular"
+    },
+    {
+      "id": "hom-nay-co-khuyen-mai-gi-khong",
+      "vi": "Hôm nay có khuyến mãi gì không?",
+      "en": "Are there any special offers today?",
+      "alts": [
+        {
+          "en": "Any deals today?",
+          "note": "thân mật"
+        }
+      ],
+      "note": "Hỏi ở siêu thị, cửa hàng.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "shopping"
+    },
+    {
+      "id": "ket-xe-qua-toi-den-muon",
+      "vi": "Kẹt xe quá, tôi đến muộn",
+      "en": "I'm stuck in traffic. I'll be late.",
+      "alts": [
+        {
+          "en": "Running about 15 minutes late.",
+          "note": "trễ khoảng 15 phút"
+        }
+      ],
+      "note": "Nhắn báo muộn kèm lý do.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel"
+    },
+    {
+      "id": "toi-di-bo-den-do",
+      "vi": "Tôi đi bộ đến đó",
+      "en": "I'll walk there.",
+      "alts": [
+        {
+          "en": "It's close enough to walk.",
+          "note": "đủ gần để đi bộ"
+        }
+      ],
+      "note": "Đi bộ: *on foot*; *walk* tự nhiên hơn.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel",
+      "lesson": "will-future"
+    },
+    {
+      "id": "duong-nay-mot-chieu",
+      "vi": "Đường này một chiều",
+      "en": "It's a one-way street.",
+      "alts": [
+        {
+          "en": "You can't turn here.",
+          "note": "không được rẽ ở đây"
+        }
+      ],
+      "note": "Đi ngược chiều: *going the wrong way*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "travel"
+    },
+    {
+      "id": "co-cho-do-xe-khong",
+      "vi": "Có chỗ đỗ xe không?",
+      "en": "Is there parking nearby?",
+      "alts": [
+        {
+          "en": "Where can I park?",
+          "note": "đỗ xe ở đâu"
+        }
+      ],
+      "note": "Bãi đỗ: *car park* (Anh) / *parking lot* (Mỹ).",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "travel"
+    },
+    {
+      "id": "toi-bi-phat-vi-vuot-den-do",
+      "vi": "Tôi bị phạt vì vượt đèn đỏ",
+      "en": "I got a ticket for running a red light.",
+      "alts": [
+        {
+          "en": "I got a speeding ticket.",
+          "note": "bị phạt quá tốc độ"
+        }
+      ],
+      "note": "*run a red light* = vượt đèn đỏ; *ticket* = giấy phạt.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "travel"
+    },
+    {
+      "id": "doi-mu-bao-hiem-vao",
+      "vi": "Đội mũ bảo hiểm vào",
+      "en": "Put your helmet on.",
+      "alts": [
+        {
+          "en": "Don't forget your helmet.",
+          "note": "đừng quên mũ bảo hiểm"
+        }
+      ],
+      "note": "Dặn người ngồi sau xe máy.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "travel",
+      "lesson": "imperatives"
+    },
+    {
+      "id": "toi-di-cat-toc",
+      "vi": "Tôi đi cắt tóc",
+      "en": "I'm getting a haircut.",
+      "alts": [
+        {
+          "en": "I need a haircut.",
+          "note": "cần cắt tóc"
+        }
+      ],
+      "note": "*get a haircut* = đi cắt tóc. Câu tương tự: *I had my hair cut.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "nha-minh-het-giay-ve-sinh",
+      "vi": "Nhà mình hết giấy vệ sinh",
+      "en": "We're out of toilet paper.",
+      "alts": [
+        {
+          "en": "We need more toilet roll.",
+          "note": "kiểu Anh"
+        }
+      ],
+      "note": "Người Anh: *toilet roll*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "ai-de-den-sang-vay",
+      "vi": "Ai để đèn sáng vậy?",
+      "en": "Who left the light on?",
+      "alts": [
+        {
+          "en": "Turn the lights off when you leave.",
+          "note": "tắt đèn khi ra ngoài"
+        }
+      ],
+      "note": "*leave on* = để bật. Tiết kiệm điện: *save electricity*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-di-tuoi-cay",
+      "vi": "Tôi đi tưới cây",
+      "en": "I'm watering the plants.",
+      "alts": [
+        {
+          "en": "The plants need watering.",
+          "note": "cây cần tưới"
+        }
+      ],
+      "note": "*water* dùng như động từ = tưới.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "con-cho-can-di-dao",
+      "vi": "Con chó cần đi dạo",
+      "en": "The dog needs a walk.",
+      "alts": [
+        {
+          "en": "I'm taking the dog out.",
+          "note": "dắt chó ra ngoài"
+        }
+      ],
+      "note": "*walk the dog* = dắt chó đi dạo.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-thay-co-dong-luc",
+      "vi": "Tôi thấy có động lực",
+      "en": "I feel motivated.",
+      "alts": [
+        {
+          "en": "I'm fired up!",
+          "note": "đầy hứng khởi"
+        }
+      ],
+      "note": "*motivated* = có động lực.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-khong-con-hung-thu-nua",
+      "vi": "Tôi không còn hứng thú nữa",
+      "en": "I've lost interest.",
+      "alts": [
+        {
+          "en": "It doesn't excite me anymore.",
+          "note": "không còn hứng thú"
+        }
+      ],
+      "note": "Hết thích một sở thích, một công việc.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-dang-thay-hoi-buon-chan",
+      "vi": "Tôi đang thấy hơi buồn chán",
+      "en": "I'm feeling a bit blue.",
+      "alts": [
+        {
+          "en": "I'm a bit down today.",
+          "note": "hôm nay hơi buồn"
+        }
+      ],
+      "note": "*feel blue* = buồn, thành ngữ nhẹ nhàng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "ban-co-the-quay-video-giup-toi-khong",
+      "vi": "Bạn có thể quay video giúp tôi không?",
+      "en": "Could you film this for me?",
+      "alts": [
+        {
+          "en": "Could you record a video?",
+          "note": "quay video giúp"
+        }
+      ],
+      "note": "*film* dùng như động từ = quay phim.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "cho-toi-xin-wifi",
+      "vi": "Cho tôi xin wifi",
+      "en": "Could I get the Wi-Fi password?",
+      "alts": [
+        {
+          "en": "Do you have Wi-Fi here?",
+          "note": "có wifi không"
+        }
+      ],
+      "note": "Hỏi ở quán, nhà bạn.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "ban-kiem-tra-chinh-ta-giup-toi",
+      "vi": "Bạn kiểm tra chính tả giúp tôi",
+      "en": "Could you check my spelling?",
+      "alts": [
+        {
+          "en": "Could you proofread my essay?",
+          "note": "soát bài luận"
+        }
+      ],
+      "note": "Nhờ soát lỗi bài viết.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "requests"
+    },
+    {
+      "id": "cong-nghe-lam-cuoc-song-tien-hon",
+      "vi": "Công nghệ làm cuộc sống tiện hơn",
+      "en": "Technology makes life easier.",
+      "alts": [
+        {
+          "en": "We rely on technology too much.",
+          "note": "quá phụ thuộc công nghệ"
+        }
+      ],
+      "note": "Mở đầu ý tán thành trong bài nói, bài viết.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "toi-nghi-mang-xa-hoi-co-hai",
+      "vi": "Tôi nghĩ mạng xã hội có hại",
+      "en": "I think social media can be harmful.",
+      "alts": [
+        {
+          "en": "It has its pros and cons.",
+          "note": "có lợi có hại"
+        }
+      ],
+      "note": "*can be* làm ý kiến mềm hơn.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "khong-phai-cai-gi-tren-mang-cung-dung",
+      "vi": "Không phải cái gì trên mạng cũng đúng",
+      "en": "Don't believe everything you read online.",
+      "alts": [
+        {
+          "en": "It might be fake news.",
+          "note": "có thể là tin giả"
+        }
+      ],
+      "note": "Cảnh báo tin giả: *fake news*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions"
+    },
+    {
+      "id": "cam-on-da-chia-se",
+      "vi": "Cảm ơn đã chia sẻ",
+      "en": "Thanks for sharing.",
+      "alts": [
+        {
+          "en": "That's really interesting, thanks.",
+          "note": "hay quá, cảm ơn"
+        }
+      ],
+      "note": "Đáp lại khi ai kể chuyện, gửi bài hay.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "cam-on-da-theo-doi",
+      "vi": "Cảm ơn đã theo dõi",
+      "en": "Thanks for watching.",
+      "alts": [
+        {
+          "en": "Don't forget to subscribe!",
+          "note": "nhớ đăng ký kênh"
+        }
+      ],
+      "note": "Cuối video, livestream.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry"
+    }
+  ]
+}

@@ -1,0 +1,950 @@
+{
+  "batch": 19,
+  "phrases": [
+    {
+      "id": "de-nhu-an-keo",
+      "vi": "Dễ như ăn kẹo",
+      "en": "It's a piece of cake.",
+      "alts": [
+        {
+          "en": "It's a breeze.",
+          "note": "dễ ợt"
+        },
+        {
+          "en": "Easy peasy!",
+          "note": "dễ ẹc, thân mật"
+        }
+      ],
+      "note": "Thành ngữ tiếng Anh dùng bánh thay cho kẹo, ý giống hệt: rất dễ.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions",
+      "also": [
+        "Dễ ợt",
+        "Dễ như trở bàn tay"
+      ]
+    },
+    {
+      "id": "chuyen-nho-nhu-con-tho",
+      "vi": "Chuyện nhỏ như con thỏ",
+      "en": "No sweat.",
+      "alts": [
+        {
+          "en": "Piece of cake.",
+          "note": "dễ thôi"
+        }
+      ],
+      "note": "Đáp khi được nhờ việc dễ, rất thân mật.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "opinions"
+    },
+    {
+      "id": "nuoc-do-la-khoai",
+      "vi": "Nước đổ lá khoai",
+      "en": "It's like talking to a brick wall.",
+      "alts": [
+        {
+          "en": "He just doesn't listen.",
+          "note": "anh ấy không chịu nghe"
+        }
+      ],
+      "note": "Nói mà người kia không nghe. Thành ngữ Anh: như nói với bức tường gạch.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "opinions"
+    },
+    {
+      "id": "dan-gay-tai-trau",
+      "vi": "Đàn gảy tai trâu",
+      "en": "It went in one ear and out the other.",
+      "alts": [
+        {
+          "en": "They didn't take any notice.",
+          "note": "họ chẳng để ý"
+        }
+      ],
+      "note": "Nói mà người nghe không để vào đầu: tai này qua tai kia.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "opinions"
+    },
+    {
+      "id": "an-chao-da-bat",
+      "vi": "Ăn cháo đá bát",
+      "en": "He bit the hand that fed him.",
+      "alts": [
+        {
+          "en": "That's so ungrateful.",
+          "note": "vô ơn quá"
+        }
+      ],
+      "note": "Vô ơn với người đã giúp mình: cắn bàn tay đã cho mình ăn.",
+      "register": "neutral",
+      "level": "C1",
+      "topic": "opinions"
+    },
+    {
+      "id": "noi-mot-dang-lam-mot-neo",
+      "vi": "Nói một đằng làm một nẻo",
+      "en": "He says one thing and does another.",
+      "alts": [
+        {
+          "en": "Actions speak louder than words.",
+          "note": "hành động nói lên tất cả"
+        }
+      ],
+      "note": "Chê người không giữ lời.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "co-tat-giat-minh",
+      "vi": "Có tật giật mình",
+      "en": "A guilty conscience needs no accuser.",
+      "alts": [
+        {
+          "en": "He's acting guilty.",
+          "note": "trông có vẻ có tật"
+        }
+      ],
+      "note": "Ít dùng khi nói. Đơn giản hơn: *He looks guilty.*",
+      "register": "neutral",
+      "level": "C1",
+      "topic": "opinions"
+    },
+    {
+      "id": "can-tac-vo-ay-nay",
+      "vi": "Cẩn tắc vô áy náy",
+      "en": "Better safe than sorry.",
+      "alts": [
+        {
+          "en": "Just to be on the safe side,",
+          "note": "cho chắc ăn"
+        }
+      ],
+      "note": "Cẩn thận vẫn hơn để rồi hối hận.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "uong-nuoc-nho-nguon",
+      "vi": "Uống nước nhớ nguồn",
+      "en": "Never forget your roots.",
+      "alts": [
+        {
+          "en": "Remember where you came from.",
+          "note": "nhớ mình từ đâu đến"
+        }
+      ],
+      "note": "Không có thành ngữ tương đương; nói ý biết ơn cội nguồn.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "mot-nu-cuoi-bang-muoi-thang-thuoc-bo",
+      "vi": "Một nụ cười bằng mười thang thuốc bổ",
+      "en": "Laughter is the best medicine.",
+      "alts": [
+        {
+          "en": "A smile goes a long way.",
+          "note": "nụ cười có sức mạnh lớn"
+        }
+      ],
+      "note": "Tiếng Anh có thành ngữ gần như giống hệt.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions",
+      "lesson": "superlatives"
+    },
+    {
+      "id": "sai-mot-li-di-mot-dam",
+      "vi": "Sai một li đi một dặm",
+      "en": "A small mistake can lead to big problems.",
+      "alts": [
+        {
+          "en": "Small mistakes can be costly.",
+          "note": "lỗi nhỏ có thể trả giá đắt"
+        }
+      ],
+      "note": "Không có thành ngữ tương đương phổ biến; nói thẳng ý.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "tram-nghe-khong-bang-mot-thay",
+      "vi": "Trăm nghe không bằng một thấy",
+      "en": "Seeing is believing.",
+      "alts": [
+        {
+          "en": "I'll believe it when I see it.",
+          "note": "thấy mới tin"
+        }
+      ],
+      "note": "Phải tận mắt thấy mới tin.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "dung-trong-mat-ma-bat-hinh-dong",
+      "vi": "Đừng trông mặt mà bắt hình dong",
+      "en": "Appearances can be deceptive.",
+      "alts": [
+        {
+          "en": "Never judge someone by their looks.",
+          "note": "đừng đánh giá qua vẻ ngoài"
+        }
+      ],
+      "note": "Vẻ ngoài có thể đánh lừa.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "opinions"
+    },
+    {
+      "id": "song-co-khuc-nguoi-co-luc",
+      "vi": "Sông có khúc, người có lúc",
+      "en": "Everyone has their ups and downs.",
+      "alts": [
+        {
+          "en": "Life has its ups and downs.",
+          "note": "đời có lúc thăng lúc trầm"
+        }
+      ],
+      "note": "*ups and downs* = lúc thăng lúc trầm.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "that-bai-la-me-thanh-cong",
+      "vi": "Thất bại là mẹ thành công",
+      "en": "Failure is the mother of success.",
+      "alts": [
+        {
+          "en": "You learn from your mistakes.",
+          "note": "học từ sai lầm"
+        }
+      ],
+      "note": "Câu dịch sát vẫn được hiểu; tự nhiên hơn: *You learn from your mistakes.*",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "o-hien-gap-lanh",
+      "vi": "Ở hiền gặp lành",
+      "en": "What goes around comes around.",
+      "alts": [
+        {
+          "en": "Good things come to good people.",
+          "note": "người tốt gặp điều tốt"
+        }
+      ],
+      "note": "Gieo gì gặt nấy, dùng cho cả việc tốt lẫn việc xấu.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "moi-nguoi-mot-y",
+      "vi": "Mỗi người một ý",
+      "en": "Everyone has a different opinion.",
+      "alts": [
+        {
+          "en": "We all see it differently.",
+          "note": "mỗi người thấy một kiểu"
+        }
+      ],
+      "note": "Khi cả nhóm không thống nhất.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions"
+    },
+    {
+      "id": "troi-oi",
+      "vi": "Trời ơi",
+      "en": "Oh my goodness!",
+      "alts": [
+        {
+          "en": "Oh my gosh!",
+          "note": "nhẹ nhàng hơn"
+        },
+        {
+          "en": "Wow!",
+          "note": "ngạc nhiên vui"
+        }
+      ],
+      "note": "Kêu lên ngạc nhiên. *Oh my God* phổ biến nhưng một số người thấy không hay.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "feelings",
+      "also": [
+        "Ối giời ơi",
+        "Trời đất ơi"
+      ]
+    },
+    {
+      "id": "thoi-ke-di",
+      "vi": "Thôi kệ đi",
+      "en": "Whatever.",
+      "alts": [
+        {
+          "en": "Never mind, it doesn't matter.",
+          "note": "nhẹ nhàng hơn"
+        }
+      ],
+      "note": "Thân mật, có thể nghe như bất cần; dùng cẩn thận.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "feelings"
+    },
+    {
+      "id": "het-hon",
+      "vi": "Hết hồn",
+      "en": "You scared me!",
+      "alts": [
+        {
+          "en": "You made me jump!",
+          "note": "làm tôi giật mình"
+        }
+      ],
+      "note": "Khi bị ai làm giật mình.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "feelings",
+      "also": [
+        "Giật cả mình"
+      ]
+    },
+    {
+      "id": "ghe-qua",
+      "vi": "Ghê quá",
+      "en": "That's gross!",
+      "alts": [
+        {
+          "en": "Eww!",
+          "note": "ghê, thán từ"
+        },
+        {
+          "en": "That's disgusting.",
+          "note": "kinh tởm"
+        }
+      ],
+      "note": "*gross* = ghê, kinh tởm, thân mật.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "feelings"
+    },
+    {
+      "id": "dang-yeu-qua",
+      "vi": "Đáng yêu quá",
+      "en": "That's so cute!",
+      "alts": [
+        {
+          "en": "Aww, how adorable!",
+          "note": "dễ thương quá"
+        }
+      ],
+      "note": "Khen em bé, thú cưng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "feelings",
+      "also": [
+        "Cute quá",
+        "Dễ thương ghê"
+      ]
+    },
+    {
+      "id": "buon-cuoi-qua",
+      "vi": "Buồn cười quá",
+      "en": "That's hilarious!",
+      "alts": [
+        {
+          "en": "That's so funny!",
+          "note": "buồn cười quá"
+        },
+        {
+          "en": "I can't stop laughing!",
+          "note": "cười không ngừng"
+        }
+      ],
+      "note": "*hilarious* = cực kỳ buồn cười.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "feelings"
+    },
+    {
+      "id": "chan-pheo",
+      "vi": "Chán phèo",
+      "en": "It's so dull.",
+      "alts": [
+        {
+          "en": "It was dead boring.",
+          "note": "chán chết, kiểu Anh"
+        }
+      ],
+      "note": "Chê cái gì đó nhạt nhẽo, không thú vị.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "feelings"
+    },
+    {
+      "id": "tuyet-cu-meo",
+      "vi": "Tuyệt cú mèo",
+      "en": "Brilliant!",
+      "alts": [
+        {
+          "en": "Wicked!",
+          "note": "tiếng lóng Anh"
+        }
+      ],
+      "note": "Khen nhiệt tình, kiểu Anh. Kiểu Mỹ: *Awesome!*",
+      "register": "informal",
+      "level": "A1",
+      "topic": "feelings"
+    },
+    {
+      "id": "vai-that",
+      "vi": "Vãi thật",
+      "en": "No way, that's crazy!",
+      "alts": [
+        {
+          "en": "That's insane!",
+          "note": "điên rồ thật"
+        }
+      ],
+      "note": "Tiếng lóng ngạc nhiên mạnh; câu này lịch sự hơn bản gốc nhiều.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-chiu-thoi",
+      "vi": "Tôi chịu thôi",
+      "en": "Beats me.",
+      "alts": [
+        {
+          "en": "No idea.",
+          "note": "không biết"
+        },
+        {
+          "en": "Your guess is as good as mine.",
+          "note": "tôi cũng không biết hơn bạn"
+        }
+      ],
+      "note": "*Beats me* = tôi chịu, không biết.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "chuan-khong-can-chinh",
+      "vi": "Chuẩn không cần chỉnh",
+      "en": "Spot on!",
+      "alts": [
+        {
+          "en": "You nailed it!",
+          "note": "chuẩn luôn"
+        }
+      ],
+      "note": "*spot on* = chính xác tuyệt đối, kiểu Anh.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "opinions"
+    },
+    {
+      "id": "dung-la-xui",
+      "vi": "Đúng là xui",
+      "en": "Just my luck.",
+      "alts": [
+        {
+          "en": "What bad luck!",
+          "note": "xui thật"
+        }
+      ],
+      "note": "Than thở mỉa mai khi gặp chuyện xui.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-dua-thoi",
+      "vi": "Tôi đùa thôi",
+      "en": "Just kidding!",
+      "alts": [
+        {
+          "en": "I'm only joking.",
+          "note": "chỉ đùa thôi"
+        }
+      ],
+      "note": "Nói sau câu đùa để người kia không hiểu lầm.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "feelings",
+      "also": [
+        "Đùa thôi mà"
+      ]
+    },
+    {
+      "id": "ban-dua-a",
+      "vi": "Bạn đùa à?",
+      "en": "Are you kidding me?",
+      "alts": [
+        {
+          "en": "You can't be serious.",
+          "note": "bạn không nghiêm túc chứ"
+        }
+      ],
+      "note": "Ngạc nhiên, không tin hoặc bực mình.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-muon-bo-sung",
+      "vi": "Tôi muốn bổ sung",
+      "en": "I'd like to add to that.",
+      "alts": [
+        {
+          "en": "Building on what you said,",
+          "note": "dựa trên ý bạn"
+        }
+      ],
+      "note": "Thêm ý vào ý người khác trong cuộc thảo luận.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "toi-hieu-nhung-ban-da-nghi-toi-dieu-nay-chua",
+      "vi": "Tôi hiểu, nhưng bạn đã nghĩ tới điều này chưa?",
+      "en": "I see your point, but have you considered…?",
+      "alts": [
+        {
+          "en": "That's true, but what about…?",
+          "note": "đúng, nhưng còn … thì sao"
+        }
+      ],
+      "note": "Phản biện lịch sự: công nhận ý người kia trước, rồi nêu điểm khác.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "bang-chung-dau",
+      "vi": "Bằng chứng đâu?",
+      "en": "What's your evidence?",
+      "alts": [
+        {
+          "en": "Where did you hear that?",
+          "note": "bạn nghe ở đâu"
+        }
+      ],
+      "note": "Hỏi bằng chứng khi tranh luận, nhẹ nhàng hơn: *What makes you think so?*",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "chung-ta-hay-dong-y-la-khong-dong-y",
+      "vi": "Chúng ta hãy đồng ý là không đồng ý",
+      "en": "Let's agree to disagree.",
+      "alts": [
+        {
+          "en": "We'll have to agree to disagree.",
+          "note": "đành mỗi người một ý"
+        }
+      ],
+      "note": "Kết thúc tranh luận khi hai bên không thuyết phục được nhau.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "do-la-van-de-quan-diem",
+      "vi": "Đó là vấn đề quan điểm",
+      "en": "It's a matter of opinion.",
+      "alts": [
+        {
+          "en": "It's subjective.",
+          "note": "tùy cảm nhận"
+        }
+      ],
+      "note": "Không có đúng sai tuyệt đối.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "ban-co-the-nhin-tu-goc-do-khac",
+      "vi": "Bạn có thể nhìn từ góc độ khác",
+      "en": "Try looking at it from a different angle.",
+      "alts": [
+        {
+          "en": "Put yourself in their shoes.",
+          "note": "đặt mình vào vị trí họ"
+        }
+      ],
+      "note": "Gợi ý thay đổi góc nhìn.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "toi-phai-cong-nhan",
+      "vi": "Tôi phải công nhận",
+      "en": "I have to admit,",
+      "alts": [
+        {
+          "en": "I'll give you that.",
+          "note": "điểm này tôi công nhận"
+        }
+      ],
+      "note": "Thừa nhận điều người kia đúng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "do-khong-phai-van-de",
+      "vi": "Đó không phải vấn đề",
+      "en": "That's not the point.",
+      "alts": [
+        {
+          "en": "That's beside the point.",
+          "note": "không liên quan"
+        }
+      ],
+      "note": "Kéo cuộc nói chuyện về đúng trọng tâm.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "noi-tom-lai-la",
+      "vi": "Nói tóm lại là",
+      "en": "The bottom line is,",
+      "alts": [
+        {
+          "en": "In a nutshell,",
+          "note": "nói ngắn gọn"
+        }
+      ],
+      "note": "*bottom line* = điều cốt lõi.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "opinions"
+    },
+    {
+      "id": "dung-chac-chan-qua",
+      "vi": "Đừng chắc chắn quá",
+      "en": "I wouldn't be so sure.",
+      "alts": [
+        {
+          "en": "Don't count on it.",
+          "note": "đừng trông chờ vào đó"
+        }
+      ],
+      "note": "Nghi ngờ ý kiến quá chắc chắn của người khác.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "ban-hat-hay-qua",
+      "vi": "Bạn hát hay quá",
+      "en": "You have a beautiful voice.",
+      "alts": [
+        {
+          "en": "You're a great singer!",
+          "note": "bạn hát giỏi"
+        }
+      ],
+      "note": "Khen giọng hát tự nhiên hơn *You sing very well.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "opinions"
+    },
+    {
+      "id": "ban-nau-an-gioi-that",
+      "vi": "Bạn nấu ăn giỏi thật",
+      "en": "You're such a good cook.",
+      "alts": [
+        {
+          "en": "This is restaurant quality!",
+          "note": "ngon như nhà hàng"
+        }
+      ],
+      "note": "*cook* = người nấu, không phải *cooker*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "opinions"
+    },
+    {
+      "id": "ban-mac-dep-qua",
+      "vi": "Bạn mặc đẹp quá",
+      "en": "You look nice today.",
+      "alts": [
+        {
+          "en": "I love your style.",
+          "note": "thích phong cách của bạn"
+        }
+      ],
+      "note": "Khen trang phục. Cụ thể: *Nice shirt!*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "opinions"
+    },
+    {
+      "id": "ban-that-gioi",
+      "vi": "Bạn thật giỏi",
+      "en": "You're amazing!",
+      "alts": [
+        {
+          "en": "You're so talented!",
+          "note": "bạn tài năng quá"
+        }
+      ],
+      "note": "Khen chung chung, nhiệt tình.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "opinions"
+    },
+    {
+      "id": "anh-dep-qua",
+      "vi": "Ảnh đẹp quá",
+      "en": "Great photo!",
+      "alts": [
+        {
+          "en": "You look amazing in this!",
+          "note": "bạn trông tuyệt trong ảnh này"
+        }
+      ],
+      "note": "Khen ảnh trên mạng xã hội.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "opinions"
+    },
+    {
+      "id": "nha-ban-dep-qua",
+      "vi": "Nhà bạn đẹp quá",
+      "en": "You have a lovely home.",
+      "alts": [
+        {
+          "en": "I love what you've done with the place.",
+          "note": "thích cách bạn bày trí"
+        }
+      ],
+      "note": "Khen nhà khi đến chơi.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "opinions"
+    },
+    {
+      "id": "tieng-anh-cua-ban-tien-bo-nhieu",
+      "vi": "Tiếng Anh của bạn tiến bộ nhiều",
+      "en": "Your English has really improved.",
+      "alts": [
+        {
+          "en": "You've come a long way!",
+          "note": "bạn đã tiến bộ nhiều"
+        }
+      ],
+      "note": "Khen sự tiến bộ, hiện tại hoàn thành.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions",
+      "lesson": "present-perfect-just-yet"
+    },
+    {
+      "id": "ban-qua-khen",
+      "vi": "Bạn quá khen",
+      "en": "Thank you, that's very kind.",
+      "alts": [
+        {
+          "en": "Oh, stop it!",
+          "note": "thôi mà, đùa vui"
+        },
+        {
+          "en": "That means a lot.",
+          "note": "lời khen ý nghĩa lắm"
+        }
+      ],
+      "note": "Người Anh, Mỹ thường nhận lời khen bằng *Thank you*, không chối như người Việt.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "khong-co-gi-dau-ai-cung-lam-duoc",
+      "vi": "Không có gì đâu, ai cũng làm được",
+      "en": "It was nothing, really.",
+      "alts": [
+        {
+          "en": "Happy to help!",
+          "note": "rất vui được giúp"
+        }
+      ],
+      "note": "Khiêm tốn khi được khen vì giúp ai.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "sao-chung-ta-khong-di-xem-phim",
+      "vi": "Sao chúng ta không đi xem phim?",
+      "en": "Why don't we go to the cinema?",
+      "alts": [
+        {
+          "en": "How about going to the cinema?",
+          "note": "thì sao"
+        }
+      ],
+      "note": "Gợi ý với *Why don't we…?*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "di-dao-pho-di",
+      "vi": "Đi dạo phố đi",
+      "en": "Let's go for a wander.",
+      "alts": [
+        {
+          "en": "Let's walk around town.",
+          "note": "dạo quanh phố"
+        }
+      ],
+      "note": "*wander* = đi dạo không mục đích, kiểu Anh.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "hom-nao-ranh-di-choi-nhe",
+      "vi": "Hôm nào rảnh đi chơi nhé",
+      "en": "Let's hang out sometime.",
+      "alts": [
+        {
+          "en": "We should hang out more.",
+          "note": "nên đi chơi nhiều hơn"
+        }
+      ],
+      "note": "*hang out* = đi chơi với bạn bè.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "o-nha-xem-phim-di",
+      "vi": "Ở nhà xem phim đi",
+      "en": "Let's stay in and watch a film.",
+      "alts": [
+        {
+          "en": "Netflix night?",
+          "note": "tối xem phim nhé"
+        }
+      ],
+      "note": "*stay in* = ở nhà, không ra ngoài.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "con-som-ma",
+      "vi": "Còn sớm mà",
+      "en": "It's still early.",
+      "alts": [
+        {
+          "en": "The night is young!",
+          "note": "đêm còn dài"
+        }
+      ],
+      "note": "Rủ bạn bè ở lại chơi thêm khi họ định về.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "muon-roi-ve-thoi",
+      "vi": "Muộn rồi, về thôi",
+      "en": "It's late. Let's head home.",
+      "alts": [
+        {
+          "en": "We should get going.",
+          "note": "nên về thôi"
+        }
+      ],
+      "note": "*head home* = về nhà.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "thoi-gian-troi-nhanh-qua",
+      "vi": "Thời gian trôi nhanh quá",
+      "en": "Time flies.",
+      "alts": [
+        {
+          "en": "Time flies when you're having fun.",
+          "note": "vui thì thời gian trôi nhanh"
+        }
+      ],
+      "note": "Câu cố định; thêm *when you're having fun* khi đang vui.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-khong-co-thoi-gian",
+      "vi": "Tôi không có thời gian",
+      "en": "I don't have time.",
+      "alts": [
+        {
+          "en": "I'm short on time.",
+          "note": "đang thiếu thời gian"
+        }
+      ],
+      "note": "Bận quá: *I'm swamped.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-xin-loi-toi-noi-hoi-qua",
+      "vi": "Tôi xin lỗi, tôi nói hơi quá",
+      "en": "Sorry, I went too far.",
+      "alts": [
+        {
+          "en": "I didn't mean to be rude.",
+          "note": "không cố ý thô lỗ"
+        }
+      ],
+      "note": "*go too far* = đi quá giới hạn trong lời nói.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "cam-on-vi-da-that-long",
+      "vi": "Cảm ơn vì đã thật lòng",
+      "en": "Thanks for being honest.",
+      "alts": [
+        {
+          "en": "I appreciate your honesty.",
+          "note": "trân trọng sự thẳng thắn"
+        }
+      ],
+      "note": "Đáp khi ai góp ý thẳng thắn.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    }
+  ]
+}
