@@ -1,7 +1,7 @@
 {
   "id": "present-simple-questions",
   "level": "A1",
-  "title": "Hiện tại đơn: phủ định và câu hỏi",
+  "title": "Khi nào dùng do, does, don’t và doesn’t?",
   "summary": "Nói “không làm gì”, hỏi “có làm không” với don't, doesn't, do, does.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Phủ định",
       "heading": "Phủ định: don't, doesn't",
-      "rule": "Phủ định: **don't** + động từ nguyên mẫu. Ngôi thứ ba số ít dùng **doesn't** + động từ nguyên mẫu.",
+      "rule": "Để tạo {{phu-dinh|câu có «không»}}, đặt *don’t* hoặc *doesn’t* trước {{v1|từ gốc}}. Dùng *doesn’t* với *he/she/it*.",
       "formula": [
         {
           "text": "I / You / We / They + [don't] + V"
@@ -49,8 +49,8 @@
         }
       ],
       "body": [
-        "Tiếng Việt chỉ thêm “không” trước động từ. Tiếng Anh cần **trợ động từ** do/does rồi mới thêm not: do not = **don't**, does not = **doesn't**.",
-        "**Quan trọng:** khi đã có doesn't, động từ chính **quay về nguyên mẫu**, không thêm -s nữa. Đuôi -s đã chuyển sang does."
+        "*Do* và *does* ở đây là {{tro-dong-tu|từ giúp tạo câu}}. Viết gọn *do not* thành *don’t* và *does not* thành *doesn’t*.",
+        "Sau *doesn’t*, giữ từ chỉ việc làm ở dạng gốc: *Mai doesn’t drink milk*."
       ],
       "examples": [
         {
@@ -77,12 +77,13 @@
         ],
         "answer": 1,
         "explain": "She là ngôi thứ ba số ít → doesn't."
-      }
+      },
+      "easy": "Bạn không uống sữa thì nói *I don’t drink milk*. Nếu đang nói Mai, dùng *Mai doesn’t drink milk*."
     },
     {
       "part": "Câu hỏi",
       "heading": "Câu hỏi: Do…? Does…?",
-      "rule": "Câu hỏi: **Do** hoặc **Does** đứng đầu + chủ ngữ + động từ **nguyên mẫu**.",
+      "rule": "Khi hỏi có hay không, đặt *do/does* trước {{chu-ngu}}, rồi dùng từ gốc.",
       "formula": [
         {
           "text": "[Do] + I / you / we / they + V…?"
@@ -119,12 +120,13 @@
         ],
         "answer": 1,
         "explain": "Your brother = he → Does."
-      }
+      },
+      "easy": "Bạn muốn biết Mai có chơi đàn không: *Does Mai play the piano?* Dùng *does* trước Mai và giữ *play* như cũ."
     },
     {
       "part": "Từ để hỏi",
       "heading": "Câu hỏi với what, where, when…",
-      "rule": "Từ để hỏi + **do/does** + chủ ngữ + động từ nguyên mẫu?",
+      "rule": "Đặt từ để hỏi như *where* lên đầu, rồi đến *do/does*, người hoặc vật được hỏi và từ gốc.",
       "formula": [
         {
           "text": "Wh- + [do / does] + chủ ngữ + V…?"
@@ -156,7 +158,8 @@
         ],
         "answer": 1,
         "explain": "She → does; work giữ nguyên."
-      }
+      },
+      "easy": "Bạn hỏi bạn mới sống ở đâu. Đặt *where* lên trước: *Where do you live?*."
     }
   ],
   "mistakes": [
@@ -171,9 +174,9 @@
       "why": "Sau doesn't, động từ về nguyên mẫu."
     },
     {
-      "wrong": "You like music?",
+      "wrong": "Does you like music?",
       "right": "Do you like music?",
-      "why": "Câu hỏi cần Do ở đầu."
+      "why": "Với you, dùng do ở đầu câu hỏi theo mẫu này."
     },
     {
       "wrong": "Does she works here?",
@@ -357,5 +360,32 @@
       ],
       "explain": "Your son = he → Does + like nguyên mẫu."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Với *I/you/we/they* dùng **do/don’t**. Với *he/she/it* dùng **does/doesn’t**: *Does Mai play? She doesn’t play*.",
+      "Sau **do/does/don’t/doesn’t**, dùng từ chỉ việc làm ở dạng gốc: *Where does Mai live?*"
+    ],
+    "faq": [
+      {
+        "q": "Does Mai likes hay Does Mai like mới đúng?",
+        "a": "Dùng *Does Mai like apples?*. Sau *does*, viết *like* không có đuôi -s."
+      },
+      {
+        "q": "Vì sao hỏi Are you tired, không hỏi Do you tired?",
+        "a": "*Are* nối với *tired* để hỏi «Bạn mệt không?». Dùng *do* trong câu hỏi về việc làm như *Do you walk to school?*."
+      },
+      {
+        "q": "Trả lời ngắn câu Does your sister draw thế nào?",
+        "a": "Đáp *Yes, she does* nếu có hoặc *No, she doesn’t* nếu không."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Present simple",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

@@ -1,8 +1,8 @@
 {
   "id": "possessives",
   "level": "A1",
-  "title": "My, your, his… và sở hữu cách 's",
-  "summary": "Nói đồ vật, người thân là của ai: my, your, his, her… và cách thêm 's sau tên người.",
+  "title": "Nói «của ai» bằng my, your hay ’s thế nào?",
+  "summary": "Nói đồ vật thuộc về ai hoặc người đó là ai trong gia đình bằng my, your, his, her và đuôi ’s.",
   "dialogue": [
     {
       "who": "A",
@@ -38,10 +38,10 @@
   "sections": [
     {
       "part": "My, your…",
-      "heading": "My, your, his, her…: đứng trước danh từ",
-      "rule": "Muốn nói “của ai”, đặt **my, your, his, her, its, our, their** **trước** danh từ.",
+      "heading": "My, your, his, her đứng ở đâu?",
+      "rule": "Đặt {{so-huu|my, your, his, her, its, our, their}} trước {{danh-tu|tên người hoặc vật}} được nhắc tới.",
       "body": [
-        "Tiếng Việt nói “điện thoại **của tôi**”: phần “của tôi” đứng **sau**. Tiếng Anh đặt **trước**: *my phone*, và không có từ nào cho chữ “của”."
+        "*Our class* là «lớp của chúng mình». Tiếng Việt nói «của chúng mình» sau «lớp», còn tiếng Anh đặt *our* trước *class*."
       ],
       "table": {
         "head": [
@@ -94,9 +94,9 @@
           "why": "Của tôi → my, đứng trước name."
         },
         {
-          "en": "[[His]] wife is a teacher.",
-          "vi": "Vợ anh ấy là giáo viên.",
-          "why": "Của anh ấy → his."
+          "en": "[[His]] sister is a teacher.",
+          "vi": "Chị anh ấy là giáo viên.",
+          "why": "Chọn his vì nói về chị của anh ấy."
         },
         {
           "en": "[[Their]] house is near the river.",
@@ -113,25 +113,27 @@
         ],
         "answer": 1,
         "explain": "Của chúng tôi → our."
-      }
+      },
+      "easy": "Khi dán nhãn lên chiếc cặp của mình, hãy nghĩ «của mình» trước, «cặp» sau: *my bag*."
     },
     {
       "part": "His hay her",
-      "heading": "His hay her? Theo người sở hữu",
-      "rule": "Chọn **his** hay **her** theo **người sở hữu** (nam → his, nữ → her), không theo đồ vật hay người được nhắc tới.",
+      "heading": "His hay her? Nhìn người mà đồ vật gắn với",
+      "rule": "Chọn **his** khi nói «của anh ấy» và **her** khi nói «của cô ấy», dù thứ đứng sau là gì.",
       "body": [
-        "Câu *Tom loves his mother*: mẹ là nữ nhưng vẫn dùng **his**, vì người “sở hữu” ở đây là Tom."
+        "*Tom loves his mother* là «Tom yêu mẹ mình». Chọn *his* vì đang nói về mẹ của Tom.",
+        "Dùng *its* khi nói về đồ vật hoặc con vật mà ta gọi là *it*, như *its food* là «thức ăn của nó»."
       ],
       "examples": [
         {
           "en": "Tom loves [[his]] mother.",
           "vi": "Tom thương mẹ của anh ấy.",
-          "why": "Người sở hữu là Tom (nam) → his, dù mẹ là nữ."
+          "why": "Đây là mẹ của Tom, nên dùng his."
         },
         {
           "en": "Lan is with [[her]] father.",
           "vi": "Lan đi cùng bố.",
-          "why": "Người sở hữu là Lan (nữ) → her, dù bố là nam."
+          "why": "Đây là bố của Lan, nên dùng her."
         },
         {
           "en": "The dog is eating [[its]] food.",
@@ -147,20 +149,21 @@
         ],
         "answer": 0,
         "explain": "Người sở hữu là ông Hai (nam) → his."
-      }
+      },
+      "easy": "Minh và Lan mỗi bạn có một chiếc cặp giống nhau. Cặp Minh là *his bag*, còn cặp Lan là *her bag*."
     },
     {
       "part": "Sở hữu 's",
-      "heading": "Của một người cụ thể: thêm 's",
-      "rule": "Với tên người hoặc danh từ chỉ người: thêm **'s** vào người sở hữu, rồi đến đồ vật: *Nam's phone* = điện thoại của Nam.",
+      "heading": "Thêm ’s sau tên người",
+      "rule": "Đặt tên người trước, thêm **’s**, rồi đến tên đồ vật hoặc người có liên quan: *Nam’s bike*.",
       "formula": [
         {
-          "text": "người sở hữu + ['s] + vật"
+          "text": "tên người + ['s] + đồ vật hoặc người có liên quan"
         }
       ],
       "body": [
-        "Thứ tự **ngược với tiếng Việt**: “xe của **mẹ tôi**” → *my mother's car*. Không nói “the car of my mother”.",
-        "Danh từ số nhiều tận cùng -s thì chỉ thêm dấu ': *my parents' house*."
+        "*My mother’s bike* là «xe đạp của mẹ mình». Đây là cách nói tự nhiên khi có tên hoặc từ chỉ người.",
+        "Nếu từ chỉ nhiều người ({{so-nhieu}}) đã kết thúc bằng *s*, chỉ thêm dấu nháy: *my parents’ room* (phòng của bố mẹ mình)."
       ],
       "examples": [
         {
@@ -184,22 +187,25 @@
         "options": [
           "my father's car",
           "my car father's",
-          "the car of my father"
+          "my fathers car"
         ],
         "answer": 0,
         "explain": "Người sở hữu (my father) + 's + vật (car)."
-      }
+      },
+      "easy": "Bạn thấy nhãn «Mai» trên hộp bút và muốn nói hộp của Mai. Bạn nói *Mai’s pencil case*."
     },
     {
       "part": "Its hay it's",
-      "heading": "Its hay it's?",
-      "rule": "**its** = của nó. **it's** = it is. Hai từ đọc giống nhau nhưng nghĩa khác hẳn.",
-      "body": [],
+      "heading": "Its hay it’s?",
+      "rule": "**Its** nghĩa là «của nó». **It’s** trong các câu dưới đây là {{rut-gon|cách viết gọn}} của *it is*.",
+      "body": [
+        "Thử thay *it’s* bằng *it is*: *It’s cute* thành *It is cute* (Nó dễ thương). Với *its tail*, thay như vậy sẽ không còn nghĩa «đuôi của nó»."
+      ],
       "examples": [
         {
           "en": "[[It's]] a nice cafe.",
           "vi": "Đó là một quán cà phê đẹp.",
-          "why": "It's = It is."
+          "why": "Trong câu này, It’s là It is."
         },
         {
           "en": "I love this cafe. [[Its]] coffee is great.",
@@ -215,7 +221,8 @@
         ],
         "answer": 0,
         "explain": "Cái bát của nó → its. It's = It is."
-      }
+      },
+      "easy": "Thấy mèo bên cửa sổ, nói *It’s a cat* là «Đó là con mèo». Chỉ cái đuôi của nó thì nói *its tail*."
     }
   ],
   "mistakes": [
@@ -225,14 +232,14 @@
       "why": "Không nói “of me”; đặt my trước danh từ."
     },
     {
-      "wrong": "Lan loves his mother.",
+      "wrong": "Lan loves she mother.",
       "right": "Lan loves her mother.",
-      "why": "Người sở hữu là Lan (nữ) → her."
+      "why": "Để nói đây là mẹ của Lan, dùng her trước mother."
     },
     {
-      "wrong": "the car of my father",
+      "wrong": "my father car",
       "right": "my father's car",
-      "why": "Với người, dùng 's: my father's car."
+      "why": "Thêm ’s sau my father để nói chiếc xe là của bố."
     },
     {
       "wrong": "The dog wags it's tail.",
@@ -269,7 +276,7 @@
     },
     {
       "type": "choice",
-      "prompt": "Tom often calls ___ grandmother.",
+      "prompt": "Tom often calls ___ grandmother. (bà của Tom)",
       "options": [
         "his",
         "her"
@@ -365,7 +372,7 @@
     },
     {
       "type": "fix",
-      "sentence": "This is the phone of my mother.",
+      "sentence": "This is my mother phone.",
       "answers": [
         "This is my mother's phone."
       ],
@@ -373,11 +380,11 @@
     },
     {
       "type": "fix",
-      "sentence": "She loves his children.",
+      "sentence": "She loves she children.",
       "answers": [
         "She loves her children."
       ],
-      "explain": "Người sở hữu là she → her."
+      "explain": "Trước children, dùng her để nói các con của cô ấy."
     },
     {
       "type": "fix",
@@ -406,5 +413,40 @@
       ],
       "explain": "My father + 's + motorbike."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Đặt **my, your, his, her, its, our, their** trước tên đồ vật hoặc người: *my pencil* (bút chì của mình), *her brother* (anh hoặc em trai của bạn ấy).",
+      "Với tên người, đặt **’s** sau tên rồi nói tới món đồ: *Lan’s bag* là «cặp của Lan»."
+    ],
+    "faq": [
+      {
+        "q": "Nói «mẹ của mình» là my mother hay mother my?",
+        "a": "Nói *my mother*. Trong tiếng Anh, phần chỉ «của mình» đứng trước từ *mother*."
+      },
+      {
+        "q": "His có đổi khi nói tới nhiều đồ vật không?",
+        "a": "Không. *His book* là một quyển sách của bạn ấy, còn *his books* là nhiều quyển. Chỉ *book* đổi thành *books*."
+      },
+      {
+        "q": "Phòng của các bạn nhỏ là children’s room hay childrens’ room?",
+        "a": "Viết *children’s room*. *Children* đã chỉ nhiều bạn nhỏ nhưng không kết thúc bằng *s*, nên thêm *’s*."
+      },
+      {
+        "q": "Đọc its và it’s có khác nhau không?",
+        "a": "Hai từ đọc giống nhau. Dựa vào câu để hiểu: *It’s small* là «Nó nhỏ», còn *its tail* là «đuôi của nó»."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Possessives: adjectives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/possessives-adjectives"
+      },
+      {
+        "title": "British Council LearnEnglish – Possessive ’s",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/possessive-s"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

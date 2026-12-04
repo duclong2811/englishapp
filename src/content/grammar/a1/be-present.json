@@ -1,8 +1,8 @@
 {
   "id": "be-present",
   "level": "A1",
-  "title": "Động từ to be: am, is, are",
-  "summary": "Nói bạn là ai, ở đâu, cảm thấy thế nào. Cách dùng am, is, are, thể phủ định và câu hỏi.",
+  "title": "Khi nào dùng am, is, are?",
+  "summary": "Dùng am, is, are để nói tên, tuổi, nơi ở hoặc cảm giác, rồi tập nói câu có «không» và đặt câu hỏi.",
   "dialogue": [
     {
       "who": "A",
@@ -22,12 +22,12 @@
     {
       "who": "B",
       "en": "[[I'm]] from Hue. [[Are]] you a student?",
-      "vi": "Mình đến từ Huế. Bạn là sinh viên à?"
+      "vi": "Mình đến từ Huế. Bạn là học sinh à?"
     },
     {
       "who": "A",
       "en": "No, [[I'm not]]. [[I'm]] a teacher. My classes [[are]] on Monday.",
-      "vi": "Không, mình không phải. Mình là giáo viên. Các lớp của mình học vào thứ Hai."
+      "vi": "Không, mình không phải. Mình là giáo viên. Mình dạy vào thứ Hai."
     },
     {
       "who": "B",
@@ -43,11 +43,11 @@
   "sections": [
     {
       "part": "Be là gì",
-      "heading": "Vì sao tiếng Anh cần be?",
-      "rule": "Câu tiếng Anh nào cũng cần động từ. Khi không có hành động, dùng **be** (am, is, are).",
+      "heading": "Dùng am, is, are để nói điều gì?",
+      "rule": "Dùng {{to-be}} ở dạng **am, is, are** để nói ai là ai, mấy tuổi, đang ở đâu hay thế nào.",
       "formula": [
         {
-          "text": "Chủ ngữ + [be] + nghề / tên / tính từ / nơi chốn / tuổi"
+          "text": "Người/vật + [am / is / are] + tên, tuổi, nơi chốn…"
         }
       ],
       "check": {
@@ -58,11 +58,11 @@
           "I have hungry."
         ],
         "answer": 1,
-        "explain": "Cần be giữa chủ ngữ và tính từ: I am hungry."
+        "explain": "Thêm am sau I để nói mình đói."
       },
       "body": [
-        "Tiếng Việt nói “Tôi đói”, “Cô ấy đẹp”, “Họ ở nhà”, không cần thêm chữ nào giữa người và tính chất. Tiếng Anh thì **câu nào cũng phải có động từ**, nên khi không có hành động, ta dùng động từ **be**.",
-        "Be thường dịch là “là”, “thì”, “ở”, nhưng nhiều khi không dịch ra tiếng Việt: *I am hungry* = Tôi đói. Be đi với bốn loại từ chính dưới đây."
+        "*I am cold* là «Mình lạnh». *I am at home* là «Mình ở nhà». Tiếng Việt có thể không có chữ «là» hoặc «ở», nhưng tiếng Anh vẫn giữ *am*.",
+        "Bạn cũng dùng *be* để nói nghề, tên, tuổi, giờ và thời tiết."
       ],
       "examples": [
         {
@@ -78,12 +78,7 @@
         {
           "en": "She [[is]] tired.",
           "vi": "Cô ấy mệt.",
-          "why": "Be + tính từ chỉ cảm giác. Tiếng Việt không có “là”, nhưng tiếng Anh vẫn phải có is."
-        },
-        {
-          "en": "The coffee [[is]] hot.",
-          "vi": "Cà phê nóng.",
-          "why": "Be + tính từ chỉ tính chất của đồ vật."
+          "why": "Dù tiếng Việt chỉ nói «cô ấy mệt», tiếng Anh cần is."
         },
         {
           "en": "They [[are]] at home.",
@@ -91,26 +86,17 @@
           "why": "Be + nơi chốn: be mang nghĩa “ở”."
         },
         {
-          "en": "The keys [[are]] on the table.",
-          "vi": "Chìa khóa ở trên bàn.",
-          "why": "Nơi chốn của đồ vật. The keys là số nhiều → are."
-        },
-        {
-          "en": "I [[am]] 25 years old.",
-          "vi": "Tôi 25 tuổi.",
-          "why": "Tuổi dùng be, không dùng have như tiếng Việt “có 25 tuổi”."
-        },
-        {
-          "en": "It [[is]] seven o'clock.",
-          "vi": "Bây giờ là bảy giờ.",
-          "why": "Giờ giấc và thời tiết dùng It is."
+          "en": "I [[am]] eleven.",
+          "vi": "Mình mười một tuổi.",
+          "why": "Nói tuổi dùng am với I. Bạn cũng có thể thêm years old."
         }
-      ]
+      ],
+      "easy": "Khi bạn vừa chạy xong, tiếng Việt nói «Mình mệt» là đủ. Tiếng Anh cần thêm *am*: *I am tired.*"
     },
     {
       "part": "Am, is, are",
-      "heading": "Am, is hay are?",
-      "rule": "**I → am**. **He, she, it** (danh từ số ít) → **is**. **You, we, they** (danh từ số nhiều) → **are**.",
+      "heading": "Chọn am, is hay are",
+      "rule": "Nhìn {{chu-ngu}} để chọn: **I → am**, **he/she/it → is**, **you/we/they → are**.",
       "formula": [
         {
           "text": "I + [am]"
@@ -132,12 +118,12 @@
         "explain": "My parents = they (số nhiều) → are."
       },
       "body": [
-        "Chọn theo **chủ ngữ** đứng trước. Khi nói, người bản xứ hầu như luôn dùng dạng viết tắt.",
-        "Danh từ số ít (*my mother*, *the book*, *Tom*) đi với **is**. Danh từ số nhiều (*my parents*, *the books*, *Tom and Anna*) đi với **are**."
+        "*My sister is here* là «Chị mình ở đây». *My friends are here* là «Các bạn mình ở đây».",
+        "Một người hay vật được nhắc đến ({{so-it}}) dùng *is* như *she* hoặc *it*. Nhiều người hay vật ({{so-nhieu}}) dùng *are* như *they*. Trong lời nói, bạn thường nghe {{rut-gon}} như *I’m* và *we’re*."
       ],
       "table": {
         "head": [
-          "Chủ ngữ",
+          "Ai hoặc vật gì?",
           "Be",
           "Viết tắt",
           "Ví dụ"
@@ -179,15 +165,16 @@
           "vi": "Quyển sách này hay.",
           "why": "This book = it → is."
         }
-      ]
+      ],
+      "easy": "Ở cổng trường, chỉ vào mình và nói *I am here*. Nói cả nhóm đã tới thì nói *We are here*."
     },
     {
       "part": "Phủ định",
-      "heading": "Phủ định: thêm not",
-      "rule": "Phủ định: thêm **not** ngay sau be.",
+      "heading": "Thêm not để nói «không»",
+      "rule": "Để tạo {{phu-dinh|câu có «không»}}, đặt **not** ngay sau *am*, *is* hoặc *are*.",
       "formula": [
         {
-          "text": "Chủ ngữ + be + [not]"
+          "text": "Người/vật + am / is / are + [not] + …"
         }
       ],
       "check": {
@@ -200,7 +187,7 @@
         "explain": "Not đứng sau be: is not → isn't."
       },
       "body": [
-        "Đặt **not** ngay sau be. Không có dạng viết tắt “amn't”: chỉ có *I'm not*."
+        "*She is not tired* và *She isn’t tired* đều nghĩa là «Bạn ấy không mệt». Với *I am not*, cách rút gọn thông dụng là *I’m not*."
       ],
       "table": {
         "head": [
@@ -238,24 +225,25 @@
           "vi": "Bố mẹ tôi không ở nhà.",
           "why": "My parents = they → are + not → aren't."
         }
-      ]
+      ],
+      "easy": "Bạn vừa ăn xong và có người mời bánh. Nói *I’m not hungry* là «Mình không đói»."
     },
     {
       "part": "Câu hỏi",
-      "heading": "Câu hỏi: đưa be lên đầu",
-      "rule": "Câu hỏi: đưa **be lên trước chủ ngữ**. Trả lời ngắn: *Yes, I am* / *No, I'm not*.",
+      "heading": "Đưa am, is, are ra trước khi hỏi",
+      "rule": "Trong câu hỏi có hay không, đặt **am/is/are** trước người hoặc vật bạn đang hỏi.",
       "formula": [
         {
-          "label": "Câu hỏi Yes/No",
-          "text": "[Be] + chủ ngữ + …?"
+          "label": "Hỏi có hay không",
+          "text": "[Am / Is / Are] + người/vật + …?"
         },
         {
-          "label": "Có từ để hỏi",
-          "text": "Wh- + [be] + chủ ngữ?"
+          "label": "Hỏi ở đâu",
+          "text": "Where + [am / is / are] + người/vật?"
         }
       ],
       "check": {
-        "prompt": "Câu hỏi nào đúng?",
+        "prompt": "Hỏi «Bạn là học sinh à?» theo mẫu đưa are ra trước.",
         "options": [
           "You are a student?",
           "Are you a student?"
@@ -264,19 +252,18 @@
         "explain": "Đảo are lên trước you."
       },
       "body": [
-        "Tiếng Việt hỏi bằng cách thêm “không?”, “à?” vào cuối câu. Tiếng Anh **đảo be lên trước chủ ngữ**: *You are a student* → *Are you a student?*",
-        "Trả lời ngắn dùng lại be. Câu trả lời “Yes” **không viết tắt**: nói *Yes, I am*, không nói “Yes, I'm”.",
-        "Với từ để hỏi, từ để hỏi đứng đầu, rồi đến be: *Where are you from?*, *What is your name?*, *How old are you?*"
+        "*Is Mai here?* là «Mai ở đây không?». Có thì đáp *Yes, she is*; không thì đáp *No, she isn’t*. Khi câu trả lời ngắn kết thúc bằng *is*, đừng gộp thành *she’s*.",
+        "Nếu hỏi ở đâu hoặc bao nhiêu tuổi, mở đầu bằng *where* hoặc *how old*: *Where is Mai?*, *How old is Mai?*."
       ],
       "examples": [
         {
           "en": "[[Are]] you a student? Yes, I [[am]].",
-          "vi": "Bạn là sinh viên à? Đúng vậy.",
+          "vi": "Bạn là học sinh à? Đúng vậy.",
           "why": "You → are, đưa lên đầu câu. Trả lời ngắn: Yes, I am (không viết tắt)."
         },
         {
           "en": "[[Is]] he your brother? No, he [[isn't]].",
-          "vi": "Anh ấy là anh trai bạn à? Không phải.",
+          "vi": "Anh ấy là anh hoặc em trai bạn à? Không phải.",
           "why": "He → is, đưa lên đầu câu. Trả lời phủ định có thể viết tắt: isn't."
         },
         {
@@ -289,14 +276,15 @@
           "vi": "Con trai bạn bao nhiêu tuổi?",
           "why": "Hỏi tuổi cũng dùng be: How old + be + chủ ngữ?"
         }
-      ]
+      ],
+      "easy": "Bạn muốn biết bạn mình đã sẵn sàng chưa. Đổi *You are ready* thành *Are you ready?*"
     }
   ],
   "mistakes": [
     {
       "wrong": "I hungry.",
       "right": "I am hungry.",
-      "why": "Tiếng Anh cần be trước tính từ, dù tiếng Việt không có chữ “là”."
+      "why": "Trong mẫu này, am nối I với hungry dù tiếng Việt không có chữ «là»."
     },
     {
       "wrong": "She teacher.",
@@ -314,9 +302,9 @@
       "why": "He, she, it đi với is."
     },
     {
-      "wrong": "You are a student?",
+      "wrong": "Are student you?",
       "right": "Are you a student?",
-      "why": "Câu hỏi phải đảo be lên đầu, không chỉ lên giọng ở cuối câu."
+      "why": "Đặt are rồi đến you, sau đó mới tới a student."
     },
     {
       "wrong": "Yes, I'm.",
@@ -378,7 +366,7 @@
         "I is hungry."
       ],
       "answer": 1,
-      "explain": "Tiếng Việt “Tôi đói” không có động từ, nhưng tiếng Anh bắt buộc có be giữa chủ ngữ và tính từ hungry. I → am."
+      "explain": "Trong câu I am hungry, thêm am sau I dù tiếng Việt chỉ nói «Tôi đói»."
     },
     {
       "type": "fill",
@@ -388,7 +376,7 @@
         "is",
         "'s"
       ],
-      "explain": "It (nói về trời, thời tiết) là ngôi thứ ba số ít → is. Thời tiết luôn nói It is: It is cold, It is hot."
+      "explain": "Mẫu tả trời lạnh là It is cold. Với it, chọn is."
     },
     {
       "type": "fill",
@@ -429,7 +417,7 @@
         "a",
         "student?"
       ],
-      "explain": "Câu hỏi với be: đưa Are lên trước you. Student là danh từ số ít → cần a: a student."
+      "explain": "Đưa are lên trước you. Giữ a trong a student."
     },
     {
       "type": "order",
@@ -451,7 +439,7 @@
         "She is a teacher.",
         "She's a teacher."
       ],
-      "explain": "Thiếu động từ: she → is. Teacher là danh từ số ít đếm được → cần a: She is a teacher."
+      "explain": "Đặt is sau she. Khi nói nghề theo mẫu này, thêm a trước teacher."
     },
     {
       "type": "fix",
@@ -466,11 +454,11 @@
     },
     {
       "type": "fix",
-      "sentence": "You are from Japan?",
+      "sentence": "Are from Japan you?",
       "answers": [
         "Are you from Japan?"
       ],
-      "explain": "Câu hỏi với be không chỉ lên giọng ở cuối: phải đảo are lên trước you."
+      "explain": "Để hỏi theo mẫu đã học, đặt are trước you: Are you from Japan?"
     },
     {
       "type": "translate",
@@ -479,7 +467,7 @@
         "I am hungry.",
         "I'm hungry."
       ],
-      "explain": "Tiếng Việt không có chữ “là”, nhưng tiếng Anh cần be trước tính từ: I am hungry."
+      "explain": "Trong tiếng Anh, thêm am giữa I và hungry."
     },
     {
       "type": "translate",
@@ -509,5 +497,36 @@
       ],
       "explain": "Câu hỏi có từ để hỏi: Where + are + you + from?"
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "*I am ten* là «Mình mười tuổi», còn *She is at school* là «Bạn ấy ở trường». Chọn **am** với *I*, **is** với *he/she/it* và **are** với *you/we/they*.",
+      "Muốn nói «không», thêm **not**: *I am not cold.* Muốn hỏi có hay không, đưa **am/is/are** ra trước: *Are you cold?*"
+    ],
+    "faq": [
+      {
+        "q": "Nói «Mình mười một tuổi» có cần years old không?",
+        "a": "Không. *I am eleven* đủ ý nếu đang nói về tuổi. Bạn cũng có thể nói *I am eleven years old*."
+      },
+      {
+        "q": "You chỉ một bạn thì dùng is hay are?",
+        "a": "Vẫn dùng **are**. *You are early* có thể nói với một bạn hoặc nhiều bạn đến sớm."
+      },
+      {
+        "q": "Tại sao nói It is cold khi trời lạnh?",
+        "a": "Tiếng Anh dùng **it** ở đầu câu nói về thời tiết. *It is hot today* nghĩa là «Hôm nay trời nóng»."
+      },
+      {
+        "q": "Hỏi «Ai đang ở nhà?» có đặt is trước who không?",
+        "a": "Dùng *Who is at home?* Ở đây *who* thay cho người bạn muốn tìm nên đứng ngay trước *is*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Present simple: to be",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple-be"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

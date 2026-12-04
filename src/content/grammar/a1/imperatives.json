@@ -1,7 +1,7 @@
 {
   "id": "imperatives",
   "level": "A1",
-  "title": "Câu mệnh lệnh: Sit down, Don't…, Let's…",
+  "title": "Khi nào dùng Open, Don’t và Let’s để hướng dẫn hay rủ bạn?",
   "summary": "Hướng dẫn, nhờ, khuyên và mời bằng động từ nguyên mẫu đứng đầu câu; cấm bằng Don't; rủ nhau bằng Let's.",
   "dialogue": [
     {
@@ -44,7 +44,7 @@
     {
       "part": "Mệnh lệnh",
       "heading": "Động từ nguyên mẫu đứng đầu câu",
-      "rule": "Câu mệnh lệnh **không có chủ ngữ**: bắt đầu luôn bằng **động từ nguyên mẫu**.",
+      "rule": "{{menh-lenh|Câu hướng dẫn hoặc yêu cầu}} thường dùng {{v1|từ gốc}} và lược người nghe. Có thể thêm *please* ở đầu hoặc cuối.",
       "formula": [
         {
           "text": "[V] + …"
@@ -54,8 +54,7 @@
         }
       ],
       "body": [
-        "Dùng để hướng dẫn (nấu ăn, chỉ đường), ra lệnh, khuyên, mời. Tiếng Việt cũng vậy: “Ngồi xuống!”, “Rẽ trái”.",
-        "Thêm *please* ở đầu hoặc cuối câu cho lịch sự: *Please sit down. / Sit down, please.* Với tính từ, dùng *be*: *Be quiet. Be careful.*"
+        "Dùng mẫu này để chỉ đường, hướng dẫn hoặc mời. Với {{tinh-tu|từ chỉ đặc điểm}} như *quiet*, cần *be*: *Be quiet, please*."
       ],
       "examples": [
         {
@@ -88,12 +87,13 @@
         ],
         "answer": 0,
         "explain": "Động từ nguyên mẫu đứng đầu, thêm please cho lịch sự."
-      }
+      },
+      "easy": "Trong lớp, cô giáo bảo mở sách: *Open your books*. Cả lớp biết cô đang nói với mình, nên không cần nêu tên từng bạn."
     },
     {
       "part": "Don't",
       "heading": "Cấm, khuyên đừng: Don't…",
-      "rule": "Phủ định: **Don't + động từ nguyên mẫu**, dùng với mọi người nghe.",
+      "rule": "Muốn bảo đừng làm gì, đặt **don’t** trước từ gốc.",
       "formula": [
         {
           "text": "[Don't] + V + …"
@@ -129,7 +129,8 @@
         ],
         "answer": 1,
         "explain": "Cấm làm gì → Don't + động từ."
-      }
+      },
+      "easy": "Bạn thấy một cái nồi nóng và nhắc bạn mình đừng chạm vào: *Don’t touch it*."
     },
     {
       "part": "Let's",
@@ -164,14 +165,15 @@
         ],
         "answer": 0,
         "explain": "Sau Let's là động từ nguyên mẫu, không có to."
-      }
+      },
+      "easy": "Bạn muốn rủ cả nhóm cùng ra ngoài chơi, nói *Let’s play outside*. Bạn cũng tham gia."
     }
   ],
   "mistakes": [
     {
-      "wrong": "You sit down, please.",
+      "wrong": "Please to sit down.",
       "right": "Please sit down.",
-      "why": "Câu mệnh lệnh không cần you."
+      "why": "Sau please trong mẫu này, dùng sit, không thêm to."
     },
     {
       "wrong": "Don't to worry.",
@@ -315,7 +317,7 @@
     },
     {
       "type": "fix",
-      "sentence": "You open the door, please.",
+      "sentence": "Please to open the door.",
       "answers": [
         "Open the door, please.",
         "Please open the door."
@@ -367,5 +369,32 @@
       ],
       "explain": "Rủ cùng đi → Let's go."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **từ gốc** để chỉ dẫn: *Open your book*. Dùng **don’t + từ gốc** để bảo đừng làm: *Don’t run*. Thêm *please* nếu phù hợp.",
+      "Dùng **let’s + từ gốc** để rủ làm cùng: *Let’s play outside*."
+    ],
+    "faq": [
+      {
+        "q": "Đặt please ở đầu hay cuối câu?",
+        "a": "Cả hai đều được: *Please sit down* hoặc *Sit down, please*."
+      },
+      {
+        "q": "Vì sao phải nói Don’t be late?",
+        "a": "*Late* nghĩa là «muộn», không chỉ việc làm. Giữ *be* trong *Don’t be late*."
+      },
+      {
+        "q": "Let’s go và Go khác nhau thế nào?",
+        "a": "*Let’s go* rủ cả người nói cùng đi. *Go* hướng lời nói đến người nghe."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish Kids – Imperatives",
+        "url": "https://learnenglishkids.britishcouncil.org/grammar-vocabulary/grammar-practice/imperatives"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
