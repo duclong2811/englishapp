@@ -33,3 +33,5 @@ When asked to build or write the beginner course ("Bắt đầu từ số 0"), f
 When asked to build the study streak, reminders, push notifications or the "Lướt từ" swipe screen, follow `docs/habit-brief.md` exactly.
 
 When asked to add sign-in with Google, follow `docs/google-login-brief.md` exactly.
+
+When asked to upgrade lessons or guides to the textbook-page standard, follow `docs/page-standard.md` exactly (with the grammar or guide brief for everything else).

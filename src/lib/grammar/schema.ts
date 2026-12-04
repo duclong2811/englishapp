@@ -28,6 +28,8 @@ const section = z.object({
   body: z.array(z.string().min(1)).default([]),
   table: z.object({ head: z.array(z.string()), rows: z.array(z.array(z.string())) }).optional(),
   examples: z.array(example).default([]),
+  /** The rule said simply, as to a 10-year-old, with an everyday picture (docs/page-standard.md). */
+  easy: z.string().min(10).max(300).optional(),
   /** A drawing that explains the rule (e.g. a timeline for a tense). */
   diagram: diagramSchema.optional(),
   /** A quick question at the end of the screen ("Thử ngay"). */

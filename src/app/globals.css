@@ -60,6 +60,24 @@ html {
 body {
   background: var(--paper);
   color: var(--ink);
+  /* Content is not selectable or copyable (owner's choice; see src/components/copy-guard.tsx). */
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+input,
+textarea,
+select,
+[contenteditable=""],
+[contenteditable="true"] {
+  -webkit-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+}
+
+img {
+  -webkit-user-drag: none;
 }
 
 /* English study material is set in the serif face. */

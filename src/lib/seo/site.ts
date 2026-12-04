@@ -1,4 +1,7 @@
+import glossary from "@/content/glossary.json";
 import site from "./site.json";
+
+const TERMS: Record<string, { term: string }> = glossary.terms;
 
 /**
  * The public address of the site, for canonical links, sitemaps, robots.txt,
@@ -8,9 +11,19 @@ import site from "./site.json";
 export const SITE_URL: string = site.url;
 export const SITE_HOST = new URL(SITE_URL).host;
 
+/** Content text without its markup: **bold**, *English*, `ipa`, [[focus]] and {{term|label}}. */
+export function plainText(text: string) {
+  return text
+    .replace(/\{\{([^}|]+)\|([^}]+)\}\}/g, "$2")
+    .replace(/\{\{([^}]+)\}\}/g, (_, key: string) => TERMS[key.trim()]?.term ?? key)
+    .replace(/\*\*|\*|`|\[\[|\]\]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 /** Clips a description to what search results show (about 160 characters), without markup. */
 export function clip(text: string, max = 158) {
-  const plain = text.replace(/\*\*|`|\[\[|\]\]/g, "").replace(/\s+/g, " ").trim();
+  const plain = plainText(text);
   return plain.length <= max ? plain : `${plain.slice(0, max - 1).replace(/\s+\S*$/, "")}…`;
 }
 

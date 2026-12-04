@@ -57,4 +57,3 @@ next-env.d.ts
 __pycache__/
 /public/sitemap.xml
 /public/robots.txt
-/public/llms.txt

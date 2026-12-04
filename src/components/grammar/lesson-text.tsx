@@ -1,4 +1,4 @@
-import { QuickBox } from "@/components/book/book-parts";
+import { EasyBox, QuickBox } from "@/components/book/book-parts";
 import { DiagramView } from "@/components/book/timeline";
 import { Explain, Marked } from "@/components/grammar/rich-text";
 import type { GrammarLesson } from "@/lib/grammar/schema";
@@ -53,6 +53,7 @@ export function LessonText({ lesson, lang = "en" }: { lesson: GrammarLesson; lan
                 ))}
               </ul>
             ) : null}
+            {s.easy ? <EasyBox text={s.easy} /> : null}
             {s.diagram ? <DiagramView diagram={s.diagram} /> : null}
             {s.body.map((b, j) => (
               <p key={j} className="mt-2">

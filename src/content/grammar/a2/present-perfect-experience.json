@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "Have, has + V3",
-      "rule": "Hiện tại hoàn thành = **have / has + V3** (quá khứ phân từ). He, she, it → **has**; còn lại → **have**.",
+      "rule": "Hiện tại hoàn thành = **have / has + {{v3}}**. He, she, it → **has**; còn lại → **have**.",
       "formula": [
         {
           "text": "I / You / We / They + [have] + V3"
@@ -49,7 +49,7 @@
         }
       ],
       "body": [
-        "V3 của động từ có quy tắc giống quá khứ đơn: *work → worked*. Động từ bất quy tắc có dạng riêng, là cột thứ ba trong bảng: *go – went – gone*, *eat – ate – eaten*.",
+        "{{v3}} của động từ có quy tắc giống quá khứ đơn: *work → worked*. {{bat-quy-tac|Động từ bất quy tắc}} có dạng riêng, là cột thứ ba trong bảng: *go – went – gone*, *eat – ate – eaten*.",
         "Khi nói thường rút gọn: *I've, you've, she's, he's*. Cẩn thận: *she's* có thể là *she is* hoặc *she has*."
       ],
       "table": {
@@ -111,7 +111,8 @@
         ],
         "answer": 0,
         "explain": "My father = he → has."
-      }
+      },
+      "easy": "Muốn kể «mình đã từng làm gì», bạn ghép hai miếng: **have** (hoặc **has** khi nói về một bạn khác) và dạng thứ ba của động từ. *I have + seen* = *I have seen* (tôi đã từng thấy)."
     },
     {
       "part": "Trải nghiệm",
@@ -163,7 +164,8 @@
             "label": "bây giờ: có trải nghiệm"
           }
         ]
-      }
+      },
+      "easy": "Giống khi bạn khoe với bạn bè: «Tớ từng ăn sầu riêng rồi!». Không cần nói ăn hôm nào, chỉ cần biết là đã từng. Tiếng Anh dùng đúng mẫu này: *I've eaten durian.*"
     },
     {
       "part": "Ever, never",
@@ -206,7 +208,8 @@
         ],
         "answer": 0,
         "explain": "Never đã mang nghĩa phủ định → không thêm not."
-      }
+      },
+      "easy": "**ever** giống chữ «bao giờ chưa?» khi hỏi. **never** là «chưa bao giờ». Hai chữ này chui vào **giữa** have và động từ: *Have you ever…?*, *I have never…*"
     },
     {
       "part": "Been hay gone",
@@ -233,7 +236,8 @@
         ],
         "answer": 0,
         "explain": "Minh không có ở đây, đang ở ngân hàng → has gone."
-      }
+      },
+      "easy": "**been** = đi rồi **về** rồi (đang ở nhà kể lại). **gone** = đi rồi **chưa về** (bây giờ không có ở đây)."
     }
   ],
   "mistakes": [

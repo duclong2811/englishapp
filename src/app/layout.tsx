@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Be_Vietnam_Pro, Literata } from "next/font/google";
 import { Suspense } from "react";
 import { SyncProvider } from "@/components/account/sync-provider";
+import { CopyGuard } from "@/components/copy-guard";
 import { AppNav } from "@/components/app-nav";
 import { HabitCelebration } from "@/components/habit/habit-panel";
 import { PushQueue } from "@/components/account/push-queue";
@@ -64,6 +65,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <AppNav />
           </Suspense>
           <SyncProvider />
+          <CopyGuard />
           <HabitCelebration />
           <PushQueue />
           <main

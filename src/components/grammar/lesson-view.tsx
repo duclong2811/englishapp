@@ -10,7 +10,7 @@ import { useStudyLang } from "@/components/study-lang";
 import { grammarScores } from "@/lib/grammar/progress";
 import type { GrammarLesson } from "@/lib/grammar/schema";
 import { Practice, type Outcome } from "./practice";
-import { QuickBox } from "@/components/book/book-parts";
+import { EasyBox, QuickBox } from "@/components/book/book-parts";
 import { DiagramView } from "@/components/book/timeline";
 import { Explain, Marked, plain } from "./rich-text";
 
@@ -286,6 +286,7 @@ function SectionView({ section: s, card }: { section: GrammarLesson["sections"][
       </h2>
 
       {s.rule ? <Rule text={s.rule} card={card} /> : null}
+      {s.easy ? <EasyBox text={s.easy} /> : null}
       {s.formula.length ? <Formula lines={s.formula} /> : null}
       {s.diagram ? <DiagramView diagram={s.diagram} /> : null}
 

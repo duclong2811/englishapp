@@ -24,6 +24,8 @@ const section = z.object({
   examples: z.array(example).optional(),
   /** A tip box. */
   tip: z.string().optional(),
+  /** The point said simply, as to a 10-year-old, with an everyday picture (docs/page-standard.md). */
+  easy: z.string().min(10).max(300).optional(),
   /** A drawing that explains the point (e.g. a timeline). */
   diagram: diagramSchema.optional(),
 });

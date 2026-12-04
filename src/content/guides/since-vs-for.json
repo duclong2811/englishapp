@@ -12,7 +12,7 @@
     {
       "heading": "Since chỉ mốc, for chỉ khoảng",
       "body": [
-        "Dùng **since** để trả lời «từ khi nào». Dùng **for** để trả lời «trong bao lâu». Với việc bắt đầu trước đây và vẫn đúng bây giờ, có thể dùng **have/has + dạng quá khứ phân từ**."
+        "Dùng **since** để trả lời «từ khi nào». Dùng **for** để trả lời «trong bao lâu». Với việc bắt đầu trước đây và vẫn đúng bây giờ, có thể dùng **have/has + {{qua-khu-phan-tu}}**."
       ],
       "examples": [
         {
@@ -40,7 +40,8 @@
             "label": "for two months (khoảng)"
           }
         ]
-      }
+      },
+      "easy": "**since** là «từ lúc»: chỉ vào **một ngày, một lúc** trên lịch (*since Monday*). **for** là «trong bao lâu»: đếm **bao nhiêu** thời gian (*for three days*)."
     },
     {
       "heading": "For cũng dùng cho việc đã kết thúc",

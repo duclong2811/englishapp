@@ -1,9 +1,19 @@
 import { Explain } from "@/components/grammar/rich-text";
 import { viDate, type Book } from "@/lib/content/book";
-import { jsonLd } from "@/lib/seo/site";
+import { jsonLd, plainText } from "@/lib/seo/site";
 
 /** The editors' byline shown on every content page. */
 export const EDITOR = "Ban biên soạn Vở tiếng Anh";
+
+/** "Nói dễ hiểu": the rule in plain words for complete beginners and children. */
+export function EasyBox({ text }: { text: string }) {
+  return (
+    <p className="mt-4 rounded-xl bg-highlight/40 px-4 py-3 leading-relaxed text-pretty">
+      <span className="font-semibold">Nói dễ hiểu: </span>
+      <Explain text={text} />
+    </p>
+  );
+}
 
 /** "Ghi nhớ nhanh": the answer in 1–3 sentences, at the top of the page. */
 export function QuickBox({ items }: { items: string[] }) {
@@ -43,7 +53,7 @@ export function BookFooter({
             type="application/ld+json"
             dangerouslySetInnerHTML={jsonLd({
               "@type": "FAQPage",
-              mainEntity: book.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a.replace(/\*\*|\*/g, "") } })),
+              mainEntity: book.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: plainText(f.a) } })),
             })}
           />
           <h2 id="faq-heading" className="text-xl font-semibold">

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { BookFooter, QuickBox } from "@/components/book/book-parts";
+import { BookFooter, EasyBox, QuickBox } from "@/components/book/book-parts";
 import { DiagramView } from "@/components/book/timeline";
 import { clip, jsonLd, SITE_URL } from "@/lib/seo/site";
 import Link from "next/link";
@@ -84,6 +84,7 @@ export default async function GuidePage({ params }: PageProps<"/guides/[id]">) {
       {g.sections.map((s) => (
         <section key={s.heading} className="mt-10">
           <h2 className="text-xl font-semibold text-balance">{s.heading}</h2>
+          {s.easy ? <EasyBox text={s.easy} /> : null}
           {s.diagram ? <DiagramView diagram={s.diagram} /> : null}
           {s.body.map((p) => (
             <p key={p} className="mt-3 leading-relaxed text-pretty">
