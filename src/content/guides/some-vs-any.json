@@ -23,7 +23,8 @@
           "en": "There is some water in the cup.",
           "vi": "Có một ít nước trong cốc."
         }
-      ]
+      ],
+      "easy": "*some* như nói «có một ít» mà không cần đếm: *some water, some books*. Giống khi mẹ nói «nhà còn ít gạo»."
     },
     {
       "heading": "Hỏi có không và nói không có",
@@ -39,7 +40,8 @@
           "en": "We don't have any water.",
           "vi": "Chúng ta không có nước."
         }
-      ]
+      ],
+      "easy": "Hỏi «có… không?» hoặc nói «không có chút nào» thì dùng *any*: *Is there any milk? There isn't any.*"
     },
     {
       "heading": "Lời mời và lời xin dùng some",
@@ -56,7 +58,8 @@
           "vi": "Cho tôi xin một ít nước được không?"
         }
       ],
-      "tip": "Nhìn mục đích của câu hỏi. Bạn đang kiểm tra xem có hay không, hay đang mời hoặc xin?"
+      "tip": "Nhìn mục đích của câu hỏi. Bạn đang kiểm tra xem có hay không, hay đang mời hoặc xin?",
+      "easy": "Mời ai ăn bánh, bạn mong họ nhận, nên dùng *some*: *Would you like some cake?* Xin cũng vậy: *Can I have some water?*"
     }
   ],
   "quiz": [
@@ -103,5 +106,40 @@
   ],
   "related": [
     "some-any"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Some** trong câu khẳng định: *I have some apples.* **Any** trong câu hỏi và câu phủ định: *Do you have any apples? I don't have any.*",
+      "Mời và xin thì dùng **some** dù là câu hỏi: *Would you like some tea?*"
+    ],
+    "faq": [
+      {
+        "q": "Would you like any tea có sai không?",
+        "a": "Không sai hẳn, nhưng mời thì *some* tự nhiên hơn vì bạn mong người kia đồng ý: *Would you like some tea?*"
+      },
+      {
+        "q": "Some/any có dùng với danh từ số ít không?",
+        "a": "Thường không với danh từ đếm được số ít. Dùng *a/an*: *a pen*, không nói *some pen*."
+      },
+      {
+        "q": "Any trong câu khẳng định nghĩa là gì?",
+        "a": "«Bất kỳ»: *You can choose any colour.* (Bạn chọn màu nào cũng được.)"
+      },
+      {
+        "q": "Someone và anyone dùng thế nào?",
+        "a": "Theo cùng quy tắc: *Someone called. Did anyone call? Nobody called.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Some and any",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/some-and-any"
+      },
+      {
+        "title": "Cambridge Grammar – Word choice: some or any?",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/word-choice-some-or-any"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

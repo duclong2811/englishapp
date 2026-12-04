@@ -33,6 +33,28 @@
             "*I think it will rain tomorrow.*"
           ]
         ]
+      },
+      "easy": "Đã lên kế hoạch, mua vé rồi thì nói *going to*. Chuông điện thoại reo, bạn quyết định ngay là nghe máy: *I'll get it!*",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Going to: quyết định từ trước. Will: quyết định ngay lúc nói.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.5,
+            "label": "đã quyết: going to"
+          },
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "quyết ngay: I'll"
+          },
+          {
+            "kind": "point",
+            "from": 0.6,
+            "label": "việc sẽ làm"
+          }
+        ]
       }
     },
     {
@@ -54,7 +76,8 @@
           "note": "Kế hoạch đã có."
         }
       ],
-      "tip": "Nếu bạn đã chuẩn bị (mua vé, xin nghỉ, hẹn trước) thì dùng *be going to* hoặc hiện tại tiếp diễn: *I'm flying to Hanoi on Friday.*"
+      "tip": "Nếu bạn đã chuẩn bị (mua vé, xin nghỉ, hẹn trước) thì dùng *be going to* hoặc hiện tại tiếp diễn: *I'm flying to Hanoi on Friday.*",
+      "easy": "Hứa với bạn bè, mời giúp đỡ, đoán chuyện sắp tới theo cảm nhận: đều dùng *will*. *Don't worry, I'll help you.*"
     }
   ],
   "quiz": [
@@ -98,5 +121,36 @@
   "related": [
     "will-vs-going-to",
     "will-future"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Be going to** cho kế hoạch đã quyết từ trước: *I'm going to visit Hue next month.* **Will** cho quyết định ngay lúc nói: *I'll answer the phone!*",
+      "*Will* còn dùng cho lời hứa, lời đề nghị và dự đoán: *I'll help you. It will be fine.*"
+    ],
+    "faq": [
+      {
+        "q": "Dự đoán dùng will hay going to?",
+        "a": "Có dấu hiệu rõ ràng thì *going to*: *Look at those clouds. It's going to rain.* Đoán theo ý mình thì *will*: *I think it will rain.*"
+      },
+      {
+        "q": "I'll và I will khác nhau không?",
+        "a": "Cùng nghĩa. *I'll* là dạng rút gọn, dùng khi nói."
+      },
+      {
+        "q": "Gonna là gì?",
+        "a": "Cách nói nhanh của *going to*, chỉ dùng khi nói hoặc nhắn tin thân mật: *I'm gonna call you.*"
+      },
+      {
+        "q": "Hiện tại tiếp diễn có nói tương lai được không?",
+        "a": "Có, với lịch hẹn đã sắp xếp: *I'm meeting Lan at 7.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Future forms",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-forms-will-be-going-present-continuous"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

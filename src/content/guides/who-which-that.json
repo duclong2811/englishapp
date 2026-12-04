@@ -22,7 +22,8 @@
           "en": "The bag that is on the chair is mine.",
           "vi": "Cái túi trên ghế là của tôi."
         }
-      ]
+      ],
+      "easy": "Có nhiều bạn gái trong lớp; muốn chỉ đúng bạn đang sống ở đây thì nói *the girl who lives here*. Phần sau *who* giúp người nghe biết là ai."
     },
     {
       "heading": "Có thể bỏ từ nối khi nó là tân ngữ",
@@ -40,7 +41,8 @@
           "vi": "Xe buýt dừng ở đây đi vào thị trấn.",
           "note": "That là chủ ngữ của stops."
         }
-      ]
+      ],
+      "easy": "Trong *the book I bought*, đã có *I* làm việc mua, nên có thể bỏ *that*. Trong *the man who called*, chính người đó gọi, nên giữ *who*."
     },
     {
       "heading": "Nâng cao (B1) — thông tin thêm có dấu phẩy",
@@ -53,7 +55,8 @@
           "vi": "Chị Lan của tôi là y tá, chị ấy sống ở nhà bên."
         }
       ],
-      "tip": "Tự hỏi phần sau danh từ giúp nhận ra ai hoặc cái gì, hay chỉ kể thêm về đối tượng đã rõ."
+      "tip": "Tự hỏi phần sau danh từ giúp nhận ra ai hoặc cái gì, hay chỉ kể thêm về đối tượng đã rõ.",
+      "easy": "Thông tin để trong hai dấu phẩy là phần kể thêm, bỏ đi câu vẫn đủ nghĩa. Ở đây chỉ dùng *who* hoặc *which*."
     }
   ],
   "quiz": [
@@ -101,5 +104,40 @@
   "related": [
     "relative-clauses",
     "relative-clauses-more"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Who** cho người, **which** cho vật, **that** cho cả hai: *the girl who/that lives here, the book which/that I bought.*",
+      "Mệnh đề giữa hai dấu phẩy (chỉ thêm thông tin) **không dùng that**: *My mother, who is 60, still works.*"
+    ],
+    "faq": [
+      {
+        "q": "That có dùng cho người được không?",
+        "a": "Được, trong mệnh đề giúp xác định người nào: *the man that called*. Văn trang trọng hay dùng *who* hơn."
+      },
+      {
+        "q": "Khi nào bỏ được who, which, that?",
+        "a": "Khi nó làm tân ngữ (sau nó có chủ ngữ khác): *the book (that) I bought*. Không bỏ khi nó là chủ ngữ: *the man who called*."
+      },
+      {
+        "q": "Which có dùng cho cả câu không?",
+        "a": "Có, sau dấu phẩy: *He passed, which surprised everyone.* (Anh ấy đỗ, điều đó làm mọi người ngạc nhiên.)"
+      },
+      {
+        "q": "Whose khác who's thế nào?",
+        "a": "*whose* = của người đó: *the girl whose bag was lost*. *who's* = *who is*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council LearnEnglish – Non-defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-non-defining-relative-clauses"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

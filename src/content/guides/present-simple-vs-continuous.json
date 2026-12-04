@@ -23,7 +23,20 @@
           "en": "She reads after dinner.",
           "vi": "Cô ấy đọc sách sau bữa tối."
         }
-      ]
+      ],
+      "easy": "Việc bạn làm đi làm lại như đánh răng mỗi sáng thì dùng hiện tại đơn: *I brush my teeth every morning.*",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Hiện tại đơn: việc lặp lại nhiều lần, hôm qua, hôm nay, ngày mai.",
+        "events": [
+          {
+            "kind": "repeat",
+            "from": -0.8,
+            "to": 0.8,
+            "label": "mỗi ngày: walk"
+          }
+        ]
+      }
     },
     {
       "heading": "Hiện tại tiếp diễn nói về việc đang làm",
@@ -39,7 +52,20 @@
           "en": "Is she reading now?",
           "vi": "Bây giờ cô ấy đang đọc sách à?"
         }
-      ]
+      ],
+      "easy": "Việc đang xảy ra ngay lúc nói, như khi bạn đang ăn cơm và có người gọi điện: *I'm eating.*",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Hiện tại tiếp diễn: việc đang diễn ra quanh lúc nói.",
+        "events": [
+          {
+            "kind": "span",
+            "from": -0.15,
+            "to": 0.15,
+            "label": "đang đi: am walking"
+          }
+        ]
+      }
     },
     {
       "heading": "So sánh hai cách hỏi",
@@ -103,5 +129,40 @@
     "present-simple-questions",
     "present-continuous",
     "simple-vs-continuous"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Hiện tại đơn** cho thói quen, điều thường đúng: *I walk to school every day.* **Hiện tại tiếp diễn** cho việc đang diễn ra: *I'm walking to school now.*",
+      "Dấu hiệu: *every day, usually, often* → hiện tại đơn; *now, right now, at the moment* → tiếp diễn."
+    ],
+    "faq": [
+      {
+        "q": "I'm liking it có đúng không?",
+        "a": "Thường không. *like, know, want, love* là động từ chỉ trạng thái, ít dùng dạng -ing: *I like it.*"
+      },
+      {
+        "q": "What do you do và What are you doing khác nhau thế nào?",
+        "a": "*What do you do?* = bạn làm nghề gì. *What are you doing?* = bạn đang làm gì lúc này."
+      },
+      {
+        "q": "Hiện tại tiếp diễn có nói tương lai được không?",
+        "a": "Có, với kế hoạch đã sắp xếp: *I'm meeting Lan tomorrow.*"
+      },
+      {
+        "q": "Quên thêm -s với he, she có sao không?",
+        "a": "Người nghe vẫn hiểu nhưng đó là lỗi rất dễ thấy. Luyện câu *She works, he lives, it rains* cho quen miệng."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Present simple",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple"
+      },
+      {
+        "title": "British Council LearnEnglish – Present continuous",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-continuous"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

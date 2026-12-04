@@ -34,7 +34,8 @@
             "*will call → would call* (sẽ gọi)"
           ]
         ]
-      }
+      },
+      "easy": "Lời nói đã thành chuyện cũ khi bạn kể lại, nên động từ lùi một bước về quá khứ: *am* → *was*, *will* → *would*, *can* → *could*."
     },
     {
       "heading": "Ví dụ trong đời sống",
@@ -76,7 +77,8 @@
           "vi": "Thứ Ba tuần trước, Minh nói hôm sau anh ấy sẽ gọi."
         }
       ],
-      "tip": "Trước khi đổi thì hoặc đổi tomorrow, xác định cả lúc lời nói ban đầu được nói ra và lúc bạn kể lại."
+      "tip": "Trước khi đổi thì hoặc đổi tomorrow, xác định cả lúc lời nói ban đầu được nói ra và lúc bạn kể lại.",
+      "easy": "Nếu lời đó đến giờ vẫn đúng, như *Trái đất quay quanh mặt trời*, thì không cần lùi: *The teacher said the Earth goes round the Sun.*"
     }
   ],
   "quiz": [
@@ -124,5 +126,36 @@
   "related": [
     "reported-statements",
     "reported-questions"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Kể lại lời nói bằng *said*, động từ thường **lùi một thì**: *\"I'm tired\"* → *She said she was tired.*",
+      "Nếu điều đó **vẫn đúng** hoặc vừa nói xong, có thể giữ nguyên thì: *He said he lives in Hanoi.*"
+    ],
+    "faq": [
+      {
+        "q": "Bắt buộc phải lùi thì không?",
+        "a": "Không phải lúc nào. Lùi thì luôn đúng; giữ thì cũng đúng khi điều được kể vẫn còn đúng lúc bạn kể."
+      },
+      {
+        "q": "Will lùi thành gì?",
+        "a": "*will* → *would*: *\"I'll help you\"* → *He said he would help me.*"
+      },
+      {
+        "q": "Says và said khác nhau thế nào?",
+        "a": "Dùng *says* (hiện tại) khi kể lại lời vừa nói, tin nhắn, biển báo: *Lan says she's late.* Không cần lùi thì."
+      },
+      {
+        "q": "Must lùi thì thế nào?",
+        "a": "*must* có thể giữ nguyên hoặc đổi thành *had to*: *She said I must/had to come.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Reported speech: statements",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-statements"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

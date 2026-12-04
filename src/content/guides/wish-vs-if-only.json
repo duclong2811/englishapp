@@ -33,7 +33,8 @@
             "*wish / if only* + *would* + động từ gốc"
           ]
         ]
-      }
+      },
+      "easy": "Lùi động từ về quá khứ là cách tiếng Anh nói «điều này không có thật». *I wish I had a car* = giá mà có xe (thật ra không có)."
     },
     {
       "heading": "Đổi hiện tại hay tiếc quá khứ?",
@@ -49,7 +50,8 @@
       ],
       "body": [
         "*Lived* mang dạng quá khứ nhưng ví dụ đầu nói về hiện tại. *Had checked* nhìn lại một việc mà người nói đã không làm."
-      ]
+      ],
+      "easy": "Ước bây giờ khác đi: lùi một bước (*lived*). Tiếc chuyện đã qua: lùi hai bước (*had checked*)."
     },
     {
       "heading": "Nâng cao (C1) — phân biệt would và hope",
@@ -66,7 +68,8 @@
           "vi": "Tôi hy vọng xe buýt sẽ sớm đến."
         }
       ],
-      "tip": "Trước khi chọn dạng, hãy thử viết một câu ngắn nêu thực tế, chẳng hạn bạn đang sống xa chỗ làm."
+      "tip": "Trước khi chọn dạng, hãy thử viết một câu ngắn nêu thực tế, chẳng hạn bạn đang sống xa chỗ làm.",
+      "easy": "*wish + would* là mong người khác thay đổi, thường hơi bực. Điều còn có thể xảy ra thì dùng *hope*, không dùng *wish*."
     }
   ],
   "quiz": [
@@ -115,5 +118,36 @@
     "wish",
     "would-rather",
     "third-conditional"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Ước **hiện tại** khác đi: **wish/if only + quá khứ đơn** (*I wish I lived near the sea*). Tiếc **quá khứ**: **wish/if only + had V3** (*If only I had checked*).",
+      "**If only** cảm xúc mạnh hơn *wish*, như «giá mà…!»"
+    ],
+    "faq": [
+      {
+        "q": "I wish I can swim có đúng không?",
+        "a": "Không. Sau *wish* lùi thì: *I wish I could swim.*"
+      },
+      {
+        "q": "Wish và hope khác nhau thế nào?",
+        "a": "*hope* cho điều có thể xảy ra: *I hope you pass.* *wish* cho điều không có thật hoặc đã qua."
+      },
+      {
+        "q": "I wish you would… dùng khi nào?",
+        "a": "Khi muốn ai đó thay đổi hành vi, hơi phàn nàn: *I wish you would stop shouting.*"
+      },
+      {
+        "q": "I wish I were hay I wish I was?",
+        "a": "Cả hai đều dùng. *were* trang trọng hơn và hay gặp trong bài thi."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Wishes: wish and if only",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/wishes-wish-if-only"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

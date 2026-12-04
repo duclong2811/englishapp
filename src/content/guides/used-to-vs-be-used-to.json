@@ -36,7 +36,25 @@
       },
       "body": [
         "Điểm mấu chốt: trong *be/get used to*, **to là giới từ**, nên theo sau là **V-ing** hoặc danh từ, không phải động từ nguyên mẫu."
-      ]
+      ],
+      "easy": "*used to* + động từ là chuyện ngày xưa, giờ hết rồi. *be used to* + V-ing là đã quen như quen ăn cay. *get used to* là đang tập quen, như mới chuyển nhà.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Used to: việc lặp lại ngày xưa, bây giờ không còn nữa.",
+        "events": [
+          {
+            "kind": "repeat",
+            "from": -0.9,
+            "to": -0.3,
+            "label": "ngày xưa: used to smoke"
+          },
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "bây giờ: không còn"
+          }
+        ]
+      }
     },
     {
       "heading": "Ví dụ",
@@ -100,5 +118,40 @@
   ],
   "related": [
     "would-used-to"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Used to + V** = thói quen cũ, giờ không còn: *I used to smoke.* **Be used to + V-ing** = đã quen: *I'm used to getting up early.*",
+      "**Get used to + V-ing** = dần quen: *I'm getting used to living alone.*"
+    ],
+    "faq": [
+      {
+        "q": "I used to getting up early có đúng không?",
+        "a": "Không. Thói quen cũ: *I used to get up early.* Đã quen: *I'm used to getting up early.*"
+      },
+      {
+        "q": "Câu hỏi với used to viết thế nào?",
+        "a": "*Did you use to play football?* Sau *did* bỏ *d*: *use to*."
+      },
+      {
+        "q": "Phủ định của used to là gì?",
+        "a": "*I didn't use to like coffee.* (Trước đây tôi không thích cà phê.)"
+      },
+      {
+        "q": "Would có thay used to được không?",
+        "a": "Được với hành động lặp lại trong quá khứ: *We would play in the park.* Không dùng *would* cho trạng thái: không nói *I would live in Hue*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Different uses of used to",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/different-uses-of-used-to"
+      },
+      {
+        "title": "British Council LearnEnglish – Past habits",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/past-habits-used-to-would-past-simple"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

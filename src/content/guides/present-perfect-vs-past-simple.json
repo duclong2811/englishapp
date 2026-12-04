@@ -33,6 +33,24 @@
             "*I've lost my keys.* (giờ vẫn chưa thấy)"
           ]
         ]
+      },
+      "easy": "Quá khứ đơn giống tấm ảnh có ghi ngày: chuyện đã xong, biết lúc nào. Hiện tại hoàn thành giống cuốn album đời bạn: chuyện đã qua nhưng vẫn liên quan đến bây giờ.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Quá khứ đơn: một lúc đã qua. Hiện tại hoàn thành: từ trước kéo dài đến bây giờ.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.7,
+            "label": "gặp hôm qua: saw"
+          },
+          {
+            "kind": "span",
+            "from": -0.5,
+            "to": 0,
+            "label": "sống ở đây đến nay: have lived"
+          }
+        ]
       }
     },
     {
@@ -58,7 +76,8 @@
           "vi": "Cô ấy làm ở đây từ năm 2020.",
           "note": "Since 2020 cho biết lúc cô ấy bắt đầu làm việc, và cô ấy vẫn làm ở đây."
         }
-      ]
+      ],
+      "easy": "Tự hỏi: câu có nói lúc nào không? Việc còn kéo dài đến giờ không? Chỉ đang kể kinh nghiệm à? Ba câu hỏi này giúp chọn đúng thì."
     },
     {
       "heading": "Lỗi hay gặp",
@@ -120,5 +139,40 @@
   "related": [
     "present-perfect-vs-past",
     "present-perfect-experience"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Có thời điểm đã qua (*yesterday, last year, in 2020*) thì dùng **quá khứ đơn**: *I saw her yesterday.*",
+      "Nói kinh nghiệm đến nay, hoặc việc vẫn kéo dài đến bây giờ, thì dùng **hiện tại hoàn thành**: *I've seen that film. I've lived here for two years.*"
+    ],
+    "faq": [
+      {
+        "q": "I have seen him yesterday có đúng không?",
+        "a": "Không. Có *yesterday* (thời điểm đã qua) thì dùng quá khứ đơn: *I saw him yesterday.*"
+      },
+      {
+        "q": "Have you ever…? trả lời thế nào?",
+        "a": "Trả lời ngắn: *Yes, I have.* / *No, I haven't.* Kể chi tiết khi nào thì chuyển sang quá khứ đơn: *I went there in 2019.*"
+      },
+      {
+        "q": "Người Mỹ có dùng hiện tại hoàn thành không?",
+        "a": "Có, nhưng hay dùng quá khứ đơn với *just, already, yet*: *I just ate* thay vì *I've just eaten*."
+      },
+      {
+        "q": "This morning dùng thì nào?",
+        "a": "Còn buổi sáng thì có thể dùng hiện tại hoàn thành: *I've had two coffees this morning.* Đã sang buổi chiều thì dùng quá khứ đơn: *I had two coffees this morning.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Present perfect",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect"
+      },
+      {
+        "title": "British Council LearnEnglish – Talking about the past",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-past"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }
