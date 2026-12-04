@@ -1,7 +1,7 @@
 {
   "id": "linking-words",
   "level": "A2",
-  "title": "And, but, so, because, although",
+  "title": "And, but, because, so, although: nối hai ý thế nào?",
   "summary": "Nối ý trong câu: and (thêm), but và although (đối lập), because (lý do), so (kết quả).",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "And, but",
       "heading": "And: thêm ý. But: ý ngược lại",
-      "rule": "**and** = và (thêm ý cùng chiều). **but** = nhưng (ý ngược lại). Trước **but** thường có **dấu phẩy**.",
+      "rule": "Dùng **and** để thêm ý; dùng **but** khi ý sau trái với ý trước hoặc trái điều người nghe dễ nghĩ tới.",
       "body": [],
       "examples": [
         {
@@ -66,12 +66,13 @@
         ],
         "answer": 0,
         "explain": "Ý ngược lại → but."
-      }
+      },
+      "easy": "Bạn thích táo và chuối: *I like apples and bananas*. Trời lạnh mà bạn vẫn ra ngoài: *It was cold, but I went out*."
     },
     {
       "part": "Because, so",
       "heading": "Because: lý do. So: kết quả",
-      "rule": "**because** + **lý do** (vì). **so** + **kết quả** (nên). Không dùng cả hai trong một câu.",
+      "rule": "**Because** dẫn vào lý do; **so** dẫn vào kết quả: *I stayed home because it rained*; *It rained, so I stayed home*.",
       "formula": [
         {
           "text": "Kết quả + [because] + lý do"
@@ -112,12 +113,13 @@
         ],
         "answer": 0,
         "explain": "Nấu mì là kết quả → so."
-      }
+      },
+      "easy": "Trời mưa là lý do, ở nhà là kết quả. Nói *I stayed home because it rained* hoặc *It rained, so I stayed home*."
     },
     {
       "part": "Although",
       "heading": "Although: mặc dù",
-      "rule": "**although** = mặc dù. Không dùng **but** trong cùng câu với although.",
+      "rule": "**Although** nghĩa là “mặc dù”; trong một câu nối hai ý, không thêm **but** vào vế sau: *Although it rained, we went out*.",
       "body": [
         "Tiếng Việt nói *Mặc dù… nhưng…*. Tiếng Anh chỉ chọn **một**: *Although it was late, we stayed* hoặc *It was late, but we stayed*."
       ],
@@ -141,7 +143,8 @@
         ],
         "answer": 0,
         "explain": "Học chăm mà vẫn trượt → ý ngược lại → Although."
-      }
+      },
+      "easy": "Trời mưa mà bạn vẫn đi chơi? Nói *Although it rained, we went out*. Sau đó không cần thêm *but*."
     }
   ],
   "mistakes": [
@@ -161,9 +164,9 @@
       "why": "Đi ngủ sớm là kết quả → so."
     },
     {
-      "wrong": "She is kind but she is beautiful.",
-      "right": "She is kind and she is beautiful.",
-      "why": "Hai ý cùng chiều → and."
+      "wrong": "I like tea, and but I do not like coffee.",
+      "right": "I like tea, but I do not like coffee.",
+      "why": "Một chỗ nối hai ý đối lập chỉ cần but, không ghép and but."
     },
     {
       "wrong": "I stayed home so I was sick.",
@@ -339,5 +342,40 @@
       ],
       "explain": "Although, không thêm but."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**And** thêm ý: *I like apples and bananas*. **But** nối ý trái nhau: *It was cold, but I went out*.",
+      "**Because** cho lý do: *I stayed home because it rained*. **So** cho kết quả: *It rained, so I stayed home*. **Although** nghĩa là “mặc dù”: *Although it rained, we went out*."
+    ],
+    "faq": [
+      {
+        "q": "Because và so khác nhau thế nào?",
+        "a": "*Because* đứng trước lý do; *so* đứng trước kết quả. *I stayed home because it rained* = *It rained, so I stayed home*."
+      },
+      {
+        "q": "Có nói Because it rained, so I stayed home không?",
+        "a": "Trong mẫu câu này, chỉ chọn một từ nối: *Because it rained, I stayed home* hoặc *It rained, so I stayed home*."
+      },
+      {
+        "q": "Although có đi cùng but trong một câu không?",
+        "a": "Không trong mẫu câu cơ bản: *Although it rained, we went out*. Cũng có thể nói *It rained, but we went out*."
+      },
+      {
+        "q": "And có phải chỉ nối hai ý cùng chiều không?",
+        "a": "*And* chủ yếu thêm thông tin; hai ý không nhất thiết phải cùng cảm xúc. *I have a cat and my friend has a dog*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary — Conjunctions: contrasting",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions-contrasting"
+      },
+      {
+        "title": "Cambridge Dictionary — Conjunctions: causes, reasons and results",
+        "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/conjunctions-causes-reasons-results-and-purpose"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

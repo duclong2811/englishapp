@@ -1,7 +1,7 @@
 {
   "id": "relative-clauses",
   "level": "A2",
-  "title": "Who, which, that: mệnh đề quan hệ",
+  "title": "Who, which, that: nối câu để nói rõ người hoặc vật nào?",
   "summary": "Nối hai câu và mô tả người, vật bằng who, which, that, where; khi nào có thể bỏ who, which, that.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Who, which",
       "heading": "Who cho người, which cho vật",
-      "rule": "Mô tả **người** → **who**. Mô tả **vật, con vật** → **which**. Mệnh đề đứng **ngay sau** danh từ nó mô tả.",
+      "rule": "Thêm {{menh-de|phần nói rõ người hoặc vật nào}} ngay sau tên người/vật: **who** cho người, **which** cho vật; *the girl who lives here*.",
       "formula": [
         {
           "text": "người + [who] + V…"
@@ -77,12 +77,13 @@
         ],
         "answer": 0,
         "explain": "Man là người → who."
-      }
+      },
+      "easy": "Có nhiều bạn nữ. Muốn chỉ đúng bạn sống ở đây, nói *the girl who lives here*. Cụm sau *who* giúp người nghe nhận ra bạn nào."
     },
     {
       "part": "That",
       "heading": "That thay cho who hoặc which",
-      "rule": "**that** dùng được cho **cả người và vật**, rất hay gặp khi nói.",
+      "rule": "Trong câu xác định người hoặc vật nào, **that** có thể thay cho **who/which**: *the book that I bought*.",
       "body": [],
       "examples": [
         {
@@ -104,12 +105,13 @@
         ],
         "answer": 0,
         "explain": "Cake là vật → that hoặc which."
-      }
+      },
+      "easy": "Bạn vừa mua một cuốn sách. Bạn có thể nói *the book that I bought* để người nghe biết cuốn nào."
     },
     {
       "part": "Where",
       "heading": "Where cho nơi chốn",
-      "rule": "Mô tả **nơi chốn** mà ở đó có việc xảy ra → **where** + câu đầy đủ (chủ ngữ + động từ).",
+      "rule": "Dùng **where** để nói nơi có việc xảy ra: *the house where I live*. Sau **where** là phần câu có người/vật làm và việc làm.",
       "body": [],
       "examples": [
         {
@@ -131,12 +133,13 @@
         ],
         "answer": 0,
         "explain": "Sau đó là câu đầy đủ (I was born) → where."
-      }
+      },
+      "easy": "Muốn nói ngôi nhà mình ở, dùng *the house where I live*. *Where* giúp nối địa điểm với việc xảy ra ở đó."
     },
     {
       "part": "Bỏ who, which",
       "heading": "Khi nào được bỏ who, which, that?",
-      "rule": "Who, which, that là **tân ngữ** (sau nó có **chủ ngữ mới**) → **có thể bỏ**. Là **chủ ngữ** (sau nó là **động từ**) → **không bỏ**.",
+      "rule": "Trong câu xác định, **who/which/that** làm {{tan-ngu|người/vật nhận việc làm}} thì thường bỏ được; nếu nó là {{chu-ngu|người/vật làm việc}} thì không bỏ.",
       "body": [
         "*The film (that) I watched* → sau that là I (chủ ngữ mới) → bỏ được. *The man who called you* → sau who là called (động từ) → không bỏ được."
       ],
@@ -160,7 +163,8 @@
         ],
         "answer": 0,
         "explain": "Câu 2 thiếu who (who là chủ ngữ của helped)."
-      }
+      },
+      "easy": "Trong *the book (that) I bought*, bỏ *that* vẫn rõ vì *I* là người mua. Trong *the man who called*, không bỏ *who* vì chính người ấy gọi."
     }
   ],
   "mistakes": [
@@ -362,5 +366,40 @@
       ],
       "explain": "Nơi chốn → where."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nói rõ người nào: *the girl who lives here*. Nói rõ vật nào: *the book which I bought*. Trong kiểu câu này, *that* có thể thay *who/which*.",
+      "Nếu sau *that* có người làm việc như *I* trong *the book (that) I bought*, thường bỏ *that* được."
+    ],
+    "faq": [
+      {
+        "q": "Nói về người thì dùng who hay which?",
+        "a": "Dùng *who*: *the boy who lives here*. *Which* dùng cho vật trong mẫu cơ bản của bài."
+      },
+      {
+        "q": "That có thay who và which được không?",
+        "a": "Được trong câu xác định người hoặc vật nào: *the boy that lives here*, *the book that I bought*."
+      },
+      {
+        "q": "Khi nào bỏ that được?",
+        "a": "Khi *that* là vật/người nhận việc làm và phía sau đã có người làm: *the book (that) I bought*."
+      },
+      {
+        "q": "The man called me là đủ để nói “người đã gọi tôi” chưa?",
+        "a": "Nếu muốn dùng cụm này để xác định người nào trước phần còn lại của câu, cần *who*: *The man who called me is my uncle*."
+      },
+      {
+        "q": "Where khác which ra sao khi nói về quán?",
+        "a": "Nói việc xảy ra ở quán, dùng *where*: *the café where we met*. *Which* dùng khi nó giữ một vai trò như vật trong phần sau."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council — Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses?page=5"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
