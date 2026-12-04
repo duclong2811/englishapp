@@ -1,0 +1,1465 @@
+{
+  "batch": 34,
+  "phrases": [
+    {
+      "id": "toi-khong-ngo-lai-gap-ban-o-day",
+      "vi": "Tôi không ngờ lại gặp bạn ở đây",
+      "en": "I didn't expect to see you here.",
+      "note": "Nói khi gặp bất ngờ ở nơi lạ; *expect* là dự tính, không phải mong muốn.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings",
+      "reply": {
+        "en": "What a surprise!",
+        "vi": "Đúng là bất ngờ!"
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I didn't expect to see you here.",
+          "vi": "Tôi không ngờ lại gặp bạn ở đây"
+        },
+        {
+          "who": "B",
+          "en": "What a surprise!",
+          "vi": "Đúng là bất ngờ!"
+        }
+      ]
+    },
+    {
+      "id": "ban-di-cung-ai-vay",
+      "vi": "Bạn đi cùng ai vậy?",
+      "en": "Who are you here with?",
+      "note": "Hỏi khi người kia đến cùng bạn bè hoặc gia đình; *who… with* tự nhiên trong lời nói.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "chung-ta-co-the-noi-chuyen-sau-nhe",
+      "vi": "Chúng ta có thể nói chuyện sau nhé?",
+      "en": "Can we catch up later?",
+      "note": "*Catch up* là trò chuyện để biết tình hình của nhau sau thời gian không gặp; không phải “bắt kịp” khi chạy.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "toi-chi-ghe-chao-mot-tieng",
+      "vi": "Tôi chỉ ghé chào một tiếng",
+      "en": "I just stopped by to say hello.",
+      "note": "Nói khi bạn ghé rất ngắn và không định ở lâu; *stopped by* là ghé qua.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings",
+      "reply": {
+        "en": "That's sweet of you. Come in!",
+        "vi": "Bạn chu đáo quá. Vào nhà đi!"
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I just stopped by to say hello.",
+          "vi": "Tôi chỉ ghé chào một tiếng"
+        },
+        {
+          "who": "B",
+          "en": "That's sweet of you. Come in!",
+          "vi": "Bạn chu đáo quá. Vào nhà đi!"
+        }
+      ]
+    },
+    {
+      "id": "ban-muon-toi-gioi-thieu-voi-moi-nguoi-khong",
+      "vi": "Bạn muốn tôi giới thiệu với mọi người không?",
+      "en": "Would you like me to introduce you to everyone?",
+      "note": "Hỏi người mới đến trước khi giới thiệu với cả nhóm; *introduce you to* đúng thứ tự.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "greetings"
+    },
+    {
+      "id": "day-la-lan-dau-ban-den-day-a",
+      "vi": "Đây là lần đầu bạn đến đây à?",
+      "en": "Is this your first time here?",
+      "note": "Hỏi khách mới đến một nơi; *first time here* là lần đầu có mặt ở đây.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "toi-biet-ban-qua-minh",
+      "vi": "Tôi biết bạn qua Minh",
+      "en": "I know you through Minh.",
+      "note": "Giải thích mối quen biết gián tiếp; *through Minh* nghĩa là nhờ mối liên hệ với Minh.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings",
+      "reply": {
+        "en": "Oh, you're Minh's friend!",
+        "vi": "À, bạn là bạn của Minh!"
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I know you through Minh.",
+          "vi": "Tôi biết bạn qua Minh"
+        },
+        {
+          "who": "B",
+          "en": "Oh, you're Minh's friend!",
+          "vi": "À, bạn là bạn của Minh!"
+        }
+      ]
+    },
+    {
+      "id": "moi-nguoi-cu-goi-toi-la-huy",
+      "vi": "Mọi người cứ gọi tôi là Huy",
+      "en": "You can just call me Huy.",
+      "note": "Dùng khi giới thiệu tên muốn được gọi; *just* làm câu thân thiện hơn.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "ban-co-muon-di-cung-chung-toi-khong",
+      "vi": "Bạn có muốn đi cùng chúng tôi không?",
+      "en": "Would you like to come along with us?",
+      "note": "Mời người quen tham gia cùng nhóm; *come along* là đi cùng, không chỉ “đến”.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "greetings"
+    },
+    {
+      "id": "toi-vui-vi-cuoi-cung-cung-gap-duoc-ban",
+      "vi": "Tôi vui vì cuối cùng cũng gặp được bạn",
+      "en": "I'm glad we finally got to meet.",
+      "note": "Dùng khi hai người đã hẹn hoặc nghe về nhau từ lâu; *got to meet* thể hiện cơ hội gặp.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings",
+      "reply": {
+        "en": "Me too. I've heard a lot about you.",
+        "vi": "Mình cũng vậy. Mình nghe nhiều về bạn rồi."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I'm glad we finally got to meet.",
+          "vi": "Tôi vui vì cuối cùng cũng gặp được bạn"
+        },
+        {
+          "who": "B",
+          "en": "Me too. I've heard a lot about you.",
+          "vi": "Mình cũng vậy. Mình nghe nhiều về bạn rồi."
+        }
+      ]
+    },
+    {
+      "id": "toi-chi-biet-ban-qua-anh-thoi",
+      "vi": "Tôi chỉ biết bạn qua ảnh thôi",
+      "en": "I've only seen you in photos.",
+      "note": "Nói khi lần đầu gặp ngoài đời một người từng biết qua ảnh; *in photos* là trong ảnh.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "ban-o-lai-duoc-den-may-gio",
+      "vi": "Bạn ở lại được đến mấy giờ?",
+      "en": "How long can you stay?",
+      "note": "Hỏi thời gian người khách còn ở lại; không dịch từng chữ thành *until what hour*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "toi-phai-ghe-cho-khac-nua",
+      "vi": "Tôi phải ghé chỗ khác nữa",
+      "en": "I have another stop to make.",
+      "note": "Báo lý do không ở lâu trong chuyến đi; *stop* ở đây là một điểm phải ghé.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "luc-nao-ranh-lai-ghe-nhe",
+      "vi": "Lúc nào rảnh lại ghé nhé",
+      "en": "Come by again when you have time.",
+      "note": "Lời mời khi khách ra về; *come by* là ghé thăm, không buộc phải hẹn ngày.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings",
+      "reply": {
+        "en": "I will. Thanks for having me.",
+        "vi": "Mình sẽ ghé. Cảm ơn đã đón tiếp."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "Come by again when you have time.",
+          "vi": "Lúc nào rảnh lại ghé nhé"
+        },
+        {
+          "who": "B",
+          "en": "I will. Thanks for having me.",
+          "vi": "Mình sẽ ghé. Cảm ơn đã đón tiếp."
+        }
+      ]
+    },
+    {
+      "id": "toi-rat-vui-duoc-don-ban-o-nha",
+      "vi": "Tôi rất vui được đón bạn ở nhà",
+      "en": "I'm glad you could come over.",
+      "note": "Nói với người bạn vừa đến nhà; *come over* là đến nhà mình, không phải đi qua.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "xin-loi-vi-toi-da-doc-sai-dia-chi",
+      "vi": "Xin lỗi vì tôi đã đọc sai địa chỉ",
+      "en": "Sorry, I read the address wrong.",
+      "note": "Dùng khi mình đến nhầm nơi hoặc gửi nhầm đường; *read… wrong* tự nhiên trong lời nói.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry",
+      "reply": {
+        "en": "It's fine. I'll send you the pin.",
+        "vi": "Không sao, tôi gửi vị trí cho bạn."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "Sorry, I read the address wrong.",
+          "vi": "Xin lỗi vì tôi đã đọc sai địa chỉ"
+        },
+        {
+          "who": "B",
+          "en": "It's fine. I'll send you the pin.",
+          "vi": "Không sao, tôi gửi vị trí cho bạn."
+        }
+      ]
+    },
+    {
+      "id": "cam-on-da-giu-ho-goi-hang",
+      "vi": "Cảm ơn đã giữ hộ gói hàng",
+      "en": "Thanks for holding on to my package.",
+      "note": "*Hold on to* nói giữ một món đồ cho người khác đến lấy, không phải giữ máy điện thoại.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "toi-xin-loi-vi-lam-ban-ban",
+      "vi": "Tôi xin lỗi vì làm bẩn bàn",
+      "en": "Sorry I made a mess on the table.",
+      "note": "Nhận lỗi khi làm đổ hoặc làm bẩn bàn; *made a mess* nói hậu quả chung.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry",
+      "reply": {
+        "en": "No worries. I'll grab a cloth.",
+        "vi": "Không sao, tôi lấy khăn lau."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "Sorry I made a mess on the table.",
+          "vi": "Tôi xin lỗi vì làm bẩn bàn"
+        },
+        {
+          "who": "B",
+          "en": "No worries. I'll grab a cloth.",
+          "vi": "Không sao, tôi lấy khăn lau."
+        }
+      ]
+    },
+    {
+      "id": "cam-on-da-giup-toi-tim-lai-kinh",
+      "vi": "Cảm ơn đã giúp tôi tìm lại kính",
+      "en": "Thanks for helping me find my glasses.",
+      "note": "Cảm ơn sau khi tìm được kính thất lạc; *glasses* luôn là dạng số nhiều khi nói kính đeo.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "xin-loi-vi-da-gui-sai-ngay",
+      "vi": "Xin lỗi vì đã gửi sai ngày",
+      "en": "Sorry, I gave you the wrong date.",
+      "note": "Nói khi báo nhầm ngày hẹn; *gave you the wrong date* rõ hơn nói chung “gửi sai”.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "toi-rat-biet-on-vi-ban-da-den",
+      "vi": "Tôi rất biết ơn vì bạn đã đến",
+      "en": "I'm grateful you came.",
+      "note": "Nói khi sự hiện diện của người kia có ý nghĩa với mình; *grateful* ấm áp hơn *thanks*.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "xin-loi-vi-da-quen-tra-sach",
+      "vi": "Xin lỗi vì đã quên trả sách",
+      "en": "Sorry I forgot to return your book.",
+      "note": "Nhận lỗi về món đồ mượn; *return* là trả lại, không phải trả tiền.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry",
+      "reply": {
+        "en": "That's okay. Can you bring it tomorrow?",
+        "vi": "Không sao. Mai bạn mang đến được không?"
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "Sorry I forgot to return your book.",
+          "vi": "Xin lỗi vì đã quên trả sách"
+        },
+        {
+          "who": "B",
+          "en": "That's okay. Can you bring it tomorrow?",
+          "vi": "Không sao. Mai bạn mang đến được không?"
+        }
+      ]
+    },
+    {
+      "id": "cam-on-vi-da-noi-nho-lai",
+      "vi": "Cảm ơn vì đã nói nhỏ lại",
+      "en": "Thanks for keeping your voice down.",
+      "note": "Cảm ơn người giảm âm lượng ở nơi cần yên tĩnh; *keep your voice down* không có nghĩa cúi đầu.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "xin-loi-vi-toi-da-vao-nham-phong",
+      "vi": "Xin lỗi vì tôi đã vào nhầm phòng",
+      "en": "Sorry, I walked into the wrong room.",
+      "note": "Dùng khi mở nhầm phòng hoặc phòng họp; *walked into* là bước vào.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "cam-on-vi-da-cho-toi-muon-o",
+      "vi": "Cảm ơn vì đã cho tôi mượn ô",
+      "en": "Thanks for lending me your umbrella.",
+      "note": "Người cho mượn dùng *lend*, người mượn dùng *borrow*. Câu này cảm ơn người đã cho mượn.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "thanks-sorry",
+      "reply": {
+        "en": "You're welcome. Keep it until the rain stops.",
+        "vi": "Không có gì. Cứ dùng đến khi tạnh."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "Thanks for lending me your umbrella.",
+          "vi": "Cảm ơn vì đã cho tôi mượn ô"
+        },
+        {
+          "who": "B",
+          "en": "You're welcome. Keep it until the rain stops.",
+          "vi": "Không có gì. Cứ dùng đến khi tạnh."
+        }
+      ]
+    },
+    {
+      "id": "xin-loi-toi-da-lam-roi-giay-cua-ban",
+      "vi": "Xin lỗi, tôi đã làm rơi giấy của bạn",
+      "en": "Sorry, I dropped your papers.",
+      "note": "*Dropped* là đánh rơi; nên nhặt lên ngay và nói tiếp mình sẽ giúp xếp lại.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "cam-on-da-nhan-khi-ban-ve-den-nha",
+      "vi": "Cảm ơn đã nhắn khi bạn về đến nhà",
+      "en": "Thanks for texting when you got home.",
+      "note": "Cảm ơn người đã báo về nhà an toàn; *got home* không cần thêm *to*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "xin-loi-vi-toi-da-huy-sat-gio",
+      "vi": "Xin lỗi vì tôi đã hủy sát giờ",
+      "en": "Sorry I canceled at the last minute.",
+      "note": "*At the last minute* nói hủy quá gần giờ hẹn; nên kèm lời đề nghị sắp xếp lại.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry",
+      "reply": {
+        "en": "I understand. Let's pick another day.",
+        "vi": "Mình hiểu. Hẹn ngày khác nhé."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "Sorry I canceled at the last minute.",
+          "vi": "Xin lỗi vì tôi đã hủy sát giờ"
+        },
+        {
+          "who": "B",
+          "en": "I understand. Let's pick another day.",
+          "vi": "Mình hiểu. Hẹn ngày khác nhé."
+        }
+      ]
+    },
+    {
+      "id": "cam-on-da-nghe-toi-noi-het",
+      "vi": "Cảm ơn đã nghe tôi nói hết",
+      "en": "Thanks for hearing me out.",
+      "note": "*Hear me out* là kiên nhẫn nghe đến hết ý, không chỉ nghe thấy tiếng nói.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "toi-xin-loi-vi-da-khien-ban-phai-di-vong",
+      "vi": "Tôi xin lỗi vì đã khiến bạn phải đi vòng",
+      "en": "Sorry I made you take a detour.",
+      "note": "*Take a detour* là đi đường vòng; dùng khi mình chỉ nhầm đường hoặc đổi điểm đến.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "toi-bi-dau-bung-sau-khi-uong-sua",
+      "vi": "Tôi bị đau bụng sau khi uống sữa",
+      "en": "My stomach hurts after I drink milk.",
+      "note": "Nêu hoàn cảnh gây triệu chứng; không tự kết luận mình dị ứng sữa khi chưa được khám.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health",
+      "reply": {
+        "en": "Does it happen every time?",
+        "vi": "Lần nào uống bạn cũng bị à?"
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "My stomach hurts after I drink milk.",
+          "vi": "Tôi bị đau bụng sau khi uống sữa"
+        },
+        {
+          "who": "B",
+          "en": "Does it happen every time?",
+          "vi": "Lần nào uống bạn cũng bị à?"
+        }
+      ]
+    },
+    {
+      "id": "toi-bi-dau-o-phia-sau-dau-goi",
+      "vi": "Tôi bị đau ở phía sau đầu gối",
+      "en": "It hurts behind my knee.",
+      "note": "Chỉ rõ vị trí đau; *behind my knee* là phía sau đầu gối, không phải cả chân.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health"
+    },
+    {
+      "id": "toi-khong-ngui-thay-mui-gi",
+      "vi": "Tôi không ngửi thấy mùi gì",
+      "en": "I can't smell anything.",
+      "note": "Mô tả mất khứu giác; *smell* trong câu này là ngửi thấy mùi, không phải có mùi.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health"
+    },
+    {
+      "id": "toi-thay-nang-nguc-khi-nam-xuong",
+      "vi": "Tôi thấy nặng ngực khi nằm xuống",
+      "en": "My chest feels tight when I lie down.",
+      "note": "*Tight* mô tả cảm giác bị ép ở ngực; nói rõ lúc xuất hiện triệu chứng với nhân viên y tế.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health",
+      "reply": {
+        "en": "Let's get that checked.",
+        "vi": "Ta nên kiểm tra triệu chứng đó."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "My chest feels tight when I lie down.",
+          "vi": "Tôi thấy nặng ngực khi nằm xuống"
+        },
+        {
+          "who": "B",
+          "en": "Let's get that checked.",
+          "vi": "Ta nên kiểm tra triệu chứng đó."
+        }
+      ]
+    },
+    {
+      "id": "cho-nay-sung-len-tu-hom-qua",
+      "vi": "Chỗ này sưng lên từ hôm qua",
+      "en": "This area has been swollen since yesterday.",
+      "note": "*Swollen* là sưng; *since yesterday* nói bắt đầu hôm qua và vẫn còn.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "health"
+    },
+    {
+      "id": "toi-thay-do-hon-sau-khi-chuom-lanh",
+      "vi": "Tôi thấy đỡ hơn sau khi chườm lạnh",
+      "en": "It feels better after I put ice on it.",
+      "note": "Nói về thay đổi triệu chứng sau khi chườm; *put ice on it* là đặt túi đá lên vùng đau.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "toi-bi-dau-tai-khi-may-bay-ha-canh",
+      "vi": "Tôi bị đau tai khi máy bay hạ cánh",
+      "en": "My ears hurt when the plane lands.",
+      "note": "Nêu tình huống cụ thể khiến tai đau; câu này không khẳng định nguyên nhân y khoa.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health"
+    },
+    {
+      "id": "toi-muon-doi-gio-hen-kham",
+      "vi": "Tôi muốn đổi giờ hẹn khám",
+      "en": "I'd like to reschedule my doctor's appointment.",
+      "note": "*Reschedule* là đổi thời gian hẹn, không phải hủy hẳn.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "health",
+      "reply": {
+        "en": "What day works for you?",
+        "vi": "Ngày nào hợp với bạn?"
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I'd like to reschedule my doctor's appointment.",
+          "vi": "Tôi muốn đổi giờ hẹn khám"
+        },
+        {
+          "who": "B",
+          "en": "What day works for you?",
+          "vi": "Ngày nào hợp với bạn?"
+        }
+      ]
+    },
+    {
+      "id": "toi-da-het-thuoc-ke-don",
+      "vi": "Tôi đã hết thuốc kê đơn",
+      "en": "I've run out of my prescription medicine.",
+      "note": "*Run out of* là dùng hết; *prescription medicine* là thuốc bác sĩ kê.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "health"
+    },
+    {
+      "id": "toi-bi-kho-mat-khi-nhin-man-hinh-lau",
+      "vi": "Tôi bị khô mắt khi nhìn màn hình lâu",
+      "en": "My eyes get dry when I look at a screen for too long.",
+      "note": "Nói rõ khi nào mắt khô; không cần dùng từ chuyên ngành khi mô tả cho bác sĩ.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "toi-bi-dau-khi-nhai-ben-trai",
+      "vi": "Tôi bị đau khi nhai bên trái",
+      "en": "It hurts to chew on the left side.",
+      "note": "Câu dùng ở phòng nha; *chew* là nhai, *left side* chỉ bên trái.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health",
+      "reply": {
+        "en": "I'll check that side first.",
+        "vi": "Tôi sẽ kiểm tra bên đó trước."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "It hurts to chew on the left side.",
+          "vi": "Tôi bị đau khi nhai bên trái"
+        },
+        {
+          "who": "B",
+          "en": "I'll check that side first.",
+          "vi": "Tôi sẽ kiểm tra bên đó trước."
+        }
+      ]
+    },
+    {
+      "id": "toi-muon-hoi-co-can-uong-tiep-thuoc-khong",
+      "vi": "Tôi muốn hỏi có cần uống tiếp thuốc không",
+      "en": "Should I keep taking this medicine?",
+      "note": "Hỏi bác sĩ hoặc dược sĩ về việc tiếp tục dùng thuốc; không tự ngừng thuốc theo câu mẫu.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health"
+    },
+    {
+      "id": "toi-bi-moi-chan-sau-khi-dung-lau",
+      "vi": "Tôi bị mỏi chân sau khi đứng lâu",
+      "en": "My legs ache after I stand for a long time.",
+      "note": "*Ache* là đau mỏi kéo dài, khác với cơn đau nhói đột ngột.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "toi-can-mot-chiec-nang",
+      "vi": "Tôi cần một chiếc nạng",
+      "en": "I need a crutch.",
+      "note": "*Crutch* là nạng chống khi đi; một chiếc dùng *a crutch*, một đôi dùng *crutches*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health",
+      "reply": {
+        "en": "I'll bring one over.",
+        "vi": "Tôi mang đến cho bạn."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I need a crutch.",
+          "vi": "Tôi cần một chiếc nạng"
+        },
+        {
+          "who": "B",
+          "en": "I'll bring one over.",
+          "vi": "Tôi mang đến cho bạn."
+        }
+      ]
+    },
+    {
+      "id": "bang-nay-co-can-thay-moi-ngay-khong",
+      "vi": "Băng này có cần thay mỗi ngày không?",
+      "en": "Do I need to change this bandage every day?",
+      "note": "Hỏi về lịch thay băng; *bandage* là băng quấn hoặc băng che vết thương.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health"
+    },
+    {
+      "id": "toi-da-bo-lo-cuoc-goi-cua-ban-luc-sang",
+      "vi": "Tôi đã bỏ lỡ cuộc gọi của bạn lúc sáng",
+      "en": "I missed your call this morning.",
+      "note": "Nói rõ cuộc gọi nào để người kia nhớ lại; *missed your call* không khẳng định mình cố tình không nghe.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone",
+      "reply": {
+        "en": "No problem. I just had a quick question.",
+        "vi": "Không sao. Mình chỉ hỏi chút thôi."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I missed your call this morning.",
+          "vi": "Tôi đã bỏ lỡ cuộc gọi của bạn lúc sáng"
+        },
+        {
+          "who": "B",
+          "en": "No problem. I just had a quick question.",
+          "vi": "Không sao. Mình chỉ hỏi chút thôi."
+        }
+      ]
+    },
+    {
+      "id": "toi-dang-o-noi-khong-tien-nghe-may",
+      "vi": "Tôi đang ở nơi không tiện nghe máy",
+      "en": "I can't talk where I am right now.",
+      "note": "Dùng khi ở nơi đông người hoặc cần yên tĩnh; không cần giải thích chi tiết.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "ban-co-the-gui-so-dat-cho-qua-tin-nhan-khong",
+      "vi": "Bạn có thể gửi số đặt chỗ qua tin nhắn không?",
+      "en": "Could you text me the booking number?",
+      "note": "*Text me* là nhắn cho tôi; *booking number* là mã đặt chỗ.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "phone",
+      "reply": {
+        "en": "Sure, I'll send it now.",
+        "vi": "Được, tôi gửi ngay."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "Could you text me the booking number?",
+          "vi": "Bạn có thể gửi số đặt chỗ qua tin nhắn không?"
+        },
+        {
+          "who": "B",
+          "en": "Sure, I'll send it now.",
+          "vi": "Được, tôi gửi ngay."
+        }
+      ]
+    },
+    {
+      "id": "toi-khong-nghe-duoc-vi-dang-o-trong-thang-may",
+      "vi": "Tôi không nghe được vì đang ở trong thang máy",
+      "en": "I can't hear you; I'm in the elevator.",
+      "note": "Nói lý do mất sóng hoặc nghe kém khi đi thang máy; ở Mỹ thường dùng *elevator*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "anh-tai-len-mai-khong-xong",
+      "vi": "Ảnh tải lên mãi không xong",
+      "en": "The photo won't finish uploading.",
+      "note": "*Uploading* là tải ảnh từ máy lên ứng dụng, không phải tải về máy.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "ban-nhan-lai-ten-nguoi-do-giup-toi",
+      "vi": "Bạn nhắn lại tên người đó giúp tôi",
+      "en": "Could you text me that person's name?",
+      "note": "Nhờ gửi tên qua chữ viết để tránh nghe sai khi gọi điện.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "phone",
+      "reply": {
+        "en": "Sure. I'll spell it out too.",
+        "vi": "Được, tôi đánh vần thêm nhé."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "Could you text me that person's name?",
+          "vi": "Bạn nhắn lại tên người đó giúp tôi"
+        },
+        {
+          "who": "B",
+          "en": "Sure. I'll spell it out too.",
+          "vi": "Được, tôi đánh vần thêm nhé."
+        }
+      ]
+    },
+    {
+      "id": "toi-vua-xoa-nham-cuoc-tro-chuyen",
+      "vi": "Tôi vừa xóa nhầm cuộc trò chuyện",
+      "en": "I accidentally deleted the chat.",
+      "note": "*Accidentally* là vô tình; *deleted the chat* nói xóa cuộc trò chuyện, không nhất thiết xóa ở máy người khác.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "ban-co-the-nghe-qua-tai-nghe-khong",
+      "vi": "Bạn có thể nghe qua tai nghe không?",
+      "en": "Could you use headphones for this call?",
+      "note": "Nhờ dùng tai nghe khi cần tránh tiếng vọng hoặc bảo mật cuộc gọi.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "phone",
+      "reply": {
+        "en": "Yes, give me a second.",
+        "vi": "Được, chờ tôi chút."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "Could you use headphones for this call?",
+          "vi": "Bạn có thể nghe qua tai nghe không?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, give me a second.",
+          "vi": "Được, chờ tôi chút."
+        }
+      ]
+    },
+    {
+      "id": "cuoc-hop-truc-tuyen-co-mat-ma-khong",
+      "vi": "Cuộc họp trực tuyến có mật mã không?",
+      "en": "Is there a passcode for the online meeting?",
+      "note": "*Passcode* là mã vào cuộc họp; khác với mật khẩu tài khoản.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "phone"
+    },
+    {
+      "id": "toi-se-gui-lai-o-dinh-dang-khac",
+      "vi": "Tôi sẽ gửi lại ở định dạng khác",
+      "en": "I'll send it again in a different format.",
+      "note": "Dùng khi người nhận không mở được tệp; *format* là định dạng, không phải nội dung.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone",
+      "reply": {
+        "en": "Thanks. Try a PDF.",
+        "vi": "Cảm ơn. Bạn thử gửi PDF nhé."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I'll send it again in a different format.",
+          "vi": "Tôi sẽ gửi lại ở định dạng khác"
+        },
+        {
+          "who": "B",
+          "en": "Thanks. Try a PDF.",
+          "vi": "Cảm ơn. Bạn thử gửi PDF nhé."
+        }
+      ]
+    },
+    {
+      "id": "man-hinh-cua-ban-bi-xoay-nguoc",
+      "vi": "Màn hình của bạn bị xoay ngược",
+      "en": "Your screen is upside down.",
+      "note": "Báo khi hình hiển thị bị lật; *upside down* là ngược trên dưới.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "toi-khong-thay-nut-tham-gia",
+      "vi": "Tôi không thấy nút tham gia",
+      "en": "I can't see the Join button.",
+      "note": "Nói khi cần vào cuộc gọi nhưng không tìm được nút; *Join* là chữ trên nút giao diện.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "ban-co-the-kiem-tra-thu-rac-khong",
+      "vi": "Bạn có thể kiểm tra thư rác không?",
+      "en": "Could you check your spam folder?",
+      "note": "Nhờ kiểm tra email bị lọc nhầm; *spam folder* là thư mục thư rác.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone",
+      "reply": {
+        "en": "Oh, your email was there.",
+        "vi": "À, email của bạn ở đó."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "Could you check your spam folder?",
+          "vi": "Bạn có thể kiểm tra thư rác không?"
+        },
+        {
+          "who": "B",
+          "en": "Oh, your email was there.",
+          "vi": "À, email của bạn ở đó."
+        }
+      ]
+    },
+    {
+      "id": "toi-chi-nhan-de-xac-nhan-gio-hen",
+      "vi": "Tôi chỉ nhắn để xác nhận giờ hẹn",
+      "en": "I'm just texting to confirm our appointment time.",
+      "note": "*Confirm* là xác nhận lại; câu này hợp khi nhắn trước cuộc hẹn.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "phone"
+    },
+    {
+      "id": "mang-cua-toi-vua-co-lai",
+      "vi": "Mạng của tôi vừa có lại",
+      "en": "My internet is back.",
+      "note": "Câu ngắn báo đã kết nối lại; *is back* ở đây là hoạt động trở lại.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "toi-de-do-giat-trong-may-roi",
+      "vi": "Tôi để đồ giặt trong máy rồi",
+      "en": "I left the laundry in the washing machine.",
+      "note": "Nói khi quên lấy quần áo đã giặt; *laundry* chỉ đồ cần giặt hoặc vừa giặt.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily",
+      "reply": {
+        "en": "I'll take it out now.",
+        "vi": "Tôi lấy ra ngay."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I left the laundry in the washing machine.",
+          "vi": "Tôi để đồ giặt trong máy rồi"
+        },
+        {
+          "who": "B",
+          "en": "I'll take it out now.",
+          "vi": "Tôi lấy ra ngay."
+        }
+      ]
+    },
+    {
+      "id": "nho-khoa-cua-sau-khi-ra-ngoai",
+      "vi": "Nhớ khóa cửa sau khi ra ngoài",
+      "en": "Remember to lock the door when you leave.",
+      "note": "*Remember to* dùng cho việc còn phải làm; không dùng *remember locking* trong lời nhắc này.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "tu-lanh-keu-la-qua",
+      "vi": "Tủ lạnh kêu lạ quá",
+      "en": "The fridge is making a strange noise.",
+      "note": "Mô tả đồ điện phát tiếng lạ; *making a noise* tự nhiên hơn dịch “crying”.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-de-san-do-an-trong-tu-lanh",
+      "vi": "Tôi để sẵn đồ ăn trong tủ lạnh",
+      "en": "I left some food for you in the fridge.",
+      "note": "*Left some food for you* nói đã chuẩn bị và để lại cho người kia, không phải bỏ quên.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "dung-de-giay-giua-loi-di",
+      "vi": "Đừng để giày giữa lối đi",
+      "en": "Don't leave your shoes in the walkway.",
+      "note": "Lời nhắc để lối đi thông thoáng; *leave* nói để giày ở một vị trí.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily",
+      "reply": {
+        "en": "Okay, I'll move them.",
+        "vi": "Được, tôi dời đi."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "Don't leave your shoes in the walkway.",
+          "vi": "Đừng để giày giữa lối đi"
+        },
+        {
+          "who": "B",
+          "en": "Okay, I'll move them.",
+          "vi": "Được, tôi dời đi."
+        }
+      ]
+    },
+    {
+      "id": "may-giat-con-muoi-phut-nua",
+      "vi": "Máy giặt còn mười phút nữa",
+      "en": "The washing machine has ten minutes left.",
+      "note": "*Has ten minutes left* là còn mười phút trong chu trình, không phải máy có mười phút rảnh.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-vua-thay-ga-giuong",
+      "vi": "Tôi vừa thay ga giường",
+      "en": "I just changed the bedsheets.",
+      "note": "*Bedsheets* là ga trải giường; *changed* nói thay bằng bộ sạch.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "cua-so-bi-ket-roi",
+      "vi": "Cửa sổ bị kẹt rồi",
+      "en": "The window is stuck.",
+      "note": "*Stuck* nói không mở hoặc đóng được; chưa cần đoán nguyên nhân.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily",
+      "reply": {
+        "en": "Try lifting it a little.",
+        "vi": "Thử nhấc nhẹ lên xem."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "The window is stuck.",
+          "vi": "Cửa sổ bị kẹt rồi"
+        },
+        {
+          "who": "B",
+          "en": "Try lifting it a little.",
+          "vi": "Thử nhấc nhẹ lên xem."
+        }
+      ]
+    },
+    {
+      "id": "hom-nay-ai-do-rac",
+      "vi": "Hôm nay ai đổ rác?",
+      "en": "Whose turn is it to take out the trash?",
+      "note": "Hỏi đến lượt ai làm việc nhà; ở Mỹ thường nói *trash*, Anh thường nói *rubbish*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-phoi-khan-ngoai-ban-cong",
+      "vi": "Tôi phơi khăn ngoài ban công",
+      "en": "I hung the towels out on the balcony.",
+      "note": "*Hung out* ở đây là treo ra ngoài cho khô; không phải đi chơi với bạn.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-se-ghi-lai-cac-viec-can-lam-sau-hop",
+      "vi": "Tôi sẽ ghi lại các việc cần làm sau họp",
+      "en": "I'll write down the action items after the meeting.",
+      "note": "*Action items* là đầu việc được giao sau cuộc họp; không phải “hành động” chung.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "work",
+      "reply": {
+        "en": "Thanks. Please share the list.",
+        "vi": "Cảm ơn. Gửi danh sách cho mọi người nhé."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I'll write down the action items after the meeting.",
+          "vi": "Tôi sẽ ghi lại các việc cần làm sau họp"
+        },
+        {
+          "who": "B",
+          "en": "Thanks. Please share the list.",
+          "vi": "Cảm ơn. Gửi danh sách cho mọi người nhé."
+        }
+      ]
+    },
+    {
+      "id": "ai-phu-trach-dat-phong-hop",
+      "vi": "Ai phụ trách đặt phòng họp?",
+      "en": "Who's in charge of booking the meeting room?",
+      "note": "Hỏi người chịu trách nhiệm đặt phòng trước giờ họp; *in charge of* nói vai trò phụ trách.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "toi-can-them-mot-ngay-de-kiem-tra-so-lieu",
+      "vi": "Tôi cần thêm một ngày để kiểm tra số liệu",
+      "en": "I need one more day to check the figures.",
+      "note": "Nói rõ thời gian cần thêm và việc sẽ làm; *figures* là số liệu trong công việc.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "toi-da-danh-dau-cho-can-sua-trong-tep",
+      "vi": "Tôi đã đánh dấu chỗ cần sửa trong tệp",
+      "en": "I've marked the parts that need changes in the file.",
+      "note": "*Marked* nói đã đánh dấu vị trí; người nghe có thể mở tệp để xem cụ thể.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work",
+      "reply": {
+        "en": "Great, I'll review them today.",
+        "vi": "Tốt, hôm nay tôi sẽ xem."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I've marked the parts that need changes in the file.",
+          "vi": "Tôi đã đánh dấu chỗ cần sửa trong tệp"
+        },
+        {
+          "who": "B",
+          "en": "Great, I'll review them today.",
+          "vi": "Tốt, hôm nay tôi sẽ xem."
+        }
+      ]
+    },
+    {
+      "id": "cuoc-hop-bi-doi-sang-chieu",
+      "vi": "Cuộc họp bị dời sang chiều",
+      "en": "The meeting has been moved to the afternoon.",
+      "note": "*Has been moved* là lịch họp đổi giờ; không phải phòng họp bị chuyển đi.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "chung-ta-chot-ban-nay-nhe",
+      "vi": "Chúng ta chốt bản này nhé?",
+      "en": "Shall we go with this version?",
+      "note": "*Go with this version* nghĩa là chọn bản này để dùng; hợp khi nhóm đã so sánh các bản.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "toi-dang-cho-phan-hoi-tu-khach",
+      "vi": "Tôi đang chờ phản hồi từ khách",
+      "en": "I'm waiting to hear back from the client.",
+      "note": "*Hear back* là nhận phản hồi, có thể qua email hoặc điện thoại.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work",
+      "reply": {
+        "en": "Let me know when they reply.",
+        "vi": "Khi họ trả lời thì báo tôi nhé."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I'm waiting to hear back from the client.",
+          "vi": "Tôi đang chờ phản hồi từ khách"
+        },
+        {
+          "who": "B",
+          "en": "Let me know when they reply.",
+          "vi": "Khi họ trả lời thì báo tôi nhé."
+        }
+      ]
+    },
+    {
+      "id": "toi-se-cap-nhat-bang-theo-doi",
+      "vi": "Tôi sẽ cập nhật bảng theo dõi",
+      "en": "I'll update the tracker.",
+      "note": "*Tracker* là bảng theo dõi công việc hoặc số liệu; hãy nói rõ bảng nào nếu nhóm có nhiều bảng.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "ban-co-the-gui-ban-cuoi-truoc-trua-khong",
+      "vi": "Bạn có thể gửi bản cuối trước trưa không?",
+      "en": "Can you send the final version before noon?",
+      "note": "*Final version* là bản đã chốt; *before noon* là trước mười hai giờ trưa.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "toi-se-kiem-tra-lai-truoc-khi-gui-khach",
+      "vi": "Tôi sẽ kiểm tra lại trước khi gửi khách",
+      "en": "I'll double-check it before sending it to the client.",
+      "note": "*Double-check* là kiểm tra thêm lần nữa để tránh lỗi; không phải kiểm tra đúng hai mục.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "work"
+    },
+    {
+      "id": "toi-khong-theo-kip-phan-vua-roi",
+      "vi": "Tôi không theo kịp phần vừa rồi",
+      "en": "I couldn't follow that last part.",
+      "note": "Nói lịch sự khi giáo viên giảng nhanh; *follow* ở đây là hiểu kịp, không phải đi theo.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study",
+      "reply": {
+        "en": "I can go over it again.",
+        "vi": "Thầy cô có thể giảng lại phần đó."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I couldn't follow that last part.",
+          "vi": "Tôi không theo kịp phần vừa rồi"
+        },
+        {
+          "who": "B",
+          "en": "I can go over it again.",
+          "vi": "Thầy cô có thể giảng lại phần đó."
+        }
+      ]
+    },
+    {
+      "id": "thay-co-co-the-viet-tu-do-len-bang-khong",
+      "vi": "Thầy cô có thể viết từ đó lên bảng không?",
+      "en": "Could you write that word on the board?",
+      "note": "Nhờ viết để thấy chính tả; *on the board* là lên bảng trong lớp.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-chua-hieu-yeu-cau-cua-bai",
+      "vi": "Tôi chưa hiểu yêu cầu của bài",
+      "en": "I don't understand the instructions for this exercise.",
+      "note": "*Instructions* là yêu cầu hoặc hướng dẫn làm bài, không phải đáp án.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "bai-nay-nop-truoc-hay-sau-gio-hoc",
+      "vi": "Bài này nộp trước hay sau giờ học?",
+      "en": "Is this due before or after class?",
+      "note": "*Due* là hạn nộp; câu hỏi này muốn biết hạn nộp theo buổi học.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study",
+      "reply": {
+        "en": "It's due before class starts.",
+        "vi": "Bài phải nộp trước khi vào học."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "Is this due before or after class?",
+          "vi": "Bài này nộp trước hay sau giờ học?"
+        },
+        {
+          "who": "B",
+          "en": "It's due before class starts.",
+          "vi": "Bài phải nộp trước khi vào học."
+        }
+      ]
+    },
+    {
+      "id": "toi-lam-xong-phan-dau-roi",
+      "vi": "Tôi làm xong phần đầu rồi",
+      "en": "I've finished the first section.",
+      "note": "*Section* là phần của bài hoặc tài liệu; câu này chưa nói toàn bộ bài đã xong.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "toi-co-the-xem-lai-bai-kiem-tra-khong",
+      "vi": "Tôi có thể xem lại bài kiểm tra không?",
+      "en": "Can I review my test?",
+      "note": "Hỏi có được xem bài đã chấm để học từ lỗi sai; *review* là xem lại, không phải làm lại.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "toi-ghi-chep-khong-kip",
+      "vi": "Tôi ghi chép không kịp",
+      "en": "I can't take notes fast enough.",
+      "note": "*Take notes* là ghi chú; câu này nhờ người nói chậm hơn hoặc cho tài liệu.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study",
+      "reply": {
+        "en": "I'll slow down a little.",
+        "vi": "Thầy cô sẽ nói chậm lại chút."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I can't take notes fast enough.",
+          "vi": "Tôi ghi chép không kịp"
+        },
+        {
+          "who": "B",
+          "en": "I'll slow down a little.",
+          "vi": "Thầy cô sẽ nói chậm lại chút."
+        }
+      ]
+    },
+    {
+      "id": "cau-tra-loi-nay-co-can-giai-thich-khong",
+      "vi": "Câu trả lời này có cần giải thích không?",
+      "en": "Do I need to explain my answer?",
+      "note": "Hỏi yêu cầu làm bài: chỉ chọn đáp án hay phải nêu lý do.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "toi-muon-luyen-lai-phan-phat-am",
+      "vi": "Tôi muốn luyện lại phần phát âm",
+      "en": "I want to practice the pronunciation section again.",
+      "note": "*Practice* là luyện tập, không phải chỉ đọc lại lý thuyết.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "toi-lam-dung-nhung-khong-biet-vi-sao",
+      "vi": "Tôi làm đúng nhưng không biết vì sao",
+      "en": "I got it right, but I don't know why.",
+      "note": "Dùng khi muốn hiểu quy tắc chứ không chỉ đoán trúng đáp án.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study",
+      "reply": {
+        "en": "Let's look at the rule together.",
+        "vi": "Ta xem quy tắc cùng nhau nhé."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I got it right, but I don't know why.",
+          "vi": "Tôi làm đúng nhưng không biết vì sao"
+        },
+        {
+          "who": "B",
+          "en": "Let's look at the rule together.",
+          "vi": "Ta xem quy tắc cùng nhau nhé."
+        }
+      ]
+    },
+    {
+      "id": "toi-hoi-ngai-khi-phai-noi-truoc-lop",
+      "vi": "Tôi hơi ngại khi phải nói trước lớp",
+      "en": "I get nervous speaking in front of the class.",
+      "note": "*Nervous* là hồi hộp hoặc lo khi nói trước người khác, không phải “thần kinh”.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings",
+      "reply": {
+        "en": "That's normal. Start with one sentence.",
+        "vi": "Bình thường thôi. Bắt đầu bằng một câu nhé."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I get nervous speaking in front of the class.",
+          "vi": "Tôi hơi ngại khi phải nói trước lớp"
+        },
+        {
+          "who": "B",
+          "en": "That's normal. Start with one sentence.",
+          "vi": "Bình thường thôi. Bắt đầu bằng một câu nhé."
+        }
+      ]
+    },
+    {
+      "id": "toi-thay-hut-hang-sau-chuyen-di",
+      "vi": "Tôi thấy hụt hẫng sau chuyến đi",
+      "en": "I feel a little down after the trip.",
+      "note": "*Feel down* là thấy buồn, thiếu hứng thú; nói nhẹ hơn *depressed*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-mung-vi-moi-nguoi-deu-an-toan",
+      "vi": "Tôi mừng vì mọi người đều an toàn",
+      "en": "I'm relieved everyone is safe.",
+      "note": "*Relieved* là nhẹ nhõm vì điều đáng lo đã qua; khác với vui không có lý do.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-thay-kho-xu-khi-phai-chon-mot-ben",
+      "vi": "Tôi thấy khó xử khi phải chọn một bên",
+      "en": "I feel awkward having to choose sides.",
+      "note": "*Choose sides* là đứng về một phía trong tranh cãi; câu nói cảm giác khó xử.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings",
+      "reply": {
+        "en": "You don't have to decide now.",
+        "vi": "Bạn chưa cần quyết định ngay."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I feel awkward having to choose sides.",
+          "vi": "Tôi thấy khó xử khi phải chọn một bên"
+        },
+        {
+          "who": "B",
+          "en": "You don't have to decide now.",
+          "vi": "Bạn chưa cần quyết định ngay."
+        }
+      ]
+    },
+    {
+      "id": "toi-that-vong-vi-buoi-dien-bi-huy",
+      "vi": "Tôi thất vọng vì buổi diễn bị hủy",
+      "en": "I'm disappointed the show was canceled.",
+      "note": "*Disappointed* là thất vọng vì điều mong đợi không xảy ra; không phải tức giận.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-vui-den-muc-khong-ngu-duoc",
+      "vi": "Tôi vui đến mức không ngủ được",
+      "en": "I'm too excited to sleep.",
+      "note": "*Too excited to sleep* nói vui và phấn khích đến mức không ngủ được; không phải lo mất ngủ.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-buc-vi-phai-giai-thich-lai-nhieu-lan",
+      "vi": "Tôi bực vì phải giải thích lại nhiều lần",
+      "en": "I'm frustrated that I have to explain it again and again.",
+      "note": "*Frustrated* là bực vì việc không tiến triển; nhẹ hơn nổi giận.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "feelings",
+      "reply": {
+        "en": "I understand. Let's write it down.",
+        "vi": "Tôi hiểu. Ta viết ra nhé."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I'm frustrated that I have to explain it again and again.",
+          "vi": "Tôi bực vì phải giải thích lại nhiều lần"
+        },
+        {
+          "who": "B",
+          "en": "I understand. Let's write it down.",
+          "vi": "Tôi hiểu. Ta viết ra nhé."
+        }
+      ]
+    },
+    {
+      "id": "toi-thay-nguong-vi-goi-nham-ten",
+      "vi": "Tôi thấy ngượng vì gọi nhầm tên",
+      "en": "I felt embarrassed after calling her by the wrong name.",
+      "note": "*Embarrassed* là ngượng ngùng, không phải “bị xúc phạm”.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-thay-yen-tam-hon-sau-khi-hoi-ro",
+      "vi": "Tôi thấy yên tâm hơn sau khi hỏi rõ",
+      "en": "I feel better now that I've asked.",
+      "note": "*Feel better* ở đây là bớt lo, không nhất thiết nói sức khỏe thể chất.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-khong-muon-lam-ban-lo-them",
+      "vi": "Tôi không muốn làm bạn lo thêm",
+      "en": "I don't want to worry you any more.",
+      "note": "Nói để trấn an người kia khi họ đã lo; *worry you* là khiến bạn lo.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings",
+      "reply": {
+        "en": "I'm okay. Just keep me updated.",
+        "vi": "Mình ổn. Có gì mới thì báo nhé."
+      },
+      "example": [
+        {
+          "who": "A",
+          "en": "I don't want to worry you any more.",
+          "vi": "Tôi không muốn làm bạn lo thêm"
+        },
+        {
+          "who": "B",
+          "en": "I'm okay. Just keep me updated.",
+          "vi": "Mình ổn. Có gì mới thì báo nhé."
+        }
+      ]
+    }
+  ]
+}
