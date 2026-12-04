@@ -1,7 +1,7 @@
 {
   "id": "past-simple-irregular",
   "level": "A1",
-  "title": "Quá khứ đơn: động từ bất quy tắc",
+  "title": "Quá khứ đơn bất quy tắc: go thành went, eat thành ate",
   "summary": "Những động từ quá khứ không thêm -ed (go → went, have → had…), học theo nhóm cho dễ nhớ, và cách kể chuyện.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Bất quy tắc",
       "heading": "Động từ bất quy tắc",
-      "rule": "Nhiều động từ thông dụng **không thêm -ed** mà có dạng quá khứ riêng. Phải **học thuộc**, nhưng khoảng 30 từ là đủ cho phần lớn câu nói hằng ngày.",
+      "rule": "Một số {{dong-tu|động từ}} ở {{qua-khu-don|quá khứ đơn}} đổi dạng riêng, không thêm **-ed**: *go → went*, *eat → ate*.",
       "body": [
         "Giống động từ có quy tắc, **mọi chủ ngữ** dùng cùng một dạng: *I went, she went, they went*."
       ],
@@ -147,12 +147,24 @@
         ],
         "answer": 1,
         "explain": "Go là bất quy tắc: go → went."
+      },
+      "easy": "Hôm qua bạn đi học thì nói *I went to school*. Chữ *go* đổi thành *went*, không phải *goed*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Chuyện đi học đã xảy ra hôm qua; went là dạng quá khứ của go.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.55,
+            "label": "I went to school yesterday"
+          }
+        ]
       }
     },
     {
       "part": "Nhóm dễ nhớ",
       "heading": "Học theo nhóm cho dễ nhớ",
-      "rule": "Học theo **nhóm có âm giống nhau** nhớ nhanh hơn học từng từ lẻ.",
+      "rule": "Học các dạng quá khứ thông dụng theo **nhóm dễ nhớ**, rồi đặt câu ngắn: *go → went*, *buy → bought*.",
       "body": [],
       "table": {
         "head": [
@@ -207,12 +219,13 @@
         ],
         "answer": 1,
         "explain": "Write → wrote."
-      }
+      },
+      "easy": "Bạn có thể ghép hai từ thành một chuyện nhỏ: *I went to the store. I bought milk*. Nhờ câu chuyện, bạn nhớ *went* và *bought*."
     },
     {
       "part": "Kể chuyện",
       "heading": "Kể lại chuyện đã xảy ra",
-      "rule": "Kể chuyện: **mọi** hành động đều ở quá khứ, nối bằng *and, then, after that*.",
+      "rule": "Khi kể nhiều việc đã xảy ra, dùng dạng quá khứ cho từng {{dong-tu|động từ}} chính: *I went home and ate dinner*.",
       "body": [],
       "examples": [
         {
@@ -234,7 +247,8 @@
         ],
         "answer": 1,
         "explain": "Kể chuyện quá khứ → mọi động từ đều quá khứ: took."
-      }
+      },
+      "easy": "Kể chuyện tối qua: *I went home. I ate dinner*. Cả “về nhà” và “ăn tối” đều đã qua, nên dùng *went* và *ate*."
     }
   ],
   "mistakes": [
@@ -430,5 +444,36 @@
       ],
       "explain": "Việc đã xong (sáng nay, đã ăn) → quá khứ: eat → ate, hoặc have → had."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Một số từ không thêm *-ed* ở quá khứ: *go → went*, *eat → ate*, *buy → bought*. Ví dụ: *I went home yesterday*.",
+      "Kể hai việc đã qua thì đổi cả hai: *I went home and ate dinner*."
+    ],
+    "faq": [
+      {
+        "q": "Go có thành goed không?",
+        "a": "Không. Dạng quá khứ của *go* là *went*: *We went home*."
+      },
+      {
+        "q": "He ate hay he eats khi kể hôm qua?",
+        "a": "Dùng *he ate yesterday*. *He eats* nói về việc thường ngày."
+      },
+      {
+        "q": "Có quy tắc chung để đổi mọi động từ bất quy tắc không?",
+        "a": "Không có một cách đổi áp dụng cho tất cả. Học từng nhóm nhỏ và dùng chúng trong câu, như *go → went*."
+      },
+      {
+        "q": "Trong câu I went home and ate dinner, vì sao có hai dạng quá khứ?",
+        "a": "Cả hai việc đều xảy ra trước bây giờ: về nhà và ăn tối. Vì thế dùng *went* và *ate*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish — Past simple",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

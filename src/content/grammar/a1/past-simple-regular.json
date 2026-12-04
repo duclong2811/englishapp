@@ -1,7 +1,7 @@
 {
   "id": "past-simple-regular",
   "level": "A1",
-  "title": "Quá khứ đơn: động từ có quy tắc",
+  "title": "Quá khứ đơn với động từ có quy tắc: thêm -ed thế nào?",
   "summary": "Kể việc đã xảy ra và kết thúc: thêm -ed, quy tắc chính tả và cách đọc đuôi -ed.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Cách dùng",
       "heading": "Quá khứ đơn dùng khi nào?",
-      "rule": "Việc **đã xảy ra và đã kết thúc** ở một thời điểm trong quá khứ.",
+      "rule": "Dùng {{qua-khu-don|quá khứ đơn}} để kể việc đã xảy ra ở một thời điểm đã qua: *I played yesterday*.",
       "signals": [
         "yesterday",
         "last night",
@@ -72,12 +72,24 @@
         ],
         "answer": 1,
         "explain": "Last night → quá khứ → watched."
+      },
+      "easy": "Hôm qua bạn chơi bóng và đã chơi xong. Nói *I played yesterday*. Chữ *played* cho biết chuyện đã qua.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Dấu chấm ở hôm qua là một việc đã xảy ra trong quá khứ; bây giờ việc ấy đã qua.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.55,
+            "label": "I played yesterday"
+          }
+        ]
       }
     },
     {
       "part": "Thêm -ed",
       "heading": "Thêm -ed, giống nhau với mọi chủ ngữ",
-      "rule": "Động từ có quy tắc: thêm **-ed**. **Mọi chủ ngữ** dùng cùng một dạng, không có -s.",
+      "rule": "Với {{dong-tu|động từ}} có quy tắc, thêm **-ed** cho quá khứ; dạng này như nhau với mọi người: *I worked*, *she worked*.",
       "formula": [
         {
           "text": "I / You / He / She / We / They + [V-ed]"
@@ -138,12 +150,13 @@
         ],
         "answer": 0,
         "explain": "Quá khứ: mọi chủ ngữ cùng dạng worked."
-      }
+      },
+      "easy": "Hôm qua mình làm việc: *I worked*. Hôm qua chị ấy làm việc: *She worked*. Cả hai đều là *worked*."
     },
     {
       "part": "Đọc -ed",
       "heading": "Đọc đuôi -ed: /t/, /d/, /ɪd/",
-      "rule": "Đọc **/ɪd/** sau âm t, d (wanted, needed); **/t/** sau âm p, k, s, sh, ch, f (stopped, worked, watched); **/d/** với các âm còn lại (played, lived).",
+      "rule": "Đuôi **-ed** có ba cách đọc theo **âm cuối** của từ gốc: **/ɪd/** sau /t, d/; **/t/** sau âm không rung; **/d/** sau các âm còn lại.",
       "body": [
         "Người Việt hay đọc mọi đuôi -ed thành “ét”, hoặc bỏ hẳn. Hãy nhớ: chỉ sau âm t, d mới thêm một âm tiết /ɪd/."
       ],
@@ -181,7 +194,8 @@
         ],
         "answer": 2,
         "explain": "Want tận cùng âm t → wanted đọc /ɪd/."
-      }
+      },
+      "easy": "Nhìn chữ đều là *-ed* nhưng nghe khác nhau: *wanted* có thêm một tiếng “id”; *worked* kết thúc bằng âm “t”; *played* kết thúc bằng âm “d”."
     }
   ],
   "mistakes": [
@@ -376,5 +390,40 @@
       ],
       "explain": "Năm trong quá khứ → worked."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Kể việc đã xong trong quá khứ, động từ có quy tắc thường thêm *-ed*: *I played yesterday*. Với *she* vẫn là *she played*.",
+      "Đuôi *-ed* có thể đọc /t/, /d/ hoặc /ɪd/: *worked*, *played*, *wanted*."
+    ],
+    "faq": [
+      {
+        "q": "She played có cần thêm -s không?",
+        "a": "Không. Trong quá khứ, nói *I played* và *she played*; không thêm *-s*."
+      },
+      {
+        "q": "Stop thêm -ed thành stoped à?",
+        "a": "Không. Gấp đôi *p*: *stop → stopped*."
+      },
+      {
+        "q": "Played đọc đuôi -ed thành /ɪd/ không?",
+        "a": "Không. *Played* kết thúc bằng /d/; *wanted* mới có thêm âm /ɪd/."
+      },
+      {
+        "q": "Hôm qua là yesterday thì dùng gì?",
+        "a": "Nếu kể một việc đã xong, dùng quá khứ: *I watched TV yesterday*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish — Past simple",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple"
+      },
+      {
+        "title": "Cambridge Dictionary — Past simple: pronunciation of -ed",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

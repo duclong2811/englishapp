@@ -1,7 +1,7 @@
 {
   "id": "past-simple-questions",
   "level": "A1",
-  "title": "Quá khứ đơn: phủ định và câu hỏi",
+  "title": "Quá khứ đơn: hỏi và phủ định với did thế nào?",
   "summary": "Nói “đã không làm”, hỏi “có làm không” trong quá khứ với didn't, did; phân biệt với was, were.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Phủ định",
       "heading": "Phủ định: didn't + động từ nguyên mẫu",
-      "rule": "Phủ định quá khứ: **didn't + động từ nguyên mẫu**, dùng cho **mọi** chủ ngữ.",
+      "rule": "Với {{dong-tu|động từ}} thường, phủ định quá khứ dùng **did not / didn’t** + {{v1|dạng gốc}}: *I didn’t go*.",
       "formula": [
         {
           "text": "Chủ ngữ + [didn't] + V"
@@ -73,12 +73,13 @@
         ],
         "answer": 0,
         "explain": "Sau didn't → nguyên mẫu: pass."
-      }
+      },
+      "easy": "Hôm qua bạn không đi học: *I didn’t go to school*. *Didn’t* đã cho biết chuyện quá khứ, nên giữ *go*."
     },
     {
       "part": "Câu hỏi",
       "heading": "Câu hỏi: Did…?",
-      "rule": "Câu hỏi: **Did** + chủ ngữ + động từ **nguyên mẫu**? Trả lời: *Yes, I did. / No, I didn't.*",
+      "rule": "Hỏi về quá khứ bằng **Did + người/vật +** {{v1|động từ gốc}}?: *Did you go?*; không nói *Did you went?*.",
       "formula": [
         {
           "text": "[Did] + chủ ngữ + V…?"
@@ -114,12 +115,13 @@
         ],
         "answer": 0,
         "explain": "Hỏi về quá khứ → did."
-      }
+      },
+      "easy": "Hỏi bạn có đi hôm qua không: *Did you go yesterday?* Chữ *did* đã mang ý quá khứ, nên dùng *go*."
     },
     {
       "part": "Was hay did",
       "heading": "Was, were hay did?",
-      "rule": "Câu có **be** (với tính từ, nơi chốn, danh từ) → **was / were**. Câu có **động từ thường** → **did**.",
+      "rule": "Với **was/were**, hỏi và phủ định ngay bằng **was/were**, không thêm **did**: *Were you home?*; *I wasn’t home*.",
       "body": [
         "Không dùng cả hai cùng lúc: không nói “Did you was tired?” hay “I wasn't go”."
       ],
@@ -161,7 +163,8 @@
         ],
         "answer": 1,
         "explain": "At school là nơi chốn, câu không có động từ thường → Were."
-      }
+      },
+      "easy": "Hỏi “Hôm qua bạn ở nhà à?”: *Were you home yesterday?* Nhưng hỏi việc “đi” thì dùng *Did you go?*."
     }
   ],
   "mistakes": [
@@ -355,5 +358,40 @@
       ],
       "explain": "Tired là tính từ → Were you…?"
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Phủ định việc đã làm: *I didn’t go*. Hỏi: *Did you go?* Sau *did/didn’t*, giữ động từ ở dạng gốc *go*.",
+      "Với *was/were*, hỏi trực tiếp: *Were you home?* Không dùng *did* trong câu này."
+    ],
+    "faq": [
+      {
+        "q": "Did you went có đúng không?",
+        "a": "Không. *Did* đã nói rõ quá khứ, nên dùng *go*: *Did you go?*."
+      },
+      {
+        "q": "He didn’t played có đúng không?",
+        "a": "Không. Nói *He didn’t play*. Sau *didn’t* dùng *play*."
+      },
+      {
+        "q": "Was you tired có đúng không?",
+        "a": "Không. Với *you*, dùng *were*: *Were you tired?*."
+      },
+      {
+        "q": "Who broke the cup có cần did không?",
+        "a": "Không khi *who* là người làm việc đó: *Who broke the cup?* Bài này tập trung câu hỏi *Did you break the cup?*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish — Past simple",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple"
+      },
+      {
+        "title": "British Council LearnEnglish — Questions and negatives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
