@@ -14,7 +14,8 @@
       "heading": "Vì sao dễ nhầm?",
       "body": [
         "Trong tiếng Việt, mỗi âm tiết mang thanh điệu, như «ma» và «má» có thể khác nghĩa. Trong tiếng Anh, trọng âm của từ nhiều âm tiết làm một âm tiết nổi bật hơn âm tiết khác. Nếu đặt thanh giống tiếng Việt lên tiếng Anh hoặc đọc mọi âm tiết mạnh như nhau, bạn dễ làm nổi bật nhầm chỗ."
-      ]
+      ],
+      "easy": "Tiếng Việt đọc mỗi tiếng rõ như nhau. Tiếng Anh thì một âm tiết đọc to như vỗ tay mạnh, các âm khác đọc nhẹ: *TEA-cher*."
     },
     {
       "heading": "So sánh cách sai và cách sửa",
@@ -59,7 +60,8 @@
         "Đọc hai câu *Keep a record of your hours* (Hãy ghi lại số giờ của bạn) và *Please record the call* (Làm ơn ghi âm cuộc gọi). Vỗ nhẹ ở **RE** trong câu đầu và ở **CORD** trong câu sau.",
         "Khi tra IPA, dấu **ˈ** đặt ngay trước âm tiết nhấn chính. Ví dụ `/hoʊˈtel/` là một cách ghi âm của *hotel*, nhấn vào phần sau dấu.",
         "Thu một lượt, rồi nghe xem mỗi từ có một nhịp nổi hơn không. Với từ mới, tra riêng thay vì áp cách nhấn của *record* cho mọi từ."
-      ]
+      ],
+      "easy": "*record* làm danh từ nhấn đầu (*REcord*, bản ghi), làm động từ nhấn sau (*reCORD*, ghi âm). Vỗ tay vào âm được nhấn khi đọc."
     }
   ],
   "quiz": [
@@ -104,5 +106,40 @@
       "explain": "Vị trí trọng âm thay đổi theo từ nên cần nghe hoặc tra cách đọc."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "Từ có hai âm tiết trở lên có một **âm tiết được nhấn** (đọc to, rõ, dài hơn): *TEAcher, baNAna, comPUter*.",
+      "Một số từ đổi trọng âm theo cách dùng: *REcord* (danh từ) và *reCORD* (động từ)."
+    ],
+    "faq": [
+      {
+        "q": "Làm sao biết trọng âm của từ?",
+        "a": "Xem phiên âm trong từ điển: dấu ˈ đứng trước âm tiết được nhấn. Ví dụ *banana* /bəˈnɑːnə/."
+      },
+      {
+        "q": "Nhấn sai trọng âm có sao không?",
+        "a": "Người nghe có thể không nhận ra từ, dù bạn phát âm đúng từng âm. *DEsert* (sa mạc) khác *desSERT* (tráng miệng)."
+      },
+      {
+        "q": "Có quy tắc nào cho trọng âm không?",
+        "a": "Có xu hướng: danh từ hai âm tiết thường nhấn đầu (*TAble*), động từ hai âm tiết thường nhấn sau (*reLAX*). Nhưng có ngoại lệ, nên tra từ điển."
+      },
+      {
+        "q": "Vì sao người Việt hay đọc đều các âm tiết?",
+        "a": "Tiếng Việt mỗi tiếng có thanh riêng và đọc rõ như nhau. Tiếng Anh có âm mạnh, âm yếu xen kẽ."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Pronunciation",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/pronunciation"
+      },
+      {
+        "title": "Cambridge Dictionary – Phonetics help",
+        "url": "https://dictionary.cambridge.org/help/phonetics.html"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

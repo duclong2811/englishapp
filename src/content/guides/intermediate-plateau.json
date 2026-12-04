@@ -20,7 +20,8 @@
           "en": "I found the answer but missed the word ‘only’.",
           "vi": "Tôi tìm thấy chỗ có đáp án nhưng bỏ sót từ ‘chỉ’."
         }
-      ]
+      ],
+      "easy": "Như leo núi: đoạn đầu đi nhanh, đoạn giữa dốc hơn nên thấy chậm. Đừng bỏ, hãy đổi cách bước cho hợp."
     },
     {
       "heading": "Thử ngay trong một buổi",
@@ -50,7 +51,8 @@
       "body": [
         "Ví dụ, nếu bạn hay bỏ sót từ giới hạn khi đọc, ghi số câu có điều kiện mà bạn chỉ được đúng bằng chứng trên tổng số câu dạng đó. Nếu hai nhóm câu khó khác nhau hoặc quá ngắn, ghi thêm lỗi cụ thể và kiểm tra lại ở buổi sau trước khi kết luận."
       ],
-      "tip": "Nếu sau hai lượt bạn vẫn sai cùng chỗ, đổi đúng một việc: dành thêm thời gian gạch dấu hiệu giới hạn trước khi so đáp án, rồi thử lại với bài mới."
+      "tip": "Nếu sau hai lượt bạn vẫn sai cùng chỗ, đổi đúng một việc: dành thêm thời gian gạch dấu hiệu giới hạn trước khi so đáp án, rồi thử lại với bài mới.",
+      "easy": "Đếm điều đo được, như số câu đúng hoặc số lần dừng khi nói, thay vì đếm số bài đã học. Con số cho thấy bạn tiến bộ ở đâu."
     }
   ],
   "quiz": [
@@ -95,5 +97,40 @@
       "explain": "Thay một bước liên quan trực tiếp đến lỗi giúp bạn kiểm tra tác dụng của bước ấy."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "Học mãi ở B1–B2 là bình thường. Hãy chọn **một kỹ năng cụ thể** đang yếu và **đổi một phần** cách luyện, không đổi hết.",
+      "Đo tiến bộ bằng nhiệm vụ cùng dạng trước và sau, đừng chỉ đếm số bài đã học."
+    ],
+    "faq": [
+      {
+        "q": "Vì sao lên B2 lại chậm hơn?",
+        "a": "Ở trình độ cao, mỗi bước tiến nhỏ hơn và khó thấy hơn. Bạn vẫn tiến bộ, chỉ là không rõ như lúc mới học."
+      },
+      {
+        "q": "Có nên đổi sách, đổi trung tâm không?",
+        "a": "Chưa cần. Đổi cách luyện một kỹ năng cụ thể trước, xem có hiệu quả không."
+      },
+      {
+        "q": "Kỹ năng nào hay bị chững?",
+        "a": "Nghe hiểu chi tiết, nói trôi chảy và viết chính xác. Chọn một trong ba để tập trung."
+      },
+      {
+        "q": "Làm sao biết mình tiến bộ?",
+        "a": "Làm cùng một dạng bài trước và sau 2–3 tuần, so số câu đúng hoặc số lần ngập ngừng."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – How to improve your English speaking",
+        "url": "https://learnenglish.britishcouncil.org/level/improve-your-english-level/how-improve-your-english-speaking"
+      },
+      {
+        "title": "British Council LearnEnglish – How to improve your English grammar",
+        "url": "https://learnenglish.britishcouncil.org/level/improve-your-english-level/how-improve-your-english-grammar"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

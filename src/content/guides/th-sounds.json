@@ -14,7 +14,8 @@
       "heading": "Vì sao dễ nhầm?",
       "body": [
         "Tiếng Việt không có cặp âm /θ/ và /ð/ như trong *think* (nghĩ) và *this* (cái này). Chữ **th** tiếng Việt cũng được đọc theo cách khác, nên dễ thay âm tiếng Anh bằng một âm quen như t hoặc đ."
-      ]
+      ],
+      "easy": "Tiếng Việt không có âm này, nên ta hay thay bằng *t* hoặc *đ*. Hãy thè nhẹ đầu lưỡi giữa răng rồi thổi hơi như thổi bụi."
     },
     {
       "heading": "So sánh cách sai và cách sửa",
@@ -58,7 +59,8 @@
         "Đọc chậm *think* (nghĩ), *thank* (cảm ơn), rồi *this* (cái này), *that* (cái đó). Đặt một ngón tay nhẹ lên cổ để phân biệt hai âm.",
         "Thử giữ riêng âm đầu một chút. Hơi vẫn đi qua khe ở răng. Với /θ/ cổ không rung, còn /ð/ có rung khi bạn kéo dài âm riêng.",
         "Đọc lại ba câu trên. Trong câu cuối, *thank* bắt đầu bằng /θ/, còn *the* bắt đầu bằng /ð/."
-      ]
+      ],
+      "easy": "Đặt ngón tay lên cổ: đọc *think* thấy không rung, đọc *this* thấy rung. Đó là cách tự kiểm tra hai âm th."
     }
   ],
   "quiz": [
@@ -103,5 +105,40 @@
       "explain": "Hai âm th trong bài cần khe hẹp để hơi tiếp tục đi qua."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "Âm **th** có hai cách đọc: /θ/ không rung cổ (*think, thank*) và /ð/ có rung cổ (*this, that*).",
+      "Đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi, không đọc thành *t* hay *đ*."
+    ],
+    "faq": [
+      {
+        "q": "Think đọc thành tink có sao không?",
+        "a": "Người nghe vẫn đoán được, nhưng có từ đổi nghĩa: *thank* và *tank* (bể chứa), *three* và *tree* (cây)."
+      },
+      {
+        "q": "Làm sao biết th rung hay không rung?",
+        "a": "Từ chức năng như *this, that, the, they* thường rung (/ð/). Từ nội dung như *think, three, thing* thường không rung (/θ/)."
+      },
+      {
+        "q": "Có nên lè lưỡi khi đọc th không?",
+        "a": "Chỉ cần đầu lưỡi chạm nhẹ giữa răng, không cần lè dài ra."
+      },
+      {
+        "q": "Người bản xứ có ai đọc th thành t không?",
+        "a": "Có, ở vài vùng. Nhưng để dễ hiểu, người học nên tập đúng âm chuẩn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – Phonetics help",
+        "url": "https://dictionary.cambridge.org/help/phonetics.html"
+      },
+      {
+        "title": "British Council LearnEnglish – How can I improve my English pronunciation?",
+        "url": "https://learnenglish.britishcouncil.org/level/improve-your-english-level/how-can-i-improve-my-english-pronunciation"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

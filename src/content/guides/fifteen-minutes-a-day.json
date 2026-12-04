@@ -36,7 +36,8 @@
             "Luyện nói → Bài nói theo chủ đề"
           ]
         ]
-      }
+      },
+      "easy": "Chia 15 phút làm ba phần như ba miếng bánh nhỏ: ôn từ, học mới, nghe rồi nói. Ăn từng miếng thì dễ hơn ăn cả cái bánh to."
     },
     {
       "heading": "Giữ thói quen",
@@ -45,7 +46,8 @@
         "Đặt mục tiêu nhỏ đến mức không thể bỏ: một bộ từ hoặc một phần bài.",
         "Thêm app ra màn hình chính điện thoại để mở bằng một chạm."
       ],
-      "tip": "Ngày bận quá thì chỉ ôn 5 phút. Giữ chuỗi ngày học quan trọng hơn học dài."
+      "tip": "Ngày bận quá thì chỉ ôn 5 phút. Giữ chuỗi ngày học quan trọng hơn học dài.",
+      "easy": "Gắn giờ học vào việc bạn đã làm mỗi ngày, như uống cà phê sáng. Làm việc này xong thì mở app học luôn."
     }
   ],
   "quiz": [
@@ -76,5 +78,40 @@
       "answer": 1,
       "explain": "Gắn thói quen."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Mỗi ngày 15 phút: **5 phút ôn từ**, **5 phút học điểm mới**, **5 phút nghe và nói to**.",
+      "Học đều mỗi ngày hiệu quả hơn học dồn hai tiếng vào cuối tuần."
+    ],
+    "faq": [
+      {
+        "q": "15 phút có đủ không?",
+        "a": "Đủ để tiến bộ đều nếu học mỗi ngày. Học dồn dễ quên, học ít mà đều giúp nhớ lâu."
+      },
+      {
+        "q": "Nên học lúc nào trong ngày?",
+        "a": "Gắn với một việc cố định: sau bữa sáng, trên xe buýt, trước khi ngủ. Thói quen cố định dễ giữ hơn."
+      },
+      {
+        "q": "Bỏ lỡ một ngày thì sao?",
+        "a": "Không sao, hôm sau học tiếp. Quan trọng là không bỏ hai ngày liền."
+      },
+      {
+        "q": "Học gì trong 5 phút cuối?",
+        "a": "Nghe một đoạn ngắn rồi đọc to theo, hoặc nói vài câu về ngày của bạn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Five tips for busy learners: listening and speaking",
+        "url": "https://learnenglish.britishcouncil.org/english-levels/improve-your-english-level/five-tips-busy-learners-listening-speaking"
+      },
+      {
+        "title": "British Council LearnEnglish – Five tips to improve your English vocabulary",
+        "url": "https://learnenglish.britishcouncil.org/level/improve-your-english-level/five-tips-improve-your-english-vocabulary"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

@@ -25,7 +25,8 @@
           "en": "Let's meet by the front door.",
           "vi": "Gặp nhau cạnh cửa chính nhé."
         }
-      ]
+      ],
+      "easy": "Chọn đoạn phim ngắn như một bài hát: nghe nhiều lần, hiểu từng câu, rồi hát theo được thì mới chuyển sang đoạn khác."
     },
     {
       "heading": "Thử ngay trong một buổi",
@@ -59,7 +60,8 @@
       "body": [
         "Với một cảnh mới, ghi cả ý chính và một chi tiết trước khi bật phụ đề. Sau khi đối chiếu, ghi riêng bạn hiểu đúng **ý chính** chưa và nghe đúng **chi tiết** chưa. Nếu đúng ý nhưng nhầm địa điểm, buổi sau tiếp tục luyện nghe địa điểm thay vì xem thêm nhiều cảnh."
       ],
-      "tip": "Phụ đề có thể rút gọn lời thoại. Nếu chữ và tiếng khác nhau, ưu tiên điều mình nghe rõ và bỏ qua câu còn không chắc."
+      "tip": "Phụ đề có thể rút gọn lời thoại. Nếu chữ và tiếng khác nhau, ưu tiên điều mình nghe rõ và bỏ qua câu còn không chắc.",
+      "easy": "Lấy một câu trong phim rồi đổi vài chữ cho hợp với đời bạn. Như vậy câu đó trở thành của bạn, dễ dùng khi nói."
     }
   ],
   "quiz": [
@@ -104,5 +106,40 @@
       "explain": "Mục tiêu bắt địa điểm xử lý đúng chi tiết còn yếu."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "Chọn **cảnh ngắn 30–60 giây**, nghe trước không phụ đề, rồi bật phụ đề tiếng Anh để đối chiếu.",
+      "Chọn một câu hay trong cảnh và **nói lại theo tình huống của bạn**."
+    ],
+    "faq": [
+      {
+        "q": "Nên xem phụ đề tiếng Việt hay tiếng Anh?",
+        "a": "Lần đầu xem để hiểu nội dung thì tiếng Việt cũng được. Khi luyện nghe, dùng phụ đề tiếng Anh để đối chiếu từng câu."
+      },
+      {
+        "q": "Phim nào hợp để học?",
+        "a": "Phim, chương trình có nhiều hội thoại đời thường, nói rõ. Hoạt hình và sitcom dễ hơn phim hành động."
+      },
+      {
+        "q": "Xem cả bộ phim có học được không?",
+        "a": "Có học được từ vựng, nhưng luyện kỹ một cảnh ngắn giúp tiến bộ nghe rõ hơn."
+      },
+      {
+        "q": "Có nên nói theo nhân vật không?",
+        "a": "Có. Nói đè theo lời thoại (shadowing) giúp tập ngữ điệu và tốc độ."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Five tips for busy learners: listening and speaking",
+        "url": "https://learnenglish.britishcouncil.org/english-levels/improve-your-english-level/five-tips-busy-learners-listening-speaking"
+      },
+      {
+        "title": "British Council LearnEnglish – How to improve your English speaking",
+        "url": "https://learnenglish.britishcouncil.org/level/improve-your-english-level/how-improve-your-english-speaking"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

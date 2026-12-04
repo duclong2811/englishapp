@@ -16,7 +16,8 @@
         "**Bỏ âm cuối**: *five* nghe thành *fi*, *rice* thành *rai*. Tiếng Việt ít âm cuối nên ta hay nuốt. Tập đọc chậm, bật rõ âm cuối /s/ /t/ /k/ /v/.",
         "**Quên s số nhiều và s của ngôi thứ ba**: *two book* → *two books*, *she like* → *she likes*. Trong hai ví dụ đúng, đuôi đọc là /s/. Ở từ khác, đuôi có thể đọc /z/ như *reads* hoặc /ɪz/ như *buses*.",
         "**Không nối âm**: đọc rời từng chữ như tiếng Việt. Tiếng Anh nối: *an apple* → /ə‿næpəl/."
-      ]
+      ],
+      "easy": "Tiếng Việt ít âm cuối nên ta hay nuốt: *five* nghe thành *fi*. Hãy đọc chậm và bật rõ âm cuối, như đóng hẳn một cánh cửa."
     },
     {
       "heading": "Lỗi ngữ pháp",
@@ -53,7 +54,8 @@
             "Boring = gây chán; bored = thấy chán."
           ]
         ]
-      }
+      },
+      "easy": "Nhiều lỗi ngữ pháp đến từ thói quen tiếng Việt: «Tôi vui» thiếu *am*, «Tôi đồng ý» thừa *am*. Học thuộc câu đúng như học một bài hát."
     },
     {
       "heading": "Lỗi cách nói",
@@ -74,7 +76,8 @@
           "note": "On foot là cụm cố định."
         }
       ],
-      "tip": "Ghi âm mình nói 1 phút mỗi ngày rồi nghe lại. Bạn sẽ tự nhận ra mình nuốt âm cuối ở đâu."
+      "tip": "Ghi âm mình nói 1 phút mỗi ngày rồi nghe lại. Bạn sẽ tự nhận ra mình nuốt âm cuối ở đâu.",
+      "easy": "Cách nói tiếng Việt dịch sát chữ thường sai: «Rất thích» không phải *very like*. Học cả cụm câu tự nhiên của người bản xứ."
     }
   ],
   "quiz": [
@@ -114,5 +117,40 @@
       "answer": 1,
       "explain": "Turn on the TV."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Lỗi hay gặp nhất: nuốt âm cuối, quên **-s**, nói *I am agree* (đúng: *I agree*), thiếu *be* (*I happy* → *I'm happy*), *very like* (→ *really like*).",
+      "Sửa từng lỗi một, mỗi tuần một lỗi, hiệu quả hơn sửa tất cả cùng lúc."
+    ],
+    "faq": [
+      {
+        "q": "I am agree sai ở đâu?",
+        "a": "*agree* là động từ, không cần *am*: *I agree.* Tương tự: *I don't agree*, không nói *I'm not agree*."
+      },
+      {
+        "q": "I'm boring khác I'm bored thế nào?",
+        "a": "*I'm bored* = tôi thấy chán. *I'm boring* = tôi là người nhạt nhẽo. Rất nhiều người nhầm."
+      },
+      {
+        "q": "Vì sao hay thiếu động từ to be?",
+        "a": "Tiếng Việt nói «Tôi vui» không cần «là». Tiếng Anh cần: *I am happy.*"
+      },
+      {
+        "q": "Sửa lỗi nào trước?",
+        "a": "Lỗi làm người nghe hiểu sai trước: âm cuối, -s, thì. Lỗi nhỏ về cách diễn đạt sửa sau."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – How can I improve my English pronunciation?",
+        "url": "https://learnenglish.britishcouncil.org/level/improve-your-english-level/how-can-i-improve-my-english-pronunciation"
+      },
+      {
+        "title": "British Council LearnEnglish – How to improve your English grammar",
+        "url": "https://learnenglish.britishcouncil.org/level/improve-your-english-level/how-improve-your-english-grammar"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

@@ -29,7 +29,8 @@
           "en": "I was happy to see my neighbor there.",
           "vi": "Tôi vui vì gặp hàng xóm ở đó."
         }
-      ]
+      ],
+      "easy": "Như kể với bạn thân ba câu về hôm nay: chuyện gì xảy ra, một chi tiết thú vị, và bạn thấy vui hay mệt."
     },
     {
       "heading": "Thử ngay trong một buổi",
@@ -63,7 +64,8 @@
       "body": [
         "Buổi sau, dành **2 phút** viết một câu mới có cùng cấu trúc trước khi nhìn bài cũ. Nếu đang luyện quá khứ, kiểm tra xem động từ kể việc đã xong trong câu mới đã được chia đúng chưa. Giữ câu trước và sau khi sửa để biết lỗi nào còn lặp."
       ],
-      "tip": "Nếu chỉ có vài phút, viết một câu về một việc thật rồi đọc to, thay vì bỏ cả buổi."
+      "tip": "Nếu chỉ có vài phút, viết một câu về một việc thật rồi đọc to, thay vì bỏ cả buổi.",
+      "easy": "Hôm sau viết một câu mới dùng đúng điểm vừa sửa, trước khi xem lại bài cũ. Viết đúng mà không nhìn là đã nhớ."
     }
   ],
   "quiz": [
@@ -111,5 +113,40 @@
   "related": [
     "past-simple-regular",
     "past-simple-irregular"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Mỗi ngày viết **3 câu** tiếng Anh về một việc thật: chuyện gì xảy ra, thêm một chi tiết, bạn thấy thế nào.",
+      "Sửa **một lỗi** quan trọng, rồi dùng lại cách viết đúng ở lần sau."
+    ],
+    "faq": [
+      {
+        "q": "Viết gì khi không có gì đặc biệt?",
+        "a": "Viết việc nhỏ nhất: bữa sáng, đường đi làm, cuộc nói chuyện. Việc thật dễ viết hơn chuyện tưởng tượng."
+      },
+      {
+        "q": "Có cần sửa mọi lỗi không?",
+        "a": "Không. Chọn một lỗi hay lặp lại để sửa, như quá khứ của động từ. Sửa quá nhiều dễ nản."
+      },
+      {
+        "q": "Ai sửa bài cho mình?",
+        "a": "Có thể dùng mục Viết của app để AI nhận xét, hoặc nhờ bạn học giỏi hơn."
+      },
+      {
+        "q": "Viết tay hay gõ máy?",
+        "a": "Cách nào bạn duy trì được lâu thì tốt. Viết tay giúp nhớ chính tả, gõ máy tiện sửa."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Five tips for busy learners: reading and writing",
+        "url": "https://learnenglish.britishcouncil.org/english-levels/improve-your-english-level/five-tips-busy-learners-reading-writing"
+      },
+      {
+        "title": "British Council LearnEnglish – Study skills tips",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/a2/study-skills-tips"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

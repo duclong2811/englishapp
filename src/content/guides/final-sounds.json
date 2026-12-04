@@ -15,7 +15,8 @@
       "heading": "Vì sao dễ nhầm?",
       "body": [
         "Trong tiếng Việt, cuối âm tiết chỉ có một số phụ âm và không có chuỗi phụ âm cuối như trong *next* (tiếp theo). Khi nói tiếng Anh, người học có thể quen bỏ một âm hoặc thêm tiếng đệm để dễ đọc. Hai cách đó có thể làm người nghe nhận nhầm từ."
-      ]
+      ],
+      "easy": "Tiếng Việt kết thúc chữ nhẹ nhàng, tiếng Anh thì có nhiều âm cuối phải bật ra. Giống đóng cửa: phải đóng hẳn, không để hé."
     },
     {
       "heading": "So sánh cách sai và cách sửa",
@@ -64,7 +65,8 @@
         "Đọc to *rice* (cơm), *book* (sách) và *next* (tiếp theo) từng từ một, mỗi từ hai lần, sau đó đọc ba câu phía trên.",
         "Thu âm lượt thứ hai và nghe xem có tiếng «ơ» chen sau *book* hoặc giữa các âm của *next* không.",
         "Với /k/ và /t/, bạn không cần cố bật hơi mạnh. Khi tập chậm, chú ý miệng có khép ở đúng vị trí trước khi chuyển sang từ kế tiếp không."
-      ]
+      ],
+      "easy": "Đọc từng từ trước (*rice, book, next*), rồi cả câu. Nếu đọc cả câu mà mất âm cuối, quay lại đọc chậm hơn."
     }
   ],
   "quiz": [
@@ -109,5 +111,40 @@
       "explain": "Âm tắc cuối có thể được tạo mà không phát ra luồng hơi bật rõ."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "Tiếng Anh có nhiều âm cuối và cụm phụ âm cuối (*next, asked, books*). Bỏ âm cuối làm người nghe đoán sai từ: *rice* thành *rye*.",
+      "Tập đọc chậm, bật rõ âm cuối, không thêm tiếng «ơ» phía sau."
+    ],
+    "faq": [
+      {
+        "q": "Vì sao người Việt hay nuốt âm cuối?",
+        "a": "Tiếng Việt chỉ có vài phụ âm cuối và không có cụm như *-xt, -sks*. Miệng quen dừng sớm, nên cần tập có chủ đích."
+      },
+      {
+        "q": "Thêm «ơ» sau âm cuối có sao không?",
+        "a": "*book* thành *book-ơ* nghe như hai âm tiết, làm câu nặng và khó nghe. Giữ âm cuối ngắn, gọn."
+      },
+      {
+        "q": "Âm cuối nào quan trọng nhất?",
+        "a": "*-s* (số nhiều, ngôi thứ ba) và *-ed* (quá khứ), vì chúng mang nghĩa ngữ pháp. Bỏ đi là đổi nghĩa câu."
+      },
+      {
+        "q": "Làm sao biết mình đã đọc đúng?",
+        "a": "Thu âm rồi nghe lại, hoặc dùng mục Luyện nói của app để máy nhận giọng."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – How can I improve my English pronunciation?",
+        "url": "https://learnenglish.britishcouncil.org/level/improve-your-english-level/how-can-i-improve-my-english-pronunciation"
+      },
+      {
+        "title": "Cambridge Grammar – Pronunciation",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/pronunciation"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

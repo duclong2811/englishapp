@@ -13,7 +13,8 @@
       "heading": "Vì sao dễ nhầm?",
       "body": [
         "Tiếng Việt có thể nói «hai quyển sách» hoặc «cô ấy đọc» mà từ «sách» và «đọc» không đổi dạng. Tiếng Anh thường thêm **-s/-es** vào danh từ đếm được ở số nhiều và động từ hiện tại đơn với *he*, *she*, *it*, nên người học dễ quên cả chữ lẫn âm."
-      ]
+      ],
+      "easy": "Tiếng Việt nói «hai quyển sách» mà chữ «sách» không đổi. Tiếng Anh phải thêm -s: *two books*. Nghĩ đuôi -s như cái đuôi báo hiệu «nhiều»."
     },
     {
       "heading": "So sánh cách sai và cách sửa",
@@ -62,7 +63,8 @@
         "Đọc từng cặp *book → books* (sách), *read → reads* (đọc), *bus → buses* (xe buýt). Sau đó đọc cả ba câu phía trên.",
         "Nghe xem có kéo dài được âm /s/ hoặc /z/ mà không thêm tiếng đệm không. Với *buses*, giữ âm tiết thêm ở cuối.",
         "Chọn theo **âm ngay trước đuôi**. Sau /s/, /z/, /ʃ/, /ʒ/, /tʃ/ và /dʒ/, thêm một âm tiết /ɪz/. Tập nghe âm cuối của *watch* (xem) và *bridge* (cây cầu), rồi đọc *watches* và *bridges*. Với các âm còn lại, đọc /s/ sau âm không rung như /k/, và /z/ sau âm có rung như /d/ hoặc nguyên âm."
-      ]
+      ],
+      "easy": "Đọc theo cặp *book → books, read → reads, bus → buses* để tai nghe ra ba cách đọc. Đặt tay lên cổ để cảm nhận rung hay không."
     }
   ],
   "quiz": [
@@ -110,5 +112,40 @@
   "related": [
     "articles-plurals",
     "present-simple"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Đuôi **-s** đọc **/s/** sau âm vô thanh (*books*), **/z/** sau âm hữu thanh (*reads*), **/ɪz/** sau *s, sh, ch, x, z* (*buses, watches*).",
+      "Đừng quên thêm -s cho danh từ số nhiều và động từ ngôi thứ ba: *two books, she reads*."
+    ],
+    "faq": [
+      {
+        "q": "Làm sao biết âm vô thanh hay hữu thanh?",
+        "a": "Đặt tay lên cổ: nếu cổ rung khi phát âm âm cuối thì là hữu thanh (*read*), không rung là vô thanh (*book*)."
+      },
+      {
+        "q": "Đuôi -es luôn đọc là /ɪz/ à?",
+        "a": "Chỉ khi thêm một âm tiết, như *buses, watches*. *goes* đọc /gəʊz/, không thêm âm tiết."
+      },
+      {
+        "q": "Sở hữu 's đọc thế nào?",
+        "a": "Giống quy tắc số nhiều: *Lan's* /z/, *Mark's* /s/, *Alex's* /ɪz/."
+      },
+      {
+        "q": "Bỏ quên -s có nghiêm trọng không?",
+        "a": "Người nghe vẫn hiểu, nhưng giám khảo và người bản xứ nhận ra ngay. Đây là lỗi nên sửa sớm."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Nouns: form",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/nouns-form"
+      },
+      {
+        "title": "Cambridge Grammar – Verbs: basic forms",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/verbs-basic-forms"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

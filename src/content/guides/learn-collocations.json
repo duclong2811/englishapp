@@ -25,7 +25,8 @@
           "en": "Let's make a plan for the weekend.",
           "vi": "Lên kế hoạch cuối tuần đi."
         }
-      ]
+      ],
+      "easy": "Có những từ hay đi đôi như «mưa to» là *heavy rain*, không phải *big rain*. Học cả cặp như học tên hai người bạn thân đi cùng nhau."
     },
     {
       "heading": "Thử ngay trong một buổi",
@@ -59,7 +60,8 @@
       "body": [
         "Hôm sau, tự kiểm tra ba cụm trong **3 phút** trước khi mở ghi chú. Ghi số cụm nói đúng cả hai phần, chẳng hạn **2/3**. Bạn có thể dùng mục **Ôn tập** cho các từ đã học, rồi tự thêm bước đặt một câu với cụm ở ngoài thẻ."
       ],
-      "tip": "Nếu nhớ danh từ nhưng chọn sai động từ, ghi lại cả cụm. Lượt sau hãy đổi người hoặc thời điểm để tập dùng cụm trong một câu mới."
+      "tip": "Nếu nhớ danh từ nhưng chọn sai động từ, ghi lại cả cụm. Lượt sau hãy đổi người hoặc thời điểm để tập dùng cụm trong một câu mới.",
+      "easy": "Hôm sau che ghi chú, tự nói lại cụm trong một tình huống mới. Nói được cả hai phần của cụm mới tính là nhớ."
     }
   ],
   "quiz": [
@@ -104,5 +106,40 @@
       "explain": "Câu mới cho thấy bạn có thể dùng cùng cụm trong tình huống khác."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "Học **cụm từ đi cùng nhau** (*make a decision, heavy rain, take a photo*) thay vì học từng từ riêng lẻ.",
+      "Mỗi buổi 3 cụm, có câu ví dụ, rồi tự kiểm tra hôm sau mà không nhìn ghi chú."
+    ],
+    "faq": [
+      {
+        "q": "Collocation là gì?",
+        "a": "Là những từ hay đi cùng nhau một cách tự nhiên: *strong coffee* (cà phê đặc), không nói *powerful coffee*."
+      },
+      {
+        "q": "Vì sao nên học theo cụm?",
+        "a": "Biết nghĩa từng từ chưa đủ để nói tự nhiên. Học cả cụm giúp nói nhanh và đúng hơn."
+      },
+      {
+        "q": "Tìm collocation ở đâu?",
+        "a": "Câu ví dụ trong từ điển, mục Từ vựng và Tra câu của app, hoặc trong bài đọc."
+      },
+      {
+        "q": "Mỗi ngày nên học bao nhiêu cụm?",
+        "a": "3–5 cụm là vừa. Ôn lại sau một ngày, ba ngày, một tuần."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Collocation: do or make?",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/collocation-do-or-make"
+      },
+      {
+        "title": "British Council LearnEnglish – Five tips to improve your English vocabulary",
+        "url": "https://learnenglish.britishcouncil.org/level/improve-your-english-level/five-tips-improve-your-english-vocabulary"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

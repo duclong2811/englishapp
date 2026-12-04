@@ -21,7 +21,8 @@
           "en": "Last weekend, I stayed home and cooked dinner.",
           "vi": "Cuối tuần trước tôi ở nhà nấu bữa tối."
         }
-      ]
+      ],
+      "easy": "Như soi gương khi tập nhảy: bạn không thấy mình sai ở đâu cho đến khi nhìn lại. Ghi âm là tấm gương cho giọng nói."
     },
     {
       "heading": "Thử ngay trong một buổi",
@@ -55,7 +56,8 @@
       "body": [
         "Nếu luyện mạch kể, chọn một tiêu chí như **người nghe có biết việc nào xảy ra trước không**. Với phát âm, chọn một từ dễ nghe nhầm và kiểm tra lại đúng từ đó trong hai bản. Hôm sau, thử nói một đề khác và dùng lại cùng tiêu chí."
       ],
-      "tip": "Nếu nhờ người khác nghe, hỏi đúng một câu cụ thể, chẳng hạn họ nghe ra bạn nấu món gì, thay vì hỏi chung «mình nói có hay không?»"
+      "tip": "Nếu nhờ người khác nghe, hỏi đúng một câu cụ thể, chẳng hạn họ nghe ra bạn nấu món gì, thay vì hỏi chung «mình nói có hay không?»",
+      "easy": "Chọn một điều nghe được rõ, như người nghe có biết việc nào xảy ra trước không. Một tiêu chí rõ giúp bạn biết đã sửa được chưa."
     }
   ],
   "quiz": [
@@ -100,5 +102,40 @@
       "explain": "Đề khác kiểm tra khả năng áp dụng lại kỹ năng vừa sửa."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "Thu âm **hai lượt nói ngắn** về cùng một đề, nghe lại theo **một tiêu chí** (ví dụ âm cuối), sửa rồi so sánh.",
+      "Chỉ sửa một điểm mỗi lần để thấy rõ tiến bộ."
+    ],
+    "faq": [
+      {
+        "q": "Nghe giọng mình thấy ngại thì sao?",
+        "a": "Ai cũng thấy lạ khi nghe giọng mình. Nghe vài lần sẽ quen, và bạn sẽ nghe ra lỗi rõ hơn."
+      },
+      {
+        "q": "Nên nói bao lâu mỗi lượt?",
+        "a": "30–60 giây là đủ để nghe lại kỹ."
+      },
+      {
+        "q": "Nghe lại để tìm gì?",
+        "a": "Chọn một tiêu chí: âm cuối, -s, thì quá khứ, hoặc số lần ngập ngừng. Đừng tìm tất cả cùng lúc."
+      },
+      {
+        "q": "App có giúp chấm nói không?",
+        "a": "Có, mục Luyện nói có máy nhận giọng và nhận xét. Dùng kèm thu âm để tự nghe lại."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – How to improve your English speaking",
+        "url": "https://learnenglish.britishcouncil.org/level/improve-your-english-level/how-improve-your-english-speaking"
+      },
+      {
+        "title": "British Council LearnEnglish – How can I improve my English pronunciation?",
+        "url": "https://learnenglish.britishcouncil.org/level/improve-your-english-level/how-can-i-improve-my-english-pronunciation"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

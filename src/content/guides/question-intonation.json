@@ -13,7 +13,8 @@
       "heading": "Vì sao dễ nhầm?",
       "body": [
         "Trong tiếng Việt, những từ như «không», «à» hoặc «hả» thường giúp người nghe nhận ra mục đích hỏi. Thanh điệu từng tiếng cũng góp phần tạo nhịp. Trong tiếng Anh, thử nghe cả cấu trúc câu và hướng giọng ở cuối cụm, thay vì dùng một kiểu lên giọng cho mọi câu hỏi."
-      ]
+      ],
+      "easy": "Tiếng Việt dùng chữ «không», «à» để hỏi. Tiếng Anh dùng giọng: cuối câu giọng đi lên như leo cầu thang là đang hỏi có hay không."
     },
     {
       "heading": "So sánh cách sai và cách sửa",
@@ -55,7 +56,8 @@
         "Đọc hai câu trên hai lần. Dấu **↗** là đưa giọng lên ở cuối cụm, còn **↘** là hạ giọng. Thu âm và nghe lại xem có tạo được hai hướng khác nhau không.",
         "Thử đọc *Where do you live?* (Bạn sống ở đâu?) với giọng lên nhẹ khi cần hỏi lại vì chưa nghe rõ. Cùng một câu có thể đổi ngữ điệu theo mục đích.",
         "Đọc chậm và nói rõ từ trước. Đừng cố kéo giọng thật cao hoặc gắn một hướng giọng bắt buộc cho mọi câu cùng loại."
-      ]
+      ],
+      "easy": "Khi nghe không rõ, nhắc lại từ để hỏi và lên giọng thật rõ: *Sorry, where?↗* Người nghe sẽ hiểu ngay bạn muốn họ nói lại."
     }
   ],
   "quiz": [
@@ -103,5 +105,40 @@
   "related": [
     "question-words",
     "present-simple-questions"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Câu hỏi Có/Không thường **lên giọng** cuối câu: *Are you ready?↗* Câu hỏi có *what, where, why* thường **xuống giọng**: *Where do you live?↘*",
+      "Hỏi lại vì chưa nghe rõ: lên giọng mạnh: *Where?↗*"
+    ],
+    "faq": [
+      {
+        "q": "Câu hỏi có từ để hỏi có lên giọng không?",
+        "a": "Thường xuống giọng. Lên giọng khi hỏi lại hoặc tỏ ra ngạc nhiên."
+      },
+      {
+        "q": "Lên giọng sai có làm người nghe hiểu nhầm không?",
+        "a": "Có thể. Nói *You're coming* xuống giọng là câu kể, lên giọng thành câu hỏi."
+      },
+      {
+        "q": "Câu hỏi đuôi lên hay xuống giọng?",
+        "a": "Xuống giọng khi chắc chắn, chỉ mong người kia đồng ý. Lên giọng khi thật sự hỏi."
+      },
+      {
+        "q": "Tập ngữ điệu thế nào?",
+        "a": "Nghe một câu mẫu, vẽ mũi tên lên xuống, rồi đọc theo và thu âm để so sánh."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Intonation",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/intonation"
+      },
+      {
+        "title": "British Council LearnEnglish – Question tags",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

@@ -18,7 +18,8 @@
       "body": [
         "Sau khi học một từ, hãy ôn vào những buổi khác nhau. Mỗi lượt, thử **tự nhớ trước khi xem đáp án** để biết từ nào cần ôn lại sớm.",
         "Ví dụ, bạn có thể ôn vào **ngày hôm sau**, rồi sau **vài ngày** và **một tuần**. Đây là lịch mẫu. Nếu vẫn quên từ, thử ôn sớm hơn."
-      ]
+      ],
+      "easy": "Giống tưới cây: tưới đúng lúc đất sắp khô thì cây khỏe. Ôn đúng lúc sắp quên thì từ nằm lâu trong đầu."
     },
     {
       "heading": "Áp dụng trong app",
@@ -28,7 +29,8 @@
         "Khi ôn, **tự nhớ trước rồi mới lật thẻ**. Chấm thật lòng: Quên, Khó, Nhớ, Dễ.",
         "Học từ **trong câu ví dụ** và nghe phát âm, đừng học từ đơn lẻ."
       ],
-      "tip": "Chọn các buổi ôn ngắn và đều đặn. Ghi lại số từ bạn tự nhớ được trước khi lật thẻ, rồi điều chỉnh số từ mới hoặc thời lượng ôn cho vừa sức."
+      "tip": "Chọn các buổi ôn ngắn và đều đặn. Ghi lại số từ bạn tự nhớ được trước khi lật thẻ, rồi điều chỉnh số từ mới hoặc thời lượng ôn cho vừa sức.",
+      "easy": "Mỗi ngày mở phần Ôn tập trước, làm hết thẻ đến hạn, rồi mới học bộ từ mới. App tự nhớ hộ bạn lúc nào cần ôn."
     }
   ],
   "quiz": [
@@ -59,5 +61,36 @@
       "answer": 1,
       "explain": "Ít mà đều, ôn đủ."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Lặp lại ngắt quãng**: ôn từ đúng lúc sắp quên (sau 1 ngày, 3 ngày, 1 tuần…), mỗi lần ôn thì khoảng cách dài ra.",
+      "Phần Ôn tập trong app tự xếp lịch này cho bạn."
+    ],
+    "faq": [
+      {
+        "q": "Vì sao học xong mai đã quên?",
+        "a": "Não quên nhanh những gì không dùng lại. Ôn đúng lúc sắp quên giúp đưa từ vào trí nhớ lâu dài."
+      },
+      {
+        "q": "Mỗi ngày nên học bao nhiêu từ mới?",
+        "a": "Khoảng 10 từ, và ôn xong từ cũ đến hạn trước khi học thêm."
+      },
+      {
+        "q": "Ôn nhiều lần trong một ngày có tốt hơn không?",
+        "a": "Không hiệu quả bằng ôn cách ngày. Khoảng cách giữa các lần ôn mới là điều quan trọng."
+      },
+      {
+        "q": "Tự nhớ hay xem đáp án ngay?",
+        "a": "Cố tự nhớ trước rồi mới lật thẻ. Việc cố nhớ giúp ghi nhớ lâu hơn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Five tips to improve your English vocabulary",
+        "url": "https://learnenglish.britishcouncil.org/level/improve-your-english-level/five-tips-improve-your-english-vocabulary"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

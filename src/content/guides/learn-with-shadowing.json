@@ -21,7 +21,8 @@
           "en": "After work, I go straight home.",
           "vi": "Tan làm, tôi về thẳng nhà."
         }
-      ]
+      ],
+      "easy": "Như cái bóng đi theo bạn: người nói đi trước một chút, bạn nói theo ngay sau, cố giữ cùng tốc độ và lên xuống giọng."
     },
     {
       "heading": "Thử ngay trong một buổi",
@@ -55,7 +56,8 @@
       "body": [
         "Trước khi tập, thu một lượt đọc theo lời chép. Sau buổi, so với bản đọc cuối trong cùng điều kiện. Đếm số chỗ dừng giữa các từ trong cụm đã chọn. Buổi sau, thử một câu mới có chỗ ngắt tương tự để xem bạn có dùng được cùng cách đọc không."
       ],
-      "tip": "Nếu phải bỏ nhiều từ cho kịp, rút ngắn đoạn còn một câu và quay lại bước nghe rồi nhắc từng cụm."
+      "tip": "Nếu phải bỏ nhiều từ cho kịp, rút ngắn đoạn còn một câu và quay lại bước nghe rồi nhắc từng cụm.",
+      "easy": "Thu một lượt trước khi tập và một lượt sau khi tập. Nghe lại để đếm số chỗ bị dừng. Chỗ dừng ít hơn là bạn đã tiến bộ."
     }
   ],
   "quiz": [
@@ -100,5 +102,40 @@
       "explain": "Hai bản cùng đoạn giúp bạn đối chiếu đúng chỗ hay ngắt."
     }
   ],
-  "related": []
+  "related": [],
+  "book": {
+    "quick": [
+      "**Shadowing** là nghe một đoạn ngắn và nói đè theo gần như cùng lúc, bắt chước giọng, nhịp, ngữ điệu.",
+      "Chọn đoạn 10–15 giây có lời chép, tập 8 phút mỗi buổi, thu âm trước và sau để so sánh."
+    ],
+    "faq": [
+      {
+        "q": "Shadowing có khó không?",
+        "a": "Lúc đầu hơi khó theo kịp. Bắt đầu với đoạn chậm, rõ, từ quen; tăng dần độ khó."
+      },
+      {
+        "q": "Cần hiểu hết đoạn văn không?",
+        "a": "Nên hiểu phần lớn. Shadowing đoạn không hiểu gì thì chỉ là bắt chước âm thanh."
+      },
+      {
+        "q": "Shadowing giúp gì?",
+        "a": "Giúp nói trôi chảy hơn, nối âm tự nhiên, ngữ điệu giống người bản xứ, và nghe tốt hơn."
+      },
+      {
+        "q": "Tập ở đâu trong app?",
+        "a": "Dùng câu có nút nghe trong mục Từ vựng, Tra câu hoặc bài Luyện nói."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – How can I improve my English pronunciation?",
+        "url": "https://learnenglish.britishcouncil.org/level/improve-your-english-level/how-can-i-improve-my-english-pronunciation"
+      },
+      {
+        "title": "British Council LearnEnglish – Five tips for busy learners: listening and speaking",
+        "url": "https://learnenglish.britishcouncil.org/english-levels/improve-your-english-level/five-tips-busy-learners-listening-speaking"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

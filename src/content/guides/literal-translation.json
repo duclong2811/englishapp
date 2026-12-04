@@ -14,7 +14,8 @@
       "heading": "Vì sao dễ nhầm?",
       "body": [
         "Một ý có thể được diễn đạt bằng cấu trúc khác trong hai ngôn ngữ. Tiếng Việt nói «rất thích» và «đi bằng xe buýt», nhưng vị trí của từ chỉ mức độ và giới từ trong tiếng Anh không nhất thiết bám từng chữ tiếng Việt."
-      ]
+      ],
+      "easy": "Mỗi tiếng có cách nói riêng, như «mở đèn» tiếng Anh là *turn on the light*. Ghép từng chữ giống lắp đồ chơi sai hình hướng dẫn."
     },
     {
       "heading": "So sánh cách sai và cách sửa",
@@ -63,7 +64,8 @@
         "Đọc ba câu đúng ở trên. Che phần tiếng Anh rồi nhìn bản dịch và thử nói lại từng câu.",
         "Đọc *I go to work by bike* (Tôi đi làm bằng xe đạp) rồi *I'm on the bus now* (Tôi đang ở trên xe buýt). Câu đầu nói cách đi, câu sau nói bạn đang ở đâu.",
         "Đổi *this song* thành *this book* (quyển sách này) và đọc lại cả câu. Giữ *really like* là một cụm thay vì ráp từng từ theo trật tự tiếng Việt."
-      ]
+      ],
+      "easy": "Giữ nguyên khung câu, chỉ thay một chi tiết: *I go to work by bus* → *I go to school by bike*. Cách này giúp nhớ cả cụm."
     }
   ],
   "quiz": [
@@ -111,5 +113,40 @@
   "related": [
     "be-present",
     "present-simple"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dịch từng chữ từ tiếng Việt hay ra câu sai: *I very like it* → *I really like it*; *I go by bus* chứ không phải *I go bus*.",
+      "Học cả cụm tiếng Anh như người bản xứ nói, không ghép từng từ."
+    ],
+    "faq": [
+      {
+        "q": "I very like có sai không?",
+        "a": "Sai. *very* không đứng trước động từ. Nói *I really like it* hoặc *I like it very much*."
+      },
+      {
+        "q": "Vì sao không dịch từng chữ được?",
+        "a": "Mỗi ngôn ngữ có cách ghép từ riêng. «Mở đèn» trong tiếng Anh là *turn on the light*, không phải *open the light*."
+      },
+      {
+        "q": "Làm sao biết câu mình tự nhiên chưa?",
+        "a": "Tra ví dụ trong từ điển hoặc mục Tra câu của app. Nếu không thấy ai nói vậy, có thể là dịch từng chữ."
+      },
+      {
+        "q": "Có nên học bằng song ngữ không?",
+        "a": "Có, nhưng nhớ cả câu tiếng Anh, đừng nhớ từng từ. Che bản dịch rồi tự nói lại."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Five tips to improve your English vocabulary",
+        "url": "https://learnenglish.britishcouncil.org/level/improve-your-english-level/five-tips-improve-your-english-vocabulary"
+      },
+      {
+        "title": "Cambridge Grammar – Easily confused words",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/easily-confused-words"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }
