@@ -1,7 +1,7 @@
 {
   "id": "future-perfect",
   "level": "B2",
-  "title": "Tương lai hoàn thành: will have done",
+  "title": "Will have done: trước một mốc tương lai sẽ xong gì?",
   "summary": "Nói việc sẽ xong trước một mốc tương lai: will have + V3, by then, by the time; và will have been doing cho thời lượng.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "Will have + V3",
-      "rule": "Tương lai hoàn thành = **will have + V3**, giống nhau cho mọi chủ ngữ. Phủ định: **won't have + V3**.",
+      "rule": "{{thi|Thì}} tương lai hoàn thành dùng **will have +** {{v3|dạng thứ ba của động từ}}: *I will have finished*.",
       "formula": [
         {
           "text": "S + [will have] + V3"
@@ -80,7 +80,8 @@
         ],
         "answer": 0,
         "explain": "Xong trước một mốc tương lai → will have built."
-      }
+      },
+      "easy": "Bạn hứa đến tối sẽ đọc xong sách. Nói *I will have finished the book by tonight*. Cụm *will have finished* nhìn tới lúc đã xong."
     },
     {
       "part": "Cách dùng",
@@ -123,6 +124,23 @@
         ],
         "answer": 0,
         "explain": "Sau by the time dùng hiện tại đơn."
+      },
+      "easy": "Hãy tưởng tượng đứng ở tối thứ Sáu nhìn lại: đến lúc ấy bài đã xong. Nói *By Friday, I will have finished it*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Việc hoàn thành nằm trước mốc thứ Sáu trong tương lai.",
+        "events": [
+          {
+            "kind": "point",
+            "from": 0.45,
+            "label": "finish the work"
+          },
+          {
+            "kind": "point",
+            "from": 0.75,
+            "label": "by Friday"
+          }
+        ]
       }
     },
     {
@@ -156,6 +174,24 @@
         ],
         "answer": 0,
         "explain": "Thời lượng tính đến mốc tương lai → will have been learning."
+      },
+      "easy": "Đến tối, bạn đã học liên tục ba giờ. Nói *By eight, I will have been studying for three hours*. Câu này nhấn thời gian học.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Quãng học kéo dài tới mốc tám giờ trong tương lai.",
+        "events": [
+          {
+            "kind": "span",
+            "from": 0.2,
+            "to": 0.8,
+            "label": "have been studying"
+          },
+          {
+            "kind": "point",
+            "from": 0.8,
+            "label": "by eight"
+          }
+        ]
       }
     }
   ],
@@ -363,5 +399,40 @@
       ],
       "explain": "Thời lượng đến mốc → will have been working."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Will have + V3** nói việc sẽ xong trước một mốc tương lai: *I will have finished by Friday*.",
+      "**Will have been + V-ing** nhấn việc đã kéo dài bao lâu tới mốc ấy: *By eight, I will have been studying for three hours*."
+    ],
+    "faq": [
+      {
+        "q": "By Friday khác on Friday thế nào?",
+        "a": "*By Friday* là muộn nhất đến thứ Sáu; việc có thể xong sớm hơn. *On Friday* chỉ ngày xảy ra."
+      },
+      {
+        "q": "Sau by the time dùng will không?",
+        "a": "Khi nói về tương lai, vế *by the time* thường dùng hiện tại đơn: *By the time you arrive, I will have cooked*."
+      },
+      {
+        "q": "Will have done và will have been doing khác nhau thế nào?",
+        "a": "*Will have done* nhấn việc đã xong. *Will have been doing* nhấn việc kéo dài bao lâu đến mốc tương lai."
+      },
+      {
+        "q": "Phủ định future perfect thế nào?",
+        "a": "Dùng *won’t have + V3*: *I won’t have finished by noon*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary — Future perfect simple",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-perfect"
+      },
+      {
+        "title": "Cambridge Dictionary — Future perfect continuous",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-perfect-continuous"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

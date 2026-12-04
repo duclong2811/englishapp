@@ -1,7 +1,7 @@
 {
   "id": "stative-verbs",
   "level": "B2",
-  "title": "Động từ trạng thái: I think hay I'm thinking",
+  "title": "I think hay I’m thinking: khi nào dùng dạng tiếp diễn?",
   "summary": "Động từ chỉ trạng thái (know, own, seem) thường không dùng dạng tiếp diễn; một số động từ đổi nghĩa khi tiếp diễn.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Trạng thái",
       "heading": "Động từ không dùng tiếp diễn",
-      "rule": "Động từ chỉ **suy nghĩ, cảm xúc, sở hữu, giác quan, trạng thái** thường **không** dùng dạng V-ing: know, believe, like, want, own, belong, seem, need.",
+      "rule": "Khi nói điều mình **biết, thích, cần, sở hữu**, các từ như *know, like, need, own* thường dùng dạng đơn, không dùng {{v-ing|dạng -ing}}.",
       "body": [],
       "table": {
         "head": [
@@ -90,12 +90,13 @@
         ],
         "answer": 0,
         "explain": "Understand là động từ trạng thái."
-      }
+      },
+      "easy": "Bạn biết đáp án ngay bây giờ vẫn nói *I know the answer*. Bạn không đang “làm” hành động biết, nên thường không nói *I am knowing*."
     },
     {
       "part": "Đổi nghĩa",
       "heading": "Think, have, see, taste: hai nghĩa",
-      "rule": "Một số động từ có **nghĩa hành động** thì **được** dùng tiếp diễn, nghĩa trạng thái thì không.",
+      "rule": "Một số từ đổi cách dùng theo nghĩa: **think** = cho rằng thì dạng đơn, **think** = đang suy nghĩ thì tiếp diễn; **have** = sở hữu thì dạng đơn, **have** = trải qua một hoạt động thì có thể tiếp diễn.",
       "body": [],
       "table": {
         "head": [
@@ -146,12 +147,13 @@
         ],
         "answer": 0,
         "explain": "Đang cân nhắc (hành động) → am thinking."
-      }
+      },
+      "easy": "Nói ý kiến: *I think you are right*. Đang ngồi nghĩ: *I am thinking*. Có xe: *I have a car*. Đang ăn trưa: *I am having lunch*."
     },
     {
       "part": "Lưu ý",
       "heading": "Love it! và I'm loving it",
-      "rule": "Trong văn nói thân mật đôi khi gặp *I'm loving this weather* để nhấn cảm xúc **lúc này**. Khi viết và trong bài kiểm tra, dùng dạng đơn.",
+      "rule": "Trong lời nói thân mật, đôi khi có **I’m loving it** để nhấn cảm giác lúc này; cách cơ bản khi nói sở thích vẫn là **I love it**.",
       "body": [],
       "examples": [
         {
@@ -173,7 +175,8 @@
         ],
         "answer": 0,
         "explain": "Want là trạng thái → dạng đơn."
-      }
+      },
+      "easy": "Thông thường nói *I love this song*. Đôi khi bạn nghe *I’m loving this song* để nhấn cảm xúc ngay lúc ấy."
     }
   ],
   "mistakes": [
@@ -365,5 +368,36 @@
       ],
       "explain": "Have dinner = hành động, kế hoạch → tiếp diễn."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nói điều mình biết, thích hoặc sở hữu thường dùng dạng đơn: *I know the answer*, *I have a car*.",
+      "Cùng một từ có thể đổi nghĩa: *I think you are right* là ý kiến; *I am thinking* là đang suy nghĩ."
+    ],
+    "faq": [
+      {
+        "q": "I am knowing the answer có đúng không?",
+        "a": "Trong cách nói thông thường, không. Dùng *I know the answer*."
+      },
+      {
+        "q": "I have lunch và I am having lunch khác nhau thế nào?",
+        "a": "*I have lunch at noon* nói thói quen; *I am having lunch now* nói việc đang làm."
+      },
+      {
+        "q": "Vì sao I am thinking được mà I am knowing không?",
+        "a": "*Thinking* ở đây là quá trình đang suy nghĩ. *Knowing* trong nghĩa “biết” là trạng thái nên thường dùng *know*."
+      },
+      {
+        "q": "I’m loving it có sai không?",
+        "a": "Không hẳn. Trong lời nói thân mật, cách ấy nhấn cảm xúc lúc này. Khi nói sở thích thông thường, dùng *I love it*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council — Stative verbs",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/stative-verbs?page=1"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
