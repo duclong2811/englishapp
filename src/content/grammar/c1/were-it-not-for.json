@@ -62,7 +62,8 @@
         ],
         "answer": 0,
         "explain": "Hiện tại → weren't."
-      }
+      },
+      "easy": "*If it weren't for the map* = nếu không có cái bản đồ (mà thật ra có). Nói về bây giờ, nên vế sau là *would + V*."
     },
     {
       "part": "Quá khứ",
@@ -90,7 +91,8 @@
         ],
         "answer": 0,
         "explain": "Quá khứ → hadn't been."
-      }
+      },
+      "easy": "Chuyện đã qua thì lùi thêm: *If it hadn't been for the rain, we would have won* (thật ra trời mưa và đội đã thua)."
     },
     {
       "part": "Trang trọng",
@@ -138,7 +140,8 @@
         ],
         "answer": 0,
         "explain": "Hiện tại trang trọng: Were it not for."
-      }
+      },
+      "easy": "*But for* + danh từ gọn hơn, dùng được cho cả hiện tại lẫn quá khứ. Bỏ *if* và đảo lên đầu (*Were it not for*, *Had it not been for*) là cách viết trang trọng."
     }
   ],
   "mistakes": [
@@ -347,5 +350,36 @@
       ],
       "explain": "If it weren't for + would."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nếu không có… (bây giờ): **If it weren't for + danh từ, would + V**. Nếu không có… (đã qua): **If it hadn't been for + danh từ, would have + V3**.",
+      "Trang trọng: **But for…**, **Were it not for…**, **Had it not been for…**"
+    ],
+    "faq": [
+      {
+        "q": "If it wasn't for the rain, we would have won yesterday sai ở đâu?",
+        "a": "Chuyện hôm qua nên vế đầu cũng lùi: *If it hadn't been for the rain, we would have won.*"
+      },
+      {
+        "q": "But for you helped me sai vì sao?",
+        "a": "Sau *But for* chỉ là danh từ, không có câu: *But for your help, I would have failed.*"
+      },
+      {
+        "q": "weren't hay wasn't?",
+        "a": "Cả hai đều dùng. *weren't* trang trọng hơn; *wasn't* hay gặp khi nói."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Inversion and conditionals",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals"
+      },
+      {
+        "title": "British Council LearnEnglish – Conditionals: third and mixed",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

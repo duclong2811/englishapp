@@ -39,7 +39,7 @@
     {
       "part": "Làm chủ ngữ",
       "heading": "What / Whether / How… + V (số ít)",
-      "rule": "Một **mệnh đề** có thể làm **chủ ngữ** cả câu: **What + S + V**, **Whether + S + V**, **How / Why + S + V**. Động từ chính chia **số ít**.",
+      "rule": "Một **{{menh-de}}** có thể làm **{{chu-ngu}}** cả câu: **What + S + V**, **Whether + S + V**, **How / Why + S + V**. Động từ chính chia **số ít**.",
       "body": [],
       "examples": [
         {
@@ -67,7 +67,8 @@
         ],
         "answer": 0,
         "explain": "Đầu câu làm chủ ngữ → Whether (không dùng If)."
-      }
+      },
+      "easy": "Cả cụm *What he said* được coi như một thứ, giống một danh từ, nên đi với *was*, không phải *were*. Bên trong cụm viết như câu kể, không đảo."
     },
     {
       "part": "The fact that",
@@ -95,7 +96,8 @@
         ],
         "answer": 0,
         "explain": "The fact that + mệnh đề."
-      }
+      },
+      "easy": "*the fact that* + câu biến cả sự việc thành một danh từ, nên đặt được sau *despite*: *Despite the fact that it rained…*"
     },
     {
       "part": "It … whether",
@@ -123,7 +125,8 @@
         ],
         "answer": 0,
         "explain": "Doubtful whether."
-      }
+      },
+      "easy": "Chủ ngữ dài đặt ở đầu khiến câu nặng. Đặt *It* ở đầu, đẩy phần dài ra sau: *It is unclear whether the plan will work.*"
     }
   ],
   "mistakes": [
@@ -318,5 +321,36 @@
       ],
       "explain": "What matters is that."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Cả một mệnh đề có thể làm chủ ngữ: **What he said was true.** **Whether we go depends on the weather.** Động từ chia số ít.",
+      "**The fact that…** biến sự việc thành danh từ; **It is unclear whether…** đẩy mệnh đề dài ra sau."
+    ],
+    "faq": [
+      {
+        "q": "If he will come is not clear sai ở đâu?",
+        "a": "Mệnh đề làm chủ ngữ dùng *whether*, không dùng *if*: *Whether he will come is not clear*, hoặc *It is not clear if/whether he will come.*"
+      },
+      {
+        "q": "Why did she leave is a mystery sai vì sao?",
+        "a": "Bên trong mệnh đề không đảo: *Why she left is a mystery.*"
+      },
+      {
+        "q": "Despite he was tired sửa thế nào?",
+        "a": "*Despite the fact that he was tired*, hoặc *Although he was tired*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Clause structure and verb patterns",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/clause-structure-verb-patterns"
+      },
+      {
+        "title": "British Council LearnEnglish – it and there as dummy subjects",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/it-there-dummy-subjects"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

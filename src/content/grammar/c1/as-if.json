@@ -75,7 +75,8 @@
         ],
         "answer": 0,
         "explain": "Không có thật → were."
-      }
+      },
+      "easy": "Lùi thì sau *as if* là dấu hiệu «không thật đâu»: *He talks as if he knew everything* (thật ra anh ta không biết hết)."
     },
     {
       "part": "Có thể thật",
@@ -103,7 +104,8 @@
         ],
         "answer": 0,
         "explain": "Có dấu hiệu thật → is going."
-      }
+      },
+      "easy": "Nhìn trời đen kịt thì mưa là có thật: *It looks as if it's going to rain.* Có dấu hiệu, có thể đúng nên giữ thì bình thường."
     },
     {
       "part": "Giả thiết",
@@ -136,7 +138,8 @@
         ],
         "answer": 0,
         "explain": "Giả sử khó xảy ra → won."
-      }
+      },
+      "easy": "*Suppose you lost your job* (dạng quá khứ): giả sử khó xảy ra. *What if it rains tomorrow?* (hiện tại): chuyện hoàn toàn có thể xảy ra."
     }
   ],
   "mistakes": [
@@ -333,5 +336,36 @@
       ],
       "explain": "Suppose + quá khứ."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**as if / as though + quá khứ** khi điều đó **không thật**: *He talks as if he were the boss.* Có thể đúng thì giữ thì bình thường: *It looks as if it's going to rain.*",
+      "**Suppose / Imagine / What if + quá khứ** = giả sử khó xảy ra."
+    ],
+    "faq": [
+      {
+        "q": "as if và like có thay nhau được không?",
+        "a": "Khi nói chuyện, *It looks like it's going to rain* rất phổ biến. Trong văn viết trang trọng, *as if* an toàn hơn."
+      },
+      {
+        "q": "She looked as though she has seen a ghost sai ở đâu?",
+        "a": "Câu ở quá khứ và điều đó không thật, nên lùi thêm: *as though she had seen a ghost*."
+      },
+      {
+        "q": "Imagine to live in Paris sai vì sao?",
+        "a": "Sau *imagine* là V-ing: *Imagine living in Paris!* Hoặc dùng câu: *Imagine you lived in Paris.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Unreal time",
+        "url": "https://learnenglish.britishcouncil.org/grammar/c1-grammar/unreal-time"
+      },
+      {
+        "title": "British Council LearnEnglish – Wishes and hypotheses",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/wishes-hypotheses"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

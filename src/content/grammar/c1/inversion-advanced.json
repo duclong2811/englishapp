@@ -39,7 +39,7 @@
     {
       "part": "Not until, only",
       "heading": "Not until / Only when / Only after / Only by",
-      "rule": "Khi **Not until…** hoặc **Only + cụm thời gian / cách thức** đứng đầu, **đảo ngữ ở mệnh đề chính** (sau dấu phẩy hoặc sau cụm đó).",
+      "rule": "Khi **Not until…** hoặc **Only + cụm thời gian / cách thức** đứng đầu, **{{dao-ngu}}** ở {{menh-de}} chính (sau dấu phẩy hoặc sau cụm đó).",
       "formula": [
         {
           "text": "[Not until] + mốc / mệnh đề + [trợ động từ] + S + V"
@@ -75,7 +75,8 @@
         ],
         "answer": 0,
         "explain": "Đảo ở mệnh đề chính."
-      }
+      },
+      "easy": "Đưa *Not until* hay *Only when* lên đầu để nhấn mạnh, thì phần sau phải đảo như câu hỏi: *Not until I got home did I realize…* Chú ý: đảo ở vế sau, không đảo ngay sau *until*."
     },
     {
       "part": "So, such",
@@ -103,7 +104,8 @@
         ],
         "answer": 0,
         "explain": "So + tính từ + was + S."
-      }
+      },
+      "easy": "*So strong was the wind that…* nghe mạnh hơn *The wind was so strong that…*. Đây là kiểu viết nhấn mạnh trong văn kể chuyện, bài luận."
     },
     {
       "part": "Phủ định mạnh",
@@ -131,7 +133,8 @@
         ],
         "answer": 0,
         "explain": "Cụm phủ định đầu câu → should you."
-      }
+      },
+      "easy": "Các cụm phủ định rất mạnh như *Under no circumstances*, *On no account* đứng đầu câu thì đảo ngay sau: *Under no circumstances should you open this door.*"
     }
   ],
   "mistakes": [
@@ -330,5 +333,36 @@
       ],
       "explain": "Under no circumstances + đảo."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Not until / Only when / Only by…** ở đầu câu → đảo ngữ ở vế chính: *Only by working together can we solve this.*",
+      "**So + tính từ + be + S + that**, **Under no circumstances + trợ động từ + S**: dùng trong văn viết để nhấn mạnh."
+    ],
+    "faq": [
+      {
+        "q": "Not until I saw her I knew the truth sai ở đâu?",
+        "a": "Vế chính phải đảo: *Not until I saw her did I know the truth.*"
+      },
+      {
+        "q": "Có cần dùng đảo ngữ khi nói chuyện không?",
+        "a": "Hiếm. Đảo ngữ hợp với bài luận, bài phát biểu, văn kể chuyện. Nói thường ngày thì *I didn't know until I saw her* tự nhiên hơn."
+      },
+      {
+        "q": "Không có trợ động từ thì đảo thế nào?",
+        "a": "Thêm *do / does / did*: *Only then did I understand.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Inversion after negative adverbials",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials"
+      },
+      {
+        "title": "British Council LearnEnglish – Emphasis: cleft sentences, inversion and auxiliaries",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

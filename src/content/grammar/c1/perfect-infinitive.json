@@ -72,6 +72,23 @@
         ],
         "answer": 0,
         "explain": "Việc đã xảy ra trước → to have entered."
+      },
+      "easy": "*He seems to have forgotten*: cái «có vẻ» là **bây giờ**, còn việc quên đã xảy ra **trước đó**. *to have* + V3 lùi việc phía sau về trước.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Việc quên xảy ra trước. Lời nhận xét «có vẻ» là ở hiện tại.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.55,
+            "label": "đã quên cuộc họp: to have forgotten"
+          },
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "có vẻ: seems"
+          }
+        ]
       }
     },
     {
@@ -100,7 +117,8 @@
         ],
         "answer": 0,
         "explain": "Tiếc điều đã qua → to have seen."
-      }
+      },
+      "easy": "*I'd like to have seen the show* = giá mà mình đã được xem (nhưng đã lỡ). Câu mang ý tiếc chuyện đã qua."
     },
     {
       "part": "Having done",
@@ -133,7 +151,8 @@
         ],
         "answer": 0,
         "explain": "Admit + having V3."
-      }
+      },
+      "easy": "Sau giới từ và những từ như *deny, admit, regret*, dùng *having* + V3 để nhấn việc đã xong từ trước: *He denied having taken the money.*"
     }
   ],
   "mistakes": [
@@ -329,5 +348,36 @@
       ],
       "explain": "Regret + not having V3."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**to have + V3** nói việc **đã xảy ra trước**: *He seems to have forgotten.* *The fire is thought to have started at night.*",
+      "**would like to have + V3** = ước gì đã được làm; **having + V3** dùng sau giới từ, deny, admit, regret."
+    ],
+    "faq": [
+      {
+        "q": "He seems to forget và he seems to have forgotten khác nhau thế nào?",
+        "a": "*seems to forget*: hay quên (thói quen). *seems to have forgotten*: lần này, có vẻ đã quên rồi."
+      },
+      {
+        "q": "She is said to have went sai ở đâu?",
+        "a": "Sau *have* phải là V3: *She is said to have gone abroad.*"
+      },
+      {
+        "q": "denied having taken và denied taking có khác không?",
+        "a": "Nghĩa gần như giống nhau. *having taken* nhấn mạnh hơn rằng việc lấy đã xong từ trước."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – to-infinitives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/infinitives"
+      },
+      {
+        "title": "British Council LearnEnglish – Advanced passives review",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/advanced-passives-review"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

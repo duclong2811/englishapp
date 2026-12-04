@@ -87,7 +87,8 @@
         ],
         "answer": 0,
         "explain": "Was wondering + could: nhẹ nhàng nhất."
-      }
+      },
+      "easy": "Đẩy câu về quá khứ để lời nói nhẹ đi, như lùi lại một bước cho người nghe dễ từ chối. *I was wondering if you could help* vẫn nói về **bây giờ**, chỉ là mềm hơn *Can you help?*"
     },
     {
       "part": "Kỳ vọng chưa thành",
@@ -115,7 +116,8 @@
         ],
         "answer": 0,
         "explain": "Mong mà không thành → had hoped."
-      }
+      },
+      "easy": "*I'd hoped to see you* ngầm nói «mình đã mong… mà không được». Dùng để tỏ ý tiếc hoặc thất vọng một cách khéo léo."
     },
     {
       "part": "Làm mềm",
@@ -143,7 +145,8 @@
         ],
         "answer": 0,
         "explain": "It might be better to…: lời khuyên mềm."
-      }
+      },
+      "easy": "Thêm *would, could, might* và các từ nhỏ như *possibly, just, perhaps* để lời nhờ, lời góp ý bớt thẳng: *Could you possibly send it today?*"
     }
   ],
   "mistakes": [
@@ -344,5 +347,36 @@
       ],
       "explain": "Kế hoạch không thành → had planned."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Lùi thì về quá khứ để nói **hiện tại một cách lịch sự**: *I was wondering if you could help me.*",
+      "Thêm **would / could / might** và **possibly, just, perhaps** để lời nhờ mềm hơn."
+    ],
+    "faq": [
+      {
+        "q": "I was hoping you can help có sai không?",
+        "a": "Nên lùi cả phần sau cho đồng bộ: *I was hoping you could help.*"
+      },
+      {
+        "q": "Lịch sự quá có bị kỳ không?",
+        "a": "Với bạn thân, *Can you…?* là đủ. Các mẫu lùi thì hợp với email công việc, người lạ, hoặc khi nhờ việc lớn."
+      },
+      {
+        "q": "Could you possible send… sai ở đâu?",
+        "a": "Cần trạng từ: *Could you possibly send…?*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Politeness",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/politeness_2"
+      },
+      {
+        "title": "Cambridge Grammar – Modality: tense",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/modality-tense"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

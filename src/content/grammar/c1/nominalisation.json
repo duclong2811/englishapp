@@ -39,7 +39,7 @@
     {
       "part": "Động từ → danh từ",
       "heading": "They decided → their decision",
-      "rule": "Văn viết trang trọng thường biến **động từ thành danh từ**: decide → decision, fail → failure, introduce → introduction, reduce → reduction.",
+      "rule": "Văn viết trang trọng thường biến **động từ thành danh từ** ({{danh-tu-hoa|danh từ hóa}}): decide → decision, fail → failure, introduce → introduction, reduce → reduction.",
       "body": [],
       "table": {
         "head": [
@@ -91,7 +91,8 @@
         ],
         "answer": 0,
         "explain": "Decide → decision to."
-      }
+      },
+      "easy": "Thay vì kể «ai làm gì» (*They decided to close the factory*), văn trang trọng gói cả việc đó vào một danh từ: *The decision to close the factory…* Câu gọn và khách quan hơn."
     },
     {
       "part": "Trạng từ → tính từ",
@@ -119,7 +120,8 @@
         ],
         "answer": 0,
         "explain": "Trạng từ → tính từ: dramatic."
-      }
+      },
+      "easy": "Động từ đổi thành danh từ thì trạng từ đi kèm cũng đổi thành tính từ: *rose sharply* → *a sharp rise*."
     },
     {
       "part": "Giới từ",
@@ -147,7 +149,8 @@
         ],
         "answer": 0,
         "explain": "An increase in."
-      }
+      },
+      "easy": "Mỗi danh từ có giới từ riêng đi kèm, nên học theo cụm: *an increase in*, *the effect on*, *a demand for*, *access to*."
     }
   ],
   "mistakes": [
@@ -342,5 +345,36 @@
       ],
       "explain": "Close → closure."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Văn trang trọng biến việc làm thành danh từ: *They decided* → **their decision**, *prices rose sharply* → **a sharp rise in prices**.",
+      "Nhớ đổi trạng từ thành tính từ và dùng đúng giới từ: **an increase in**, **the effect on**."
+    ],
+    "faq": [
+      {
+        "q": "Có nên danh từ hóa mọi câu không?",
+        "a": "Không. Quá nhiều danh từ làm câu nặng và khó đọc. Dùng trong bài luận, báo cáo; khi nói chuyện, động từ tự nhiên hơn."
+      },
+      {
+        "q": "There was a quickly rise sai ở đâu?",
+        "a": "Trước danh từ *rise* cần tính từ: *a quick rise*."
+      },
+      {
+        "q": "an increase of hay an increase in?",
+        "a": "*an increase in* + thứ tăng lên (*in unemployment*). *an increase of* + con số (*an increase of 5%*)."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Nouns: forming nouns from other words",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/nouns-forming-nouns-from-other-words"
+      },
+      {
+        "title": "Cambridge Grammar – Detached impersonal style",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/detached-impersonal-style"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

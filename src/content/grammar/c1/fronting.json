@@ -72,7 +72,8 @@
         ],
         "answer": 0,
         "explain": "Adj + as + S + V."
-      }
+      },
+      "easy": "Đưa tính từ lên đầu, rồi *as* + người + động từ: *Tired as she was, she kept working* = dù mệt đến đâu, cô ấy vẫn làm tiếp. Nghe mạnh và văn hơn *Although she was tired*."
     },
     {
       "part": "Much as, try as",
@@ -100,7 +101,8 @@
         ],
         "answer": 0,
         "explain": "Much as + S + V."
-      }
+      },
+      "easy": "*Much as I like him* = dù rất quý anh ấy. *Try as I might* = cố mấy cũng không được. Vế sau không thêm *but*."
     },
     {
       "part": "Đảo ngữ địa điểm",
@@ -128,7 +130,8 @@
         ],
         "answer": 0,
         "explain": "Gone are the days."
-      }
+      },
+      "easy": "Đưa cụm chỉ nơi chốn hay *Gone* lên đầu rồi đặt động từ trước chủ ngữ, kiểu kể chuyện: *On the wall hung a large painting.*"
     }
   ],
   "mistakes": [
@@ -328,5 +331,36 @@
       ],
       "explain": "Try as + S + might."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Tính từ + as + S + V** = dù… đến đâu: *Strange as it seems, he never learned to swim.*",
+      "**Much as I like…**, **Try as I might…**; văn kể chuyện: **Gone are the days…**, **Here comes the bus.**"
+    ],
+    "faq": [
+      {
+        "q": "Much as I like him, but… sai vì sao?",
+        "a": "*Much as* đã mang nghĩa «dù», nên vế sau không cần *but*: *Much as I like him, I won't marry him.*"
+      },
+      {
+        "q": "Strangely as it seems có đúng không?",
+        "a": "Không. Đứng đầu là tính từ: *Strange as it seems*."
+      },
+      {
+        "q": "Here comes the bus và Here it comes khác nhau thế nào?",
+        "a": "Chủ ngữ là danh từ thì đảo: *Here comes the bus.* Là đại từ thì không đảo: *Here it comes.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Contrasting ideas (C1)",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/contrasting-ideas"
+      },
+      {
+        "title": "British Council LearnEnglish – Emphasis: cleft sentences, inversion and auxiliaries",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

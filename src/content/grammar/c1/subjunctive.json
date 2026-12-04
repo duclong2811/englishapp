@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "V nguyên mẫu cho mọi chủ ngữ",
-      "rule": "Sau **suggest, recommend, insist, demand, request, propose + that**, động từ ở **nguyên mẫu**, không thêm -s, không chia quá khứ: *he go, she be*.",
+      "rule": "Sau **suggest, recommend, insist, demand, request, propose + that**, động từ ở **nguyên mẫu** ({{gia-dinh-cach|giả định cách}}), không thêm -s, không chia quá khứ: *he go, she be*.",
       "formula": [
         {
           "text": "S + suggest / insist + (that) + S2 + [V nguyên mẫu]"
@@ -72,7 +72,8 @@
         ],
         "answer": 0,
         "explain": "Sau recommend that → V nguyên mẫu."
-      }
+      },
+      "easy": "Sau các từ đề nghị, yêu cầu này, động từ giữ dạng gốc cho mọi người: *I suggest that he take a break.* Không thêm *-s*, cũng không lùi thì dù câu ở quá khứ."
     },
     {
       "part": "It is … that",
@@ -100,7 +101,8 @@
         ],
         "answer": 0,
         "explain": "Giả định cách bị động → be + V3."
-      }
+      },
+      "easy": "*It is vital / important that…* cũng theo quy tắc trên. Phủ định chỉ cần thêm *not* trước động từ: *that he not miss*, không dùng *doesn't*."
     },
     {
       "part": "Lưu ý",
@@ -128,7 +130,8 @@
         ],
         "answer": 0,
         "explain": "Văn chuẩn: he go hoặc he should go."
-      }
+      },
+      "easy": "Người Anh hay chèn *should*: *I suggest that he should go.* Khi nói chuyện cho nhanh: *I suggest leaving now.* Cả hai đều đúng."
     }
   ],
   "mistakes": [
@@ -326,5 +329,32 @@
       ],
       "explain": "It is essential that + be + V3."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Sau **suggest / insist / demand / recommend + that** và **It is vital / important that**, dùng **động từ nguyên mẫu cho mọi chủ ngữ**: *She insisted that he be on time.*",
+      "Phủ định: **not + V**. Kiểu Anh cũng dùng **should + V**."
+    ],
+    "faq": [
+      {
+        "q": "I suggest that she goes có sai không?",
+        "a": "Trong văn trang trọng và bài thi, viết *I suggest that she go* hoặc *she should go*. Khi nói chuyện, nhiều người Anh vẫn dùng *goes*."
+      },
+      {
+        "q": "Sao They insisted that we paid lại sai?",
+        "a": "Giả định cách không lùi thì: *They insisted that we pay in cash.*"
+      },
+      {
+        "q": "Có gặp giả định cách trong câu thường ngày không?",
+        "a": "Có, trong vài cụm cố định: *God save the King*, *Be that as it may*, *if need be*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Patterns with reporting verbs",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/patterns-reporting-verbs"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

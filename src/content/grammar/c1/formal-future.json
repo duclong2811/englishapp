@@ -75,7 +75,8 @@
         ],
         "answer": 0,
         "explain": "Kế hoạch chính thức → is to + V."
-      }
+      },
+      "easy": "Trên bản tin hay thông báo, *is to visit* nghĩa là «theo lịch chính thức sẽ đến thăm». Khi sếp nói *You are to report at nine*, đó là lệnh: «Anh phải có mặt lúc chín giờ»."
     },
     {
       "part": "Sắp xảy ra",
@@ -103,7 +104,8 @@
         ],
         "answer": 0,
         "explain": "On the point of + V-ing."
-      }
+      },
+      "easy": "Cả ba đều là «sắp sửa, ngay sát lúc». *be about to* là cách nói thường ngày. *on the point of* và *on the verge of* nghe mạnh và trang trọng hơn, sau chúng là V-ing hoặc danh từ."
     },
     {
       "part": "Báo chí",
@@ -136,7 +138,8 @@
         ],
         "answer": 0,
         "explain": "Dự báo → is set to."
-      }
+      },
+      "easy": "Đây là từ quen thuộc của báo chí: *Prices are set to rise* = giá sắp tăng (đã có dấu hiệu). *be due to* = theo lịch: *The train is due to arrive at 6.*"
     }
   ],
   "mistakes": [
@@ -339,5 +342,32 @@
       ],
       "explain": "On the point of + V-ing."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Tương lai trang trọng: **be to + V** (kế hoạch chính thức, mệnh lệnh), **be set to / be poised to + V** (sắp, hay gặp trên báo), **be due to + V** (theo lịch).",
+      "Sắp sửa ngay: **be about to + V**, mạnh hơn là **be on the point / verge of + V-ing**."
+    ],
+    "faq": [
+      {
+        "q": "Sao tiêu đề báo viết President to visit Japan mà không có is?",
+        "a": "Tiêu đề báo hay bỏ *is/are* cho ngắn. Câu đầy đủ là *The President is to visit Japan.*"
+      },
+      {
+        "q": "on the point to leave có đúng không?",
+        "a": "Không. Sau *of* là V-ing: *on the point of leaving*."
+      },
+      {
+        "q": "You are to not use your phone sai ở đâu?",
+        "a": "Đặt *not* sau *be*: *You are not to use your phone.* Câu này là lệnh cấm."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Future: other expressions to talk about the future",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-other-expressions-to-talk-about-the-future"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

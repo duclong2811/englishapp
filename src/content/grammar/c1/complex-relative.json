@@ -39,7 +39,7 @@
     {
       "part": "Giới từ + which",
       "heading": "The extent to which, the way in which",
-      "rule": "Văn trang trọng đặt **giới từ trước which**: **the extent to which** (mức độ mà), **the way in which** (cách mà), **the reason for which**, **the degree to which**.",
+      "rule": "Văn trang trọng đặt **{{gioi-tu}} trước which** trong {{menh-de-quan-he}}: **the extent to which** (mức độ mà), **the way in which** (cách mà), **the reason for which**, **the degree to which**.",
       "body": [],
       "examples": [
         {
@@ -62,7 +62,8 @@
         ],
         "answer": 0,
         "explain": "The degree to which."
-      }
+      },
+      "easy": "Giới từ được kéo lên trước *which* cho trang trọng: *the extent to which prices affect sales*. Khi nói thường: *how much prices affect sales*."
     },
     {
       "part": "Mệnh đề thời gian",
@@ -95,7 +96,8 @@
         ],
         "answer": 0,
         "explain": "In which case."
-      }
+      },
+      "easy": "Sau dấu phẩy, *by which time*, *at which point*, *in which case* nối thêm một việc vào câu trước. *which* ở đây thay cho cả việc vừa nói."
     },
     {
       "part": "Whereby",
@@ -123,7 +125,8 @@
         ],
         "answer": 0,
         "explain": "Cơ chế theo đó → whereby."
-      }
+      },
+      "easy": "*whereby* = «theo đó, nhờ đó», dùng khi mô tả một hệ thống, thỏa thuận: *an agreement whereby both sides share profits.* Từ này hay gặp trong văn bản chính thức."
     }
   ],
   "mistakes": [
@@ -324,5 +327,32 @@
       ],
       "explain": "By which time."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Văn trang trọng: **giới từ + which**: *the extent to which*, *the way in which*.",
+      "Nối thêm sau dấu phẩy: **by which time**, **at which point**, **in which case**; **whereby** = theo đó."
+    ],
+    "faq": [
+      {
+        "q": "The way how she talks sai ở đâu?",
+        "a": "Không dùng *the way how*. Viết *the way she talks*, *the way in which she talks*, hoặc *how she talks*."
+      },
+      {
+        "q": "by that time và by which time khác nhau thế nào?",
+        "a": "*by that time* mở một câu mới. *by which time* nối vào câu trước sau dấu phẩy: *We arrived at ten, by which time the show had ended.*"
+      },
+      {
+        "q": "Có dùng that sau giới từ không?",
+        "a": "Không. Viết *the extent to which*, không viết *the extent to that*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Relative pronouns and relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
