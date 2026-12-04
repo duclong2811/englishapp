@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "Should + động từ nguyên mẫu",
-      "rule": "**should + V** = **nên**. **shouldn't + V** = **không nên**. Giống nhau cho mọi chủ ngữ.",
+      "rule": "**Should** + {{v1}} là “nên”; **shouldn’t + động từ gốc** là “không nên”. *Should* không thêm *-s* với *he/she/it*.",
       "formula": [
         {
           "text": "S + [should] + V"
@@ -49,7 +49,7 @@
         }
       ],
       "body": [
-        "Should nhẹ hơn must: chỉ là lời khuyên, người nghe có thể không làm theo."
+        "*You should drink more water* là gợi ý điều có ích. *She shouldn’t work so late* khuyên đừng làm quá khuya, không phải lệnh cấm."
       ],
       "examples": [
         {
@@ -76,13 +76,16 @@
         ],
         "answer": 0,
         "explain": "Phủ định → shouldn't."
-      }
+      },
+      "easy": "Bạn thấy bạn khát nước và khuyên *You should drink water*. Đây là lời khuyên; người nghe tự quyết định."
     },
     {
       "part": "Xin lời khuyên",
       "heading": "Should I…? và What should I do?",
       "rule": "Xin lời khuyên: **Should I + V…?** hoặc **What / Where / Which + should I + V?**",
-      "body": [],
+      "body": [
+        "*What should I wear?* hỏi nên mặc gì. Sau *should*, dùng động từ gốc như *wear* và *bring*."
+      ],
       "examples": [
         {
           "en": "[[Should]] I bring a jacket?",
@@ -108,15 +111,15 @@
         ],
         "answer": 0,
         "explain": "Xin lời khuyên → Should I…?"
-      }
+      },
+      "easy": "Bạn sắp ra ngoài và chưa biết có lạnh không: *Should I bring a jacket?* Bạn đang xin ý kiến."
     },
     {
       "part": "Lịch sự",
       "heading": "I think you should / I don't think you should",
-      "rule": "Lời khuyên **nhẹ nhàng, lịch sự** hơn: **I think you should…**, **I don't think you should…**",
+      "rule": "Có thể mở lời khuyên bằng **I think you should…** hoặc **I don’t think you should…** để cho biết đó là ý kiến của mình.",
       "body": [
-        "Như với will: nói *I don't think you should* tự nhiên hơn *I think you shouldn't*.",
-        "So sánh độ mạnh: **should** (nên) < **have to / must** (phải)."
+        "*I think you should apply for that job* nêu quan điểm người nói. Nói *I don’t think you should…* khi muốn khuyên không làm một việc."
       ],
       "examples": [
         {
@@ -138,7 +141,8 @@
         ],
         "answer": 0,
         "explain": "I don't think you should = tôi nghĩ bạn không nên."
-      }
+      },
+      "easy": "Bạn muốn khuyên bạn nộp đơn: *I think you should apply*. Câu này cho thấy đây là lời khuyên của bạn."
     }
   ],
   "mistakes": [
@@ -324,5 +328,36 @@
       ],
       "explain": "What + should + I + wear."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **should + động từ gốc** để khuyên: *You should rest*. Dùng **shouldn’t** để khuyên không làm: *You shouldn’t stay up late*.",
+      "Muốn xin lời khuyên, hỏi *Should I bring a jacket?* hoặc *What should I do?*"
+    ],
+    "faq": [
+      {
+        "q": "Should có nghĩa là bắt buộc không?",
+        "a": "Không trong bài này. *You should rest* là lời khuyên; *You must rest* mạnh hơn, nêu điều rất cần làm."
+      },
+      {
+        "q": "Sau should có thêm to không?",
+        "a": "Không. Nói *You should rest*, không nói *should to rest*."
+      },
+      {
+        "q": "She shoulds go có đúng không?",
+        "a": "Không. *Should* giữ nguyên: *She should go*."
+      },
+      {
+        "q": "Muốn hỏi “Tôi nên làm gì?” nói thế nào?",
+        "a": "*What should I do?* Bạn cũng có thể hỏi cụ thể: *Should I bring a jacket?*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Suggestions and obligations",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
