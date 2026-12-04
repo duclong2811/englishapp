@@ -57,6 +57,7 @@
     "menh-de-quan-he": {"term": "mệnh đề quan hệ", "short": "Một câu nhỏ bắt đầu bằng *who, which, that, whose, where…*, đứng ngay sau danh từ để nói rõ đó là ai, cái gì. Ví dụ *the girl who lives next door* là «cô gái sống ở nhà bên»."},
     "gia-dinh-cach": {"term": "giả định cách", "short": "Dạng động từ gốc dùng cho mọi người sau những lời đề nghị, yêu cầu trang trọng, kể cả *he/she*. Ví dụ *I suggest that he take a break* (không thêm *-s*)."},
     "danh-tu-hoa": {"term": "danh từ hóa", "short": "Biến một việc làm thành danh từ để câu gọn và trang trọng hơn. Ví dụ *They decided…* thành *Their decision…*."},
-    "rao-don": {"term": "nói rào đón", "short": "Cách nói bớt chắc chắn để tránh khẳng định quá đà, rất hay gặp trong bài luận. Ví dụ *Older drivers tend to drive more slowly* thay cho *Older drivers drive slowly*."}
+    "rao-don": {"term": "nói rào đón", "short": "Cách nói bớt chắc chắn để tránh khẳng định quá đà, rất hay gặp trong bài luận. Ví dụ *Older drivers tend to drive more slowly* thay cho *Older drivers drive slowly*."},
+    "van-phong": {"term": "văn phong", "short": "Mức trang trọng hay thân mật của lời nói, câu viết. Ví dụ *commence* (trang trọng) và *start* (bình thường) cùng nghĩa «bắt đầu»."}
   }
 }

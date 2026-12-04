@@ -95,7 +95,8 @@
         ],
         "answer": 0,
         "explain": "Highly unlikely."
-      }
+      },
+      "easy": "Người bản xứ không dùng *very* cho mọi thứ. Có những cặp đi cùng nhau quen tai: *highly recommended*, *deeply moved*, *bitterly cold*. Học theo cụm."
     },
     {
       "part": "Tính từ tuyệt đối",
@@ -123,7 +124,8 @@
         ],
         "answer": 0,
         "explain": "Tính từ mạnh → absolutely."
-      }
+      },
+      "easy": "Tính từ đã mạnh sẵn (*exhausted, ridiculous, impossible*) thì dùng *absolutely, utterly*, không dùng *very*: *absolutely exhausted*."
     },
     {
       "part": "Phân biệt",
@@ -151,7 +153,8 @@
         ],
         "answer": 0,
         "explain": "Biết rõ và khổ sở → painfully aware."
-      }
+      },
+      "easy": "Cùng một tính từ, đổi trạng từ là đổi sắc thái: *fully aware* (biết rõ), *painfully aware* (biết rõ và thấy ngượng, khổ)."
     }
   ],
   "mistakes": [
@@ -346,5 +349,36 @@
       ],
       "explain": "Highly recommended."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Học trạng từ nhấn theo cụm: **highly recommended**, **deeply moved**, **bitterly cold**.",
+      "Tính từ mạnh đi với **absolutely / utterly / completely**, không đi với very."
+    ],
+    "faq": [
+      {
+        "q": "very impossible sai vì sao?",
+        "a": "*impossible* đã là tuyệt đối. Viết *absolutely impossible* hoặc *completely impossible*."
+      },
+      {
+        "q": "highly disappointed có đúng không?",
+        "a": "Nghe không tự nhiên. Nói *deeply disappointed* hoặc *bitterly disappointed*."
+      },
+      {
+        "q": "Tra cụm đi kèm ở đâu?",
+        "a": "Từ điển collocation (như Oxford Collocations) hoặc phần ví dụ trong Cambridge Dictionary."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Intensifiers",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/intensifiers-very-at-all"
+      },
+      {
+        "title": "Cambridge Grammar – Very",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/very"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

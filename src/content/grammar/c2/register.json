@@ -39,7 +39,7 @@
     {
       "part": "Cặp từ",
       "heading": "Thân mật và trang trọng",
-      "rule": "Văn viết trang trọng (email công việc, báo cáo, đơn từ) ưa **động từ gốc Latin một chữ** thay cho **cụm động từ** thân mật.",
+      "rule": "Văn viết trang trọng (email công việc, báo cáo, đơn từ) ưa **động từ gốc Latin một chữ** thay cho **cụm động từ** thân mật. Đây là chuyện {{van-phong|văn phong}}.",
       "body": [],
       "table": {
         "head": [
@@ -98,7 +98,8 @@
         ],
         "answer": 0,
         "explain": "Văn phong trang trọng: obtain."
-      }
+      },
+      "easy": "Cùng một ý có nhiều cách nói: *find out* (bình thường) và *ascertain* (trang trọng), *start* và *commence*. Chọn từ theo người đọc và hoàn cảnh."
     },
     {
       "part": "Nhất quán",
@@ -125,7 +126,8 @@
         ],
         "answer": 0,
         "explain": "Regret to inform (trang trọng) + guys (thân mật)."
-      }
+      },
+      "easy": "Một email mà vừa *We regret to inform you* vừa *guys* nghe rất lạc. Chọn một mức trang trọng từ đầu và giữ đến cuối."
     },
     {
       "part": "Đừng quá đà",
@@ -152,7 +154,8 @@
         ],
         "answer": 0,
         "explain": "Rõ và lịch sự, không quá đà."
-      }
+      },
+      "easy": "Trang trọng không có nghĩa là dài và khó. *Could you send me the file by Friday?* đã đủ lịch sự cho hầu hết email công việc."
     }
   ],
   "mistakes": [
@@ -350,5 +353,36 @@
       ],
       "explain": "Inquire about."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Văn trang trọng ưa từ một chữ gốc Latin (*commence, inquire, require*); văn thân mật ưa cụm động từ (*start, ask about, need*).",
+      "Giữ một mức văn phong trong cả bài, và ưu tiên rõ ràng hơn là cầu kỳ."
+    ],
+    "faq": [
+      {
+        "q": "Please revert back to me sai ở đâu?",
+        "a": "*revert* nghĩa là quay lại trạng thái cũ, và *back* bị thừa. Muốn nhờ trả lời thì viết *Please reply* hoặc *I look forward to hearing from you*."
+      },
+      {
+        "q": "Email công việc có được dùng dạng rút gọn như I'm không?",
+        "a": "Với đồng nghiệp quen thì được. Với đối tác mới, đơn từ, khiếu nại, viết đầy đủ *I am* an toàn hơn."
+      },
+      {
+        "q": "Làm sao biết một từ trang trọng hay thân mật?",
+        "a": "Từ điển learner (Cambridge, Oxford) thường ghi nhãn *formal* hoặc *informal* cạnh nghĩa của từ."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Formal and informal language",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal-language"
+      },
+      {
+        "title": "Cambridge Grammar – Register",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/register"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

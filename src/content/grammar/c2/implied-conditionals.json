@@ -62,7 +62,8 @@
         ],
         "answer": 0,
         "explain": "Given that: xét đến."
-      }
+      },
+      "easy": "*Given his age* = xét đến tuổi của ông ấy (điều đã biết). *Assuming the weather is good* = giả sử trời đẹp. Sau chúng là hiện tại đơn, không dùng *will*."
     },
     {
       "part": "Without, otherwise",
@@ -90,7 +91,8 @@
         ],
         "answer": 0,
         "explain": "Without + danh từ."
-      }
+      },
+      "easy": "*Without your help, I would have failed* = nếu không có bạn giúp. *Hurry, or you'll miss the bus* = nhanh lên, không thì lỡ xe."
     },
     {
       "part": "Would ngầm",
@@ -117,7 +119,8 @@
         ],
         "answer": 0,
         "explain": "Điều kiện ẩn trong chủ ngữ."
-      }
+      },
+      "easy": "Điều kiện có thể nằm sẵn trong chủ ngữ: *A true professional would never do that* = nếu là người chuyên nghiệp thật thì đã không làm thế."
     }
   ],
   "mistakes": [
@@ -317,5 +320,36 @@
       ],
       "explain": "Điều kiện ẩn → would."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Điều kiện không cần if: **Given…**, **Assuming…**, **Provided…**, **Without + danh từ**, **otherwise / or**.",
+      "Điều kiện ẩn trong chủ ngữ: *A real friend would help.*"
+    ],
+    "faq": [
+      {
+        "q": "Given he is tired, so he should rest sai ở đâu?",
+        "a": "Bỏ *so*: *Given that he is tired, he should rest.*"
+      },
+      {
+        "q": "Hurry up, unless you'll be late sai vì sao?",
+        "a": "Ý ở đây là «không thì», dùng *or* hoặc *otherwise*: *Hurry up, or you'll be late.*"
+      },
+      {
+        "q": "Assuming it will rain sửa thế nào?",
+        "a": "Dùng hiện tại đơn: *Assuming it rains, we'll stay in.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Conditionals: other expressions",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other-expressions-unless-should-as-long-as"
+      },
+      {
+        "title": "Cambridge Grammar – Conditionals",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

@@ -66,7 +66,8 @@
         ],
         "answer": 0,
         "explain": "Báo cáo: approximately."
-      }
+      },
+      "easy": "Không cần con số chính xác thì thêm *or so* sau số (*an hour or so*), hoặc *-ish* sau giờ, tuổi (*eightish*). *roughly* và *approximately* dùng được cả khi viết."
     },
     {
       "part": "Làm mềm",
@@ -93,7 +94,8 @@
         ],
         "answer": 0,
         "explain": "Kind of: văn nói."
-      }
+      },
+      "easy": "*sort of* và *kind of* làm câu mềm đi, kiểu «hơi hơi»: *I'm sort of tired.* Chỉ dùng khi nói chuyện, không dùng trong báo cáo."
     },
     {
       "part": "Danh sách",
@@ -121,7 +123,8 @@
         ],
         "answer": 0,
         "explain": "Văn viết: and so on."
-      }
+      },
+      "easy": "Liệt kê chưa hết thì kết bằng *and stuff* (thân mật) hoặc *and so on* (trung tính). *the odd glass* = thỉnh thoảng một ly."
     }
   ],
   "mistakes": [
@@ -322,5 +325,36 @@
       ],
       "explain": "Or so / about."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nói ước lượng: **an hour or so**, **eightish**, **roughly / approximately**, **give or take**.",
+      "**sort of / kind of / and stuff** chỉ dùng khi nói chuyện; văn viết dùng **approximately**, **and so on**."
+    ],
+    "faq": [
+      {
+        "q": "Nói ước lượng có làm mình nghe kém không?",
+        "a": "Không. Người bản xứ nói ước lượng liên tục. Nói chính xác quá mức trong chuyện thường ngày còn nghe hơi cứng."
+      },
+      {
+        "q": "It takes or so an hour sai ở đâu?",
+        "a": "*or so* đứng sau con số: *It takes an hour or so.*"
+      },
+      {
+        "q": "Viết nineish trong thông báo chính thức có được không?",
+        "a": "Không nên. Viết giờ chính xác hoặc *around nine*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Vague expressions",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/vague-expressions"
+      },
+      {
+        "title": "Cambridge Grammar – Kind of and sort of",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/speaking/kind-of-and-sort-of"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

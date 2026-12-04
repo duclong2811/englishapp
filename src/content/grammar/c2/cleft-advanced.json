@@ -62,7 +62,8 @@
         ],
         "answer": 0,
         "explain": "It isn't X that…"
-      }
+      },
+      "easy": "Ai đó hiểu sai thì sửa bằng *It isn't X, it's Y*: *It isn't the money that matters, it's the principle.* Cả câu đổ dồn sự chú ý vào Y."
     },
     {
       "part": "All, the thing",
@@ -90,7 +91,8 @@
         ],
         "answer": 0,
         "explain": "All I did was + V."
-      }
+      },
+      "easy": "*All I did was ask a question* = mình chỉ hỏi thôi mà, giảm nhẹ chuyện mình đã làm. Sau *was* là động từ gốc, không có *to*."
     },
     {
       "part": "What happened",
@@ -118,7 +120,8 @@
         ],
         "answer": 0,
         "explain": "What happened was."
-      }
+      },
+      "easy": "*What happened was…* mở đầu lời giải thích, kéo người nghe chờ phần sau. *What I mean is…* để nói lại cho rõ."
     }
   ],
   "mistakes": [
@@ -318,5 +321,36 @@
       ],
       "explain": "What happened was."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Sửa hiểu lầm: **It isn't X that…, it's Y.** Giảm nhẹ: **All I did was + V.**",
+      "Mở đầu giải thích: **What happened was…**, **The thing is…**, **What I mean is…**"
+    ],
+    "faq": [
+      {
+        "q": "It isn't the money what matters sai ở đâu?",
+        "a": "Câu chẻ với *It* dùng *that*: *It isn't the money that matters.*"
+      },
+      {
+        "q": "All I did was to ask có sai không?",
+        "a": "Thường bỏ *to*: *All I did was ask.*"
+      },
+      {
+        "q": "The thing is that, we're late sai ở đâu?",
+        "a": "Không đặt dấu phẩy sau *that*. Viết *The thing is, we're late* hoặc *The thing is that we're late*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Cleft sentences",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/cleft-sentences-it-was-in-june-we-got-married"
+      },
+      {
+        "title": "British Council LearnEnglish – Emphasis: cleft sentences, inversion and auxiliaries",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

@@ -72,7 +72,8 @@
         ],
         "answer": 0,
         "explain": "Danh từ + having + V3: việc xong trước."
-      }
+      },
+      "easy": "Cụm này có chủ ngữ riêng, đứng cạnh câu chính mà không cần từ nối: *The work done, we went home* = xong việc, chúng tôi về. Hay gặp trong văn kể chuyện."
     },
     {
       "part": "Cụm cố định",
@@ -100,7 +101,8 @@
         ],
         "answer": 0,
         "explain": "Time permitting."
-      }
+      },
+      "easy": "Một số cụm đã thành câu nói cố định: *weather permitting* = nếu thời tiết cho phép, *all things considered* = xét mọi mặt."
     },
     {
       "part": "Với with",
@@ -127,7 +129,8 @@
         ],
         "answer": 0,
         "explain": "With: thông dụng hơn."
-      }
+      },
+      "easy": "Thêm *with* ở đầu nghe tự nhiên và thường ngày hơn: *With the exams over, students relaxed.*"
     }
   ],
   "mistakes": [
@@ -323,5 +326,36 @@
       ],
       "explain": "With + danh từ + over."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Danh từ + V3 / V-ing** đứng cạnh câu chính mà không cần từ nối: *Her voice shaking, she began to speak.*",
+      "Cụm cố định: **weather permitting**, **all things considered**; cách thường ngày hơn: **with + danh từ + V3 / V-ing**."
+    ],
+    "faq": [
+      {
+        "q": "The work was done, we went home sai ở đâu?",
+        "a": "Hai câu nối bằng dấu phẩy là lỗi. Viết *The work done, we went home* hoặc *When the work was done, we went home.*"
+      },
+      {
+        "q": "Weather permits, we'll go sai vì sao?",
+        "a": "Đây là cụm cố định: *weather permitting*."
+      },
+      {
+        "q": "All things considering có đúng không?",
+        "a": "Không. Mọi thứ **được** xem xét, nên dùng *All things considered*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Clauses: finite and non-finite",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/clauses-finite-and-non-finite"
+      },
+      {
+        "title": "Cambridge Dictionary – permitting",
+        "url": "https://dictionary.cambridge.org/dictionary/english/permitting"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

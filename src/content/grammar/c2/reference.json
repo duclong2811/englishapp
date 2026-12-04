@@ -62,7 +62,8 @@
         ],
         "answer": 0,
         "explain": "Thứ hai (Hoi An) → the latter."
-      }
+      },
+      "easy": "Vừa nhắc hai thứ: *the former* = cái nhắc trước, *the latter* = cái nhắc sau. *respectively* = lần lượt theo đúng thứ tự vừa nêu."
     },
     {
       "part": "Tóm ý",
@@ -90,7 +91,8 @@
         ],
         "answer": 0,
         "explain": "This + danh từ: rõ ràng hơn."
-      }
+      },
+      "easy": "Viết *This increase…* thay vì *This…* trơ trọi để người đọc biết ngay *this* là gì."
     },
     {
       "part": "Such, the same",
@@ -118,7 +120,8 @@
         ],
         "answer": 0,
         "explain": "Do so."
-      }
+      },
+      "easy": "*such problems* = những vấn đề kiểu như vậy. *do so* = làm việc đó, để khỏi lặp lại cả cụm động từ."
     }
   ],
   "mistakes": [
@@ -315,5 +318,36 @@
       ],
       "explain": "Respectively."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nhắc lại hai thứ: **the former / the latter**; lần lượt: **respectively**.",
+      "Văn viết tốt dùng **this / these + danh từ** (*this decision*) và **such + danh từ**, **do so** để tránh lặp."
+    ],
+    "faq": [
+      {
+        "q": "the later và the latter khác nhau thế nào?",
+        "a": "*the latter* = cái thứ hai trong hai cái vừa nêu. *later* = muộn hơn. Viết sai chính tả rất dễ bị trừ điểm."
+      },
+      {
+        "q": "Có dùng the latter cho ba thứ không?",
+        "a": "Không nên. Với ba thứ trở lên, viết *the last* hoặc gọi tên lại."
+      },
+      {
+        "q": "Such a problems sai ở đâu?",
+        "a": "Số nhiều không có *a*: *Such problems are common.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – It, this and that in paragraphs",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/it-this-and-that-in-paragraphs"
+      },
+      {
+        "title": "Cambridge Dictionary – latter",
+        "url": "https://dictionary.cambridge.org/dictionary/english/latter"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

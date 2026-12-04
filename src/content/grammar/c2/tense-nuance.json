@@ -62,6 +62,19 @@
         ],
         "answer": 0,
         "explain": "I've been meaning to."
+      },
+      "easy": "*I've been meaning to reply* = mình định trả lời từ lâu mà vẫn chưa làm, nghe có chút áy náy. Ý định kéo dài từ trước đến bây giờ.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Ý định kéo dài từ trước đến bây giờ, việc trả lời vẫn chưa xảy ra.",
+        "events": [
+          {
+            "kind": "span",
+            "from": -0.7,
+            "to": 0,
+            "label": "cứ định trả lời: I've been meaning to reply"
+          }
+        ]
       }
     },
     {
@@ -89,7 +102,8 @@
         ],
         "answer": 0,
         "explain": "Will you be + V-ing: lịch sự, trung tính."
-      }
+      },
+      "easy": "*Will you use the car?* nghe như đang hỏi xin. *Will you be using the car?* chỉ hỏi kế hoạch, nhẹ nhàng, không ép."
     },
     {
       "part": "Thái độ",
@@ -117,7 +131,8 @@
         ],
         "answer": 0,
         "explain": "Hành vi lúc này → is being."
-      }
+      },
+      "easy": "*She's always losing her keys* = lúc nào cũng làm mất chìa, nghe rõ là phàn nàn. *You're being silly* = lúc này bạn đang cư xử ngớ ngẩn, khác thường ngày."
     }
   ],
   "mistakes": [
@@ -317,5 +332,36 @@
       ],
       "explain": "Be always + V-ing."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**I've been meaning to + V** = định từ lâu mà chưa làm. **Will you be + V-ing?** = hỏi kế hoạch nhẹ nhàng.",
+      "**always + V-ing** = phàn nàn về thói quen; **be being + tính từ** = đang cư xử (khác ngày thường)."
+    ],
+    "faq": [
+      {
+        "q": "She is being a teacher sai ở đâu?",
+        "a": "*being* + danh từ nghề nghiệp nghe rất lạ. Nói về nghề thì dùng *She is a teacher.*"
+      },
+      {
+        "q": "He always loses và he's always losing khác nhau thế nào?",
+        "a": "*He always loses* chỉ kể sự thật. *He's always losing* thêm cảm xúc bực mình."
+      },
+      {
+        "q": "I mean to call you for weeks sai ở đâu?",
+        "a": "Kéo dài đến nay thì cần *have been*: *I've been meaning to call you for weeks.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Present continuous",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-continuous-i-am-working"
+      },
+      {
+        "title": "Cambridge Grammar – Always",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/always"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

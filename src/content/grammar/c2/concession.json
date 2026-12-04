@@ -62,7 +62,8 @@
         ],
         "answer": 0,
         "explain": "Albeit + tính từ/trạng từ, không mệnh đề."
-      }
+      },
+      "easy": "*albeit* = dù, rất trang trọng, chỉ đi với cụm ngắn: *a success, albeit a small one*. Không viết *albeit it was slow*."
     },
     {
       "part": "Notwithstanding",
@@ -95,7 +96,8 @@
         ],
         "answer": 0,
         "explain": "For all + danh từ."
-      }
+      },
+      "easy": "*Notwithstanding the risks* = bất chấp rủi ro (văn pháp lý). *For all his money* = dù có nhiều tiền. *Granted* = phải công nhận."
     },
     {
       "part": "Be it, while",
@@ -123,7 +125,8 @@
         ],
         "answer": 0,
         "explain": "Be it X or Y."
-      }
+      },
+      "easy": "*be it rich or poor* = dù giàu hay nghèo. *While admitting his mistake* = dù nhận lỗi."
     }
   ],
   "mistakes": [
@@ -322,5 +325,36 @@
       ],
       "explain": "Be it X or Y."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nhượng bộ trang trọng: **albeit + cụm ngắn**, **notwithstanding + danh từ**, **for all + danh từ**.",
+      "**be it X or Y** (dù là X hay Y), **while + V-ing** (dù)."
+    ],
+    "faq": [
+      {
+        "q": "Notwithstanding of the rain sai ở đâu?",
+        "a": "Không có *of*: *Notwithstanding the rain, they played.*"
+      },
+      {
+        "q": "For all he has money sửa thế nào?",
+        "a": "Sau *for all* là danh từ: *For all his money, he is unhappy.*"
+      },
+      {
+        "q": "Có dùng albeit khi nói chuyện không?",
+        "a": "Hiếm. Khi nói, *though* hoặc *but* tự nhiên hơn: *It worked, though slowly.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – albeit",
+        "url": "https://dictionary.cambridge.org/dictionary/english/albeit"
+      },
+      {
+        "title": "Cambridge Dictionary – notwithstanding",
+        "url": "https://dictionary.cambridge.org/dictionary/english/notwithstanding"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

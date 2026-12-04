@@ -62,7 +62,8 @@
         ],
         "answer": 0,
         "explain": "You'd think: ngạc nhiên."
-      }
+      },
+      "easy": "*I would have thought she'd be happy* = mình cứ tưởng cô ấy vui (mà hóa ra không). Cũng dùng để phản bác nhẹ ý người khác."
     },
     {
       "part": "Đoán chắc nhẹ",
@@ -90,7 +91,8 @@
         ],
         "answer": 0,
         "explain": "I should think so."
-      }
+      },
+      "easy": "*I should think* và *I dare say* = mình đoán là, khá chắc nhưng nói nhẹ. Đây là cách nói của người Anh."
     },
     {
       "part": "Chối khéo",
@@ -118,7 +120,8 @@
         ],
         "answer": 0,
         "explain": "I wouldn't know."
-      }
+      },
+      "easy": "*I wouldn't know* = mình chịu, không biết, đôi khi ngầm ý «chuyện đó đâu phải việc của mình»."
     }
   ],
   "mistakes": [
@@ -316,5 +319,36 @@
       ],
       "explain": "I should think / I imagine."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**I would have thought…** = cứ tưởng (hóa ra khác), **You'd think…** = ai cũng tưởng…",
+      "**I should think / I dare say** = mình đoán là; **I wouldn't know** = mình chịu."
+    ],
+    "faq": [
+      {
+        "q": "I should think yes có đúng không?",
+        "a": "Không. Viết *I should think so*, phủ định là *I should think not*."
+      },
+      {
+        "q": "I dare to say có đúng không?",
+        "a": "Cụm cố định không có *to*: *I dare say*, hoặc viết liền *I daresay*."
+      },
+      {
+        "q": "Người Mỹ có dùng I should think không?",
+        "a": "Ít hơn. Người Mỹ hay dùng *I'd think* hoặc *I imagine*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Would",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/would"
+      },
+      {
+        "title": "Cambridge Grammar – Politeness",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/politeness_2"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

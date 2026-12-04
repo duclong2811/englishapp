@@ -62,7 +62,8 @@
         ],
         "answer": 0,
         "explain": "To say the least."
-      }
+      },
+      "easy": "*to say the least* = nói nhẹ nhất là vậy, thật ra còn hơn: *The meeting was long, to say the least.* *needless to say* = khỏi phải nói."
     },
     {
       "part": "Phủ định mạnh",
@@ -90,7 +91,8 @@
         ],
         "answer": 0,
         "explain": "By no means."
-      }
+      },
+      "easy": "*by no means* và *far from* là hai cách nói «hoàn toàn không» một cách trang trọng: *far from solved* = còn lâu mới giải quyết xong."
     },
     {
       "part": "Điều chỉnh ý",
@@ -123,7 +125,8 @@
         ],
         "answer": 0,
         "explain": "Ngược lại → If anything."
-      }
+      },
+      "easy": "*If anything* = nếu có thì ngược lại: anh ấy không lười, nếu có thì làm quá nhiều. *difficult, if not impossible* = khó, thậm chí không thể."
     }
   ],
   "mistakes": [
@@ -319,5 +322,32 @@
       ],
       "explain": "X, if not Y."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**to say the least** (còn hơn thế), **needless to say** (khỏi phải nói), **by no means / far from** (hoàn toàn không).",
+      "**if anything** (nếu có thì ngược lại), **X, if not Y** (X, thậm chí Y)."
+    ],
+    "faq": [
+      {
+        "q": "Needless to say that… có đúng không?",
+        "a": "Không. Viết *Needless to say, I was tired.*"
+      },
+      {
+        "q": "to say at least sai ở đâu?",
+        "a": "Thiếu *the*: *to say the least*."
+      },
+      {
+        "q": "far from finish sai vì sao?",
+        "a": "Sau *far from* là danh từ, V-ing hoặc tính từ: *far from finished*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – to say the least",
+        "url": "https://dictionary.cambridge.org/dictionary/english/to-say-the-least"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

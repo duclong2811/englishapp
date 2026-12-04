@@ -39,7 +39,7 @@
     {
       "part": "Nhượng bộ",
       "heading": "Be that as it may, come what may",
-      "rule": "**Be that as it may** = dù vậy (thừa nhận ý người kia rồi phản bác). **Come what may** = dù có chuyện gì xảy ra. Động từ ở dạng giả định cách (be, come).",
+      "rule": "**Be that as it may** = dù vậy (thừa nhận ý người kia rồi phản bác). **Come what may** = dù có chuyện gì xảy ra. Động từ ở dạng {{gia-dinh-cach}} (be, come).",
       "body": [],
       "examples": [
         {
@@ -62,7 +62,8 @@
         ],
         "answer": 0,
         "explain": "Be that as it may."
-      }
+      },
+      "easy": "Đây là những cụm cổ còn sót lại, động từ giữ dạng gốc. *Be that as it may* = đúng là vậy, nhưng… *Come what may* = dù thế nào đi nữa."
     },
     {
       "part": "Nói gọn",
@@ -90,7 +91,8 @@
         ],
         "answer": 0,
         "explain": "Suffice it to say."
-      }
+      },
+      "easy": "*Suffice it to say* = chỉ cần nói là, không kể chi tiết. *So be it* = thì đành vậy."
     },
     {
       "part": "Rào trước",
@@ -118,7 +120,8 @@
         ],
         "answer": 0,
         "explain": "Far be it from me to + V."
-      }
+      },
+      "easy": "*Far be it from me to criticize, but…* = mình không có ý chê, nhưng… Câu rào trước khi chê, thường hơi mỉa mai."
     }
   ],
   "mistakes": [
@@ -316,5 +319,36 @@
       ],
       "explain": "Suffice it to say."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Các cụm giả định cách cố định: **Be that as it may**, **Come what may**, **Suffice it to say**, **So be it**, **Far be it from me to…**",
+      "Học nguyên cụm, không thay đổi động từ."
+    ],
+    "faq": [
+      {
+        "q": "Sufficient to say có đúng không?",
+        "a": "Không. Cụm cố định là *Suffice it to say*."
+      },
+      {
+        "q": "Far be it for me sai ở đâu?",
+        "a": "Dùng *from*: *Far be it from me to judge.*"
+      },
+      {
+        "q": "Có nên dùng các cụm này nhiều không?",
+        "a": "Dùng ít thì câu sắc sảo, dùng nhiều thì nghe cổ và kiểu cách. Hợp nhất với bài luận, diễn văn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – be that as it may",
+        "url": "https://dictionary.cambridge.org/dictionary/english/be-that-as-it-may"
+      },
+      {
+        "title": "British Council LearnEnglish – Patterns with reporting verbs",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/patterns-reporting-verbs"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

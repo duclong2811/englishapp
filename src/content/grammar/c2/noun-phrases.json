@@ -67,7 +67,8 @@
         ],
         "answer": 0,
         "explain": "Tính từ ghép: three-year (không s)."
-      }
+      },
+      "easy": "Các từ bổ nghĩa xếp trước danh từ chính theo thứ tự: trạng từ, tính từ, danh từ phụ, rồi danh từ chính: *a rapidly growing online market.*"
     },
     {
       "part": "Bổ nghĩa sau",
@@ -100,7 +101,8 @@
         ],
         "answer": 0,
         "explain": "Bị động → V3."
-      }
+      },
+      "easy": "Thông tin thêm có thể nối sau danh từ: *people living in cities* (đang sống), *the report published yesterday* (được đăng), *the decision to close* (quyết định đóng)."
     },
     {
       "part": "Rõ ràng",
@@ -127,7 +129,8 @@
         ],
         "answer": 0,
         "explain": "Tách bằng of / in."
-      }
+      },
+      "easy": "Xếp bốn, năm danh từ liền nhau thì người đọc lạc. Tách bằng *of* hoặc *for*: *the committee for water quality in the city*."
     }
   ],
   "mistakes": [
@@ -321,5 +324,36 @@
       ],
       "explain": "Danh từ + V3."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Văn viết hay dùng cụm danh từ dài: **trạng từ + tính từ + danh từ phụ + DANH TỪ CHÍNH + phần sau** (*people living in rural areas*).",
+      "Đừng xếp quá 3 danh từ liền nhau; tách bằng **of / for**."
+    ],
+    "faq": [
+      {
+        "q": "a three-years project sai ở đâu?",
+        "a": "Số đứng trước danh từ thì dùng dạng số ít: *a three-year project*."
+      },
+      {
+        "q": "the data collecting last year sai vì sao?",
+        "a": "Dữ liệu **được** thu thập, nên dùng V3: *the data collected last year*."
+      },
+      {
+        "q": "a growing rapidly market sai ở đâu?",
+        "a": "Trạng từ đứng trước tính từ: *a rapidly growing market*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Noun phrases: dependent words",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/noun-phrases-dependent-words"
+      },
+      {
+        "title": "Cambridge Grammar – Noun phrases: order",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/noun-phrases-order"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

@@ -62,7 +62,8 @@
         ],
         "answer": 0,
         "explain": "Were + S + to V."
-      }
+      },
+      "easy": "Bỏ *if* rồi đưa *Were* hoặc *Should* lên đầu: *Should you require assistance* = nếu quý khách cần hỗ trợ. Đây là giọng của thư từ và thông báo chính thức."
     },
     {
       "part": "Nor, little",
@@ -90,7 +91,8 @@
         ],
         "answer": 0,
         "explain": "Nor + đảo."
-      }
+      },
+      "easy": "*nor did he explain* = anh ta cũng không giải thích. *Little did they know* = họ hoàn toàn không biết. Sau hai từ này phải đảo."
     },
     {
       "part": "Rarely if ever, so much so",
@@ -118,7 +120,8 @@
         ],
         "answer": 0,
         "explain": "So much so that."
-      }
+      },
+      "easy": "*rarely, if ever* = hầu như chẳng bao giờ. *so much so that* = đến mức mà, dùng sau một ý vừa nói: *She loved the city, so much so that she stayed.*"
     }
   ],
   "mistakes": [
@@ -316,5 +319,36 @@
       ],
       "explain": "Rarely, if ever."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Điều kiện trang trọng không có if: **Were + S + to V**, **Should + S + V**: *Should you have any questions, please contact us.*",
+      "**Nor / Little + trợ động từ + S**, **rarely, if ever**, **so much so that**."
+    ],
+    "faq": [
+      {
+        "q": "He didn't call, nor he wrote sai ở đâu?",
+        "a": "Sau *nor* phải đảo: *nor did he write*."
+      },
+      {
+        "q": "Were they to raised prices sai vì sao?",
+        "a": "Sau *to* là động từ gốc: *Were they to raise prices…*"
+      },
+      {
+        "q": "Should you và If you should có khác nhau không?",
+        "a": "Cùng nghĩa, đều trang trọng. *Should you…* gọn hơn và rất hay gặp trong email dịch vụ khách hàng."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Conditionals: other expressions",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other-expressions-unless-should-as-long-as"
+      },
+      {
+        "title": "British Council LearnEnglish – Inversion after negative adverbials",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

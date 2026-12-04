@@ -62,7 +62,8 @@
         ],
         "answer": 0,
         "explain": "State: trung lập."
-      }
+      },
+      "easy": "*states, notes, reports* chỉ thuật lại, không cho biết người viết nghĩ gì. Dùng khi muốn giữ trung lập."
     },
     {
       "part": "Nghi ngờ",
@@ -90,7 +91,8 @@
         ],
         "answer": 0,
         "explain": "Claim: chưa chắc đúng."
-      }
+      },
+      "easy": "*He claims to have met the president* = anh ta nói vậy, còn mình chưa tin hẳn. *allege* thường dùng cho cáo buộc chưa được chứng minh."
     },
     {
       "part": "Lập luận",
@@ -123,7 +125,8 @@
         ],
         "answer": 0,
         "explain": "Thừa nhận điểm bất lợi → conceded."
-      }
+      },
+      "easy": "*argue / contend* = đưa lập luận. *concede* = thừa nhận điểm bất lợi cho mình. *dismiss* = gạt đi."
     }
   ],
   "mistakes": [
@@ -326,5 +329,36 @@
       ],
       "explain": "Claim: chưa chắc đúng."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Động từ tường thuật cho thấy lập trường: trung lập (**state, note, report**), nghi ngờ (**claim, allege**), lập luận (**argue, contend**), thừa nhận (**concede, acknowledge**).",
+      "Chọn sai động từ là đổi luôn thái độ của câu."
+    ],
+    "faq": [
+      {
+        "q": "He conceded that he was right sai ở đâu?",
+        "a": "*concede* là thừa nhận điều **bất lợi** cho mình. Câu đúng: *He conceded that he had been wrong.*"
+      },
+      {
+        "q": "The study proves that coffee may cause stress có vấn đề gì?",
+        "a": "*proves* quá chắc, mâu thuẫn với *may*. Viết *The study suggests that…*"
+      },
+      {
+        "q": "She argued about that prices were high sai ở đâu?",
+        "a": "Bỏ *about*: *She argued that prices were too high.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Reported speech",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/reported-speech_2"
+      },
+      {
+        "title": "British Council LearnEnglish – Patterns with reporting verbs",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/patterns-reporting-verbs"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

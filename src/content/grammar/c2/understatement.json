@@ -85,7 +85,8 @@
         ],
         "answer": 0,
         "explain": "Nói giảm: not exactly fast = chậm."
-      }
+      },
+      "easy": "Thay vì chê thẳng *It was expensive*, người bản xứ hay nói *It wasn't exactly cheap*. Nghe nhẹ hơn nhưng ai cũng hiểu là đắt."
     },
     {
       "part": "Hardly, a bit of",
@@ -118,7 +119,8 @@
         ],
         "answer": 0,
         "explain": "Hardly surprising = chẳng lạ."
-      }
+      },
+      "easy": "*hardly ideal* = chẳng lý tưởng gì. *a bit of a mess* = hơi lộn xộn (thật ra khá lộn xộn). Cách nói này làm lời chê bớt gắt."
     },
     {
       "part": "Mỉa mai",
@@ -146,7 +148,8 @@
         ],
         "answer": 0,
         "explain": "Nói ngược ý → mỉa mai."
-      }
+      },
+      "easy": "Mỉa mai là nói ngược ý, nhận ra nhờ hoàn cảnh và giọng: máy in hỏng lần thứ ba mà nói *Oh, brilliant* thì nghĩa là bực."
     }
   ],
   "mistakes": [
@@ -343,5 +346,36 @@
       ],
       "explain": "Hardly ideal."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nói giảm: **not exactly + từ tốt**, **hardly + từ tốt**, **a bit of a + danh từ xấu**: *It wasn't exactly cheap.*",
+      "Mỉa mai: nói ngược ý, người nghe hiểu nhờ hoàn cảnh và giọng."
+    ],
+    "faq": [
+      {
+        "q": "Not exactly cheap có phải là rẻ không?",
+        "a": "Không. Nghĩa là khá đắt, chỉ nói khéo hơn."
+      },
+      {
+        "q": "Có nên dùng mỉa mai trong email không?",
+        "a": "Nên tránh. Không có giọng nói, người đọc dễ hiểu theo nghĩa đen hoặc thấy bị xúc phạm."
+      },
+      {
+        "q": "We have a bit a problem sai ở đâu?",
+        "a": "Thiếu *of*: *We have a bit of a problem.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – understatement",
+        "url": "https://dictionary.cambridge.org/dictionary/english/understatement"
+      },
+      {
+        "title": "Cambridge Dictionary – litotes",
+        "url": "https://dictionary.cambridge.org/dictionary/english/litotes"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
