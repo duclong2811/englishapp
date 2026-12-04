@@ -1,7 +1,7 @@
 {
   "id": "going-to",
   "level": "A1",
-  "title": "Be going to: kế hoạch tương lai",
+  "title": "Be going to: nói kế hoạch và dự đoán thế nào?",
   "summary": "Nói kế hoạch, dự định và điều sắp xảy ra: am, is, are + going to + động từ nguyên mẫu.",
   "dialogue": [
     {
@@ -44,7 +44,7 @@
     {
       "part": "Kế hoạch",
       "heading": "Kế hoạch, dự định đã quyết",
-      "rule": "**am / is / are + going to + động từ nguyên mẫu** = định, sẽ (đã có kế hoạch từ trước).",
+      "rule": "Khi đã có dự định, dùng **am/is/are + going to +** {{v1|động từ gốc}}: *I am going to visit Grandma*.",
       "formula": [
         {
           "text": "I + [am going to] + V"
@@ -80,9 +80,9 @@
           "why": "She → is going to; next year → tương lai."
         },
         {
-          "en": "We [[are going to]] get married in May.",
-          "vi": "Tháng Năm chúng tôi sẽ cưới.",
-          "why": "We → are going to."
+          "en": "We [[are going to]] visit Grandma in May.",
+          "vi": "Tháng Năm chúng tôi sẽ đến thăm bà.",
+          "why": "Đã có kế hoạch đi thăm bà."
         }
       ],
       "check": {
@@ -94,6 +94,23 @@
         ],
         "answer": 1,
         "explain": "Cần đủ be + going to + V: are going to."
+      },
+      "easy": "Bạn đã định mai đi thăm bà? Nói *I am going to visit Grandma tomorrow*. Đừng bỏ *am* hoặc *to*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Dự định đã có từ trước hoặc ngay bây giờ; việc thăm bà sẽ diễn ra ngày mai.",
+        "events": [
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "bây giờ: đã có dự định"
+          },
+          {
+            "kind": "point",
+            "from": 0.6,
+            "label": "ngày mai: thăm bà"
+          }
+        ]
       }
     },
     {
@@ -121,7 +138,8 @@
         ],
         "answer": 0,
         "explain": "Thấy dấu hiệu ngay trước mắt → is going to."
-      }
+      },
+      "easy": "Nhìn thấy mây đen và đoán sắp mưa? Nói *It is going to rain*. Bạn đang dự đoán từ điều mình thấy."
     },
     {
       "part": "Phủ định, câu hỏi",
@@ -168,7 +186,8 @@
         ],
         "answer": 1,
         "explain": "Câu hỏi với going to → be lên đầu: Is she going to…?"
-      }
+      },
+      "easy": "Không định đi: *I am not going to go*. Hỏi bạn có định đi không: *Are you going to go?*"
     }
   ],
   "mistakes": [
@@ -363,5 +382,36 @@
       ],
       "explain": "Dự đoán từ dấu hiệu → It's going to rain."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dự định đã có trước lúc nói: **am/is/are + going to + động từ gốc**. *I am going to visit Grandma tomorrow*.",
+      "Thấy dấu hiệu rõ trước mắt cũng dùng *going to*: *Look at the clouds. It is going to rain*."
+    ],
+    "faq": [
+      {
+        "q": "I going to go có đúng không?",
+        "a": "Không. Cần *am*: *I am going to go*."
+      },
+      {
+        "q": "She is going to visits có đúng không?",
+        "a": "Không. Sau *going to* dùng dạng gốc *visit*: *She is going to visit us*."
+      },
+      {
+        "q": "Going to có chỉ dùng cho kế hoạch không?",
+        "a": "Không. Khi thấy dấu hiệu rõ, bạn cũng có thể dự đoán: *It is going to rain*."
+      },
+      {
+        "q": "Hỏi bạn có định đi không thế nào?",
+        "a": "Đưa *are* lên trước: *Are you going to go?*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish — Talking about the future",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-future"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
