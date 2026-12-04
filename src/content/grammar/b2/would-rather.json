@@ -1,7 +1,7 @@
 {
   "id": "would-rather",
   "level": "B2",
-  "title": "Would rather, it's time, wish … would",
+  "title": "Would rather, it’s time, wish … would: nói mong muốn thế nào?",
   "summary": "Nói mong muốn và sự khó chịu: would rather + V hoặc + S + V2, it's time + S + V2, wish + S + would.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Would rather",
       "heading": "Would rather + V / + S + V2",
-      "rule": "**would rather + V** (nguyên mẫu) = thích làm gì hơn. Muốn **người khác** làm gì: **would rather + S + V2** (nghĩa hiện tại).",
+      "rule": "Muốn **mình** làm gì hơn: **would rather + động từ gốc**; muốn **người khác** làm gì: **would rather + người + dạng quá khứ** dù nói hiện tại.",
       "formula": [
         {
           "text": "S + ['d rather] + V (than V)"
@@ -75,12 +75,13 @@
         ],
         "answer": 0,
         "explain": "Would rather + S + V2 → didn't."
-      }
+      },
+      "easy": "Mình thích ở nhà hơn: *I would rather stay home*. Muốn bạn ở nhà: *I would rather you stayed home*."
     },
     {
       "part": "It's time",
       "heading": "It's time + S + V2",
-      "rule": "**It's (high) time + S + V2** = đã đến lúc (lẽ ra phải làm rồi). Cũng nói **It's time to + V** cho việc chung.",
+      "rule": "**It’s time + người + dạng quá khứ** nói việc cần làm **ngay bây giờ**, thường hơi muộn: *It’s time we left*.",
       "body": [],
       "examples": [
         {
@@ -108,12 +109,24 @@
         ],
         "answer": 0,
         "explain": "It's time + S + V2."
+      },
+      "easy": "Đã đến giờ đi mà cả nhà còn ngồi: *It’s time we left*. *Left* trông như quá khứ nhưng ở đây nói việc cần làm bây giờ.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Dạng động từ trông như quá khứ, nhưng “It’s time we left” đặt việc cần làm ở bây giờ.",
+        "events": [
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "time to leave now"
+          }
+        ]
       }
     },
     {
       "part": "Wish … would",
       "heading": "Wish + S + would: than phiền",
-      "rule": "**wish + S + would + V** = ước **người khác** thay đổi hành vi (thường là than phiền). Không dùng *I wish I would*.",
+      "rule": "**Wish + người khác + would + động từ gốc** diễn tả mong họ đổi hành vi, thường khi người nói thấy phiền: *I wish he would listen*.",
       "body": [],
       "table": {
         "head": [
@@ -156,7 +169,8 @@
         ],
         "answer": 0,
         "explain": "Muốn người khác thay đổi → would stop."
-      }
+      },
+      "easy": "Bạn nói mãi mà bạn kia không nghe: *I wish he would listen*. Bạn mong người ấy thay đổi cách cư xử."
     }
   ],
   "mistakes": [
@@ -352,5 +366,44 @@
       ],
       "explain": "Wish + S + would + V."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**I’d rather stay** = tôi thích ở lại hơn; **I’d rather you stayed** = tôi muốn bạn ở lại.",
+      "**It’s time we left** = đã đến lúc mình đi; **I wish he would listen** = giá như anh ấy chịu nghe."
+    ],
+    "faq": [
+      {
+        "q": "Would rather to stay có đúng không?",
+        "a": "Không. Dùng dạng gốc: *I’d rather stay*."
+      },
+      {
+        "q": "Vì sao I’d rather you stayed dùng quá khứ?",
+        "a": "*Stayed* ở đây diễn tả điều bạn muốn người khác làm bây giờ hoặc sắp tới, không khẳng định việc đã qua."
+      },
+      {
+        "q": "It’s time we left có nghĩa đã đi rồi à?",
+        "a": "Không. Nó có nghĩa bây giờ nên đi: *It’s time we left*."
+      },
+      {
+        "q": "Wish he would khác hope he will thế nào?",
+        "a": "*Wish he would* thường cho thấy bạn muốn anh ấy đổi hành vi đang làm bạn phiền. *Hope he will* chỉ hy vọng điều tương lai xảy ra."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge — Would rather, would sooner",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/would-rather-would-sooner"
+      },
+      {
+        "title": "Cambridge — It’s time",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/it-s-time"
+      },
+      {
+        "title": "Cambridge — Wish",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/wish"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

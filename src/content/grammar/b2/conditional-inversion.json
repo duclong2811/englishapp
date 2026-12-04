@@ -1,7 +1,7 @@
 {
   "id": "conditional-inversion",
   "level": "B2",
-  "title": "Had I known, should you need: đảo ngữ điều kiện",
+  "title": "Had I known, Should you need: đảo điều kiện trong văn trang trọng",
   "summary": "Bỏ if và đảo trợ động từ lên đầu: Should you need…, Were I you…, Had I known…; dùng trong văn trang trọng.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Loại 1",
       "heading": "Should + S + V",
-      "rule": "**If + S + should + V** → bỏ if, đảo: **Should + S + V** = nếu (chẳng may). Rất hay gặp trong email, thông báo trang trọng.",
+      "rule": "Trong văn **trang trọng**, có thể bỏ **if** và đưa **should** lên đầu: *Should you need help, call me*.",
       "body": [],
       "examples": [
         {
@@ -62,12 +62,13 @@
         ],
         "answer": 0,
         "explain": "Đảo ngữ loại 1: Should + S + V."
-      }
+      },
+      "easy": "Email lịch sự có thể viết *Should you need help, call me*. Ý gần như *If you need help, call me*. Trong lời nói thường ngày, dùng *if* là đủ."
     },
     {
       "part": "Loại 2",
       "heading": "Were + S + (to V)",
-      "rule": "**If + S + were** → **Were + S**. Với động từ khác: **Were + S + to V**.",
+      "rule": "Với điều kiện giả định **were**, bỏ **if** và đưa **were** lên đầu: *Were I in your place...*; với việc làm dùng **were + người + to + động từ**.",
       "body": [],
       "examples": [
         {
@@ -90,12 +91,13 @@
         ],
         "answer": 0,
         "explain": "Đảo ngữ loại 2: Were + S."
-      }
+      },
+      "easy": "*If I were there* có thể đổi thành *Were I there*. Cách đảo này trang trọng và ít dùng khi nói hằng ngày."
     },
     {
       "part": "Loại 3",
       "heading": "Had + S + V3",
-      "rule": "**If + S + had + V3** → **Had + S + V3**. Phủ định: **Had + S + not + V3** (không rút gọn hadn't ở đầu câu).",
+      "rule": "Với điều kiện quá khứ **had +** {{v3|dạng thứ ba}}, bỏ **if** và đưa **had** lên đầu: *Had I known, I would have called*.",
       "body": [],
       "examples": [
         {
@@ -123,7 +125,8 @@
         ],
         "answer": 0,
         "explain": "Đảo ngữ loại 3: Had + S + V3."
-      }
+      },
+      "easy": "*If I had known* có thể đổi thành *Had I known*. Cả hai đều nói “nếu lúc đó mình đã biết”."
     }
   ],
   "mistakes": [
@@ -322,5 +325,36 @@
       ],
       "explain": "Had + S + V3."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Trong văn trang trọng, bỏ *if* và đảo từ lên đầu: *If I had known* → *Had I known*; *If you should need help* → *Should you need help*.",
+      "Trong giao tiếp thường ngày, dùng mẫu có *if* là tự nhiên và đủ rõ."
+    ],
+    "faq": [
+      {
+        "q": "Có cần dùng đảo điều kiện khi nói hằng ngày không?",
+        "a": "Không. Đây là cách trang trọng, thường thấy trong văn viết hoặc thông báo. *If I had known* hoàn toàn đúng."
+      },
+      {
+        "q": "Had I known có nghĩa “tôi đã biết” không?",
+        "a": "Nó nghĩa là “nếu lúc đó tôi đã biết”, một điều kiện tưởng tượng về quá khứ."
+      },
+      {
+        "q": "Should you need help có phải câu hỏi không?",
+        "a": "Không trong mẫu này. Nó nghĩa là “nếu bạn cần giúp đỡ”, thường dùng trong thông báo lịch sự."
+      },
+      {
+        "q": "Đảo điều kiện có được rút gọn hadn’t ở đầu không?",
+        "a": "Trong mẫu này dùng *Had I not known...*, không viết *Hadn’t I known...* ở đầu câu điều kiện."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge — Conditionals: other expressions",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
