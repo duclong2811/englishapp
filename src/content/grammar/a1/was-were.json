@@ -85,18 +85,7 @@
         "answer": 1,
         "explain": "We → were."
       },
-      "easy": "Hôm nay bạn ở nhà: *I am at home*. Hôm qua cũng ở nhà: *I was at home*. Với *we* thì nói *We were at home*.",
-      "diagram": {
-        "type": "timeline",
-        "caption": "Dấu chấm ở hôm qua cho biết việc ở nhà thuộc một thời điểm đã qua.",
-        "events": [
-          {
-            "kind": "point",
-            "from": -0.55,
-            "label": "I was at home yesterday"
-          }
-        ]
-      }
+      "easy": "Hôm nay bạn ở nhà: *I am at home*. Hôm qua cũng ở nhà: *I was at home*. Với *we* thì nói *We were at home*."
     },
     {
       "part": "Phủ định, câu hỏi",

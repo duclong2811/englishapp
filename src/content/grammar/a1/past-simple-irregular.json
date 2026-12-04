@@ -148,18 +148,7 @@
         "answer": 1,
         "explain": "Go là bất quy tắc: go → went."
       },
-      "easy": "Hôm qua bạn đi học thì nói *I went to school*. Chữ *go* đổi thành *went*, không phải *goed*.",
-      "diagram": {
-        "type": "timeline",
-        "caption": "Chuyện đi học đã xảy ra hôm qua; went là dạng quá khứ của go.",
-        "events": [
-          {
-            "kind": "point",
-            "from": -0.55,
-            "label": "I went to school yesterday"
-          }
-        ]
-      }
+      "easy": "Hôm qua bạn đi học thì nói *I went to school*. Chữ *go* đổi thành *went*, không phải *goed*."
     },
     {
       "part": "Nhóm dễ nhớ",
