@@ -1,7 +1,7 @@
 {
   "id": "verb-patterns-advanced",
   "level": "B2",
-  "title": "Prevent from, accuse of, insist on",
+  "title": "Prevent from, insist on, look forward to: theo sau bằng V-ing",
   "summary": "Động từ + tân ngữ + giới từ + V-ing: prevent/stop sb from, accuse sb of, blame sb for, thank sb for; insist on, object to.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "V + sb + giới từ",
       "heading": "Prevent from, accuse of, blame for, thank for",
-      "rule": "Các động từ này có mẫu **V + người + giới từ + V-ing**. Học thuộc giới từ đi kèm.",
+      "rule": "Các động từ này có mẫu **V + người + giới từ + {{v-ing}}**. Học thuộc giới từ đi kèm.",
       "body": [],
       "table": {
         "head": [
@@ -91,7 +91,8 @@
         ],
         "answer": 0,
         "explain": "Congratulate sb on."
-      }
+      },
+      "easy": "*The rain prevented us from playing* nghĩa là mưa khiến chúng tôi không chơi được. Hãy nhớ cả cụm *prevent… from playing*."
     },
     {
       "part": "V + giới từ",
@@ -124,7 +125,8 @@
         ],
         "answer": 0,
         "explain": "Look forward to + V-ing."
-      }
+      },
+      "easy": "*I look forward to seeing you* là “Mình mong gặp bạn”. Sau *to* của cụm này dùng *seeing*."
     },
     {
       "part": "Lưu ý",
@@ -152,7 +154,8 @@
         ],
         "answer": 0,
         "explain": "Be used to + V-ing."
-      }
+      },
+      "easy": "Không phải mọi chữ *to* đều theo sau bằng cùng một dạng. *I want to read* nhưng *I look forward to reading*. Học cả cụm, rồi thử đặt câu ngắn."
     }
   ],
   "mistakes": [
@@ -345,5 +348,36 @@
       ],
       "explain": "Look forward to + V-ing."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nói *prevent someone from doing*, *insist on doing* và *look forward to doing*.",
+      "Trong *look forward to seeing you*, chữ *to* đi cùng cụm phía trước; sau nó là *seeing*, không phải *see*."
+    ],
+    "faq": [
+      {
+        "q": "Vì sao *look forward to seeing* lại có *-ing*?",
+        "a": "Vì *to* ở đây thuộc cụm *look forward to*. Sau cụm này nói *seeing you*, không nói *see you*."
+      },
+      {
+        "q": "*Insist on* có thể theo sau bằng danh từ không?",
+        "a": "Có: *She insisted on a break*. Khi nói một hành động, dùng *insisted on taking a break*."
+      },
+      {
+        "q": "Có cần học thuộc từng giới từ đi cùng động từ không?",
+        "a": "Nên học theo cụm trong câu ngắn, như *thank her for helping*. Đừng chỉ học riêng chữ *thank*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Verb patterns: verb + infinitive or -ing",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/verb-patterns-verb-ing"
+      },
+      {
+        "title": "Cambridge Dictionary – Look forward to",
+        "url": "https://dictionary.cambridge.org/dictionary/english/look-forward-to"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

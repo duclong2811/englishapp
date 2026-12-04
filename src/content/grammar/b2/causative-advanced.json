@@ -1,7 +1,7 @@
 {
   "id": "causative-advanced",
   "level": "B2",
-  "title": "Get someone to do, have something done",
+  "title": "Have someone do và have something done: nhờ ai làm",
   "summary": "Nhờ, khiến người khác làm: have sb do, get sb to do; nhờ làm cho mình: have/get sth done; và make/let ở bị động.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Nhờ người làm",
       "heading": "Have sb do / get sb to do",
-      "rule": "**have + sb + V** và **get + sb + to V** = nhờ, bảo ai làm gì. **Get** thường hàm ý phải thuyết phục.",
+      "rule": "**have + sb + {{v1}}** và **get + sb + to V** = nhờ, bảo ai làm gì. **Get** thường hàm ý phải thuyết phục.",
       "formula": [
         {
           "text": "[have] + sb + V"
@@ -70,7 +70,8 @@
         ],
         "answer": 0,
         "explain": "Get + sb + to V."
-      }
+      },
+      "easy": "Nếu bạn nhờ Lan sửa xe, nói *I had Lan fix my bike*. Có tên Lan đứng giữa *had* và *fix*."
     },
     {
       "part": "Nhờ làm cho mình",
@@ -103,7 +104,8 @@
         ],
         "answer": 0,
         "explain": "Have + vật + V3."
-      }
+      },
+      "easy": "Nếu không cần nói ai sửa, nói *I had my bike fixed*. Xe đạp đứng giữa *had* và *fixed*."
     },
     {
       "part": "Bị động",
@@ -147,7 +149,8 @@
         ],
         "answer": 0,
         "explain": "Be made + to V."
-      }
+      },
+      "easy": "*The teacher made me wait* nói thầy cô bắt tôi chờ. Khi tôi là người chịu việc ấy, nói *I was made to wait*; lúc này có *to*."
     }
   ],
   "mistakes": [
@@ -345,5 +348,36 @@
       ],
       "explain": "Be made + to V."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "*I had Lan fix my bike* = tôi nhờ Lan sửa xe. *I had my bike fixed* = tôi nhờ người sửa xe, không nêu người làm.",
+      "*I got Lan to fix my bike* cũng là nhờ Lan sửa, thường gợi ý tôi đã thu xếp hoặc thuyết phục được Lan."
+    ],
+    "faq": [
+      {
+        "q": "*I had my hair cut* có nghĩa tôi tự cắt tóc không?",
+        "a": "Thường là tôi nhờ người khác cắt tóc cho mình. Nếu tự làm, nói *I cut my own hair*."
+      },
+      {
+        "q": "*Get someone to do* có khác *have someone do* không?",
+        "a": "Cả hai đều có thể nói việc nhờ người làm. *Get* thường làm nổi bật việc bạn đã thu xếp hoặc thuyết phục họ."
+      },
+      {
+        "q": "*I had my phone stolen* có nghĩa tôi nhờ ai lấy điện thoại không?",
+        "a": "Không. Mẫu này cũng có thể nói một việc không mong muốn đã xảy ra với bạn: điện thoại tôi bị lấy mất."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Have something done",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/have-something-"
+      },
+      {
+        "title": "Cambridge Grammar – Get",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/get"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }
