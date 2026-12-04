@@ -1,7 +1,7 @@
 {
   "id": "passive-forms",
   "level": "B2",
-  "title": "Bị động với V-ing, to V và get",
+  "title": "Being done, to be done hay get done: chọn bị động nào?",
   "summary": "Bị động sau động từ và giới từ: being done, to be done; và get + V3 trong văn nói (get hired, get stuck).",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Being done",
       "heading": "Bị động dạng V-ing",
-      "rule": "Sau động từ hoặc giới từ cần **V-ing**, bị động là **being + V3**: like, hate, avoid, remember, without, after…",
+      "rule": "Khi chỗ cần điền vốn dùng {{v-ing|dạng -ing}}, {{bi-dong|bị động}} đổi thành **being +** {{v3|dạng thứ ba}}: *I hate being told what to do*.",
       "formula": [
         {
           "text": "V / giới từ + [being] + V3"
@@ -72,12 +72,13 @@
         ],
         "answer": 0,
         "explain": "Like + V-ing, bị động → being laughed."
-      }
+      },
+      "easy": "Bạn không thích người khác ra lệnh cho mình: *I hate being told what to do*. *Being told* cho biết bạn là người nhận lời ra lệnh."
     },
     {
       "part": "To be done",
       "heading": "Bị động dạng to V",
-      "rule": "Sau động từ cần **to V** (want, hope, expect, need, would like), bị động là **to be + V3**.",
+      "rule": "Khi chỗ cần điền vốn dùng **to + động từ**, bị động là **to be + V3**: *I want to be invited*.",
       "formula": [
         {
           "text": "V + [to be] + V3"
@@ -110,12 +111,13 @@
         ],
         "answer": 0,
         "explain": "Need + to be + V3."
-      }
+      },
+      "easy": "Bạn muốn được mời tới tiệc: *I want to be invited*. Chữ *be* cho biết bạn nhận lời mời, không phải bạn đi mời."
     },
     {
       "part": "Get",
       "heading": "Get + V3 trong văn nói",
-      "rule": "**get + V3** thay cho **be + V3** khi nói về việc **xảy ra bất ngờ, thường là không mong muốn** (hoặc thay đổi): get hurt, get fired, get lost, get married.",
+      "rule": "Trong lời nói thân mật, **get + V3** cũng có thể kể việc xảy đến với ai/vật: *He got hurt*, *She got promoted*; không chỉ dùng cho việc xấu.",
       "body": [
         "Get bị động thân mật hơn, ít dùng trong văn viết trang trọng."
       ],
@@ -145,7 +147,8 @@
         ],
         "answer": 0,
         "explain": "Get + V3, quá khứ → got stolen."
-      }
+      },
+      "easy": "Bạn được chọn vào đội: *I got picked*. Cách nói này thân mật hơn *I was picked*. Nó cũng dùng cho chuyện không vui như *got hurt*."
     }
   ],
   "mistakes": [
@@ -340,5 +343,40 @@
       ],
       "explain": "Get fired / was fired."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Sau chỗ cần *-ing*, bị động dùng **being + V3**: *I hate being told what to do*.",
+      "Sau chỗ cần *to + động từ*, dùng **to be + V3**: *I want to be invited*. Trong lời nói thân mật còn có *get + V3*: *She got promoted*."
+    ],
+    "faq": [
+      {
+        "q": "Being invited khác to be invited thế nào?",
+        "a": "Chọn theo từ đứng trước. *I enjoy being invited* nhưng *I want to be invited*."
+      },
+      {
+        "q": "Get hurt có phải luôn là bị động không?",
+        "a": "Trong *He got hurt*, người đó chịu việc xảy đến; đây là cách nói với *get* rất hay gặp."
+      },
+      {
+        "q": "Get + V3 chỉ dùng cho việc không may à?",
+        "a": "Không. Nó cũng dùng với tin vui: *She got promoted*."
+      },
+      {
+        "q": "I want being invited có đúng không?",
+        "a": "Không. Sau *want* dùng *to*: *I want to be invited*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council — Advanced passives review",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/advanced-passives-review?page=2"
+      },
+      {
+        "title": "Cambridge Dictionary — Get passive",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/passive"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
