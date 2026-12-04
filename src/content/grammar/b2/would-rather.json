@@ -110,18 +110,7 @@
         "answer": 0,
         "explain": "It's time + S + V2."
       },
-      "easy": "Đã đến giờ đi mà cả nhà còn ngồi: *It’s time we left*. *Left* trông như quá khứ nhưng ở đây nói việc cần làm bây giờ.",
-      "diagram": {
-        "type": "timeline",
-        "caption": "Dạng động từ trông như quá khứ, nhưng “It’s time we left” đặt việc cần làm ở bây giờ.",
-        "events": [
-          {
-            "kind": "point",
-            "from": 0,
-            "label": "time to leave now"
-          }
-        ]
-      }
+      "easy": "Đã đến giờ đi mà cả nhà còn ngồi: *It’s time we left*. *Left* trông như quá khứ nhưng ở đây nói việc cần làm bây giờ."
     },
     {
       "part": "Wish … would",

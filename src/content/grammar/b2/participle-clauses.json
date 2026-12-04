@@ -154,7 +154,7 @@
         "answer": 0,
         "explain": "Chủ ngữ của opening phải là người mở cửa (I)."
       },
-      "easy": "Đầu câu nói ai đang đi bộ thì phần sau cũng phải nói về người ấy. *Walking home, I saw rain* đúng: tôi đi bộ; *the rain started* không thể là người đi bộ."
+      "easy": "Đầu câu nói ai đi bộ thì phần sau phải bắt đầu bằng chính người ấy. *Walking home, I got caught in the rain* đúng. *Walking home, the rain started* sai vì cơn mưa không đi bộ."
     }
   ],
   "mistakes": [
@@ -375,7 +375,7 @@
     "sources": [
       {
         "title": "British Council LearnEnglish – Participle clauses",
-        "url": "https://learnenglish.britishcouncil.org/grammar/c1-grammar/participle-clauses"
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses"
       }
     ],
     "updated": "2026-12-05"
