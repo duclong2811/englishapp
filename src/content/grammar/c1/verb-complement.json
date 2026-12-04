@@ -39,7 +39,7 @@
     {
       "part": "Cho rằng",
       "heading": "Consider / believe / find + O + (to be) + tính từ",
-      "rule": "**consider, believe, find, think, judge + tân ngữ + (to be) + tính từ / danh từ** = cho rằng ai/cái gì… Văn trang trọng: **consider him to be**; thường ngày bỏ **to be**.",
+      "rule": "**consider, believe, find, think, judge + {{tan-ngu}} + (to be) + tính từ / danh từ** = cho rằng ai/cái gì… Văn trang trọng: **consider him to be**; thường ngày bỏ **to be**.",
       "formula": [
         {
           "text": "S + consider + [O] + (to be) + adj / noun"
@@ -72,7 +72,8 @@
         ],
         "answer": 0,
         "explain": "Consider + O + to be."
-      }
+      },
+      "easy": "Đặt người hoặc vật ngay sau *consider*, rồi nói nhận xét: *I consider him a close friend.* Không chen *is* vào: *consider him is* là sai."
     },
     {
       "part": "+ V-ing",
@@ -105,7 +106,8 @@
         ],
         "answer": 0,
         "explain": "Involve + V-ing."
-      }
+      },
+      "easy": "Các động từ này đi với V-ing. Muốn nói ai làm thì đặt người đó trước V-ing: *I appreciate you helping me.*"
     },
     {
       "part": "Bị động",
@@ -133,7 +135,8 @@
         ],
         "answer": 0,
         "explain": "Hate + being + V3."
-      }
+      },
+      "easy": "Muốn nói mình **bị** làm gì sau các động từ này, dùng *being* + V3: *She resents being treated like a child.*"
     }
   ],
   "mistakes": [
@@ -328,5 +331,36 @@
       ],
       "explain": "Involve + V-ing."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**consider / believe / find + tân ngữ + (to be) + tính từ hoặc danh từ**: *They believe her to be innocent.*",
+      "**resent, appreciate, involve, risk + V-ing**; bị động: **being + V3**."
+    ],
+    "faq": [
+      {
+        "q": "I appreciate you to help me sai ở đâu?",
+        "a": "*appreciate* đi với V-ing: *I appreciate you helping me*, hoặc *I appreciate your help*."
+      },
+      {
+        "q": "find it + tính từ là gì?",
+        "a": "*I find it hard to concentrate* = mình thấy khó tập trung. *it* đứng thay cho phần *to V* phía sau."
+      },
+      {
+        "q": "Có viết I consider that he is… được không?",
+        "a": "Được, nhưng hơi nặng. *I consider him (to be)…* gọn hơn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Clause structure and verb patterns",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/clause-structure-verb-patterns"
+      },
+      {
+        "title": "British Council LearnEnglish – Verbs followed by the infinitive",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verbs-followed-infinitive"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

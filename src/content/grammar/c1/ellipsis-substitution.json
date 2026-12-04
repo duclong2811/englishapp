@@ -82,7 +82,8 @@
         ],
         "answer": 0,
         "explain": "Phủ định → I hope not."
-      }
+      },
+      "easy": "Thay vì nhắc lại cả câu, dùng *so* (có) hoặc *not* (không): *Will it rain? I hope not.* Riêng *think* thì phủ định thường là *I don't think so*."
     },
     {
       "part": "So do I",
@@ -115,7 +116,8 @@
         ],
         "answer": 0,
         "explain": "Neither + have + I (theo hasn't)."
-      }
+      },
+      "easy": "*So do I* = mình cũng vậy. *Neither can I* = mình cũng không. Trợ động từ lấy theo câu trước và đứng trước người nói."
     },
     {
       "part": "One và lược bỏ",
@@ -148,7 +150,8 @@
         ],
         "answer": 0,
         "explain": "Danh từ số nhiều → ones."
-      }
+      },
+      "easy": "*one / ones* thay cho danh từ đã nói: *the blue one*. Sau *to* có thể dừng luôn: *I'd love to* (không cần nhắc lại *come*)."
     }
   ],
   "mistakes": [
@@ -337,5 +340,40 @@
       ],
       "explain": "So + has + S."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Tránh lặp lại: **I think so / I hope not**, **So do I / Neither can I**, **one / ones**, **I'd love to**.",
+      "Trợ động từ trong *So… I* phải khớp với câu trước."
+    ],
+    "faq": [
+      {
+        "q": "I hope no có đúng không?",
+        "a": "Không. Viết *I hope not.*"
+      },
+      {
+        "q": "I like tea. So I do. sai ở đâu?",
+        "a": "Phải đảo: *So do I.* (*So I do* nghĩa khác: «đúng là tôi có thích»)."
+      },
+      {
+        "q": "I don't think so và I think not khác nhau không?",
+        "a": "Cùng nghĩa. *I think not* rất trang trọng và ít gặp; khi nói, dùng *I don't think so*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Ellipsis",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/ellipsis"
+      },
+      {
+        "title": "Cambridge Grammar – Substitution",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/substitution"
+      },
+      {
+        "title": "Cambridge Grammar – So and not with expect, hope, think",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/so-and-not-with-expect-hope-think-etc"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

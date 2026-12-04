@@ -67,7 +67,8 @@
         ],
         "answer": 0,
         "explain": "Twice as … as."
-      }
+      },
+      "easy": "*twice as big as* = to gấp đôi. Cũng nói *three times higher than*. Không nói *two times bigger as*."
     },
     {
       "part": "Mức độ",
@@ -100,7 +101,8 @@
         ],
         "answer": 0,
         "explain": "Nowhere near as … as."
-      }
+      },
+      "easy": "*nowhere near as good as* = kém xa. *considerably* (hơn nhiều) và *marginally* (hơn chút xíu) là bản trang trọng của *much* và *a bit*."
     },
     {
       "part": "Càng",
@@ -128,7 +130,8 @@
         ],
         "answer": 0,
         "explain": "The + so sánh hơn, the + so sánh hơn."
-      }
+      },
+      "easy": "*all the more impressive because…* = càng ấn tượng hơn vì… Câu có lý do đi kèm."
     }
   ],
   "mistakes": [
@@ -330,5 +333,32 @@
       ],
       "explain": "Nowhere near as … as."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Gấp mấy lần: **twice / three times as + tính từ + as**. Kém xa: **nowhere near / nothing like as… as**.",
+      "Mức độ chênh trang trọng: **considerably / significantly**, **marginally / slightly**; **all the more** = càng thêm."
+    ],
+    "faq": [
+      {
+        "q": "two times bigger as sai ở đâu?",
+        "a": "Viết *twice as big as* hoặc *two times bigger than*. Không trộn *bigger* với *as*."
+      },
+      {
+        "q": "considerable higher sai vì sao?",
+        "a": "Trước so sánh hơn cần trạng từ: *considerably higher*."
+      },
+      {
+        "q": "nowhere near so good than sửa thế nào?",
+        "a": "*nowhere near as good as*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Comparative and superlative adjectives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

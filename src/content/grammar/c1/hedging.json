@@ -39,7 +39,7 @@
     {
       "part": "Động từ",
       "heading": "Tend to, appear to, seem to, suggest",
-      "rule": "Thay vì khẳng định chắc chắn, dùng **tend to / appear to / seem to + V** hoặc **the data suggest that…** để nói **thận trọng** như trong văn học thuật.",
+      "rule": "Thay vì khẳng định chắc chắn, {{rao-don|nói rào đón}} bằng **tend to / appear to / seem to + V** hoặc **the data suggest that…** để nói **thận trọng** như trong văn học thuật.",
       "body": [],
       "examples": [
         {
@@ -66,7 +66,8 @@
         ],
         "answer": 0,
         "explain": "Tend to: rào đón."
-      }
+      },
+      "easy": "*All teenagers are addicted to phones* là nói quá. *Teenagers tend to spend a lot of time on their phones* thì đúng với số đông mà vẫn chừa chỗ cho ngoại lệ."
     },
     {
       "part": "Cụm rào đón",
@@ -99,7 +100,8 @@
         ],
         "answer": 0,
         "explain": "Trạng từ rào đón: arguably."
-      }
+      },
+      "easy": "Các cụm này cho người đọc thấy bạn biết còn có ý kiến khác: *It could be argued that…* (có thể cho rằng), *to some extent* (ở một mức độ nào đó)."
     },
     {
       "part": "Modal",
@@ -127,7 +129,8 @@
         ],
         "answer": 0,
         "explain": "Thận trọng → may."
-      }
+      },
+      "easy": "*may well* = khá có khả năng; *likely* = nhiều khả năng. Chúng giảm độ chắc chắn mà câu vẫn rõ ý."
     }
   ],
   "mistakes": [
@@ -328,5 +331,32 @@
       ],
       "explain": "To some extent."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Bài luận và báo cáo cần nói thận trọng: **tend to / appear to / seem to + V**, **It could be argued that…**, **to some extent**, **may well**, **likely**.",
+      "Mục đích: không khẳng định quá mức điều chưa chắc chắn 100%."
+    ],
+    "faq": [
+      {
+        "q": "It could argue that sai ở đâu?",
+        "a": "Cần bị động: *It could be argued that…* (có thể cho rằng)."
+      },
+      {
+        "q": "Rào đón nhiều quá có sao không?",
+        "a": "Có. Câu nào cũng *might possibly perhaps* thì ý bị yếu. Chỉ rào đón ở điều thật sự chưa chắc; điều đã rõ thì nói thẳng."
+      },
+      {
+        "q": "Có dùng hedging trong IELTS Writing không?",
+        "a": "Nên dùng ở Task 2 khi đưa ra nhận định chung, ví dụ *Many people tend to…* thay cho *Everyone…*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Hedges",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/hedges-just"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

@@ -39,7 +39,7 @@
     {
       "part": "Bị động trước",
       "heading": "Having been + V3",
-      "rule": "**Having been + V3** = **đã được / bị** làm gì **trước** việc chính (bị động + hoàn thành).",
+      "rule": "**Having been + {{v3}}** = **đã được / bị** làm gì **trước** việc chính ({{bi-dong}} + hoàn thành).",
       "body": [],
       "examples": [
         {
@@ -62,6 +62,23 @@
         ],
         "answer": 0,
         "explain": "Được mời trước (bị động) → having been offered."
+      },
+      "easy": "*Having been warned, we took umbrellas*: được báo trước (việc đầu), rồi mới mang ô (việc sau). Hai việc cùng một người.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Được cảnh báo trước, sau đó mới mang ô.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.7,
+            "label": "được báo: having been warned"
+          },
+          {
+            "kind": "point",
+            "from": -0.35,
+            "label": "mang ô: took umbrellas"
+          }
+        ]
       }
     },
     {
@@ -90,7 +107,8 @@
         ],
         "answer": 0,
         "explain": "Not đứng trước phân từ."
-      }
+      },
+      "easy": "Muốn phủ định thì đặt *not* lên đầu cụm: *Not knowing the way, we asked a local.*"
     },
     {
       "part": "With, liên từ",
@@ -123,7 +141,8 @@
         ],
         "answer": 0,
         "explain": "With + danh từ + V-ing (chủ động)."
-      }
+      },
+      "easy": "*with her eyes closed* tả hoàn cảnh đi kèm: mắt nhắm. *When asked, he refused*: giữ *when* để rõ thời điểm, phần còn lại rút gọn."
     }
   ],
   "mistakes": [
@@ -323,5 +342,32 @@
       ],
       "explain": "With + danh từ + V-ing."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Having been + V3**: đã bị / được làm trước. **Not + V-ing**: phủ định cụm phân từ.",
+      "**with + danh từ + V-ing / V3** tả hoàn cảnh; **when asked, once finished** giữ liên từ cho rõ."
+    ],
+    "faq": [
+      {
+        "q": "Having rejected twice sai ở đâu?",
+        "a": "Cô ấy **bị** từ chối, nên cần bị động: *Having been rejected twice, she gave up.*"
+      },
+      {
+        "q": "When asking about it, he refused sai vì sao?",
+        "a": "Anh ấy là người **được hỏi**, nên dùng *When asked about it*."
+      },
+      {
+        "q": "Chủ ngữ của cụm phân từ là ai?",
+        "a": "Luôn là chủ ngữ của vế chính. *Having finished dinner, the TV was turned on* sai vì cái TV không ăn tối."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Participle clauses",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

@@ -67,7 +67,8 @@
         ],
         "answer": 0,
         "explain": "Nhấn mạnh quá khứ: did + V."
-      }
+      },
+      "easy": "Thêm *do / does / did* trước động từ gốc để nói «có mà!»: *She did call, but you were out.* Khi nói, nhấn giọng vào *did*. Sau *did* là động từ gốc, không phải *called*."
     },
     {
       "part": "The very, by far",
@@ -95,7 +96,8 @@
         ],
         "answer": 0,
         "explain": "By far + so sánh nhất."
-      }
+      },
+      "easy": "*the very first* = đúng là người đầu tiên. *by far the best* = tốt nhất, hơn hẳn những cái còn lại."
     },
     {
       "part": "Phủ định, câu hỏi",
@@ -128,7 +130,8 @@
         ],
         "answer": 0,
         "explain": "No + danh từ + whatsoever."
-      }
+      },
+      "easy": "*at all* và *whatsoever* làm câu phủ định mạnh hơn: *I have no idea whatsoever* = hoàn toàn không biết. *What on earth…?* thể hiện ngạc nhiên hoặc bực mình."
     }
   ],
   "mistakes": [
@@ -321,5 +324,32 @@
       ],
       "explain": "Did + V: nhấn mạnh."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nhấn khẳng định: **do / does / did + V gốc**: *I do like it.*",
+      "**the very + danh từ**, **by far + so sánh nhất**, **not… at all / whatsoever**, **What on earth…?**"
+    ],
+    "faq": [
+      {
+        "q": "I did called you sai ở đâu?",
+        "a": "Sau *did* là động từ gốc: *I did call you.*"
+      },
+      {
+        "q": "no idea whatever có đúng không?",
+        "a": "Người ta nói *no idea whatsoever* hoặc *no idea at all*."
+      },
+      {
+        "q": "Còn cách nhấn mạnh nào khác?",
+        "a": "Câu chẻ: *It was Lan who called*, *What I need is a holiday.* Cách này nhấn vào một phần của câu."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Emphasis: cleft sentences, inversion and auxiliaries",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

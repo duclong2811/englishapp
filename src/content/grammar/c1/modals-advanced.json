@@ -62,7 +62,8 @@
         ],
         "answer": 0,
         "explain": "May well = khá có khả năng."
-      }
+      },
+      "easy": "Thêm *well* sau *may / might / could* để nói «khá có khả năng»: *Prices may well rise again.*"
     },
     {
       "part": "Might as well",
@@ -90,7 +91,8 @@
         ],
         "answer": 0,
         "explain": "Might as well."
-      }
+      },
+      "easy": "*We might as well go to bed* = chẳng còn gì hay hơn để làm, thôi thì đi ngủ luôn. Sau *as well* là động từ gốc, không có *to*."
     },
     {
       "part": "Thích hơn, giá mà",
@@ -123,7 +125,8 @@
         ],
         "answer": 0,
         "explain": "Could have done with."
-      }
+      },
+      "easy": "*I'd sooner stay home* = thà ở nhà còn hơn. *I could have done with more time* = giá mà có thêm thời gian thì tốt."
     }
   ],
   "mistakes": [
@@ -320,5 +323,36 @@
       ],
       "explain": "Would sooner … than."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**may / might / could well + V** = khá có khả năng. **might as well + V** = thì cứ… luôn (không có lựa chọn nào tốt hơn).",
+      "**would sooner + V** = thà… hơn; **could have done with + danh từ** = giá mà có."
+    ],
+    "faq": [
+      {
+        "q": "We might as well to walk sai ở đâu?",
+        "a": "Bỏ *to*: *We might as well walk.*"
+      },
+      {
+        "q": "might as well và might also khác nhau thế nào?",
+        "a": "*might also* = cũng có thể (thêm một khả năng). *might as well* = thôi thì cứ làm."
+      },
+      {
+        "q": "could have done without nghĩa là gì?",
+        "a": "Ngược lại với *done with*: một thứ mình không cần, còn gây phiền: *I could have done without the traffic.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – May as well and might as well",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/may-as-well-and-might-as-well"
+      },
+      {
+        "title": "British Council LearnEnglish – Modals: probability",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/modals-probability"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

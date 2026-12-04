@@ -62,7 +62,8 @@
         ],
         "answer": 0,
         "explain": "Thừa nhận một mặt → Admittedly."
-      }
+      },
+      "easy": "*Admittedly* = tự nhận một điểm yếu của mình trước để người nghe tin hơn. *To be fair* = nói đỡ cho người khác."
     },
     {
       "part": "Chuyển ý",
@@ -90,7 +91,8 @@
         ],
         "answer": 0,
         "explain": "Ý ngược lại → That said."
-      }
+      },
+      "easy": "Vừa nói một ý, lại thêm ý ngược lại: *It's expensive. That said, it's worth it.* *Mind you* làm việc tương tự nhưng chỉ dùng khi nói chuyện."
     },
     {
       "part": "Kết luận, tình cờ",
@@ -123,7 +125,8 @@
         ],
         "answer": 0,
         "explain": "Kết luận → all in all."
-      }
+      },
+      "easy": "*All in all* để kết lại. *As it happens* = tình cờ là. *By the way* = nhân tiện, khi đổi sang chuyện phụ."
     }
   ],
   "mistakes": [
@@ -322,5 +325,36 @@
       ],
       "explain": "That said."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Thừa nhận, công bằng: **Admittedly, Granted, To be fair**. Nói ngược lại: **That said, Even so, Mind you**.",
+      "Kết luận: **All in all, On the whole**. Tình cờ là: **As it happens**."
+    ],
+    "faq": [
+      {
+        "q": "All and all có đúng không?",
+        "a": "Không. Viết *All in all*."
+      },
+      {
+        "q": "That saying có đúng không?",
+        "a": "Không. Viết *That said* hoặc *Having said that*."
+      },
+      {
+        "q": "Có dùng Mind you trong bài luận không?",
+        "a": "Không nên. *Mind you* là văn nói. Trong bài viết, dùng *That said* hoặc *Nevertheless*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Discourse markers",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/discourse-markers-so-right-okay"
+      },
+      {
+        "title": "Cambridge Grammar – Mind",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/mind"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

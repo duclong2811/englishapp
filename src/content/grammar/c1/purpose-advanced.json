@@ -67,7 +67,8 @@
         ],
         "answer": 0,
         "explain": "Phủ định: so as not to."
-      }
+      },
+      "easy": "*so as to* và *in order to* = «để», trang trọng hơn *to*. Phủ định: đặt *not* trước *to*: *so as not to disturb anyone.*"
     },
     {
       "part": "Vì sợ",
@@ -95,7 +96,8 @@
         ],
         "answer": 0,
         "explain": "For fear of + V-ing."
-      }
+      },
+      "easy": "*for fear of making mistakes* = vì sợ mắc lỗi (nên không làm gì đó). Sau *of* là V-ing hoặc danh từ."
     },
     {
       "part": "Phòng khi",
@@ -123,7 +125,8 @@
         ],
         "answer": 0,
         "explain": "In case + hiện tại đơn."
-      }
+      },
+      "easy": "*in case* = phòng khi, dùng thường ngày. *lest* = kẻo, rất trang trọng, chủ yếu gặp trong văn viết cũ hoặc diễn văn."
     }
   ],
   "mistakes": [
@@ -323,5 +326,36 @@
       ],
       "explain": "For fear of + V-ing."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Mục đích trang trọng: **so as to / in order to + V**; phủ định **so as not to / in order not to**.",
+      "Vì sợ: **for fear of + V-ing**, **for fear that…**; kẻo: **lest + S + (should) + V**."
+    ],
+    "faq": [
+      {
+        "q": "so as to not wake him có đúng không?",
+        "a": "Cách chuẩn là *so as not to wake him*."
+      },
+      {
+        "q": "for fear to disturb sai vì sao?",
+        "a": "*for fear of* đi với V-ing: *for fear of disturbing her*."
+      },
+      {
+        "q": "Có nên dùng lest khi nói không?",
+        "a": "Không nên, nghe rất cổ. Khi nói dùng *in case* hoặc *so that… won't*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – to-infinitives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/infinitives"
+      },
+      {
+        "title": "Cambridge Dictionary – lest",
+        "url": "https://dictionary.cambridge.org/dictionary/english/lest"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
