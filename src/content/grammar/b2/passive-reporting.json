@@ -1,7 +1,7 @@
 {
   "id": "passive-reporting",
   "level": "B2",
-  "title": "It is said that, he is believed to",
+  "title": "It is said that hay he is said to: tường thuật tin tức thế nào?",
   "summary": "Đưa tin không nêu nguồn: It is said/believed that… và S + is said/believed + to V. Hay gặp trong tin tức, báo cáo.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "It is said that",
       "heading": "It + bị động + that + mệnh đề",
-      "rule": "**It is said / believed / thought / reported / expected that + mệnh đề** = người ta nói / tin / cho rằng… Không cần nêu ai nói.",
+      "rule": "Dùng **It is said/believed/reported that + câu** để kể điều người ta nói hoặc tin mà không nêu người nói: *It is said that he is kind*.",
       "formula": [
         {
           "text": "[It is] + V3 + [that] + S + V…"
@@ -72,12 +72,13 @@
         ],
         "answer": 0,
         "explain": "Mẫu: It is said that + mệnh đề."
-      }
+      },
+      "easy": "Bạn nghe nhiều người nói cô ấy giỏi nhưng không nêu ai: *It is said that she is good at math*. Đây là lời được truyền lại, không phải lời bạn chắc chắn xác nhận."
     },
     {
       "part": "Is said to",
       "heading": "Chủ ngữ + is said + to V",
-      "rule": "Đưa chủ ngữ thật lên đầu: **S + is said / believed / thought + to V**. Việc ở **quá khứ** → **to have + V3**.",
+      "rule": "Đưa người/vật được nói đến lên đầu: **She is said to + động từ gốc**; nếu việc ấy xảy ra trước lời tường thuật, dùng **to have +** {{v3|dạng thứ ba}}.",
       "formula": [
         {
           "text": "S + [is said to] + V"
@@ -113,7 +114,8 @@
         ],
         "answer": 0,
         "explain": "Việc đã xảy ra (last week) → to have + V3."
-      }
+      },
+      "easy": "*It is said that she is kind* có thể nói ngắn *She is said to be kind*. Nếu tin nói về chuyện cô ấy đã làm, dùng *is said to have done*."
     },
     {
       "part": "So sánh",
@@ -157,7 +159,8 @@
         ],
         "answer": 0,
         "explain": "S + is said + to V."
-      }
+      },
+      "easy": "Hai câu *It is thought that the shop closed* và *The shop is thought to have closed* cùng kể một điều người ta nghĩ; câu thứ hai đưa “cửa hàng” lên đầu."
     }
   ],
   "mistakes": [
@@ -357,5 +360,36 @@
       ],
       "explain": "Việc quá khứ → to have + V3."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**It is said that + câu** kể điều người ta nói: *It is said that she is kind*.",
+      "Đưa người được nhắc lên đầu: *She is said to be kind*. Việc đã xảy ra trước thì dùng *to have + V3*: *She is said to have left*."
+    ],
+    "faq": [
+      {
+        "q": "It is said that có nghĩa là tôi tin điều đó không?",
+        "a": "Không nhất thiết. Cụm này chỉ cho biết có người nói như vậy; bạn chưa tự xác nhận."
+      },
+      {
+        "q": "It is said that và She is said to khác nhau gì?",
+        "a": "Cả hai có thể kể cùng một ý. Cách thứ hai đưa người được nói đến lên đầu và thường ngắn hơn."
+      },
+      {
+        "q": "Khi nào dùng to have left?",
+        "a": "Khi việc rời đi xảy ra trước thời điểm người ta đang nói về nó: *She is said to have left*."
+      },
+      {
+        "q": "Có phải thêm by people không?",
+        "a": "Thường không. Dạng này hữu ích chính vì không cần nói cụ thể ai đưa tin."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council — Advanced passives review",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/advanced-passives-review?page=2"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

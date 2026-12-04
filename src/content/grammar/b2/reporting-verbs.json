@@ -1,7 +1,7 @@
 {
   "id": "reporting-verbs",
   "level": "B2",
-  "title": "Suggest, warn, admit, deny: động từ tường thuật",
+  "title": "Suggest, warn, admit, promise: sau từ tường thuật dùng dạng nào?",
   "summary": "Kể lại lời nói bằng động từ thay cho say: suggest + V-ing, warn sb not to, admit/deny + V-ing, offer/refuse to V.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "+ to V",
       "heading": "Offer, refuse, promise, agree + to V",
-      "rule": "Các động từ này đi với **to V**: offer, refuse, promise, agree, threaten, decide.",
+      "rule": "Sau **offer, refuse, promise, agree**, việc được kể thường dùng {{to-v|to + động từ gốc}}: *She promised to call*.",
       "body": [],
       "examples": [
         {
@@ -67,12 +67,13 @@
         ],
         "answer": 0,
         "explain": "Agree + to V."
-      }
+      },
+      "easy": "Bạn hứa sẽ gọi: *I promised to call*. Sau *promised*, đặt *to* trước việc gọi."
     },
     {
       "part": "+ sb + to V",
       "heading": "Warn, advise, remind, urge + sb + to V",
-      "rule": "Các động từ này cần **tân ngữ chỉ người** rồi **to V**. Phủ định: **sb + not to V**.",
+      "rule": "Sau **warn, advise, remind**, nói **ai** nhận lời nhắc rồi mới đến **to + động từ**: *She warned me to wait*.",
       "formula": [
         {
           "text": "warn / advise / remind + [sb] + (not) to V"
@@ -105,12 +106,13 @@
         ],
         "answer": 0,
         "explain": "Remind + sb + to V."
-      }
+      },
+      "easy": "Mẹ nhắc bạn mang áo: *Mom reminded me to bring a coat*. Chữ *me* cho biết ai được nhắc."
     },
     {
       "part": "+ V-ing",
       "heading": "Suggest, admit, deny, recommend + V-ing",
-      "rule": "Các động từ này đi với **V-ing**: suggest, admit, deny, recommend, regret. **Không** dùng *suggest sb to V*.",
+      "rule": "Sau **suggest, admit, deny, recommend**, việc được kể có thể dùng {{v-ing|dạng -ing}}: *I suggested taking a bus*; không nói *suggested me to take*.",
       "body": [
         "Muốn nêu người: *suggest that we leave* / *suggest that he (should) see a doctor*."
       ],
@@ -140,7 +142,8 @@
         ],
         "answer": 0,
         "explain": "Suggest + V-ing."
-      }
+      },
+      "easy": "Bạn gợi ý đi xe buýt: *I suggested taking a bus*. Sau *suggested*, việc “đi” thành *taking*."
     }
   ],
   "mistakes": [
@@ -334,5 +337,40 @@
       ],
       "explain": "Admit + V-ing."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Promise + to**: *I promised to call*. **Warn + người + to**: *She warned me to wait*.",
+      "**Suggest + -ing**: *I suggested taking a bus*. Tránh *suggested me to take a bus*."
+    ],
+    "faq": [
+      {
+        "q": "Suggest me to go có đúng không?",
+        "a": "Không trong mẫu này. Nói *I suggested going* hoặc *I suggested that we go*."
+      },
+      {
+        "q": "Warn to wait có thiếu gì không?",
+        "a": "Nếu nói ai được cảnh báo, đặt người đó trước *to*: *She warned me to wait*."
+      },
+      {
+        "q": "Promise calling có đúng không?",
+        "a": "Không với mẫu trong bài. Nói *I promised to call*."
+      },
+      {
+        "q": "Deny có cần thêm not không?",
+        "a": "*Deny* đã có nghĩa “phủ nhận”. Nói *She denied breaking the cup* là cô ấy phủ nhận việc làm vỡ cốc."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council — Reported speech: reporting verbs",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-reporting-verbs"
+      },
+      {
+        "title": "British Council — Patterns with reporting verbs",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/patterns-reporting-verbs"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
