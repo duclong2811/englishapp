@@ -73,12 +73,13 @@
         ],
         "answer": 0,
         "explain": "Will be + V-ing."
-      }
+      },
+      "easy": "Ghép *will be* với việc có đuôi *-ing*, giống nhau cho mọi người: *She will be working*, *They will be working*."
     },
     {
       "part": "Cách dùng",
       "heading": "Đang diễn ra tại một thời điểm tương lai",
-      "rule": "Việc **sẽ đang diễn ra** tại **một thời điểm cụ thể** trong tương lai → **will be + V-ing**.",
+      "rule": "Việc **sẽ đang diễn ra** tại **một thời điểm cụ thể** trong tương lai → **will be + {{v-ing}}**.",
       "signals": [
         "this time tomorrow",
         "at 8 p.m. tonight",
@@ -113,6 +114,24 @@
         ],
         "answer": 0,
         "explain": "Đang ngủ đúng lúc 3 giờ → will be sleeping."
+      },
+      "easy": "Hãy tưởng tượng chụp một bức ảnh lúc 7 giờ tối mai: cả nhà đang ăn cơm. *Don't call at seven. We'll be eating dinner.*",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Bữa tối kéo dài một lúc ở tương lai; đúng 7 giờ là lúc việc ăn đang diễn ra.",
+        "events": [
+          {
+            "kind": "span",
+            "from": 0.35,
+            "to": 0.75,
+            "label": "đang ăn tối"
+          },
+          {
+            "kind": "point",
+            "from": 0.55,
+            "label": "7 giờ tối mai"
+          }
+        ]
       }
     },
     {
@@ -142,7 +161,8 @@
         ],
         "answer": 0,
         "explain": "Hỏi kế hoạch lịch sự trước khi nhờ → Will you be going."
-      }
+      },
+      "easy": "Muốn mượn xe nhưng ngại hỏi thẳng? Hỏi nhẹ nhàng về kế hoạch trước: *Will you be using the car tonight?*"
     }
   ],
   "mistakes": [
@@ -353,5 +373,36 @@
       ],
       "explain": "Hỏi kế hoạch lịch sự → Will you be + V-ing."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Việc **sẽ đang diễn ra** vào một lúc trong tương lai: **will be + V-ing**: *At 10 a.m. tomorrow, I'll be having an interview.*",
+      "Hỏi kế hoạch lịch sự, không gây áp lực: *Will you be using the car tonight?*"
+    ],
+    "faq": [
+      {
+        "q": "This time tomorrow I will lie on the beach có đúng không?",
+        "a": "Nên nói *I'll be lying on the beach*, vì vào lúc ấy việc nằm đang diễn ra."
+      },
+      {
+        "q": "Will you come và Will you be coming khác nhau thế nào?",
+        "a": "*Will you come?* nghe như lời mời hoặc đề nghị. *Will you be coming?* chỉ hỏi kế hoạch, nhẹ nhàng hơn."
+      },
+      {
+        "q": "Sau when có dùng will không?",
+        "a": "Không. Nói *When you arrive, I'll be waiting.* Phần sau *when* dùng hiện tại đơn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Future forms",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-forms-will-be-going-present-continuous"
+      },
+      {
+        "title": "British Council LearnEnglish – Continuous aspect",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/continuous-aspect"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

@@ -78,12 +78,13 @@
         ],
         "answer": 0,
         "explain": "She → has been + V-ing."
-      }
+      },
+      "easy": "Ghép ba miếng: *have* (hoặc *has* khi nói về một bạn khác) + *been* + việc có đuôi *-ing*: *I have been waiting* (mình đợi nãy giờ)."
     },
     {
       "part": "Cách dùng",
       "heading": "Kéo dài đến bây giờ, nhấn mạnh quá trình",
-      "rule": "Việc bắt đầu trong quá khứ, **vẫn đang tiếp diễn** (hoặc vừa dừng), muốn nhấn mạnh **kéo dài bao lâu** → **have been + V-ing**.",
+      "rule": "Việc bắt đầu trong quá khứ, **vẫn đang tiếp diễn** (hoặc vừa dừng), muốn nhấn mạnh **kéo dài bao lâu** → **have been + {{v-ing}}**.",
       "signals": [
         "for",
         "since",
@@ -119,6 +120,19 @@
         ],
         "answer": 0,
         "explain": "Kéo dài đến nay + for → have been waiting."
+      },
+      "easy": "Bạn đứng chờ ở cổng trường từ 4 giờ, giờ đã 4 giờ 20 mà vẫn đang chờ: *I've been waiting for twenty minutes.* Câu này nhấn vào cả quãng chờ.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Việc chờ bắt đầu từ trước và kéo dài đến tận bây giờ, có thể còn tiếp.",
+        "events": [
+          {
+            "kind": "span",
+            "from": -0.6,
+            "to": 0,
+            "label": "đợi 20 phút đến giờ"
+          }
+        ]
       }
     },
     {
@@ -146,7 +160,8 @@
         ],
         "answer": 0,
         "explain": "Dấu vết bây giờ (thở hổn hển) → have been running."
-      }
+      },
+      "easy": "Thấy sân ướt, bạn đoán vừa có mưa một lúc: *It has been raining.* Thấy mắt bạn đỏ, hỏi *Have you been crying?*"
     },
     {
       "part": "So sánh",
@@ -197,7 +212,8 @@
         ],
         "answer": 0,
         "explain": "Có số lượng (three emails) → has written."
-      }
+      },
+      "easy": "Đang sơn dở bếp: *I've been painting the kitchen.* Đếm được đã sơn xong hai phòng: *I've painted two rooms.* Có con số thì dùng dạng không *-ing*."
     }
   ],
   "mistakes": [
@@ -402,5 +418,40 @@
       ],
       "explain": "For + kéo dài → has been working (hoặc has worked)."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Việc bắt đầu từ trước, kéo dài **đến bây giờ**, nhấn vào quãng thời gian: **have/has been + V-ing**: *I've been waiting for twenty minutes.*",
+      "Nói **kết quả, số lượng** thì dùng **have + V3**: *I've read three books.* Động từ chỉ trạng thái như *know* không dùng *-ing*: *I've known him for years.*"
+    ],
+    "faq": [
+      {
+        "q": "I am waiting here for an hour có đúng không?",
+        "a": "Không. Nói quãng thời gian kéo dài đến bây giờ thì dùng *I've been waiting here for an hour.*"
+      },
+      {
+        "q": "Vì sao không nói I've been knowing him?",
+        "a": "*Know* là {{trang-thai}}, không dùng với *-ing*. Nói *I've known him for years.*"
+      },
+      {
+        "q": "How long have you been learning English hỏi gì?",
+        "a": "Hỏi bạn học tiếng Anh **được bao lâu rồi** (và vẫn đang học). Đáp: *For two years* hoặc *Since 2024*."
+      },
+      {
+        "q": "I've been reading five books có đúng không?",
+        "a": "Không, vì có con số (kết quả). Nói *I've read five books this year.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Present perfect",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect"
+      },
+      {
+        "title": "British Council LearnEnglish – Continuous aspect",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/continuous-aspect"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

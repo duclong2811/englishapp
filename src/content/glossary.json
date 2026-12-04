@@ -50,6 +50,8 @@
     "dai-tu-so-huu": { "term": "đại từ sở hữu", "short": "Từ thay cho cả cụm chỉ đồ vật thuộc về ai. *This is my bag* (Đây là cặp tôi) có thể nói ngắn là *This is mine* (Đây là của tôi)." },
     "hien-tai-tiep-dien": { "term": "hiện tại tiếp diễn", "short": "Cách nói một việc đang diễn ra, dùng *am*, *is* hoặc *are* trước từ có đuôi *-ing*. Ví dụ *I’m reading* là «Mình đang đọc sách»." },
     "trang-tu-tan-suat": { "term": "trạng từ tần suất", "short": "Từ cho biết một việc xảy ra thường xuyên đến đâu. Ví dụ *I often walk* là «Mình thường đi bộ»." },
-    "menh-lenh": { "term": "câu mệnh lệnh", "short": "Câu dùng để chỉ dẫn hoặc bảo ai làm gì. Ví dụ *Open your book* là «Mở sách ra»." }
+    "menh-lenh": { "term": "câu mệnh lệnh", "short": "Câu dùng để chỉ dẫn hoặc bảo ai làm gì. Ví dụ *Open your book* là «Mở sách ra»." },
+    "qua-khu-hoan-thanh": {"term": "quá khứ hoàn thành", "short": "Dạng *had* + dạng thứ ba của động từ, nói việc đã xảy ra **trước** một việc khác trong quá khứ. Ví dụ *The train had left when I arrived* là «Tàu đã đi trước khi mình tới»."},
+    "trang-thai": {"term": "động từ chỉ trạng thái", "short": "Động từ nói điều đang có hoặc đang đúng, không phải một hành động: *be*, *have* (có), *know*, *like*, *live*. Ví dụ *I know him*."}
   }
 }

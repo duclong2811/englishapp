@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "Had + V3",
-      "rule": "Quá khứ hoàn thành = **had + V3**, giống nhau cho **mọi chủ ngữ**. Phủ định: **hadn't + V3**.",
+      "rule": "{{qua-khu-hoan-thanh|Quá khứ hoàn thành}} = **had + {{v3}}**, giống nhau cho **mọi chủ ngữ**. Phủ định: **hadn't + V3**.",
       "formula": [
         {
           "text": "S + [had] + V3"
@@ -80,7 +80,8 @@
         ],
         "answer": 0,
         "explain": "Quá khứ hoàn thành: had + V3."
-      }
+      },
+      "easy": "Chỉ cần nhớ một chữ *had* cho tất cả mọi người: *I had finished*, *she had finished*, *they had finished*. Sau *had* là dạng thứ ba của động từ."
     },
     {
       "part": "Cách dùng",
@@ -122,6 +123,23 @@
         ],
         "answer": 0,
         "explain": "Ăn bánh xảy ra trước lúc mở tủ lạnh → had eaten."
+      },
+      "easy": "Bạn chạy ra ga thì tàu vừa chạy mất. Việc tàu chạy xảy ra **trước**, nên nói *the train had left*; việc bạn tới xảy ra **sau**: *When I arrived*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Tàu chạy trước (had left), bạn tới ga sau (arrived). Cả hai đều đã qua trước bây giờ.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.75,
+            "label": "tàu đã chạy: had left"
+          },
+          {
+            "kind": "point",
+            "from": -0.35,
+            "label": "mình tới ga: arrived"
+          }
+        ]
       }
     },
     {
@@ -169,7 +187,8 @@
         ],
         "answer": 0,
         "explain": "Chưa từng gặp trước thời điểm đó → had never seen."
-      }
+      },
+      "easy": "Cảnh sát đến mà tên trộm **vẫn còn đó rồi mới chạy**: *ran away*. Cảnh sát đến mà tên trộm **đã chạy mất từ trước**: *had escaped*."
     },
     {
       "part": "Lưu ý",
@@ -196,7 +215,8 @@
         ],
         "answer": 0,
         "explain": "Không dùng have + V3 khi kể quá khứ trước một mốc quá khứ."
-      }
+      },
+      "easy": "Chữ *after* đã cho biết việc nào trước, nên *After she finished work, she went to the gym* vẫn đúng. Dùng *had finished* khi muốn nhấn «làm xong hẳn rồi mới đi»."
     }
   ],
   "mistakes": [
@@ -401,5 +421,36 @@
       ],
       "explain": "Quên trước lúc nhận ra → had forgotten."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Kể hai việc đã qua, việc nào xảy ra **trước** thì dùng **had + V3**, việc **sau** dùng quá khứ đơn: *When I arrived, the train had left.*",
+      "*had* giống nhau với mọi người. Với *before/after* đã rõ thứ tự, quá khứ đơn cũng đúng."
+    ],
+    "faq": [
+      {
+        "q": "When I arrived, she left và she had left khác nhau thế nào?",
+        "a": "*She left*: mình tới rồi cô ấy mới đi (hai người gặp nhau). *She had left*: cô ấy đi trước khi mình tới (không gặp)."
+      },
+      {
+        "q": "Có nói I had seen him yesterday không?",
+        "a": "Thường thì không. Chỉ kể một việc hôm qua thì dùng quá khứ đơn: *I saw him yesterday.* Chỉ dùng *had* khi có một việc khác xảy ra sau."
+      },
+      {
+        "q": "I'd left và I'd leave khác nhau thế nào?",
+        "a": "Nhìn từ phía sau: *I'd left* (dạng thứ ba) là *I had left*; *I'd leave* (dạng gốc) là *I would leave*."
+      },
+      {
+        "q": "Phải dùng had mỗi khi kể chuyện quá khứ à?",
+        "a": "Không. Kể chuyện chủ yếu bằng quá khứ đơn. Chỉ dùng *had* khi cần lùi về một việc xảy ra trước mốc đang kể."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Past perfect",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

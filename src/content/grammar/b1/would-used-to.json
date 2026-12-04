@@ -69,12 +69,30 @@
         ],
         "answer": 0,
         "explain": "Có (sở hữu) là trạng thái → used to have."
+      },
+      "easy": "Kể chuyện hồi nhỏ: «Chủ nhật nào bà cũng nấu phở». Việc lặp lại → *my grandmother would cook pho*. Nhưng «hồi đó mình sống ở Huế» là trạng thái → chỉ *I used to live in Hue*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Would kể việc lặp lại nhiều lần ngày trước; bây giờ không còn như thế.",
+        "events": [
+          {
+            "kind": "repeat",
+            "from": -0.9,
+            "to": -0.3,
+            "label": "ngày trước: would cook"
+          },
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "bây giờ: không còn"
+          }
+        ]
       }
     },
     {
       "part": "Be used to",
       "heading": "Be used to + V-ing: đã quen với",
-      "rule": "**be used to + danh từ / V-ing** = **đã quen** với việc gì. Khác hẳn **used to + V** (ngày trước hay).",
+      "rule": "**be used to + {{danh-tu}} / {{v-ing}}** = **đã quen** với việc gì. Khác hẳn **used to + V** (ngày trước hay).",
       "formula": [
         {
           "text": "S + [am / is / are] + [used to] + V-ing / danh từ"
@@ -111,7 +129,8 @@
         ],
         "answer": 0,
         "explain": "Be used to + V-ing."
-      }
+      },
+      "easy": "Có *am/is/are* đứng trước là «đã quen»: *I'm used to getting up early* (mình quen dậy sớm rồi, không thấy khó). Không có *be* là «ngày trước hay làm»: *I used to get up early*."
     },
     {
       "part": "Get used to",
@@ -138,7 +157,8 @@
         ],
         "answer": 0,
         "explain": "Get used to + V-ing."
-      }
+      },
+      "easy": "Mới chuyển nhà, trời lạnh quá chưa quen. Bạn bè động viên: *You'll get used to the weather* (rồi bạn sẽ quen dần)."
     }
   ],
   "mistakes": [
@@ -335,5 +355,36 @@
       ],
       "explain": "Hành động lặp lại ngày trước → would / used to."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Kể thói quen ngày trước: **used to + V** (hành động và trạng thái) hoặc **would + V** (chỉ hành động lặp lại): *We would play football after school.*",
+      "**be used to + V-ing** = đã quen; **get used to + V-ing** = dần quen: *I'm used to getting up early.*"
+    ],
+    "faq": [
+      {
+        "q": "I would live in Hanoi when I was young có đúng không?",
+        "a": "Không. *Live* là {{trang-thai}}, chỉ dùng *I used to live in Hanoi.* *Would* chỉ dùng cho hành động lặp lại."
+      },
+      {
+        "q": "I'm used to get up early sai ở đâu?",
+        "a": "Sau *be used to* phải là *-ing* hoặc danh từ: *I'm used to getting up early.*"
+      },
+      {
+        "q": "Used to và be used to khác nhau thế nào?",
+        "a": "*I used to swim* = ngày trước mình hay bơi (giờ thôi). *I'm used to swimming* = mình đã quen bơi rồi."
+      },
+      {
+        "q": "Get used to dùng khi nào?",
+        "a": "Khi đang **dần quen** với điều mới: *It took me months to get used to working at night.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Past habits: used to, would and the past simple",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/past-habits-used-to-would-past-simple"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
