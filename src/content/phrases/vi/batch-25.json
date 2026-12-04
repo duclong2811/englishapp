@@ -1,0 +1,781 @@
+{
+  "batch": 25,
+  "phrases": [
+    {
+      "id": "phim-nay-co-hay-khong",
+      "vi": "Phim này có hay không?",
+      "en": "Is this film any good?",
+      "alts": [
+        {
+          "en": "Is it worth watching?",
+          "note": "có đáng xem không"
+        }
+      ],
+      "note": "Hỏi ý kiến trước khi xem. Người Mỹ: *movie*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "opinions"
+    },
+    {
+      "id": "phim-hay-lam-ban-nen-xem",
+      "vi": "Phim hay lắm, bạn nên xem",
+      "en": "It's a great film. You should watch it.",
+      "alts": [
+        {
+          "en": "I highly recommend it.",
+          "note": "rất nên xem"
+        }
+      ],
+      "note": "Giới thiệu phim cho bạn bè.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "opinions",
+      "lesson": "should"
+    },
+    {
+      "id": "dung-tiet-lo-noi-dung-phim",
+      "vi": "Đừng tiết lộ nội dung phim",
+      "en": "No spoilers, please!",
+      "alts": [
+        {
+          "en": "Don't tell me how it ends!",
+          "note": "đừng kể kết phim"
+        }
+      ],
+      "note": "*spoiler* = tiết lộ nội dung.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "requests"
+    },
+    {
+      "id": "phim-nay-dua-tren-chuyen-co-that",
+      "vi": "Phim này dựa trên chuyện có thật",
+      "en": "It's based on a true story.",
+      "alts": [
+        {
+          "en": "It's adapted from a novel.",
+          "note": "chuyển thể từ tiểu thuyết"
+        }
+      ],
+      "note": "*based on* = dựa trên.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions",
+      "lesson": "passive-basics"
+    },
+    {
+      "id": "ket-phim-lam-toi-khoc",
+      "vi": "Kết phim làm tôi khóc",
+      "en": "The ending made me cry.",
+      "alts": [
+        {
+          "en": "I cried my eyes out.",
+          "note": "khóc hết nước mắt"
+        }
+      ],
+      "note": "*make* + người + V gốc.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings",
+      "lesson": "verb-object-infinitive"
+    },
+    {
+      "id": "phim-nay-dai-qua",
+      "vi": "Phim này dài quá",
+      "en": "It's way too long.",
+      "alts": [
+        {
+          "en": "It dragged on a bit.",
+          "note": "hơi lê thê"
+        }
+      ],
+      "note": "Chê phim lê thê. *way too* = quá nhiều.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "opinions",
+      "lesson": "too-enough"
+    },
+    {
+      "id": "mua-ve-xem-phim-truoc-nhe",
+      "vi": "Mua vé xem phim trước nhé",
+      "en": "Let's book cinema tickets in advance.",
+      "alts": [
+        {
+          "en": "I'll book the tickets online.",
+          "note": "đặt vé online"
+        }
+      ],
+      "note": "*in advance* = trước.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "requests"
+    },
+    {
+      "id": "ban-thich-the-loai-phim-gi",
+      "vi": "Bạn thích thể loại phim gì?",
+      "en": "What kind of films do you like?",
+      "alts": [
+        {
+          "en": "Are you into horror films?",
+          "note": "có thích phim kinh dị không"
+        }
+      ],
+      "note": "Thể loại: hành động *action*, hài *comedy*, kinh dị *horror*.",
+      "reply": {
+        "en": "I love comedies.",
+        "vi": "Mình thích phim hài."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "toi-dang-cay-phim-han",
+      "vi": "Tôi đang cày phim Hàn",
+      "en": "I'm binge-watching a Korean drama.",
+      "alts": [
+        {
+          "en": "I watched the whole series in two days.",
+          "note": "xem hết trong hai ngày"
+        }
+      ],
+      "note": "*binge-watch* = xem liền nhiều tập.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily",
+      "also": [
+        "Đang cày phim"
+      ]
+    },
+    {
+      "id": "phim-co-phu-de-tieng-viet-khong",
+      "vi": "Phim có phụ đề tiếng Việt không?",
+      "en": "Does it have Vietnamese subtitles?",
+      "alts": [
+        {
+          "en": "Is it dubbed?",
+          "note": "có lồng tiếng không"
+        }
+      ],
+      "note": "Lồng tiếng: *dubbed*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "ban-thich-nghe-nhac-gi",
+      "vi": "Bạn thích nghe nhạc gì?",
+      "en": "What kind of music are you into?",
+      "alts": [
+        {
+          "en": "Who's your favourite singer?",
+          "note": "ca sĩ yêu thích"
+        }
+      ],
+      "note": "*be into* = thích, mê. Câu bắt chuyện rất tự nhiên.",
+      "reply": {
+        "en": "Mostly pop and some jazz.",
+        "vi": "Chủ yếu nhạc pop và chút jazz."
+      },
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "bai-hat-nay-hay-qua",
+      "vi": "Bài hát này hay quá",
+      "en": "I love this song!",
+      "alts": [
+        {
+          "en": "This song is so catchy.",
+          "note": "bài này bắt tai quá"
+        }
+      ],
+      "note": "Hỏi tên bài: *What's this song called?*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-hat-karaoke-do-lam",
+      "vi": "Tôi hát karaoke dở lắm",
+      "en": "I'm terrible at karaoke.",
+      "alts": [
+        {
+          "en": "I can't sing to save my life.",
+          "note": "hát dở tệ"
+        }
+      ],
+      "note": "Khiêm tốn hoặc từ chối khéo khi được mời hát.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "di-hat-karaoke-khong",
+      "vi": "Đi hát karaoke không?",
+      "en": "Do you want to go to karaoke?",
+      "alts": [
+        {
+          "en": "Karaoke night?",
+          "note": "tối nay đi hát nhé"
+        }
+      ],
+      "note": "Karaoke rất phổ biến ở Việt Nam và châu Á.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "toi-di-xem-ca-nhac",
+      "vi": "Tôi đi xem ca nhạc",
+      "en": "I'm going to a concert.",
+      "alts": [
+        {
+          "en": "I've got tickets to see my favourite band.",
+          "note": "có vé xem ban nhạc yêu thích"
+        }
+      ],
+      "note": "*gig* = buổi diễn nhỏ (thân mật, kiểu Anh).",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "present-for-future"
+    },
+    {
+      "id": "toi-dang-hoc-hat",
+      "vi": "Tôi đang học hát",
+      "en": "I'm taking singing lessons.",
+      "alts": [
+        {
+          "en": "I'm learning to sing.",
+          "note": "học hát"
+        }
+      ],
+      "note": "*take lessons* = theo học.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "ban-dang-doc-sach-gi",
+      "vi": "Bạn đang đọc sách gì?",
+      "en": "What are you reading at the moment?",
+      "alts": [
+        {
+          "en": "Read any good books lately?",
+          "note": "dạo này đọc sách gì hay"
+        }
+      ],
+      "note": "Bắt chuyện về sách với bạn bè, đồng nghiệp.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "cuon-sach-nay-khong-the-bo-xuong",
+      "vi": "Cuốn sách này không thể bỏ xuống",
+      "en": "I couldn't put it down.",
+      "alts": [
+        {
+          "en": "It's a real page-turner.",
+          "note": "đọc không dừng được"
+        }
+      ],
+      "note": "Khen một cuốn sách cuốn hút đến mức đọc liền một mạch.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "toi-thich-doc-sach-giay-hon",
+      "vi": "Tôi thích đọc sách giấy hơn",
+      "en": "I prefer real books to e-books.",
+      "alts": [
+        {
+          "en": "Nothing beats a paper book.",
+          "note": "không gì bằng sách giấy"
+        }
+      ],
+      "note": "*prefer A to B* = thích A hơn B.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "ban-muon-sach-nay-doc-khong",
+      "vi": "Bạn mượn sách này đọc không?",
+      "en": "Do you want to borrow this book?",
+      "alts": [
+        {
+          "en": "I can lend it to you when I'm done.",
+          "note": "đọc xong cho mượn"
+        }
+      ],
+      "note": "Cho bạn mượn cuốn sách mình vừa đọc xong.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "toi-dang-nghe-sach-noi",
+      "vi": "Tôi đang nghe sách nói",
+      "en": "I'm listening to an audiobook.",
+      "alts": [
+        {
+          "en": "I listen to audiobooks on the bus.",
+          "note": "nghe sách nói trên xe"
+        }
+      ],
+      "note": "*audiobook* = sách nói.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-dang-choi-game",
+      "vi": "Tôi đang chơi game",
+      "en": "I'm playing a game.",
+      "alts": [
+        {
+          "en": "I'm gaming.",
+          "note": "rất thân mật"
+        }
+      ],
+      "note": "Game điện thoại: *a mobile game*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "present-continuous"
+    },
+    {
+      "id": "choi-game-voi-toi-khong",
+      "vi": "Chơi game với tôi không?",
+      "en": "Want to play a game with me?",
+      "alts": [
+        {
+          "en": "Join my team!",
+          "note": "vào đội tôi"
+        }
+      ],
+      "note": "Rủ chơi game. Chơi cùng đội: *on my team*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "toi-thua-roi",
+      "vi": "Tôi thua rồi",
+      "en": "I lost.",
+      "alts": [
+        {
+          "en": "I won!",
+          "note": "thắng rồi"
+        },
+        {
+          "en": "Rematch?",
+          "note": "đấu lại không"
+        }
+      ],
+      "note": "Thắng: *I won!* Hòa: *It's a draw.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "dung-choi-game-qua-khuya",
+      "vi": "Đừng chơi game quá khuya",
+      "en": "Don't stay up gaming too late.",
+      "alts": [
+        {
+          "en": "That's enough gaming for today.",
+          "note": "hôm nay chơi đủ rồi"
+        }
+      ],
+      "note": "Cha mẹ nhắc con đi ngủ, đừng chơi game khuya.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-thich-chup-anh",
+      "vi": "Tôi thích chụp ảnh",
+      "en": "I'm into photography.",
+      "alts": [
+        {
+          "en": "I take photos as a hobby.",
+          "note": "chụp ảnh là sở thích"
+        }
+      ],
+      "note": "*be into* + danh từ.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "toi-dang-tap-ve",
+      "vi": "Tôi đang tập vẽ",
+      "en": "I'm learning to draw.",
+      "alts": [
+        {
+          "en": "I've started painting.",
+          "note": "mới bắt đầu vẽ tranh"
+        }
+      ],
+      "note": "Vẽ tranh màu: *paint*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-thich-nau-an-vao-cuoi-tuan",
+      "vi": "Tôi thích nấu ăn vào cuối tuần",
+      "en": "I like cooking at weekends.",
+      "alts": [
+        {
+          "en": "Cooking helps me relax.",
+          "note": "nấu ăn giúp tôi thư giãn"
+        }
+      ],
+      "note": "Người Mỹ: *on weekends*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "like-ing"
+    },
+    {
+      "id": "toi-suu-tam-tem",
+      "vi": "Tôi sưu tầm tem",
+      "en": "I collect stamps.",
+      "alts": [
+        {
+          "en": "I've got quite a collection.",
+          "note": "có khá nhiều"
+        }
+      ],
+      "note": "*collect* = sưu tầm.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "toi-moi-bat-dau-choi-cau-long",
+      "vi": "Tôi mới bắt đầu chơi cầu lông",
+      "en": "I've just taken up badminton.",
+      "alts": [
+        {
+          "en": "I started playing badminton recently.",
+          "note": "gần đây chơi cầu lông"
+        }
+      ],
+      "note": "*take up* = bắt đầu một sở thích.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "greetings",
+      "lesson": "present-perfect-just-yet"
+    },
+    {
+      "id": "toi-dan-len",
+      "vi": "Tôi đan len",
+      "en": "I knit.",
+      "alts": [
+        {
+          "en": "I'm into DIY.",
+          "note": "thích tự làm đồ"
+        }
+      ],
+      "note": "Thủ công: *crafts*. Tự làm: *DIY*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "greetings"
+    },
+    {
+      "id": "cuoi-tuan-nay-di-phuot-khong",
+      "vi": "Cuối tuần này đi phượt không?",
+      "en": "Fancy a road trip this weekend?",
+      "alts": [
+        {
+          "en": "Let's get out of the city this weekend.",
+          "note": "rời thành phố cuối tuần"
+        }
+      ],
+      "note": "*road trip* = chuyến đi xa bằng xe.",
+      "register": "informal",
+      "level": "B1",
+      "topic": "requests"
+    },
+    {
+      "id": "di-ca-phe-sach-khong",
+      "vi": "Đi cà phê sách không?",
+      "en": "Shall we go to a book café?",
+      "alts": [
+        {
+          "en": "I know a quiet café where we can read.",
+          "note": "biết một quán yên tĩnh để đọc"
+        }
+      ],
+      "note": "Rủ đi quán cà phê sách để đọc và trò chuyện.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "toi-nay-di-pho-di-bo-nhe",
+      "vi": "Tối nay đi phố đi bộ nhé",
+      "en": "Let's go to the walking street tonight.",
+      "alts": [
+        {
+          "en": "Let's walk around the old quarter.",
+          "note": "dạo phố cổ"
+        }
+      ],
+      "note": "Phố đi bộ: *pedestrian street*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "co-trien-lam-gi-hay-khong",
+      "vi": "Có triển lãm gì hay không?",
+      "en": "Are there any good exhibitions on?",
+      "alts": [
+        {
+          "en": "What's on this weekend?",
+          "note": "cuối tuần có gì"
+        }
+      ],
+      "note": "*on* = đang diễn ra.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "di-xem-bong-da-o-san-khong",
+      "vi": "Đi xem bóng đá ở sân không?",
+      "en": "Do you want to watch the match at the stadium?",
+      "alts": [
+        {
+          "en": "Let's watch it at a bar.",
+          "note": "xem ở quán"
+        }
+      ],
+      "note": "Xem trực tiếp: *watch it live*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "toi-rat-hung-thu",
+      "vi": "Tôi rất hứng thú",
+      "en": "I'm really into it.",
+      "alts": [
+        {
+          "en": "I'm hooked!",
+          "note": "nghiện luôn rồi"
+        }
+      ],
+      "note": "*into* = mê, thích. Nói về sở thích mới.",
+      "register": "informal",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-chan-xem-tivi-roi",
+      "vi": "Tôi chán xem tivi rồi",
+      "en": "I'm bored of watching TV.",
+      "alts": [
+        {
+          "en": "There's nothing good on.",
+          "note": "chẳng có gì hay"
+        }
+      ],
+      "note": "*bored of/with* + V-ing.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "feelings"
+    },
+    {
+      "id": "phim-kinh-di-lam-toi-mat-ngu",
+      "vi": "Phim kinh dị làm tôi mất ngủ",
+      "en": "Horror films give me nightmares.",
+      "alts": [
+        {
+          "en": "I can't watch scary films.",
+          "note": "không xem được phim kinh dị"
+        }
+      ],
+      "note": "*give someone nightmares* = làm ai gặp ác mộng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-dang-ky-goi-netflix",
+      "vi": "Tôi đăng ký gói Netflix",
+      "en": "I've got a Netflix subscription.",
+      "alts": [
+        {
+          "en": "We share an account.",
+          "note": "dùng chung tài khoản"
+        }
+      ],
+      "note": "*subscription* = gói đăng ký trả phí.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "ve-concert-het-sach-roi",
+      "vi": "Vé concert hết sạch rồi",
+      "en": "The concert's sold out.",
+      "alts": [
+        {
+          "en": "Tickets sold out in minutes.",
+          "note": "vé hết sau vài phút"
+        }
+      ],
+      "note": "*sold out* = bán hết.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "shopping"
+    },
+    {
+      "id": "dien-vien-dong-hay-qua",
+      "vi": "Diễn viên đóng hay quá",
+      "en": "The acting was brilliant.",
+      "alts": [
+        {
+          "en": "The lead actor was amazing.",
+          "note": "nam chính diễn tuyệt"
+        }
+      ],
+      "note": "Khen diễn xuất của diễn viên sau khi xem phim.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "noi-dung-hoi-kho-hieu",
+      "vi": "Nội dung hơi khó hiểu",
+      "en": "The plot was a bit confusing.",
+      "alts": [
+        {
+          "en": "I didn't really get it.",
+          "note": "tôi không hiểu lắm"
+        }
+      ],
+      "note": "*plot* = cốt truyện.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "sach-hay-hon-phim",
+      "vi": "Sách hay hơn phim",
+      "en": "The book was better than the film.",
+      "alts": [
+        {
+          "en": "They changed too much from the book.",
+          "note": "đổi quá nhiều so với sách"
+        }
+      ],
+      "note": "Ý kiến kinh điển khi phim chuyển thể.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "opinions",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "cam-on-da-ru-toi-di",
+      "vi": "Cảm ơn đã rủ tôi đi",
+      "en": "Thanks for inviting me along.",
+      "alts": [
+        {
+          "en": "I had a blast!",
+          "note": "tôi đã rất vui"
+        }
+      ],
+      "note": "*along* = đi cùng. Cảm ơn bạn đã rủ mình đi chơi.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "cam-on-ve-xem-phim",
+      "vi": "Cảm ơn vé xem phim",
+      "en": "Thanks for the movie tickets.",
+      "alts": [
+        {
+          "en": "What a lovely surprise!",
+          "note": "bất ngờ dễ thương quá"
+        }
+      ],
+      "note": "Cảm ơn món quà là vé xem phim, ca nhạc.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "gui-link-bai-hat-cho-toi",
+      "vi": "Gửi link bài hát cho tôi",
+      "en": "Send me the link to that song.",
+      "alts": [
+        {
+          "en": "Add me to your playlist.",
+          "note": "thêm vào playlist"
+        }
+      ],
+      "note": "Chia sẻ nhạc qua tin nhắn.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "ban-co-xem-livestream-toi-qua-khong",
+      "vi": "Bạn có xem livestream tối qua không?",
+      "en": "Did you watch the livestream last night?",
+      "alts": [
+        {
+          "en": "Did you catch it live?",
+          "note": "có xem trực tiếp không"
+        }
+      ],
+      "note": "Hỏi về buổi phát trực tiếp.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone",
+      "lesson": "past-simple-questions"
+    },
+    {
+      "id": "toi-nay-cong-ty-di-team-building",
+      "vi": "Tối nay công ty đi team building",
+      "en": "We've got a team-building event tonight.",
+      "alts": [
+        {
+          "en": "There's a work party on Friday.",
+          "note": "thứ Sáu có tiệc công ty"
+        }
+      ],
+      "note": "*team building* = hoạt động gắn kết nhóm.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "tiec-cuoi-nam-cua-cong-ty",
+      "vi": "Tiệc cuối năm của công ty",
+      "en": "The company year-end party.",
+      "alts": [
+        {
+          "en": "Are you going to the year-end party?",
+          "note": "có đi tiệc cuối năm không"
+        }
+      ],
+      "note": "Ở Anh, Mỹ hay gọi *the Christmas party*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    }
+  ]
+}
