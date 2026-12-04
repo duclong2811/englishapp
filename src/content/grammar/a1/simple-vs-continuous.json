@@ -1,8 +1,8 @@
 {
   "id": "simple-vs-continuous",
   "level": "A1",
-  "title": "Hiện tại đơn hay hiện tại tiếp diễn?",
-  "summary": "Phân biệt việc thường làm (I work) với việc đang làm lúc này (I am working), việc lâu dài với việc tạm thời.",
+  "title": "Hiện tại đơn hay hiện tại tiếp diễn: chọn thế nào?",
+  "summary": "Chọn hiện tại đơn cho việc thường làm, hiện tại tiếp diễn cho việc đang xảy ra hoặc chỉ tạm thời.",
   "dialogue": [
     {
       "who": "A",
@@ -39,7 +39,7 @@
     {
       "part": "So sánh",
       "heading": "Thường làm hay đang làm?",
-      "rule": "**Hiện tại đơn**: thói quen, sự thật, việc lâu dài. **Hiện tại tiếp diễn**: việc **đang** diễn ra lúc nói, hoặc tạm thời.",
+      "rule": "{{hien-tai-don|Hiện tại đơn}} nói thói quen hoặc điều thường đúng; {{hien-tai-tiep-dien|hiện tại tiếp diễn}} nói việc đang diễn ra lúc này.",
       "body": [],
       "table": {
         "head": [
@@ -81,6 +81,25 @@
         ],
         "answer": 0,
         "explain": "Usually → thói quen → hiện tại đơn."
+      },
+      "easy": "Sáng nào bạn cũng uống sữa: *I drink milk every morning*. Nếu ngay lúc này bạn đang uống: *I am drinking milk now*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Uống sữa mỗi sáng lặp lại nhiều lần; uống sữa ngay lúc nói là một việc đang diễn ra quanh bây giờ.",
+        "events": [
+          {
+            "kind": "repeat",
+            "from": -0.85,
+            "to": 0.8,
+            "label": "I drink milk every morning"
+          },
+          {
+            "kind": "span",
+            "from": -0.2,
+            "to": 0.25,
+            "label": "I am drinking milk now"
+          }
+        ]
       }
     },
     {
@@ -108,14 +127,15 @@
         ],
         "answer": 1,
         "explain": "Tạm thời (this month) → tiếp diễn."
-      }
+      },
+      "easy": "Nhà anh ấy ở Đà Nẵng lâu dài: *He lives in Da Nang*. Tuần này anh ấy ở khách sạn thôi: *He is staying in a hotel this week*."
     },
     {
       "part": "Dấu hiệu",
       "heading": "Nhìn dấu hiệu để chọn",
-      "rule": "*every day, usually, often, always, never* → hiện tại đơn. *now, at the moment, Look!, Listen!, today, this week* → tiếp diễn.",
+      "rule": "*Every day, usually* thường báo thói quen; *now, Look!, this week* thường báo việc đang diễn ra hoặc tạm thời, nhưng hãy xét **ý nghĩa của động từ** trước khi chọn.",
       "body": [
-        "Nhớ thêm: *like, love, want, know, need, understand* gần như luôn dùng hiện tại đơn, kể cả khi có *now*."
+        "Các từ báo thời gian là gợi ý, không phải công thức cố định. *Today* và *this week* cũng dùng với hiện tại đơn khi nói một điều thường đúng hoặc một trạng thái."
       ],
       "table": {
         "head": [
@@ -166,7 +186,8 @@
         ],
         "answer": 1,
         "explain": "Look! → tiếp diễn."
-      }
+      },
+      "easy": "Thấy *now*, bạn nghĩ đến việc đang làm: *I am eating now*. Nhưng muốn giúp đỡ ngay thì vẫn nói *I need help now*."
     }
   ],
   "mistakes": [
@@ -371,5 +392,40 @@
       ],
       "explain": "Đang diễn ra → tiếp diễn."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Việc làm đều đặn dùng hiện tại đơn: *I walk to school every day*. Việc đang xảy ra dùng hiện tại tiếp diễn: *I am walking now*.",
+      "Việc lâu dài thường dùng hiện tại đơn: *He lives here*. Việc chỉ tạm thời thường dùng tiếp diễn: *He is staying here this week*."
+    ],
+    "faq": [
+      {
+        "q": "Có now thì luôn dùng hiện tại tiếp diễn không?",
+        "a": "Không. Với *need* và *know*, thường dùng hiện tại đơn: *I need help now*."
+      },
+      {
+        "q": "Today có bắt buộc dùng tiếp diễn không?",
+        "a": "Không. Hãy xem ý nghĩa: *I am working today* nói việc đang diễn ra trong hôm nay; *Today is Monday* vẫn dùng *is*."
+      },
+      {
+        "q": "What do you do? và What are you doing? khác nhau thế nào?",
+        "a": "Câu đầu thường hỏi nghề hoặc việc thường làm. Câu sau hỏi bạn đang làm gì lúc này."
+      },
+      {
+        "q": "Tháng này tôi làm ca đêm thì dùng thì nào?",
+        "a": "Nếu chỉ làm tạm tháng này, nói *I am working at night this month*. Nếu đó là lịch thường xuyên, dùng *I work at night*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish — Present simple",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple"
+      },
+      {
+        "title": "British Council LearnEnglish — Present continuous",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-continuous"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
