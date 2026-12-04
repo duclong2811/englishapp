@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "Be + V3",
-      "rule": "Bị động = **be + V3**. Hiện tại: **am / is / are + V3**. Quá khứ: **was / were + V3**.",
+      "rule": "{{bi-dong|Bị động}} = **be + {{v3}}**. Hiện tại: **am / is / are + V3**. Quá khứ: **was / were + V3**.",
       "formula": [
         {
           "text": "Chủ động: S + V + [tân ngữ]"
@@ -97,7 +97,8 @@
         ],
         "answer": 0,
         "explain": "Bị động hiện tại: is + V3 (grown)."
-      }
+      },
+      "easy": "Câu bị động nói về thứ **được làm**, không nói ai làm. *English is spoken here*: tiếng Anh **được nói** ở đây. Hai miếng: *be* (chia theo thì) và dạng thứ ba của động từ."
     },
     {
       "part": "Cách dùng",
@@ -132,7 +133,8 @@
         ],
         "answer": 0,
         "explain": "Không biết người làm → bị động: was damaged."
-      }
+      },
+      "easy": "Ai xây cây cầu? Thường không ai biết hay quan tâm. Điều quan trọng là cây cầu: *The bridge was built in 1990.* Đó là lúc nên dùng bị động."
     },
     {
       "part": "By",
@@ -159,7 +161,8 @@
         ],
         "answer": 1,
         "explain": "By someone không thêm thông tin gì → bỏ đi."
-      }
+      },
+      "easy": "Chỉ thêm *by* khi người làm là thông tin đáng nói: *This song was written by my brother.* Nếu là «ai đó», «người ta» thì bỏ hẳn, không viết *by someone*."
     },
     {
       "part": "Phủ định, câu hỏi",
@@ -187,7 +190,8 @@
         ],
         "answer": 0,
         "explain": "Tickets số nhiều, câu hỏi bị động → Are."
-      }
+      },
+      "easy": "Làm giống câu có *be* bình thường: thêm *not* sau *be* để phủ định (*wasn't sent*), đưa *be* lên đầu để hỏi (*Were these shoes made…?*). Không cần *do/did*."
     }
   ],
   "mistakes": [
@@ -379,5 +383,36 @@
       ],
       "explain": "Bị động quá khứ: was stolen."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Bị động là **be + V3**: *is made, are sold, was built, were taken*. Dùng khi việc được làm quan trọng hơn người làm.",
+      "Chỉ thêm **by + người làm** khi người đó là thông tin quan trọng."
+    ],
+    "faq": [
+      {
+        "q": "Câu nào cũng đổi sang bị động được không?",
+        "a": "Không. Chỉ câu có người hoặc vật **chịu** việc làm mới đổi được. *She arrived* không có thứ gì chịu việc *arrive*, nên không có dạng bị động."
+      },
+      {
+        "q": "My bike stole last night sai ở đâu?",
+        "a": "Cái xe không tự ăn trộm. Nó **bị** lấy, nên phải có *was*: *My bike was stolen last night.*"
+      },
+      {
+        "q": "Bị động có phải lúc nào cũng mang nghĩa xấu (bị) không?",
+        "a": "Không. Tiếng Việt hay nói «bị» hoặc «được», nhưng tiếng Anh chỉ có một dạng: *was given a prize* (được thưởng), *was hit by a car* (bị xe đâm)."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Passives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives"
+      },
+      {
+        "title": "British Council LearnEnglish – Active and passive voice",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/active-passive-voice"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

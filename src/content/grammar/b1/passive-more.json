@@ -96,12 +96,13 @@
         ],
         "answer": 0,
         "explain": "Tương lai bị động: will be + V3."
-      }
+      },
+      "easy": "Phần V3 không bao giờ đổi. Chỉ có *be* thay theo thì: *is cleaned*, *was cleaned*, *will be cleaned*, *has been cleaned*, *is being cleaned*."
     },
     {
       "part": "Động từ khuyết thiếu",
       "heading": "Can, must, should be + V3",
-      "rule": "Sau **can, could, must, should, might** dùng **be + V3** (không chia be).",
+      "rule": "Sau **can, could, must, should, might** ({{khuyet-thieu|động từ khuyết thiếu}}) dùng **be + V3** (không chia be).",
       "body": [
         "Dạng này rất hay gặp trong hướng dẫn và quy định: *Must be paid*, *Can be used*, *Should be kept*."
       ],
@@ -131,7 +132,8 @@
         ],
         "answer": 0,
         "explain": "Must + be + V3."
-      }
+      },
+      "easy": "Sau *can, must, should* luôn là *be* nguyên dạng, rồi đến V3: *must be kept*, *can be used*. Không viết *must is kept* hay *must keep* khi nói về đồ vật."
     },
     {
       "part": "Đang diễn ra, đã xong",
@@ -158,6 +160,24 @@
         ],
         "answer": 0,
         "explain": "Phòng không tự dọn → bị động: is being cleaned."
+      },
+      "easy": "Xe **đang** nằm ở tiệm, thợ đang sửa: *is being fixed*. Xe đã sửa **xong**, giờ lái được: *has been fixed*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "is being fixed: việc sửa kéo dài qua bây giờ. has been fixed: sửa xong trước bây giờ, kết quả còn đến nay.",
+        "events": [
+          {
+            "kind": "span",
+            "from": -0.3,
+            "to": 0.3,
+            "label": "đang được sửa: is being fixed"
+          },
+          {
+            "kind": "point",
+            "from": -0.6,
+            "label": "đã sửa xong: has been fixed"
+          }
+        ]
       }
     }
   ],
@@ -353,5 +373,36 @@
       ],
       "explain": "Has been + V3."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Bị động ở mọi thì vẫn là **be + V3**, chỉ đổi *be*: *will be done, has been sold, is being repaired*.",
+      "Sau *can, must, should…* dùng **be + V3**: *This must be kept cold.*"
+    ],
+    "faq": [
+      {
+        "q": "The room is cleaning now sai vì sao?",
+        "a": "Căn phòng không tự dọn. Nó đang **được** dọn, nên cần *being*: *The room is being cleaned now.*"
+      },
+      {
+        "q": "has been sold và was sold khác nhau thế nào?",
+        "a": "*was sold* đi với thời điểm đã qua (*yesterday, in 2020*). *has been sold* cho biết kết quả bây giờ: *All the tickets have been sold* (giờ hết vé)."
+      },
+      {
+        "q": "Will be deliver hay will be delivered?",
+        "a": "*will be delivered*. Sau *be* luôn là dạng thứ ba (V3), không phải dạng gốc."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Passives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives"
+      },
+      {
+        "title": "British Council LearnEnglish – Active and passive voice",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/active-passive-voice"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

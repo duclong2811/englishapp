@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "Have + vật + V3",
-      "rule": "**have + vật + V3** = nhờ hoặc thuê **người khác** làm việc đó cho mình. **have** chia theo thì.",
+      "rule": "**have + vật + {{v3}}** = nhờ hoặc thuê **người khác** làm việc đó cho mình. **have** chia theo {{thi}}.",
       "formula": [
         {
           "text": "S + [have] + vật + [V3]"
@@ -77,7 +77,8 @@
         ],
         "answer": 0,
         "explain": "Đi khám mắt (người khác kiểm tra) → had + eyes + tested."
-      }
+      },
+      "easy": "Ra tiệm cắt tóc thì thợ cắt chứ không phải mình. Nói *I had my hair cut*, không nói *I cut my hair*. Thứ tự: *have* → đồ vật → V3."
     },
     {
       "part": "Get",
@@ -105,7 +106,8 @@
         ],
         "answer": 0,
         "explain": "Get + vật + V3: cut."
-      }
+      },
+      "easy": "*get* nghe tự nhiên hơn khi nói với bạn bè: *I need to get my phone fixed.* Ý nghĩa vẫn là nhờ người khác làm."
     },
     {
       "part": "Chuyện không may",
@@ -132,7 +134,8 @@
         ],
         "answer": 0,
         "explain": "Chuyện xảy ra với mình → had + vật + V3."
-      }
+      },
+      "easy": "Không ai thuê kẻ trộm cả. *He had his wallet stolen* chỉ có nghĩa là anh ấy **bị** mất ví, một chuyện xui xảy ra với mình."
     }
   ],
   "mistakes": [
@@ -332,5 +335,36 @@
       ],
       "explain": "Have + house + painted."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nói việc mình **nhờ hoặc trả tiền** cho người khác làm: **have / get + vật + V3**: *I had my car washed.*",
+      "Cùng mẫu này còn dùng cho chuyện xui: *I had my phone stolen* (mình bị mất điện thoại)."
+    ],
+    "faq": [
+      {
+        "q": "I had repaired my car và I had my car repaired khác nhau thế nào?",
+        "a": "Vị trí của *my car* quyết định. *I had repaired my car*: chính mình sửa (trước một việc khác). *I had my car repaired*: thợ sửa giúp mình."
+      },
+      {
+        "q": "I cut my hair yesterday có sai không?",
+        "a": "Câu đúng ngữ pháp nhưng nghĩa là **tự tay** cắt tóc. Nếu ra tiệm thì nói *I had my hair cut* hoặc *I got my hair cut*."
+      },
+      {
+        "q": "Have và get có thay nhau được không?",
+        "a": "Phần lớn là được. *get* thân mật hơn và hay dùng khi nói. Trong thư hay bài viết trang trọng, *have* phổ biến hơn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Passives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives"
+      },
+      {
+        "title": "British Council LearnEnglish – Active and passive voice",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/active-passive-voice"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

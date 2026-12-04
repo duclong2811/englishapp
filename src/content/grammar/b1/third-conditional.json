@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "If + had V3, would have + V3",
-      "rule": "Loại 3: **If + had + V3, would have + V3**. Nói về **quá khứ**: điều đã không xảy ra.",
+      "rule": "Loại 3: **If + had + {{v3}}, would have + V3**. Nói về **quá khứ**: điều đã không xảy ra.",
       "formula": [
         {
           "text": "[If] + S + [had + V3], S + [would have + V3]"
@@ -78,7 +78,8 @@
         ],
         "answer": 0,
         "explain": "Loại 3: would have + V3."
-      }
+      },
+      "easy": "Nghĩ lại chuyện đã qua và tưởng tượng nó khác đi. Thật ra mình đi muộn và lỡ tàu. Tưởng tượng: *If I had left earlier, I would have caught the train.*"
     },
     {
       "part": "Cách dùng",
@@ -106,7 +107,8 @@
         ],
         "answer": 0,
         "explain": "Loại 3: if + had + V3."
-      }
+      },
+      "easy": "Chuyện đã xong, không sửa được nữa, nên câu loại 3 thường mang ý tiếc (*giá mà…*) hoặc trách nhẹ (*nếu bạn nghe mình thì…*)."
     },
     {
       "part": "So sánh",
@@ -152,6 +154,24 @@
         ],
         "answer": 0,
         "explain": "Quá khứ (yesterday) → loại 3: had known."
+      },
+      "easy": "Hỏi: mình đang nói về **bây giờ** hay **hôm qua**? Bây giờ không thật → loại 2 (*If I had time*). Hôm qua không thật → loại 3 (*If I had had time yesterday*).",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Loại 3 tưởng tượng lại một việc đã qua. Loại 2 tưởng tượng về bây giờ.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.6,
+            "label": "loại 3: If I had had time yesterday"
+          },
+          {
+            "kind": "span",
+            "from": -0.15,
+            "to": 0.15,
+            "label": "loại 2: If I had time"
+          }
+        ]
       }
     }
   ],
@@ -358,5 +378,32 @@
       ],
       "explain": "If + had known, would have told."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Tưởng tượng quá khứ khác đi: **If + had V3, would have V3**: *If I had known, I would have come.*",
+      "Thường dùng để tiếc nuối hoặc trách nhẹ chuyện đã qua."
+    ],
+    "faq": [
+      {
+        "q": "If I would have known có đúng không?",
+        "a": "Không. Vế *if* dùng *had + V3*: *If I had known, I would have come.* *would have* chỉ nằm ở vế kết quả."
+      },
+      {
+        "q": "Would of là gì?",
+        "a": "Là lỗi chính tả. *would've* đọc nghe giống *would of*, nhưng phải viết *would have* hoặc *would've*."
+      },
+      {
+        "q": "Có câu nào trộn loại 2 và loại 3 không?",
+        "a": "Có: quá khứ khác đi thì bây giờ khác: *If I had saved money, I wouldn't have this problem now.* Vế *if* là loại 3, vế sau là loại 2."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Conditionals: third and mixed",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

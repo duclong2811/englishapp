@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "If + quá khứ đơn, would + V",
-      "rule": "Loại 2: **If + quá khứ đơn, would + V**. Dù dùng quá khứ, câu nói về **hiện tại hoặc tương lai**.",
+      "rule": "Loại 2: **If + {{qua-khu-don|quá khứ đơn}}, would + V**. Dù dùng quá khứ, câu nói về **hiện tại hoặc tương lai**.",
       "formula": [
         {
           "text": "[If] + S + V2 / were, S + [would] + V"
@@ -78,7 +78,8 @@
         ],
         "answer": 0,
         "explain": "Loại 2: if + quá khứ đơn (knew)."
-      }
+      },
+      "easy": "Dạng quá khứ ở đây không nói chuyện đã qua. Nó báo hiệu «chỉ là tưởng tượng»: *If I had a car* = giá mà bây giờ mình có xe (thật ra không có)."
     },
     {
       "part": "Cách dùng",
@@ -124,7 +125,8 @@
         ],
         "answer": 0,
         "explain": "Không có thật → loại 2: were."
-      }
+      },
+      "easy": "Hỏi mình: chuyện này có thể xảy ra thật không? Có khả năng thì *if + hiện tại, will*. Chỉ là mơ, không thật thì *if + quá khứ, would*."
     },
     {
       "part": "Lời khuyên",
@@ -154,7 +156,8 @@
         ],
         "answer": 0,
         "explain": "If I were you."
-      }
+      },
+      "easy": "Muốn khuyên ai một cách nhẹ nhàng, nói *If I were you, I'd…* (Nếu mình là bạn, mình sẽ…). Ở câu này dùng *were* cho cả *I*."
     }
   ],
   "mistakes": [
@@ -363,5 +366,32 @@
       ],
       "explain": "If + had, would + V."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nói điều **không có thật** hoặc khó xảy ra ở hiện tại: **If + quá khứ đơn, would + V**: *If I had more time, I would learn French.*",
+      "Khuyên ai: *If I were you, I'd…*"
+    ],
+    "faq": [
+      {
+        "q": "If I would have money có đúng không?",
+        "a": "Không. *would* chỉ nằm ở vế kết quả. Vế có *if* dùng quá khứ đơn: *If I had money, I would buy a car.*"
+      },
+      {
+        "q": "If I was you có sai không?",
+        "a": "Khi nói chuyện, nhiều người dùng *was*. Nhưng trong bài thi và câu khuyên *If I were you*, nên dùng *were*."
+      },
+      {
+        "q": "If I win và If I won khác nhau thế nào?",
+        "a": "*If I win*: mình thấy có cơ hội thắng thật. *If I won*: mình nghĩ khó thắng, chỉ đang tưởng tượng."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Conditionals: zero, first and second",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

@@ -39,7 +39,7 @@
     {
       "part": "Hiện tại",
       "heading": "Wish + quá khứ đơn: ước điều trái với hiện tại",
-      "rule": "Ước điều **trái với thực tế bây giờ**: **wish + quá khứ đơn** (với be thường dùng **were**).",
+      "rule": "Ước điều **trái với thực tế bây giờ**: **wish + {{qua-khu-don|quá khứ đơn}}** (với be thường dùng **were**).",
       "formula": [
         {
           "text": "S + [wish] + S + V2 / were"
@@ -74,12 +74,13 @@
         ],
         "answer": 0,
         "explain": "Wish + were (trái với hiện tại)."
-      }
+      },
+      "easy": "Bây giờ mình không có thời gian, và mình ước có: *I wish I had more time.* Lùi động từ về quá khứ để cho biết điều ước không có thật."
     },
     {
       "part": "Quá khứ",
       "heading": "Wish + had V3: tiếc chuyện đã qua",
-      "rule": "Tiếc nuối **chuyện đã qua**: **wish + had + V3**.",
+      "rule": "Tiếc nuối **chuyện đã qua**: **wish + {{qua-khu-hoan-thanh|had + V3}}**.",
       "formula": [
         {
           "text": "S + [wish] + S + [had + V3]"
@@ -107,7 +108,8 @@
         ],
         "answer": 0,
         "explain": "Tiếc quá khứ → had gone."
-      }
+      },
+      "easy": "Chuyện đã xảy ra rồi, giờ thấy tiếc: *I wish I had studied harder.* Lùi thêm một bước nữa, dùng *had* + dạng thứ ba."
     },
     {
       "part": "If only",
@@ -135,7 +137,8 @@
         ],
         "answer": 0,
         "explain": "Tiếc quá khứ → hadn't eaten."
-      }
+      },
+      "easy": "*If only* nghĩa như *wish* nhưng kêu lên mạnh hơn, như «Giá mà…!»: *If only I knew her number!* Thường đứng một mình, có dấu chấm than."
     },
     {
       "part": "Lưu ý",
@@ -162,7 +165,8 @@
         ],
         "answer": 0,
         "explain": "Lời chúc, điều có thể xảy ra → hope."
-      }
+      },
+      "easy": "Còn cơ hội thì *hope*: *I hope you pass.* Không có thật hoặc quá muộn rồi thì *wish*: *I wish I had passed.*"
     }
   ],
   "mistakes": [
@@ -360,5 +364,32 @@
       ],
       "explain": "Tiếc quá khứ → had + V3."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Ước điều trái với **bây giờ**: **wish + quá khứ đơn** (*I wish I had a car*). Tiếc chuyện **đã qua**: **wish + had V3** (*I wish I had studied harder*).",
+      "Điều còn có thể xảy ra thì dùng **hope**, không dùng wish."
+    ],
+    "faq": [
+      {
+        "q": "I wish I can swim sai ở đâu?",
+        "a": "Sau *wish* phải lùi thì: *can* thành *could*. Câu đúng: *I wish I could swim.*"
+      },
+      {
+        "q": "I wish you pass the test có được không?",
+        "a": "Không. Chúc ai đó điều có thể xảy ra thì dùng *hope*: *I hope you pass the test.* Có thể nói *I wish you luck* (chúc may mắn) vì đó là mẫu cố định."
+      },
+      {
+        "q": "Muốn ai đó thôi làm gì thì nói sao?",
+        "a": "Dùng *wish + would*: *I wish you would stop talking.* Câu này hơi phàn nàn, nên cẩn thận khi nói với người lớn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Wishes: wish and if only",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/wishes-wish-if-only"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

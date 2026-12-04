@@ -69,7 +69,8 @@
         ],
         "answer": 0,
         "explain": "Đừng gọi trừ khi có việc gấp → unless."
-      }
+      },
+      "easy": "*unless* đã chứa sẵn ý «không», nên câu sau nó để khẳng định: *Unless you hurry* = *If you don't hurry*. Viết *Unless you don't* là thành hai lần «không»."
     },
     {
       "part": "As long as",
@@ -97,7 +98,8 @@
         ],
         "answer": 0,
         "explain": "Miễn là cẩn thận → as long as."
-      }
+      },
+      "easy": "*as long as* đặt ra điều kiện bắt buộc, kiểu «được, nhưng phải…»: *You can go out as long as you finish your homework.* *provided that* nghĩa giống, dùng trang trọng hơn."
     },
     {
       "part": "In case",
@@ -128,6 +130,23 @@
         ],
         "answer": 0,
         "explain": "Phòng khi máy hỏng → in case."
+      },
+      "easy": "*in case* là chuẩn bị **trước** cho điều có thể xảy ra. *Take an umbrella in case it rains*: mang ô ngay bây giờ, dù sau đó có mưa hay không.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Làm trước (mang tiền mặt) để phòng một việc có thể xảy ra sau (máy quẹt thẻ hỏng).",
+        "events": [
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "mang tiền mặt"
+          },
+          {
+            "kind": "point",
+            "from": 0.55,
+            "label": "máy thẻ có thể hỏng"
+          }
+        ]
       }
     }
   ],
@@ -328,5 +347,36 @@
       ],
       "explain": "In case + hiện tại đơn."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**unless** = if… not (trừ khi), **as long as / provided that** = miễn là, **in case** = phòng khi.",
+      "Nói về tương lai, sau các từ này vẫn dùng **hiện tại đơn**, không dùng *will*."
+    ],
+    "faq": [
+      {
+        "q": "in case và if khác nhau thế nào?",
+        "a": "*Bring water if you get thirsty*: chỉ mang khi đã khát. *Bring water in case you get thirsty*: mang sẵn từ trước, phòng khi khát."
+      },
+      {
+        "q": "Take a jacket in case it will be cold sai vì sao?",
+        "a": "Sau *in case* dùng hiện tại đơn dù nói về sau này: *in case it's cold*. *will* chỉ dùng ở vế chính."
+      },
+      {
+        "q": "Có viết Unless you don't study được không?",
+        "a": "Không. Viết *Unless you study, you'll fail* hoặc *If you don't study, you'll fail*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Conditionals: zero, first and second",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second"
+      },
+      {
+        "title": "British Council LearnEnglish – Verbs in time clauses and if clauses",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verbs-time-clauses-if-clauses"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
