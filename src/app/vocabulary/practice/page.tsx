@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { NOINDEX } from "@/lib/seo/site";
 import { Practice, type PracticeWord } from "@/components/vocab/practice";
 import { getVocabData } from "@/lib/vocab/data";
 
-export const metadata: Metadata = { title: "Luyện tập từ vựng" };
+export const metadata: Metadata = { title: "Luyện tập từ vựng", robots: NOINDEX };
 
 export default async function PracticePage() {
   const { getStudyWords } = await getVocabData();

@@ -2,10 +2,11 @@ import "server-only";
 import { z } from "zod";
 import { normalizeEmail, serverVar, validEmail } from "./auth";
 import { safeNext } from "@/lib/account/next-path";
+import { SITE_URL } from "@/lib/seo/site";
 
 export const GOOGLE_COOKIE = "__Host-vta_google";
 export const GOOGLE_COOKIE_SECONDS = 600;
-const PRODUCTION_ORIGIN = "https://english.longfx.trade";
+const PRODUCTION_ORIGIN = SITE_URL;
 const CALLBACK = "/api/auth/google/callback";
 const CERTS = "https://www.googleapis.com/oauth2/v3/certs";
 const TOKEN = "https://oauth2.googleapis.com/token";

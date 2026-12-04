@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { clip, jsonLd, SITE_URL } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { LessonText } from "@/components/grammar/lesson-text";
 import { LessonView } from "@/components/grammar/lesson-view";
 import { getGrammarLesson, getGrammarLessons, getSyllabus, neighbours } from "@/lib/grammar/lessons";
 
@@ -50,6 +51,7 @@ export default async function GrammarLessonPage({ params }: PageProps<"/lessons/
         Bài học
       </Link>
       <LessonView lesson={lesson} kicker={`Ngữ pháp ${lesson.level} · Bài ${number}`} next={next ? { id: next.id, title: next.title } : null} />
+      <LessonText lesson={lesson} />
     </>
   );
 }

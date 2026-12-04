@@ -8,7 +8,12 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/vocabulary/level/[level]">): Promise<Metadata> {
   const level = toLevel((await params).level);
-  return { title: level ? `Từ vựng ${level}` : "Từ vựng" };
+  if (!level) return { title: "Từ vựng" };
+  return {
+    title: `Danh sách từ vựng tiếng Anh ${level} theo độ thông dụng`,
+    description: `Toàn bộ từ vựng tiếng Anh cấp độ ${level} xếp theo độ thông dụng, có phiên âm và nghĩa tiếng Việt, mở từng từ để xem ví dụ và cách dùng.`,
+    alternates: { canonical: `/vocabulary/level/${level.toLowerCase()}` },
+  };
 }
 
 export default async function LevelPage({ params }: PageProps<"/vocabulary/level/[level]">) {

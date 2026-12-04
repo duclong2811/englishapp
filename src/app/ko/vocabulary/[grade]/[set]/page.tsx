@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { NOINDEX } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { KoreanVoiceNote } from "@/components/ko/ko-speak";
@@ -14,7 +15,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/ko/vocabulary/[grade]/[set]">): Promise<Metadata> {
   const { grade, set } = await params;
-  return { title: `Bộ ${set} · Từ vựng ${KO_GRADES[grade.toUpperCase() as KoGrade]?.toLowerCase() ?? ""}` };
+  return { robots: NOINDEX, title: `Bộ ${set} · Từ vựng ${KO_GRADES[grade.toUpperCase() as KoGrade]?.toLowerCase() ?? ""}` };
 }
 
 export default async function KoSetPage({ params }: PageProps<"/ko/vocabulary/[grade]/[set]">) {

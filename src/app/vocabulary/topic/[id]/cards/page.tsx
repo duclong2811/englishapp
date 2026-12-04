@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { NOINDEX } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Flashcards } from "@/components/flashcards";
@@ -15,7 +16,7 @@ export const dynamicParams = false;
 export async function generateMetadata({ params }: PageProps<"/vocabulary/topic/[id]/cards">): Promise<Metadata> {
   const { getTopic } = await getVocabData();
   const topic = getTopic((await params).id);
-  return { title: topic ? `Thẻ từ vựng: ${topic.title}` : "Thẻ từ vựng" };
+  return { robots: NOINDEX, title: topic ? `Thẻ từ vựng: ${topic.title}` : "Thẻ từ vựng" };
 }
 
 export default async function TopicCardsPage({ params }: PageProps<"/vocabulary/topic/[id]/cards">) {

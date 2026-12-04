@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { jsonLd, SITE_URL } from "@/lib/seo/site";
+import { SiteIntro } from "@/components/today/site-intro";
 import { TodayView } from "@/components/today/today-view";
 import { getLearningCatalog } from "@/lib/account/catalog";
 
@@ -23,6 +24,7 @@ export default async function TodayPage() {
         })}
       />
       <TodayView catalog={catalog} />
+      <SiteIntro />
     </>
   );
 }

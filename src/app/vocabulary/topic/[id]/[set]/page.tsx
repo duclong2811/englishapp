@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { NOINDEX } from "@/lib/seo/site";
 import { notFound } from "next/navigation";
 import { LearnSet, type LearnWord } from "@/components/vocab/learn-set";
 import { getVocabData, POS_VI, toPracticeWord } from "@/lib/vocab/data";
@@ -12,7 +13,7 @@ export async function generateMetadata({ params }: PageProps<"/vocabulary/topic/
   const { id, set } = await params;
   const { getTopic } = await getVocabData();
   const topic = getTopic(id);
-  return { title: topic ? `${topic.title}, bộ ${set}` : "Học từ" };
+  return { robots: NOINDEX, title: topic ? `${topic.title}, bộ ${set}` : "Học từ" };
 }
 
 export default async function LearnSetPage({ params }: PageProps<"/vocabulary/topic/[id]/[set]">) {

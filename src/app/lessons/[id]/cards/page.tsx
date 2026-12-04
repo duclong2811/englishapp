@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { NOINDEX } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Flashcards } from "@/components/flashcards";
@@ -13,7 +14,7 @@ export const dynamicParams = false;
 
 export async function generateMetadata({ params }: PageProps<"/lessons/[id]/cards">): Promise<Metadata> {
   const lesson = await getGrammarLesson((await params).id);
-  return { title: lesson ? `Thẻ ghi nhớ: ${lesson.title}` : "Thẻ ghi nhớ" };
+  return { robots: NOINDEX, title: lesson ? `Thẻ ghi nhớ: ${lesson.title}` : "Thẻ ghi nhớ" };
 }
 
 export default async function LessonCardsPage({ params }: PageProps<"/lessons/[id]/cards">) {

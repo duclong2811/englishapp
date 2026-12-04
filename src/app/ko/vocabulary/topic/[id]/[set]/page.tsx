@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { NOINDEX } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { KoLearnSet } from "@/components/ko/ko-learn-set";
@@ -13,7 +14,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/ko/vocabulary/topic/[id]/[set]">): Promise<Metadata> {
   const { id, set } = await params;
-  return { title: `Bộ ${set} · ${getKoTopic(id)?.title ?? "Chủ đề"}` };
+  return { robots: NOINDEX, title: `Bộ ${set} · ${getKoTopic(id)?.title ?? "Chủ đề"}` };
 }
 
 export default async function KoTopicSetPage({ params }: PageProps<"/ko/vocabulary/topic/[id]/[set]">) {

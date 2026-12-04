@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { NOINDEX } from "@/lib/seo/site";
 import { SwipeView } from "@/components/habit/swipe-view";
 import { allKoTopics } from "@/lib/ko/topics";
 import { koWords } from "@/lib/ko/vocab";
 
-export const metadata: Metadata = { title: "Lướt từ" };
+export const metadata: Metadata = { title: "Lướt từ", robots: NOINDEX };
 
 export default function SwipePage() {
   const topics = allKoTopics().map(({ id, title, words }) => ({ id, title, words }));

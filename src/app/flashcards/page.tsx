@@ -8,7 +8,11 @@ import { GRAMMAR_LEVELS, type GrammarLevel } from "@/content/grammar/syllabus";
 import { getSyllabus } from "@/lib/grammar/lessons";
 import { getVocabData, LEVELS } from "@/lib/vocab/data";
 
-export const metadata: Metadata = { title: "Thẻ ghi nhớ" };
+export const metadata: Metadata = {
+  title: "Thẻ ghi nhớ tiếng Anh: từ vựng và ngữ pháp",
+  description: "Thẻ ghi nhớ tiếng Anh theo chủ đề và bài ngữ pháp từ A1 đến C2: nhìn mặt trước, nhớ lại, lật thẻ. Lưu từ và quy tắc vào bộ thẻ của riêng bạn.",
+  alternates: { canonical: "/flashcards" },
+};
 
 export default async function FlashcardsPage() {
   const { getTopics } = await getVocabData();

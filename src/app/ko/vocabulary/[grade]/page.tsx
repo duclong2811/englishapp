@@ -19,7 +19,12 @@ export async function generateMetadata({
   params,
 }: PageProps<"/ko/vocabulary/[grade]">): Promise<Metadata> {
   const g = (await params).grade.toUpperCase() as KoGrade;
-  return { title: `Từ vựng ${KO_GRADES[g] ?? ""}`.trim() };
+  if (!KO_GRADES[g]) return { title: "Từ vựng" };
+  return {
+    title: `Từ vựng tiếng Hàn ${KO_GRADES[g].toLowerCase()} theo chủ đề`,
+    description: `Từ vựng tiếng Hàn ${KO_GRADES[g].toLowerCase()} theo danh sách của Viện Quốc ngữ Hàn Quốc, chia theo chủ đề: nghĩa tiếng Việt, âm Hán Việt, cách đọc và câu ví dụ.`,
+    alternates: { canonical: `/ko/vocabulary/${g.toLowerCase()}` },
+  };
 }
 
 const POS_VI: Record<string, string> = {

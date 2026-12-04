@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CONTACT_EMAIL, LegalPage } from "@/components/legal-page";
+import { SITE_HOST } from "@/lib/seo/site";
 
-export const metadata: Metadata = { title: "Chính sách quyền riêng tư" };
+export const metadata: Metadata = { title: "Chính sách quyền riêng tư", alternates: { canonical: "/privacy" } };
 
 export default function PrivacyPage() {
   return (
     <LegalPage title="Chính sách quyền riêng tư">
       <p>
-        Vở tiếng Anh (english.longfx.trade) là trang web học tiếng Anh và tiếng Hàn. Trang này nói rõ app lưu dữ liệu gì, dùng để làm gì
+        Vở tiếng Anh ({SITE_HOST}) là trang web học tiếng Anh và tiếng Hàn. Trang này nói rõ app lưu dữ liệu gì, dùng để làm gì
         và bạn kiểm soát dữ liệu của mình thế nào.
       </p>
 

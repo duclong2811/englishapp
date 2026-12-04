@@ -12,7 +12,12 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/vocabulary/level/[level]/[page]">): Promise<Metadata> {
   const { level, page } = await params;
   const l = toLevel(level);
-  return { title: l ? `Từ vựng ${l}, trang ${page}` : "Từ vựng" };
+  if (!l) return { title: "Từ vựng" };
+  return {
+    title: `Danh sách từ vựng tiếng Anh ${l}, trang ${page}`,
+    description: `Từ vựng tiếng Anh cấp độ ${l} (trang ${page}) xếp theo độ thông dụng, có phiên âm và nghĩa tiếng Việt.`,
+    alternates: { canonical: `/vocabulary/level/${level}/${page}` },
+  };
 }
 
 export default async function LevelPageN({ params }: PageProps<"/vocabulary/level/[level]/[page]">) {

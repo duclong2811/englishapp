@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import { clip } from "@/lib/seo/site";
+import { clip, NOINDEX } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { DayText } from "@/components/foundation/day-text";
 import { FoundationDayView } from "@/components/foundation/day-view";
 import { foundationDays, FOUNDATION_LENGTH } from "@/lib/foundation/days";
 import { getVocabData, POS_VI, toPracticeWord } from "@/lib/vocab/data";
@@ -13,7 +14,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/foundation/[day]">): Promise<Metadata> {
   const { day } = await params;
   const content = foundationDays.find((item) => String(item.day) === day);
-  if (!content) return { title: "Bắt đầu từ số 0" };
+  if (!content) return { title: "Bắt đầu từ số 0", robots: NOINDEX };
   return {
     title: `${content.title}: học tiếng Anh cho người mất gốc, ngày ${day}`,
     description: clip(`${content.goal} Lộ trình 30 ngày cho người mất gốc, mỗi ngày 10–15 phút, giải thích bằng tiếng Việt.`),
@@ -48,5 +49,10 @@ export default async function DayPage({ params }: PageProps<"/foundation/[day]">
     };
   });
 
-  return <FoundationDayView key={day} day={content} words={words} last={n === FOUNDATION_LENGTH} />;
+  return (
+    <>
+      <FoundationDayView key={day} day={content} words={words} last={n === FOUNDATION_LENGTH} />
+      <DayText day={content} />
+    </>
+  );
 }

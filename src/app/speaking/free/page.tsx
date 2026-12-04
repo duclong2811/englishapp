@@ -1,10 +1,11 @@
 import { AiGuestNotice } from "@/components/account/ai-guest-notice";
 import type { Metadata } from "next";
+import { NOINDEX } from "@/lib/seo/site";
 import Link from "next/link";
 import { Conversation } from "@/components/speaking/conversation";
 import { FREE_CHAT } from "@/lib/speaking/lessons";
 
-export const metadata: Metadata = { title: "Nói tự do" };
+export const metadata: Metadata = { title: "Nói tự do", robots: NOINDEX };
 
 export default function FreeChatPage() {
   const { id, title, goal, opening, starters } = FREE_CHAT;

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { NOINDEX } from "@/lib/seo/site";
 import Link from "next/link";
 import { KoReview } from "@/components/ko/ko-review";
 import { SwipeLink } from "@/components/habit/swipe-link";
 import { koWords, toKoCard } from "@/lib/ko/vocab";
 
-export const metadata: Metadata = { title: "Ôn tập từ vựng" };
+export const metadata: Metadata = { title: "Ôn tập từ vựng", robots: NOINDEX };
 
 export default function KoReviewPage() {
   return (

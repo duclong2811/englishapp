@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { NOINDEX } from "@/lib/seo/site";
 import { Review, type ReviewCard } from "@/components/vocab/review";
 import { SwipeLink } from "@/components/habit/swipe-link";
 import { getVocabData, POS_VI } from "@/lib/vocab/data";
 
-export const metadata: Metadata = { title: "Ôn từ vựng" };
+export const metadata: Metadata = { title: "Ôn từ vựng", robots: NOINDEX };
 
 export default async function ReviewPage() {
   const { getStudyWords } = await getVocabData();

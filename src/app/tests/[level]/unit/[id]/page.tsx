@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { NOINDEX } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { TestRunner } from "@/components/tests/test-runner";
@@ -21,7 +22,7 @@ function find(levelParam: string, id: string) {
 export async function generateMetadata({ params }: PageProps<"/tests/[level]/unit/[id]">): Promise<Metadata> {
   const { level, id } = await params;
   const f = find(level, id);
-  return { title: f ? `Kiểm tra chương ${f.number}: ${f.unit.title}` : "Kiểm tra" };
+  return { robots: NOINDEX, title: f ? `Kiểm tra chương ${f.number}: ${f.unit.title}` : "Kiểm tra" };
 }
 
 export default async function UnitTestPage({ params }: PageProps<"/tests/[level]/unit/[id]">) {

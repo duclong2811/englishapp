@@ -1,5 +1,6 @@
 import { AiGuestNotice } from "@/components/account/ai-guest-notice";
 import type { Metadata } from "next";
+import { NOINDEX } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { TestRunner } from "@/components/tests/test-runner";
@@ -12,7 +13,7 @@ export function generateStaticParams() {
 export const dynamicParams = false;
 
 export async function generateMetadata({ params }: PageProps<"/tests/[level]/skills">): Promise<Metadata> {
-  return { title: `Viết và nói ${toTestLevel((await params).level) ?? ""}` };
+  return { robots: NOINDEX, title: `Viết và nói ${toTestLevel((await params).level) ?? ""}` };
 }
 
 export default async function SkillsTestPage({ params }: PageProps<"/tests/[level]/skills">) {

@@ -1,12 +1,13 @@
-// Writes public/sitemap.xml with every page worth finding on Google.
+// Writes public/sitemap.xml and public/robots.txt for the address in
+// src/lib/seo/site.json. Lists every page worth finding on Google.
 // Runs in prebuild after the vocabulary and grammar emitters, because it
 // reads their output (public/data) for the word and lesson ids.
 import { readdir, readFile, writeFile } from "node:fs/promises";
 
-export const SITE = "https://english.longfx.trade";
 const root = new URL("../../", import.meta.url);
 const read = async (path) => readFile(new URL(path, root), "utf8");
 const json = async (path) => JSON.parse(await read(path));
+export const SITE = JSON.parse(await readFile(new URL("src/lib/seo/site.json", root), "utf8")).url;
 const files = async (dir, pattern) => (await readdir(new URL(dir, root))).filter((f) => pattern.test(f)).sort();
 
 /** Paths of the public pages, most important first. */
@@ -26,7 +27,12 @@ export async function sitemapPaths() {
 
   for (const f of await files("src/content/speaking/lessons/", /\.json$/)) paths.push(`/speaking/${(await json(`src/content/speaking/lessons/${f}`)).topic}`);
 
-  for (const level of ["a1", "a2", "b1", "b2", "c1", "c2"]) paths.push(`/vocabulary/level/${level}`);
+  for (const level of ["a1", "a2", "b1", "b2", "c1", "c2"]) {
+    paths.push(`/vocabulary/level/${level}`);
+    // Word lists show 100 words a page (PAGE_SIZE in src/components/vocab/level-list.tsx).
+    const pages = Math.ceil((await json(`public/data/vocab/${level}.json`)).words.length / 100);
+    for (let page = 2; page <= pages; page++) paths.push(`/vocabulary/level/${level}/${page}`);
+  }
   for (const file of await json("public/data/vocab/topics.json")) for (const t of file.topics) paths.push(`/vocabulary/topic/${t.id}`);
   const words = new Set();
   for (const f of await files("public/data/vocab/", /^[a-c][12]\.json$/)) {
@@ -44,6 +50,9 @@ export async function sitemapPaths() {
   return [...new Set(paths)];
 }
 
+/** Private and tool pages that should stay out of search results (they also send noindex). */
+export const DISALLOW = ["/api/", "/admin", "/account", "/login", "/flashcards/saved/", "/ko/flashcards/saved/"];
+
 const escape = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 if (import.meta.url === `file://${process.argv[1]}`) {
@@ -52,5 +61,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     .map((p) => `  <url><loc>${escape(SITE + p)}</loc></url>`)
     .join("\n")}\n</urlset>\n`;
   await writeFile(new URL("public/sitemap.xml", root), xml);
+  const robots = ["User-agent: *", "Allow: /", ...DISALLOW.map((p) => `Disallow: ${p}`), "", `Sitemap: ${SITE}/sitemap.xml`, ""].join("\n");
+  await writeFile(new URL("public/robots.txt", root), robots);
   console.log(`sitemap: ${paths.length} pages`);
 }

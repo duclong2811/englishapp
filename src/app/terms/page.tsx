@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CONTACT_EMAIL, LegalPage } from "@/components/legal-page";
+import { SITE_HOST } from "@/lib/seo/site";
 
-export const metadata: Metadata = { title: "Điều khoản sử dụng" };
+export const metadata: Metadata = { title: "Điều khoản sử dụng", alternates: { canonical: "/terms" } };
 
 export default function TermsPage() {
   return (
     <LegalPage title="Điều khoản sử dụng">
-      <p>Khi dùng Vở tiếng Anh (english.longfx.trade), bạn đồng ý với các điều khoản dưới đây.</p>
+      <p>Khi dùng Vở tiếng Anh ({SITE_HOST}), bạn đồng ý với các điều khoản dưới đây.</p>
 
       <h2>Dịch vụ</h2>
       <p>
