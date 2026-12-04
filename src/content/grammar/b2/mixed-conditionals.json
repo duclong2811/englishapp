@@ -1,7 +1,7 @@
 {
   "id": "mixed-conditionals",
   "level": "B2",
-  "title": "Câu điều kiện hỗn hợp",
+  "title": "Điều kiện hỗn hợp: chuyện quá khứ ảnh hưởng bây giờ ra sao?",
   "summary": "Trộn loại 2 và loại 3: quá khứ ảnh hưởng hiện tại (If I had…, I would be…) hoặc tính cách hiện tại ảnh hưởng quá khứ.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Quá khứ → hiện tại",
       "heading": "If + had V3, would + V",
-      "rule": "Một việc **trong quá khứ** (không có thật) gây **kết quả ở hiện tại**: **If + had + V3, S + would + V**.",
+      "rule": "Nếu đổi một việc **đã qua**, kết quả **bây giờ** sẽ khác: **If + had +** {{v3|dạng thứ ba}}, **would + động từ gốc**.",
       "formula": [
         {
           "text": "If + S + [had] + V3, S + [would] + V (now)"
@@ -72,12 +72,29 @@
         ],
         "answer": 0,
         "explain": "Kết quả ở hiện tại (now) → would be."
+      },
+      "easy": "Bạn đã không ngủ đủ tối qua nên giờ mệt. Tưởng tượng khác đi: *If I had slept, I would feel better now*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Điều kiện tưởng tượng nằm ở quá khứ; kết quả tưởng tượng nằm ở bây giờ.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.65,
+            "label": "if I had slept"
+          },
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "I would feel better now"
+          }
+        ]
       }
     },
     {
       "part": "Hiện tại → quá khứ",
       "heading": "If + V2, would have + V3",
-      "rule": "Một **sự thật lâu dài ở hiện tại** (tính cách, khả năng) giải thích **việc trong quá khứ**: **If + V2/were, S + would have + V3**.",
+      "rule": "Nếu đổi một **đặc điểm vẫn đúng bây giờ**, một kết quả **trong quá khứ** sẽ khác: **If + quá khứ đơn/were, would have + V3**.",
       "formula": [
         {
           "text": "If + S + V2 / [were], S + [would have] + V3"
@@ -105,6 +122,23 @@
         ],
         "answer": 0,
         "explain": "Tính cách hiện tại → If + weren't."
+      },
+      "easy": "Bạn không biết bơi nên hôm qua không xuống nước. Tưởng tượng bạn biết bơi: *If I could swim, I would have joined them yesterday*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Một khả năng tưởng tượng ở hiện tại giải thích điều đã không xảy ra hôm qua.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.6,
+            "label": "would have joined yesterday"
+          },
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "if I could swim now"
+          }
+        ]
       }
     },
     {
@@ -153,7 +187,8 @@
         ],
         "answer": 0,
         "explain": "Kết quả 'now' → wouldn't feel."
-      }
+      },
+      "easy": "Trước tiên hỏi “Nếu...” nói về lúc nào; sau đó hỏi kết quả nói về lúc nào. Như thế bạn không nhầm “hôm qua” với “bây giờ”."
     }
   ],
   "mistakes": [
@@ -362,5 +397,36 @@
       ],
       "explain": "Hiện tại → quá khứ (hoặc loại 3)."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Quá khứ khác đi → hiện tại khác: *If I had slept, I would feel better now*.",
+      "Tình trạng hiện tại khác đi → chuyện quá khứ khác: *If I could swim, I would have joined them yesterday*."
+    ],
+    "faq": [
+      {
+        "q": "Vì sao một câu lại có hai mốc thời gian?",
+        "a": "Vì điều kiện và kết quả thuộc hai lúc khác nhau. Hãy xác định từng vế trước khi chọn dạng động từ."
+      },
+      {
+        "q": "If I had slept, I would have felt better là hỗn hợp không?",
+        "a": "Không khi cả điều kiện lẫn kết quả đều nói về quá khứ. Câu hỗn hợp có kết quả ở hiện tại: *I would feel better now*."
+      },
+      {
+        "q": "Vế quá khứ có dùng would have không?",
+        "a": "Nếu đó là kết quả tưởng tượng trong quá khứ, dùng *would have + V3*. Nếu là điều kiện quá khứ, dùng *if + had + V3*."
+      },
+      {
+        "q": "Trong If I could swim, I would have joined them, tôi có biết bơi không?",
+        "a": "Người nói đang tưởng tượng mình biết bơi; thực tế hiện tại họ không biết, nên chuyện hôm qua đã khác."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council — Conditionals: third and mixed",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed?authuser=0&page=1"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

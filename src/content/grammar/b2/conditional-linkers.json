@@ -1,7 +1,7 @@
 {
   "id": "conditional-linkers",
   "level": "B2",
-  "title": "Provided that, otherwise, but for",
+  "title": "Provided that, even if, otherwise: nối điều kiện thế nào?",
   "summary": "Thay if bằng các từ nối điều kiện: provided/as long as, on condition that, supposing, otherwise, but for, even if.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Miễn là",
       "heading": "Provided (that), as long as, on condition that",
-      "rule": "**provided (that) / providing / as long as / on condition that** = **miễn là, với điều kiện là**. Sau chúng dùng **hiện tại đơn** khi nói tương lai.",
+      "rule": "**Provided that / as long as / on condition that** nghĩa là “miễn là, với điều kiện là”; khi nói tương lai, vế sau các từ này thường dùng {{hien-tai-don|hiện tại đơn}}.",
       "body": [],
       "examples": [
         {
@@ -67,12 +67,13 @@
         ],
         "answer": 0,
         "explain": "Sau as long as dùng hiện tại đơn."
-      }
+      },
+      "easy": "Bạn được đi chơi nếu làm xong bài: *You can go out as long as you finish your homework*. Sau *as long as* dùng *finish*, không dùng *will finish*."
     },
     {
       "part": "Giả sử",
       "heading": "Supposing, what if, even if",
-      "rule": "**Supposing / what if** = giả sử; **even if** = **ngay cả khi** (kết quả không đổi).",
+      "rule": "**What if / supposing** mở ra tình huống giả sử; **even if** nói kết quả vẫn giữ nguyên dù điều kiện có xảy ra.",
       "body": [],
       "examples": [
         {
@@ -100,12 +101,13 @@
         ],
         "answer": 0,
         "explain": "Ngay cả khi → even if."
-      }
+      },
+      "easy": "Bạn hỏi “Nếu trời mưa thì sao?”: *What if it rains?* Nếu mưa mà vẫn đi, nói *Even if it rains, we will go*."
     },
     {
       "part": "Không thì",
       "heading": "Otherwise, or else, but for",
-      "rule": "**otherwise / or else** = **nếu không thì** (đứng ở mệnh đề sau). **But for + danh từ** = nếu không có… (trang trọng).",
+      "rule": "**Otherwise / or else** nghĩa là “nếu không”; **but for +** {{danh-tu|tên người hoặc vật}} là “nếu không có” và có sắc thái trang trọng.",
       "body": [],
       "examples": [
         {
@@ -133,7 +135,8 @@
         ],
         "answer": 0,
         "explain": "Nếu không thì → otherwise."
-      }
+      },
+      "easy": "Nhớ mang áo mưa, nếu không sẽ ướt: *Take an umbrella. Otherwise, you will get wet*. *But for* là cách trang trọng hơn để nói “nếu không có”."
     }
   ],
   "mistakes": [
@@ -340,5 +343,40 @@
       ],
       "explain": "Otherwise / or else."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**As long as / provided that** = miễn là: *You can go if you finish* → *You can go as long as you finish*.",
+      "**Even if** = ngay cả khi; **otherwise** = nếu không: *Take an umbrella. Otherwise, you will get wet*."
+    ],
+    "faq": [
+      {
+        "q": "As long as ở đây là “bao lâu” à?",
+        "a": "Không. Trong *You can go as long as you finish*, nó nghĩa là “miễn là”."
+      },
+      {
+        "q": "Even if khác if thế nào?",
+        "a": "*Even if* nhấn kết quả không đổi dù điều kiện xảy ra: *Even if it rains, we will go*."
+      },
+      {
+        "q": "Otherwise đứng ở đâu?",
+        "a": "Thường đứng trước kết quả nếu không làm điều vừa nói: *Hurry up. Otherwise, we will be late*."
+      },
+      {
+        "q": "But for dùng trong lời nói thường ngày không?",
+        "a": "Có thể dùng, nhưng nghe trang trọng. *But for your help, I would have failed* nghĩa là “Nếu không có sự giúp đỡ của bạn…”."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge — Conditionals: other expressions",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other"
+      },
+      {
+        "title": "Cambridge — But for",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/but"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
