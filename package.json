@@ -21,6 +21,7 @@
     "ko:vocab:next": "node tools/ko/next-batch.mjs",
     "ko:vocab:base": "node tools/ko/build-base.mjs",
     "ko:topics:left": "node tools/ko/topic-words.mjs",
+    "guides:next": "node tools/guides/next.mjs",
     "phrases:list": "node tools/phrases/list.mjs"
   },
   "dependencies": {

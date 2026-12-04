@@ -457,6 +457,8 @@ export const ILLUSTRATIONS: Partial<Record<string, string>> = {
   "guide-mistakes": "adhesive-bandage",
   "guide-study": "light-bulb",
   "guide-ielts": "graduation-cap",
+  "guide-idioms": "left-speech-bubble",
+  "guide-work": "briefcase",
   // Korean grammar: units and lessons (ko-<id>)
   "ko-unit-intro": "waving-hand",
   "ko-unit-basic": "speech-balloon",
