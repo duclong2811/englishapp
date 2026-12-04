@@ -1,7 +1,7 @@
 {
   "id": "verb-ing-to",
   "level": "A2",
-  "title": "Động từ + V-ing hay to V: enjoy doing, want to do",
+  "title": "Enjoy doing hay want to do: khi nào dùng -ing, khi nào dùng to?",
   "summary": "Nhớ động từ nào theo sau là V-ing (enjoy, finish, mind), động từ nào là to V (want, decide, hope), và like, love, start.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "V-ing",
       "heading": "Động từ + V-ing",
-      "rule": "Sau **enjoy, finish, mind, stop, avoid, practice, keep, miss, suggest** → **V-ing**.",
+      "rule": "Sau *enjoy, finish, mind, avoid, keep* và một số từ khác, việc làm tiếp theo dùng {{v-ing|dạng -ing}}: *I enjoy reading*.",
       "formula": [
         {
           "text": "enjoy / finish / mind… + [V-ing]"
@@ -73,12 +73,13 @@
         ],
         "answer": 0,
         "explain": "Mind + V-ing."
-      }
+      },
+      "easy": "Bạn thích đọc sách: *I enjoy reading*. Sau *enjoy*, việc “đọc” có thêm đuôi *-ing*."
     },
     {
       "part": "To V",
       "heading": "Động từ + to V",
-      "rule": "Sau **want, need, decide, hope, plan, learn, promise, agree, forget, would like** → **to + V**.",
+      "rule": "Sau *want, need, decide, hope, plan, learn, would like* và một số từ khác, việc làm tiếp theo dùng {{to-v|to + động từ gốc}}: *I want to read*.",
       "formula": [
         {
           "text": "want / decide / hope… + [to] + V"
@@ -112,12 +113,13 @@
         ],
         "answer": 0,
         "explain": "Hope + to V."
-      }
+      },
+      "easy": "Bạn muốn đọc sách: *I want to read*. Sau *want*, đặt *to* trước việc bạn muốn làm."
     },
     {
       "part": "Cả hai",
       "heading": "Like, love, hate, start, begin: cả hai đều được",
-      "rule": "Sau **like, love, hate, start, begin** dùng **V-ing** hoặc **to V** đều được, nghĩa gần như không đổi.",
+      "rule": "Sau *like, love, hate, start, begin*, cả **-ing** lẫn **to + động từ gốc** thường dùng được; *would like* chỉ đi với **to + động từ gốc**.",
       "body": [
         "Nhưng **would like / would love** luôn + **to V**: *I'd like to go*, không nói *I'd like going*."
       ],
@@ -146,17 +148,18 @@
         ],
         "answer": 0,
         "explain": "Would like + to V."
-      }
+      },
+      "easy": "Bạn có thể nói *I like reading* hoặc *I like to read*. Nhưng nói điều muốn làm lúc này thì dùng *I would like to read*."
     },
     {
       "part": "Sau giới từ",
       "heading": "Sau giới từ luôn là V-ing",
-      "rule": "Sau **giới từ** (in, of, at, about, without, before, after…) → **V-ing**.",
+      "rule": "Sau {{gioi-tu|từ nhỏ như in, at, for, about}}, nếu tiếp theo là việc làm, dùng dạng **-ing**: *good at drawing*.",
       "body": [],
       "examples": [
         {
           "en": "I'm interested [[in learning]] Korean.",
-          "vi": "Tôi muốn học tiếng Hàn.",
+          "vi": "Tôi quan tâm đến việc học tiếng Hàn.",
           "why": "In là giới từ → learning."
         },
         {
@@ -179,7 +182,8 @@
         ],
         "answer": 0,
         "explain": "About là giới từ → going."
-      }
+      },
+      "easy": "Bạn vẽ giỏi: *I am good at drawing*. Sau *at*, việc “vẽ” đổi thành *drawing*."
     }
   ],
   "mistakes": [
@@ -384,5 +388,40 @@
       ],
       "explain": "Like + V-ing hoặc to V."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Sau *enjoy* dùng **-ing**: *I enjoy reading*. Sau *want* dùng **to + động từ gốc**: *I want to read*.",
+      "Sau *like* thường dùng được cả hai: *I like reading* và *I like to read*. Sau *would like* dùng *to*: *I’d like to read*."
+    ],
+    "faq": [
+      {
+        "q": "Enjoy to read có đúng không?",
+        "a": "Không. Dùng *enjoy reading*: *I enjoy reading books*."
+      },
+      {
+        "q": "Want reading có đúng không?",
+        "a": "Không. Dùng *want to read*: *I want to read this book*."
+      },
+      {
+        "q": "Like reading và like to read khác nhau không?",
+        "a": "Khi nói về sở thích, hai cách gần như giống nhau: *I like reading* và *I like to read* đều đúng. Người Anh hơi hay dùng *-ing* hơn."
+      },
+      {
+        "q": "Sau in, at, for có dùng to read không?",
+        "a": "Nếu một việc theo sau những từ ấy, thường dùng *-ing*: *good at reading*, *thank you for helping*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council — Verbs followed by -ing or infinitive",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/verbs-followed-ing-or-infinitive"
+      },
+      {
+        "title": "Cambridge Dictionary — Prepositions and particles",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositions-and-particles"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
