@@ -1,0 +1,810 @@
+{
+  "batch": 26,
+  "phrases": [
+    {
+      "id": "mon-nay-nau-the-nao",
+      "vi": "Món này nấu thế nào?",
+      "en": "How do you make this?",
+      "alts": [
+        {
+          "en": "Can I have the recipe?",
+          "note": "cho tôi xin công thức"
+        }
+      ],
+      "note": "Hỏi cách nấu. Công thức: *recipe*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "thai-hanh-giup-toi",
+      "vi": "Thái hành giúp tôi",
+      "en": "Could you chop the onions?",
+      "alts": [
+        {
+          "en": "Could you slice the tomatoes?",
+          "note": "thái lát cà chua"
+        }
+      ],
+      "note": "Thái nhỏ: *chop*; thái lát: *slice*; băm: *mince*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "nuoc-soi-roi",
+      "vi": "Nước sôi rồi",
+      "en": "The water's boiling.",
+      "alts": [
+        {
+          "en": "Turn the heat down.",
+          "note": "vặn nhỏ lửa"
+        }
+      ],
+      "note": "Đun sôi: *boil*; luộc trứng: *boil an egg*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating",
+      "lesson": "present-continuous"
+    },
+    {
+      "id": "cho-them-chut-muoi",
+      "vi": "Cho thêm chút muối",
+      "en": "Add a pinch of salt.",
+      "alts": [
+        {
+          "en": "It needs a bit more salt.",
+          "note": "cần thêm muối"
+        }
+      ],
+      "note": "*a pinch* = một nhúm.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "dung-de-chay",
+      "vi": "Đừng để cháy",
+      "en": "Don't let it burn.",
+      "alts": [
+        {
+          "en": "Something's burning!",
+          "note": "có gì đang cháy"
+        }
+      ],
+      "note": "*burn* = cháy. Khét: *burnt*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "ran-trung-cho-toi",
+      "vi": "Rán trứng cho tôi",
+      "en": "Could you fry me an egg?",
+      "alts": [
+        {
+          "en": "I'll have my eggs scrambled.",
+          "note": "tôi ăn trứng bác"
+        }
+      ],
+      "note": "Trứng ốp la: *fried egg*; trứng bác: *scrambled eggs*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "mon-nay-phai-ninh-lau",
+      "vi": "Món này phải ninh lâu",
+      "en": "This needs to simmer for a long time.",
+      "alts": [
+        {
+          "en": "Let it cook slowly for two hours.",
+          "note": "nấu chậm hai tiếng"
+        }
+      ],
+      "note": "*simmer* = ninh, đun nhỏ lửa.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "eating"
+    },
+    {
+      "id": "nem-thu-xem-vua-chua",
+      "vi": "Nếm thử xem vừa chưa",
+      "en": "Taste it and see if it needs anything.",
+      "alts": [
+        {
+          "en": "How does it taste?",
+          "note": "vị thế nào"
+        }
+      ],
+      "note": "Nếm trước khi dọn món.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating"
+    },
+    {
+      "id": "toi-dang-uop-thit",
+      "vi": "Tôi đang ướp thịt",
+      "en": "I'm marinating the meat.",
+      "alts": [
+        {
+          "en": "Leave it in the fridge overnight.",
+          "note": "để tủ lạnh qua đêm"
+        }
+      ],
+      "note": "*marinate* = ướp gia vị. Ướp càng lâu càng thấm.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "eating"
+    },
+    {
+      "id": "com-bi-khe",
+      "vi": "Cơm bị khê",
+      "en": "The rice got burnt.",
+      "alts": [
+        {
+          "en": "I forgot to turn on the rice cooker.",
+          "note": "quên bật nồi cơm"
+        }
+      ],
+      "note": "Nồi cơm điện: *rice cooker*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating"
+    },
+    {
+      "id": "rua-rau-cho-sach",
+      "vi": "Rửa rau cho sạch",
+      "en": "Wash the vegetables well.",
+      "alts": [
+        {
+          "en": "Give the lettuce a good rinse.",
+          "note": "rửa kỹ rau xà lách"
+        }
+      ],
+      "note": "Dặn người phụ bếp rửa rau kỹ trước khi nấu.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating",
+      "lesson": "imperatives"
+    },
+    {
+      "id": "do-an-de-trong-tu-lanh",
+      "vi": "Đồ ăn để trong tủ lạnh",
+      "en": "There's food in the fridge.",
+      "alts": [
+        {
+          "en": "Help yourself to anything in the fridge.",
+          "note": "trong tủ lạnh cứ tự lấy"
+        }
+      ],
+      "note": "Ngăn đá: *freezer*. Dặn người nhà về đồ ăn có sẵn.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating",
+      "lesson": "there-is-are"
+    },
+    {
+      "id": "ham-nong-lai-do-an",
+      "vi": "Hâm nóng lại đồ ăn",
+      "en": "Heat it up in the microwave.",
+      "alts": [
+        {
+          "en": "Just warm it up for two minutes.",
+          "note": "hâm hai phút"
+        }
+      ],
+      "note": "*heat up* / *warm up* = hâm nóng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "toi-dang-hoc-nau-mon-viet",
+      "vi": "Tôi đang học nấu món Việt",
+      "en": "I'm learning to cook Vietnamese food.",
+      "alts": [
+        {
+          "en": "I'm taking a cooking class.",
+          "note": "học lớp nấu ăn"
+        }
+      ],
+      "note": "*learn to* + V. Kể sở thích nấu ăn với bạn bè.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating",
+      "lesson": "verb-ing-to"
+    },
+    {
+      "id": "phong-khach-rong-qua",
+      "vi": "Phòng khách rộng quá",
+      "en": "The living room is so spacious.",
+      "alts": [
+        {
+          "en": "What a big living room!",
+          "note": "phòng khách to quá"
+        }
+      ],
+      "note": "*spacious* = rộng rãi. Chật: *cramped*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-moi-mua-cai-sofa",
+      "vi": "Tôi mới mua cái sofa",
+      "en": "I just bought a new sofa.",
+      "alts": [
+        {
+          "en": "We've got a new couch.",
+          "note": "kiểu Mỹ"
+        }
+      ],
+      "note": "Người Mỹ cũng nói *couch*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "ke-ban-o-dau",
+      "vi": "Kê bàn ở đâu?",
+      "en": "Where should we put the table?",
+      "alts": [
+        {
+          "en": "Let's move the bed over there.",
+          "note": "chuyển giường sang đó"
+        }
+      ],
+      "note": "Bố trí đồ đạc khi dọn nhà.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "tu-quan-ao-day-roi",
+      "vi": "Tủ quần áo đầy rồi",
+      "en": "My wardrobe's full.",
+      "alts": [
+        {
+          "en": "I need to declutter.",
+          "note": "phải dọn bớt đồ"
+        }
+      ],
+      "note": "Người Mỹ: *closet*. Dọn bớt: *declutter*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "bong-den-bi-chay",
+      "vi": "Bóng đèn bị cháy",
+      "en": "The light bulb's gone.",
+      "alts": [
+        {
+          "en": "Can you change the light bulb?",
+          "note": "thay bóng đèn giúp"
+        }
+      ],
+      "note": "Thay bóng: *change the bulb*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "cua-bi-ket",
+      "vi": "Cửa bị kẹt",
+      "en": "The door's stuck.",
+      "alts": [
+        {
+          "en": "I can't open the door.",
+          "note": "không mở được cửa"
+        }
+      ],
+      "note": "*stuck* = bị kẹt. Báo chủ nhà khi cửa khó mở.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "nha-bi-dot",
+      "vi": "Nhà bị dột",
+      "en": "The roof is leaking.",
+      "alts": [
+        {
+          "en": "There's a leak in the ceiling.",
+          "note": "trần nhà bị thấm"
+        }
+      ],
+      "note": "Dột mái: *leaking roof*. Gọi thợ: *roofer*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-dang-son-lai-nha",
+      "vi": "Tôi đang sơn lại nhà",
+      "en": "I'm repainting the house.",
+      "alts": [
+        {
+          "en": "We're redecorating the bedroom.",
+          "note": "trang trí lại phòng ngủ"
+        }
+      ],
+      "note": "*redecorate* = trang trí lại.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "nha-co-gian",
+      "vi": "Nhà có gián",
+      "en": "There are cockroaches in the house.",
+      "alts": [
+        {
+          "en": "We need to call pest control.",
+          "note": "gọi diệt côn trùng"
+        }
+      ],
+      "note": "Gọi diệt côn trùng: *pest control*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily",
+      "lesson": "there-is-are"
+    },
+    {
+      "id": "may-lanh-can-ve-sinh",
+      "vi": "Máy lạnh cần vệ sinh",
+      "en": "The air conditioner needs cleaning.",
+      "alts": [
+        {
+          "en": "Let's get the AC serviced.",
+          "note": "bảo dưỡng máy lạnh"
+        }
+      ],
+      "note": "*need* + V-ing = cần được làm.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-thich-nha-toi-gian",
+      "vi": "Tôi thích nhà tối giản",
+      "en": "I like a minimalist home.",
+      "alts": [
+        {
+          "en": "Less is more.",
+          "note": "càng ít càng đẹp"
+        }
+      ],
+      "note": "*minimalist* = tối giản.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-di-lau-nha",
+      "vi": "Tôi đi lau nhà",
+      "en": "I'm going to mop the floor.",
+      "alts": [
+        {
+          "en": "I'll vacuum the living room.",
+          "note": "hút bụi phòng khách"
+        }
+      ],
+      "note": "Hút bụi: *vacuum*; quét: *sweep*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "going-to"
+    },
+    {
+      "id": "chia-viec-nha-di",
+      "vi": "Chia việc nhà đi",
+      "en": "Let's split the chores.",
+      "alts": [
+        {
+          "en": "You cook, I'll clean.",
+          "note": "bạn nấu, tôi dọn"
+        }
+      ],
+      "note": "*chores* = việc vặt trong nhà.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "ban-ui-ao-giup-toi-duoc-khong",
+      "vi": "Bạn ủi áo giúp tôi được không?",
+      "en": "Could you iron my shirt?",
+      "alts": [
+        {
+          "en": "I need to iron this.",
+          "note": "cần là cái này"
+        }
+      ],
+      "note": "*iron* = bàn là / là quần áo.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "thay-ga-giuong-thoi",
+      "vi": "Thay ga giường thôi",
+      "en": "Time to change the sheets.",
+      "alts": [
+        {
+          "en": "I'll wash the bedding.",
+          "note": "giặt chăn ga"
+        }
+      ],
+      "note": "*bedsheets* = ga trải giường.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "do-rac-ho-toi",
+      "vi": "Đổ rác hộ tôi",
+      "en": "Could you take the bins out?",
+      "alts": [
+        {
+          "en": "It's bin day tomorrow.",
+          "note": "mai là ngày thu rác"
+        }
+      ],
+      "note": "Kiểu Anh: *bins*. Người Mỹ: *trash*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "toi-ghet-rua-bat",
+      "vi": "Tôi ghét rửa bát",
+      "en": "I hate doing the dishes.",
+      "alts": [
+        {
+          "en": "Washing up is the worst.",
+          "note": "rửa bát là tệ nhất"
+        }
+      ],
+      "note": "*do the dishes* = rửa bát.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "feelings",
+      "lesson": "like-ing"
+    },
+    {
+      "id": "toi-can-mua-noi-chien-khong-dau",
+      "vi": "Tôi cần mua nồi chiên không dầu",
+      "en": "I need to buy an air fryer.",
+      "alts": [
+        {
+          "en": "Which air fryer would you recommend?",
+          "note": "nên mua nồi nào"
+        }
+      ],
+      "note": "Đồ gia dụng: *home appliances*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "shopping"
+    },
+    {
+      "id": "cai-nay-tiet-kiem-dien-khong",
+      "vi": "Cái này tiết kiệm điện không?",
+      "en": "Is it energy-efficient?",
+      "alts": [
+        {
+          "en": "How much power does it use?",
+          "note": "tốn bao nhiêu điện"
+        }
+      ],
+      "note": "Hỏi khi mua tủ lạnh, máy lạnh.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "co-lap-dat-mien-phi-khong",
+      "vi": "Có lắp đặt miễn phí không?",
+      "en": "Is installation included?",
+      "alts": [
+        {
+          "en": "Do you install it for free?",
+          "note": "lắp miễn phí không"
+        }
+      ],
+      "note": "*installation* = lắp đặt.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "toi-muon-mua-do-noi-that",
+      "vi": "Tôi muốn mua đồ nội thất",
+      "en": "I'm looking for some furniture.",
+      "alts": [
+        {
+          "en": "Where's a good furniture shop?",
+          "note": "cửa hàng nội thất nào tốt"
+        }
+      ],
+      "note": "*furniture* không đếm được: *a piece of furniture*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "shopping"
+    },
+    {
+      "id": "moi-ban-ngoi-choi",
+      "vi": "Mời bạn ngồi chơi",
+      "en": "Please make yourself comfortable.",
+      "alts": [
+        {
+          "en": "Have a seat, I'll get you a drink.",
+          "note": "ngồi đi, tôi lấy nước"
+        }
+      ],
+      "note": "Mời khách ngồi khi đến nhà.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "nha-ban-am-cung-qua",
+      "vi": "Nhà bạn ấm cúng quá",
+      "en": "Your place is so cosy.",
+      "alts": [
+        {
+          "en": "I love how you've decorated it.",
+          "note": "thích cách trang trí"
+        }
+      ],
+      "note": "Người Mỹ viết *cozy*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "greetings"
+    },
+    {
+      "id": "toi-dan-ban-di-xem-nha",
+      "vi": "Tôi dẫn bạn đi xem nhà",
+      "en": "Let me show you around.",
+      "alts": [
+        {
+          "en": "Here's the kitchen.",
+          "note": "đây là bếp"
+        }
+      ],
+      "note": "*show around* = dẫn đi xem.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "ban-o-lai-an-com-nhe",
+      "vi": "Bạn ở lại ăn cơm nhé",
+      "en": "Stay for dinner!",
+      "alts": [
+        {
+          "en": "Why don't you stay and eat with us?",
+          "note": "ở lại ăn với nhà mình"
+        }
+      ],
+      "note": "Mời khách ở lại dùng bữa.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "coi-giay-o-cua-giup-minh-nhe",
+      "vi": "Cởi giày ở cửa giúp mình nhé",
+      "en": "Could you take your shoes off at the door?",
+      "alts": [
+        {
+          "en": "We don't wear shoes inside.",
+          "note": "nhà mình không đi giày vào trong"
+        }
+      ],
+      "note": "Nhiều nhà ở phương Tây không cởi giày, nên dặn khách nhẹ nhàng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "khong-dau-bang-nha-minh",
+      "vi": "Không đâu bằng nhà mình",
+      "en": "There's no place like home.",
+      "alts": [
+        {
+          "en": "It's good to be home.",
+          "note": "về nhà thật tuyệt"
+        }
+      ],
+      "note": "Câu nói nổi tiếng khi về nhà sau chuyến đi.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-nho-mon-me-nau",
+      "vi": "Tôi nhớ món mẹ nấu",
+      "en": "I miss my mum's cooking.",
+      "alts": [
+        {
+          "en": "Nothing tastes like home.",
+          "note": "không gì bằng vị quê nhà"
+        }
+      ],
+      "note": "Nói khi xa nhà, nhớ hương vị quen thuộc.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-bi-dao-cat-vao-tay",
+      "vi": "Tôi bị dao cắt vào tay",
+      "en": "I cut my finger.",
+      "alts": [
+        {
+          "en": "It's bleeding.",
+          "note": "đang chảy máu"
+        }
+      ],
+      "note": "Cầm máu: *stop the bleeding*. Băng lại: *put a plaster on it*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health",
+      "lesson": "past-simple-irregular"
+    },
+    {
+      "id": "toi-bi-bong-dau",
+      "vi": "Tôi bị bỏng dầu",
+      "en": "I got splashed with hot oil.",
+      "alts": [
+        {
+          "en": "Run it under cold water.",
+          "note": "xả nước lạnh"
+        }
+      ],
+      "note": "Xả nước lạnh ngay: *run it under cold water*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "nau-an-o-nha-re-hon-an-ngoai",
+      "vi": "Nấu ăn ở nhà rẻ hơn ăn ngoài",
+      "en": "Cooking at home is cheaper than eating out.",
+      "alts": [
+        {
+          "en": "It's healthier, too.",
+          "note": "còn tốt cho sức khỏe nữa"
+        }
+      ],
+      "note": "So sánh chi phí, hợp chủ đề IELTS.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "opinions",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "viec-nha-nen-chia-deu",
+      "vi": "Việc nhà nên chia đều",
+      "en": "Housework should be shared equally.",
+      "alts": [
+        {
+          "en": "Both partners should help out.",
+          "note": "cả hai cùng làm"
+        }
+      ],
+      "note": "Ý kiến về bình đẳng trong gia đình.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions",
+      "lesson": "passive-more"
+    },
+    {
+      "id": "cam-on-bua-toi-ngon-mieng",
+      "vi": "Cảm ơn bữa tối ngon miệng",
+      "en": "Thanks for a lovely dinner.",
+      "alts": [
+        {
+          "en": "That was delicious. Thank you!",
+          "note": "ngon lắm, cảm ơn"
+        }
+      ],
+      "note": "Cảm ơn chủ nhà khi ra về.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "cam-on-da-giup-toi-chuyen-nha",
+      "vi": "Cảm ơn đã giúp tôi chuyển nhà",
+      "en": "Thanks for helping me move.",
+      "alts": [
+        {
+          "en": "I couldn't have done it without you.",
+          "note": "không có bạn tôi không làm được"
+        }
+      ],
+      "note": "*move* = chuyển nhà.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "toi-xem-cong-thuc-tren-youtube",
+      "vi": "Tôi xem công thức trên YouTube",
+      "en": "I found the recipe on YouTube.",
+      "alts": [
+        {
+          "en": "I follow a cooking channel.",
+          "note": "theo dõi kênh nấu ăn"
+        }
+      ],
+      "note": "Kể chuyện học nấu ăn qua video trên mạng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "goi-tho-sua-dien-giup-toi",
+      "vi": "Gọi thợ sửa điện giúp tôi",
+      "en": "Could you call an electrician for me?",
+      "alts": [
+        {
+          "en": "Do you know a good plumber?",
+          "note": "biết thợ nước nào tốt không"
+        }
+      ],
+      "note": "*electrician* = thợ điện.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "phone"
+    },
+    {
+      "id": "toi-lam-dau-bep",
+      "vi": "Tôi làm đầu bếp",
+      "en": "I'm a chef.",
+      "alts": [
+        {
+          "en": "I work in a restaurant kitchen.",
+          "note": "làm bếp nhà hàng"
+        }
+      ],
+      "note": "*chef* = đầu bếp chuyên nghiệp; *cook* = người nấu ăn nói chung.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "work"
+    },
+    {
+      "id": "toi-lam-giup-viec-theo-gio",
+      "vi": "Tôi làm giúp việc theo giờ",
+      "en": "I'm a part-time cleaner.",
+      "alts": [
+        {
+          "en": "I clean houses for a living.",
+          "note": "làm nghề dọn nhà"
+        }
+      ],
+      "note": "*housekeeper* = người giúp việc nhà.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "work"
+    },
+    {
+      "id": "toi-hoc-lam-banh",
+      "vi": "Tôi học làm bánh",
+      "en": "I'm learning to bake.",
+      "alts": [
+        {
+          "en": "I'm taking a baking course.",
+          "note": "học khóa làm bánh"
+        }
+      ],
+      "note": "*bake* = nướng bánh.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study"
+    }
+  ]
+}

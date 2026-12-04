@@ -1,0 +1,718 @@
+{
+  "batch": 27,
+  "phrases": [
+    {
+      "id": "toi-can-lam-ho-chieu",
+      "vi": "Tôi cần làm hộ chiếu",
+      "en": "I need to apply for a passport.",
+      "alts": [
+        {
+          "en": "My passport's expiring. I need to renew it.",
+          "note": "hộ chiếu sắp hết hạn, cần gia hạn"
+        }
+      ],
+      "note": "*apply for* = nộp đơn xin. Gia hạn: *renew my passport*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "travel"
+    },
+    {
+      "id": "can-mang-theo-giay-to-gi",
+      "vi": "Cần mang theo giấy tờ gì?",
+      "en": "What documents do I need to bring?",
+      "alts": [
+        {
+          "en": "Do I need a copy of my ID?",
+          "note": "có cần bản sao căn cước không"
+        }
+      ],
+      "note": "Hỏi trước khi đi làm thủ tục để khỏi đi lại nhiều lần.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "requests"
+    },
+    {
+      "id": "toi-dien-vao-cho-nao",
+      "vi": "Tôi điền vào chỗ nào?",
+      "en": "Where do I fill this in?",
+      "alts": [
+        {
+          "en": "Do I write my name in capitals?",
+          "note": "viết tên in hoa à"
+        }
+      ],
+      "note": "Hỏi khi điền mẫu đơn. Viết chữ in hoa: *in block capitals*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "ky-ten-o-day-a",
+      "vi": "Ký tên ở đây ạ",
+      "en": "Please sign here.",
+      "alts": [
+        {
+          "en": "Sign and date at the bottom.",
+          "note": "ký và ghi ngày ở cuối"
+        }
+      ],
+      "note": "Nhân viên chỉ chỗ ký. Ghi ngày: *and date it*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "bao-lau-thi-co-ket-qua",
+      "vi": "Bao lâu thì có kết quả?",
+      "en": "How long does it take to process?",
+      "alts": [
+        {
+          "en": "When will it be ready?",
+          "note": "khi nào xong"
+        }
+      ],
+      "note": "*process* = xử lý hồ sơ. Hỏi thời gian chờ.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "requests"
+    },
+    {
+      "id": "toi-can-cong-chung-giay-to",
+      "vi": "Tôi cần công chứng giấy tờ",
+      "en": "I need to get these documents certified.",
+      "alts": [
+        {
+          "en": "Where can I get this notarised?",
+          "note": "công chứng ở đâu"
+        }
+      ],
+      "note": "*certified copy* = bản sao công chứng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "requests",
+      "lesson": "have-something-done"
+    },
+    {
+      "id": "toi-phai-lay-so-thu-tu",
+      "vi": "Tôi phải lấy số thứ tự",
+      "en": "I need to take a number.",
+      "alts": [
+        {
+          "en": "Please take a ticket and wait.",
+          "note": "lấy số rồi chờ"
+        }
+      ],
+      "note": "Ở ngân hàng, cơ quan: bốc số rồi chờ gọi.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "requests"
+    },
+    {
+      "id": "ho-so-cua-toi-bi-thieu",
+      "vi": "Hồ sơ của tôi bị thiếu",
+      "en": "My application is incomplete.",
+      "alts": [
+        {
+          "en": "What else do I need to provide?",
+          "note": "cần bổ sung gì"
+        }
+      ],
+      "note": "Hỏi bổ sung gì: *What's missing?*",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "requests"
+    },
+    {
+      "id": "toi-muon-dang-ky-tam-tru",
+      "vi": "Tôi muốn đăng ký tạm trú",
+      "en": "I need to register my address.",
+      "alts": [
+        {
+          "en": "Do foreigners need to register here?",
+          "note": "người nước ngoài có cần đăng ký không"
+        }
+      ],
+      "note": "Giải thích thủ tục tạm trú cho người nước ngoài.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "requests"
+    },
+    {
+      "id": "visa-cua-toi-sap-het-han",
+      "vi": "Visa của tôi sắp hết hạn",
+      "en": "My visa is about to expire.",
+      "alts": [
+        {
+          "en": "I need to extend my stay.",
+          "note": "cần ở thêm"
+        }
+      ],
+      "note": "*expire* = hết hạn. Hỏi cách gia hạn ở cơ quan xuất nhập cảnh.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "travel"
+    },
+    {
+      "id": "toi-muon-mua-bao-hiem",
+      "vi": "Tôi muốn mua bảo hiểm",
+      "en": "I'd like to take out insurance.",
+      "alts": [
+        {
+          "en": "What does the policy cover?",
+          "note": "bảo hiểm chi trả những gì"
+        }
+      ],
+      "note": "*take out insurance* = mua bảo hiểm.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "bao-hiem-co-chi-tra-khong",
+      "vi": "Bảo hiểm có chi trả không?",
+      "en": "Does my insurance cover this?",
+      "alts": [
+        {
+          "en": "Can I claim this on my insurance?",
+          "note": "có đòi bảo hiểm được không"
+        }
+      ],
+      "note": "*cover* = chi trả, bảo hiểm cho.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "toi-muon-lam-thu-tuc-boi-thuong",
+      "vi": "Tôi muốn làm thủ tục bồi thường",
+      "en": "I'd like to make a claim.",
+      "alts": [
+        {
+          "en": "How do I file a claim?",
+          "note": "nộp đơn bồi thường thế nào"
+        }
+      ],
+      "note": "*make a claim* = yêu cầu bồi thường.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "lai-suat-bao-nhieu",
+      "vi": "Lãi suất bao nhiêu?",
+      "en": "What's the interest rate?",
+      "alts": [
+        {
+          "en": "Is it a fixed rate?",
+          "note": "lãi suất cố định không"
+        }
+      ],
+      "note": "Hỏi khi gửi tiết kiệm hoặc vay ngân hàng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "toi-muon-gui-tiet-kiem",
+      "vi": "Tôi muốn gửi tiết kiệm",
+      "en": "I'd like to open a savings account.",
+      "alts": [
+        {
+          "en": "What's the best savings rate?",
+          "note": "lãi tiết kiệm tốt nhất"
+        }
+      ],
+      "note": "Tài khoản tiết kiệm: *savings account*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "toi-bi-tru-tien-hai-lan",
+      "vi": "Tôi bị trừ tiền hai lần",
+      "en": "I was charged twice.",
+      "alts": [
+        {
+          "en": "There's a double charge on my statement.",
+          "note": "sao kê bị trừ hai lần"
+        }
+      ],
+      "note": "Báo ngân hàng khi bị tính phí hai lần.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping",
+      "lesson": "passive-basics"
+    },
+    {
+      "id": "cho-toi-xem-sao-ke",
+      "vi": "Cho tôi xem sao kê",
+      "en": "Could I get a bank statement?",
+      "alts": [
+        {
+          "en": "I need my last three months' statements.",
+          "note": "cần sao kê ba tháng"
+        }
+      ],
+      "note": "*statement* = sao kê tài khoản.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "toi-quen-ma-pin",
+      "vi": "Tôi quên mã PIN",
+      "en": "I've forgotten my PIN.",
+      "alts": [
+        {
+          "en": "Can I reset my PIN?",
+          "note": "đặt lại mã PIN được không"
+        }
+      ],
+      "note": "*PIN* = mã số bí mật của thẻ.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "shopping"
+    },
+    {
+      "id": "hop-dong-thue-bao-lau",
+      "vi": "Hợp đồng thuê bao lâu?",
+      "en": "How long is the lease?",
+      "alts": [
+        {
+          "en": "Is it a one-year contract?",
+          "note": "hợp đồng một năm à"
+        }
+      ],
+      "note": "*lease* = hợp đồng thuê. Tối thiểu: *minimum term*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "tien-dat-coc-bao-nhieu",
+      "vi": "Tiền đặt cọc bao nhiêu?",
+      "en": "How much is the deposit?",
+      "alts": [
+        {
+          "en": "When do I get my deposit back?",
+          "note": "khi nào nhận lại cọc"
+        }
+      ],
+      "note": "Lấy lại tiền cọc: *get my deposit back*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "nha-co-cho-nuoi-thu-cung-khong",
+      "vi": "Nhà có cho nuôi thú cưng không?",
+      "en": "Are pets allowed?",
+      "alts": [
+        {
+          "en": "Can I keep a cat here?",
+          "note": "nuôi mèo được không"
+        }
+      ],
+      "note": "Hỏi chủ nhà trước khi thuê.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-muon-cham-dut-hop-dong-som",
+      "vi": "Tôi muốn chấm dứt hợp đồng sớm",
+      "en": "I'd like to end my lease early.",
+      "alts": [
+        {
+          "en": "How much notice do I need to give?",
+          "note": "phải báo trước bao lâu"
+        }
+      ],
+      "note": "Báo trước: *give notice*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "chu-nha-chua-tra-lai-tien-coc",
+      "vi": "Chủ nhà chưa trả lại tiền cọc",
+      "en": "My landlord hasn't returned my deposit.",
+      "alts": [
+        {
+          "en": "I'm still waiting for my deposit.",
+          "note": "vẫn đang chờ tiền cọc"
+        }
+      ],
+      "note": "*landlord* = chủ nhà.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily",
+      "lesson": "present-perfect-just-yet"
+    },
+    {
+      "id": "gia-nay-da-gom-phi-quan-ly-chua",
+      "vi": "Giá này đã gồm phí quản lý chưa?",
+      "en": "Does that include the service charge?",
+      "alts": [
+        {
+          "en": "Are there any extra fees?",
+          "note": "có phí gì thêm không"
+        }
+      ],
+      "note": "Phí dịch vụ chung cư: *service charge*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "gui-thu-di-my-mat-bao-lau",
+      "vi": "Gửi thư đi Mỹ mất bao lâu?",
+      "en": "How long does it take to send a letter to the US?",
+      "alts": [
+        {
+          "en": "How much is postage to America?",
+          "note": "cước gửi đi Mỹ bao nhiêu"
+        }
+      ],
+      "note": "Hỏi nhân viên bưu điện về thời gian và cước gửi.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-muon-gui-bao-dam",
+      "vi": "Tôi muốn gửi bảo đảm",
+      "en": "I'd like to send it by registered mail.",
+      "alts": [
+        {
+          "en": "Can I track it?",
+          "note": "theo dõi được không"
+        }
+      ],
+      "note": "*registered mail* = thư bảo đảm.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "hang-cua-toi-bi-giu-o-hai-quan",
+      "vi": "Hàng của tôi bị giữ ở hải quan",
+      "en": "My package is stuck in customs.",
+      "alts": [
+        {
+          "en": "Do I need to pay import tax?",
+          "note": "phải đóng thuế nhập khẩu không"
+        }
+      ],
+      "note": "*customs* = hải quan.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "toi-muon-khai-bao-mat-giay-to",
+      "vi": "Tôi muốn khai báo mất giấy tờ",
+      "en": "I'd like to report lost documents.",
+      "alts": [
+        {
+          "en": "I lost my ID card.",
+          "note": "mất căn cước"
+        }
+      ],
+      "note": "Ra đồn công an khi mất giấy tờ.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "travel"
+    },
+    {
+      "id": "van-phong-mo-cua-gio-nao",
+      "vi": "Văn phòng mở cửa giờ nào?",
+      "en": "What are your office hours?",
+      "alts": [
+        {
+          "en": "Are you open on Saturdays?",
+          "note": "thứ Bảy có mở không"
+        }
+      ],
+      "note": "Hỏi giờ làm việc của cơ quan.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "requests"
+    },
+    {
+      "id": "toi-can-noi-chuyen-voi-nguoi-phu-trach",
+      "vi": "Tôi cần nói chuyện với người phụ trách",
+      "en": "I need to speak to the person in charge.",
+      "alts": [
+        {
+          "en": "Who can I speak to about this?",
+          "note": "nói với ai về việc này"
+        }
+      ],
+      "note": "Khi nhân viên không giải quyết được.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "requests"
+    },
+    {
+      "id": "thu-tuc-ruom-ra-qua",
+      "vi": "Thủ tục rườm rà quá",
+      "en": "There's so much red tape.",
+      "alts": [
+        {
+          "en": "The paperwork is a nightmare.",
+          "note": "giấy tờ là ác mộng"
+        }
+      ],
+      "note": "*red tape* = thủ tục hành chính rườm rà.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-phai-cho-ca-buoi-sang",
+      "vi": "Tôi phải chờ cả buổi sáng",
+      "en": "I had to wait all morning.",
+      "alts": [
+        {
+          "en": "The queue was endless.",
+          "note": "hàng dài vô tận"
+        }
+      ],
+      "note": "*had to* = đã phải. Than thở sau khi chờ làm thủ tục.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings",
+      "lesson": "must-have-to"
+    },
+    {
+      "id": "cuoi-cung-cung-xong",
+      "vi": "Cuối cùng cũng xong",
+      "en": "Finally, it's done!",
+      "alts": [
+        {
+          "en": "At last!",
+          "note": "cuối cùng"
+        }
+      ],
+      "note": "Nhẹ nhõm khi làm xong thủ tục.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-can-giay-xac-nhan-cong-viec",
+      "vi": "Tôi cần giấy xác nhận công việc",
+      "en": "I need an employment letter.",
+      "alts": [
+        {
+          "en": "Could HR give me a letter confirming my job?",
+          "note": "nhờ phòng nhân sự xác nhận"
+        }
+      ],
+      "note": "Dùng khi làm visa, vay ngân hàng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "toi-da-nop-don-xin-viec",
+      "vi": "Tôi đã nộp đơn xin việc",
+      "en": "I've sent off my application.",
+      "alts": [
+        {
+          "en": "I applied for the job last week.",
+          "note": "nộp đơn tuần trước"
+        }
+      ],
+      "note": "*send off* = gửi đi.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work",
+      "lesson": "present-perfect-just-yet"
+    },
+    {
+      "id": "hop-dong-lao-dong-cua-toi",
+      "vi": "Hợp đồng lao động của tôi",
+      "en": "My employment contract.",
+      "alts": [
+        {
+          "en": "Read the small print before you sign.",
+          "note": "đọc kỹ chữ nhỏ trước khi ký"
+        }
+      ],
+      "note": "Đọc kỹ trước khi ký: *read the small print*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "toi-dong-bao-hiem-xa-hoi",
+      "vi": "Tôi đóng bảo hiểm xã hội",
+      "en": "I pay social insurance.",
+      "alts": [
+        {
+          "en": "Tax is taken out of my salary.",
+          "note": "thuế bị trừ vào lương"
+        }
+      ],
+      "note": "Thuế thu nhập: *income tax*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "work"
+    },
+    {
+      "id": "toi-can-bang-diem",
+      "vi": "Tôi cần bảng điểm",
+      "en": "I need a copy of my transcript.",
+      "alts": [
+        {
+          "en": "How do I request my transcript?",
+          "note": "xin bảng điểm thế nào"
+        }
+      ],
+      "note": "*transcript* = bảng điểm học tập.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-muon-dich-thuat-bang-cap",
+      "vi": "Tôi muốn dịch thuật bằng cấp",
+      "en": "I need my degree translated.",
+      "alts": [
+        {
+          "en": "Do you do certified translations?",
+          "note": "có dịch công chứng không"
+        }
+      ],
+      "note": "Dịch công chứng: *certified translation*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study",
+      "lesson": "have-something-done"
+    },
+    {
+      "id": "toi-lam-thu-tuc-online",
+      "vi": "Tôi làm thủ tục online",
+      "en": "I did it all online.",
+      "alts": [
+        {
+          "en": "You can apply online now.",
+          "note": "giờ nộp online được"
+        }
+      ],
+      "note": "Dịch vụ công trực tuyến: *online public services*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "ma-otp-khong-ve",
+      "vi": "Mã OTP không về",
+      "en": "I didn't get the verification code.",
+      "alts": [
+        {
+          "en": "Can you resend the code?",
+          "note": "gửi lại mã được không"
+        }
+      ],
+      "note": "*OTP* / *verification code* = mã xác thực.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "phone"
+    },
+    {
+      "id": "toi-dang-ky-tai-khoan-moi",
+      "vi": "Tôi đăng ký tài khoản mới",
+      "en": "I'm signing up for an account.",
+      "alts": [
+        {
+          "en": "I need to create an account first.",
+          "note": "phải tạo tài khoản trước"
+        }
+      ],
+      "note": "*sign up* = đăng ký.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    },
+    {
+      "id": "thu-tuc-nen-don-gian-hon",
+      "vi": "Thủ tục nên đơn giản hơn",
+      "en": "The process should be simpler.",
+      "alts": [
+        {
+          "en": "There must be an easier way.",
+          "note": "phải có cách dễ hơn"
+        }
+      ],
+      "note": "Góp ý khi thủ tục hành chính quá phức tạp.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "lam-online-tien-hon-nhieu",
+      "vi": "Làm online tiện hơn nhiều",
+      "en": "Doing it online is much more convenient.",
+      "alts": [
+        {
+          "en": "It saves a lot of time.",
+          "note": "tiết kiệm nhiều thời gian"
+        }
+      ],
+      "note": "*much more* + tính từ dài.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions",
+      "lesson": "comparison-more"
+    },
+    {
+      "id": "cam-on-anh-da-huong-dan-tan-tinh",
+      "vi": "Cảm ơn anh đã hướng dẫn tận tình",
+      "en": "Thanks for walking me through it.",
+      "alts": [
+        {
+          "en": "That was really clear, thanks.",
+          "note": "giải thích rõ lắm"
+        }
+      ],
+      "note": "*walk someone through* = hướng dẫn từng bước.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "xin-loi-toi-quen-mang-ban-sao",
+      "vi": "Xin lỗi, tôi quên mang bản sao",
+      "en": "Sorry, I forgot to bring a copy.",
+      "alts": [
+        {
+          "en": "Is there somewhere I can make a copy?",
+          "note": "có chỗ photo không"
+        }
+      ],
+      "note": "Hỏi có máy photo không: *Is there a photocopier here?*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "toi-den-de-lam-thu-tuc",
+      "vi": "Tôi đến để làm thủ tục",
+      "en": "I'm here to apply for…",
+      "alts": [
+        {
+          "en": "I have an appointment at ten.",
+          "note": "tôi có hẹn lúc mười giờ"
+        }
+      ],
+      "note": "Câu mở đầu ở quầy tiếp nhận.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    }
+  ]
+}
