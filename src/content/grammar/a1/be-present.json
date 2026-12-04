@@ -91,18 +91,7 @@
           "why": "Nói tuổi dùng am với I. Bạn cũng có thể thêm years old."
         }
       ],
-      "easy": "Khi bạn vừa chạy xong, tiếng Việt nói «Mình mệt» là đủ. Tiếng Anh cần thêm *am*: *I am tired.*",
-      "diagram": {
-        "type": "timeline",
-        "caption": "Câu «I am cold now» nói cảm giác ngay bây giờ.",
-        "events": [
-          {
-            "kind": "point",
-            "from": 0,
-            "label": "bây giờ: I am cold"
-          }
-        ]
-      }
+      "easy": "Khi bạn vừa chạy xong, tiếng Việt nói «Mình mệt» là đủ. Tiếng Anh cần thêm *am*: *I am tired.*"
     },
     {
       "part": "Am, is, are",
@@ -534,8 +523,8 @@
     ],
     "sources": [
       {
-        "title": "Cambridge Dictionary – Be",
-        "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/be"
+        "title": "British Council LearnEnglish – Present simple: to be",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple-be"
       }
     ],
     "updated": "2026-12-04"
