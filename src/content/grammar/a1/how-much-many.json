@@ -1,8 +1,8 @@
 {
   "id": "how-much-many",
   "level": "A1",
-  "title": "How much, how many",
-  "summary": "Hỏi số lượng với how many và how much, hỏi giá, và trả lời bằng a lot of, many, much.",
+  "title": "How much hay how many để hỏi “bao nhiêu”?",
+  "summary": "Dùng how many với thứ đếm được, how much với thứ đong đo được và how much is/are để hỏi giá.",
   "dialogue": [
     {
       "who": "A",
@@ -44,13 +44,15 @@
     {
       "part": "How many",
       "heading": "How many + danh từ đếm được số nhiều",
-      "rule": "**How many** + danh từ **số nhiều** đếm được = bao nhiêu (cái, người…).",
+      "rule": "Dùng **how many** với {{dem-duoc|danh từ đếm được}} ở dạng {{so-nhieu|số nhiều}}: *How many books?*",
       "formula": [
         {
           "text": "[How many] + danh từ số nhiều + …?"
         }
       ],
-      "body": [],
+      "body": [
+        "*How many students are in your class?* hỏi số học sinh có thể đếm từng người. Sau *how many* dùng dạng số nhiều như *students*, *brothers*."
+      ],
       "examples": [
         {
           "en": "[[How many]] students are in your class?",
@@ -71,18 +73,21 @@
         ],
         "answer": 1,
         "explain": "Sau how many → danh từ số nhiều: children."
-      }
+      },
+      "easy": "Bạn nhìn sách trên bàn và đếm từng cuốn: *How many books?* — “Bao nhiêu cuốn sách?”"
     },
     {
       "part": "How much",
       "heading": "How much + danh từ không đếm được",
-      "rule": "**How much** + danh từ **không đếm được** = bao nhiêu (nước, gạo, thời gian…).",
+      "rule": "Dùng **how much** với {{khong-dem-duoc|danh từ không đếm được}}: *How much water? How much time?*",
       "formula": [
         {
           "text": "[How much] + danh từ không đếm được + …?"
         }
       ],
-      "body": [],
+      "body": [
+        "*How much water do you drink a day?* hỏi lượng nước. Muốn đếm cốc nước, đổi sang *How many glasses of water?*"
+      ],
       "examples": [
         {
           "en": "[[How much]] water do you drink a day?",
@@ -103,13 +108,16 @@
         ],
         "answer": 1,
         "explain": "Sugar không đếm được → how much."
-      }
+      },
+      "easy": "Bạn không đếm nước từng “cái”, mà hỏi lượng nước: *How much water?* Thời gian cũng hỏi *How much time?*"
     },
     {
       "part": "Hỏi giá",
       "heading": "Hỏi giá: How much is / are…?",
-      "rule": "Hỏi giá: **How much is** + một thứ? **How much are** + nhiều thứ? Hoặc *How much does it cost?*",
-      "body": [],
+      "rule": "Khi hỏi giá, dùng **How much is** với một món, **How much are** với nhiều món: *How much is this shirt? How much are these shoes?*",
+      "body": [
+        "*How much is this shirt?* hỏi giá một chiếc áo. *How much are these shoes?* hỏi giá đôi giày được gọi bằng dạng số nhiều *shoes*."
+      ],
       "examples": [
         {
           "en": "[[How much is]] this shirt?",
@@ -135,13 +143,16 @@
         ],
         "answer": 1,
         "explain": "Apples số nhiều → are."
-      }
+      },
+      "easy": "Cầm một áo lên hỏi *How much is this shirt?* Cầm hai đôi giày hỏi *How much are these shoes?*"
     },
     {
       "part": "A lot of",
       "heading": "Trả lời: a lot of, many, much",
-      "rule": "**a lot of** dùng cho cả hai loại. Câu phủ định: **not many** (đếm được), **not much** (không đếm được).",
-      "body": [],
+      "rule": "**A lot of** dùng với cả hai loại; trong câu phủ định, **not many** đi với thứ đếm được, **not much** đi với thứ không đếm được.",
+      "body": [
+        "*I have a lot of friends* và *We have a lot of time* đều tự nhiên. Ở câu phủ định, nói *We don’t have much time* hoặc *There aren’t many people*."
+      ],
       "examples": [
         {
           "en": "I have [[a lot of]] friends.",
@@ -167,7 +178,8 @@
         ],
         "answer": 1,
         "explain": "Phủ định, coffee không đếm được → much."
-      }
+      },
+      "easy": "Nhiều bạn: *a lot of friends*. Nhiều thời gian: *a lot of time*. Không nhiều bạn là *not many friends*; không nhiều thời gian là *not much time*."
     }
   ],
   "mistakes": [
@@ -357,5 +369,40 @@
       ],
       "explain": "Students đếm được → how many."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Hỏi **bao nhiêu cái/người** dùng **how many + số nhiều**: *How many books?* Hỏi **bao nhiêu nước/thời gian** dùng **how much**: *How much water?*",
+      "Hỏi giá cũng dùng **how much**: *How much is this shirt?*; *How much are these shoes?*"
+    ],
+    "faq": [
+      {
+        "q": "Hỏi bao nhiêu cốc nước dùng much hay many?",
+        "a": "Đếm **cốc**, nên hỏi *How many glasses of water?*. Hỏi lượng **nước** thì *How much water?*"
+      },
+      {
+        "q": "Giá đôi giày dùng is hay are?",
+        "a": "Dùng *How much are these shoes?* vì *shoes* là dạng số nhiều. Với một chiếc áo: *How much is this shirt?*"
+      },
+      {
+        "q": "A lot of dùng với water được không?",
+        "a": "Được. *A lot of water* là nhiều nước; *a lot of books* là nhiều sách."
+      },
+      {
+        "q": "Nói không có nhiều thời gian thế nào?",
+        "a": "*We don’t have much time.* Vì *time* chỉ lượng thời gian nên dùng *much*, không dùng *many*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Nouns: countable and uncountable",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/nouns-countable-uncountable"
+      },
+      {
+        "title": "British Council LearnEnglish – Question forms",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/question-forms"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

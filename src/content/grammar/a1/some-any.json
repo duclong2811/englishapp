@@ -1,8 +1,8 @@
 {
   "id": "some-any",
   "level": "A1",
-  "title": "Đếm được, không đếm được, some, any",
-  "summary": "Danh từ nào đếm được, danh từ nào không; dùng some, any; và cách đếm nước, gạo, tiền.",
+  "title": "Some hay any? Đếm được và không đếm được",
+  "summary": "Phân biệt thứ đếm từng cái với thứ đong bằng cốc, rồi dùng some và any trong câu kể, câu hỏi và lời mời.",
   "dialogue": [
     {
       "who": "A",
@@ -39,10 +39,9 @@
     {
       "part": "Đếm được",
       "heading": "Đếm được và không đếm được",
-      "rule": "**Đếm được**: có số nhiều (*an egg, two eggs*). **Không đếm được**: không có số nhiều, không dùng a/an (*water, rice, milk, money*).",
+      "rule": "{{danh-tu}} {{dem-duoc|đếm được}} có thể nói *one egg, two eggs*; {{khong-dem-duoc|không đếm được}} như *water* thường cần cốc hoặc chai để đếm.",
       "body": [
-        "Tiếng Việt không phân biệt hai loại này. Mẹo: hỏi “có đếm 1, 2, 3 được không?”. Chất lỏng, chất bột, khái niệm chung (nước, gạo, tiền, thông tin, lời khuyên) thường **không đếm được**.",
-        "Muốn đếm thì dùng đơn vị: *a glass of water*, *two kilos of rice*, *a cup of coffee*."
+        "*We need three eggs* đếm được ba quả. Với nước, nói *a glass of water* khi muốn tính một cốc; bản thân *water* không thêm *-s* trong nghĩa này."
       ],
       "table": {
         "head": [
@@ -93,12 +92,13 @@
         ],
         "answer": 1,
         "explain": "Money (tiền nói chung) không đếm được; dollar thì đếm được."
-      }
+      },
+      "easy": "Trứng thì đếm từng quả: *two eggs*. Nước thì đong bằng cốc: *a glass of water*. Vì vậy không nói *two waters* khi chỉ hai cốc nước."
     },
     {
       "part": "Some, any",
       "heading": "Some: khẳng định. Any: phủ định và câu hỏi",
-      "rule": "**some** dùng trong câu khẳng định; **any** dùng trong câu phủ định và câu hỏi. Cả hai đi với danh từ **số nhiều** hoặc **không đếm được**.",
+      "rule": "Trong câu kể khẳng định, thường dùng **some**; trong câu phủ định và câu hỏi trung tính, thường dùng **any**. Cả hai đi với {{so-nhieu|danh từ số nhiều}} hoặc thứ không đếm được.",
       "formula": [
         {
           "label": "Khẳng định",
@@ -113,7 +113,9 @@
           "text": "Are there + [any] + eggs?"
         }
       ],
-      "body": [],
+      "body": [
+        "*I have some friends* là câu kể. *I don’t have any money* là câu phủ định. *Do you have any brothers?* là câu hỏi trung tính, người hỏi chưa biết đáp án."
+      ],
       "examples": [
         {
           "en": "I have [[some]] friends in Hanoi.",
@@ -139,14 +141,15 @@
         ],
         "answer": 1,
         "explain": "Câu phủ định → any."
-      }
+      },
+      "easy": "Có vài quả táo: *I have some apples*. Không có quả nào: *I don’t have any apples*. Hỏi có không: *Do you have any apples?*"
     },
     {
       "part": "Mời, xin",
       "heading": "Ngoại lệ: mời và xin dùng some",
-      "rule": "Khi **mời** hoặc **xin**, câu hỏi vẫn dùng **some**: *Would you like some tea? Can I have some water?*",
+      "rule": "Khi mời hoặc xin thứ gì, câu hỏi thường dùng **some**: *Would you like some tea? Can I have some water?*",
       "body": [
-        "Vì người nói chờ câu trả lời “có”."
+        "*Can I have some water?* là lời xin một ít nước. Ở đây người nói muốn nhận nước, khác với câu hỏi trung tính *Do you have any water?*."
       ],
       "examples": [
         {
@@ -168,7 +171,8 @@
         ],
         "answer": 0,
         "explain": "Lời mời → some."
-      }
+      },
+      "easy": "Bạn đưa bánh cho bạn và hỏi *Would you like some cake?* Đây là lời mời, nên dùng *some* dù câu có dấu hỏi."
     }
   ],
   "mistakes": [
@@ -356,5 +360,36 @@
       ],
       "explain": "Câu hỏi → any."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Some** thường dùng trong câu kể (*I have some apples*); **any** thường dùng trong câu phủ định hoặc câu hỏi trung tính (*I don’t have any apples. Do you have any apples?*).",
+      "Khi mời hoặc xin, câu hỏi thường dùng **some**: *Would you like some tea?*"
+    ],
+    "faq": [
+      {
+        "q": "Có nói two waters được không?",
+        "a": "Khi nói về lượng nước để uống ở bài này, nói *two glasses of water* (hai cốc nước). *Water* không thêm *-s* trong cách dùng đó."
+      },
+      {
+        "q": "Tại sao câu hỏi Would you like some tea dùng some?",
+        "a": "Đây là lời mời trà, không chỉ hỏi xem có trà hay không. Lời mời thường dùng **some**."
+      },
+      {
+        "q": "Some có luôn ở câu kể, any có luôn ở câu hỏi không?",
+        "a": "Không tuyệt đối. Đây là cách dùng thường gặp đầu tiên. Trong lời mời hoặc lời xin, câu hỏi vẫn thường dùng *some*."
+      },
+      {
+        "q": "Some và any đi với apple số ít được không?",
+        "a": "Khi nói vài quả, dùng số nhiều: *some apples*, *any apples*. Nếu chỉ một quả, dùng *an apple*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Nouns: countable and uncountable",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/nouns-countable-uncountable"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
