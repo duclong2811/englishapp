@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { bookSchema, diagramSchema } from "@/lib/content/book";
 
 export const GUIDE_CATEGORIES = {
   grammar: { title: "Phân biệt ngữ pháp", description: "Hai cấu trúc hay nhầm, đặt cạnh nhau." },
@@ -23,6 +24,8 @@ const section = z.object({
   examples: z.array(example).optional(),
   /** A tip box. */
   tip: z.string().optional(),
+  /** A drawing that explains the point (e.g. a timeline). */
+  diagram: diagramSchema.optional(),
 });
 
 const question = z.object({
@@ -46,6 +49,8 @@ export const guideSchema = z.object({
   quiz: z.array(question).min(3).max(8),
   /** Grammar lesson ids to continue with. */
   related: z.array(z.string()).default([]),
+  /** Textbook-page parts: quick answer, FAQ, sources, review date (docs/page-standard.md). */
+  book: bookSchema.optional(),
 });
 
 export type Guide = z.infer<typeof guideSchema>;

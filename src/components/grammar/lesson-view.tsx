@@ -10,6 +10,8 @@ import { useStudyLang } from "@/components/study-lang";
 import { grammarScores } from "@/lib/grammar/progress";
 import type { GrammarLesson } from "@/lib/grammar/schema";
 import { Practice, type Outcome } from "./practice";
+import { QuickBox } from "@/components/book/book-parts";
+import { DiagramView } from "@/components/book/timeline";
 import { Explain, Marked, plain } from "./rich-text";
 
 type Mode = { kind: "learn" } | { kind: "practice"; order: number[]; round: number } | { kind: "done"; outcomes: Outcome[]; order: number[] };
@@ -59,6 +61,7 @@ export function LessonView({
           <p className="text-sm font-medium text-ink-soft">{kicker}</p>
           <h1 className="mt-1 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">{lesson.title}</h1>
           <p className="mt-3 text-lg text-ink-soft text-pretty">{lesson.summary}</p>
+          {lesson.book ? <QuickBox items={lesson.book.quick} /> : null}
         </header>
       ) : (
         // Compact header after the first screen, so each step starts high on a phone screen.
@@ -284,6 +287,7 @@ function SectionView({ section: s, card }: { section: GrammarLesson["sections"][
 
       {s.rule ? <Rule text={s.rule} card={card} /> : null}
       {s.formula.length ? <Formula lines={s.formula} /> : null}
+      {s.diagram ? <DiagramView diagram={s.diagram} /> : null}
 
       {s.body.map((b, k) => (
         <p key={k} className="mt-4 text-lg leading-relaxed text-pretty">

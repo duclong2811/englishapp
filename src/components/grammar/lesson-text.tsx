@@ -1,3 +1,5 @@
+import { QuickBox } from "@/components/book/book-parts";
+import { DiagramView } from "@/components/book/timeline";
 import { Explain, Marked } from "@/components/grammar/rich-text";
 import type { GrammarLesson } from "@/lib/grammar/schema";
 
@@ -19,6 +21,7 @@ export function LessonText({ lesson, lang = "en" }: { lesson: GrammarLesson; lan
       <div className="border-t border-line px-5 pb-6 leading-relaxed text-pretty">
         <h2 className="mt-5 text-xl font-semibold">{lesson.title}</h2>
         <p className="mt-2 text-ink-soft">{lesson.summary}</p>
+        {lesson.book ? <QuickBox items={lesson.book.quick} /> : null}
 
         <h3 className="mt-6 font-semibold">Hội thoại mẫu</h3>
         <ul className="mt-2 flex flex-col gap-2">
@@ -50,6 +53,7 @@ export function LessonText({ lesson, lang = "en" }: { lesson: GrammarLesson; lan
                 ))}
               </ul>
             ) : null}
+            {s.diagram ? <DiagramView diagram={s.diagram} /> : null}
             {s.body.map((b, j) => (
               <p key={j} className="mt-2">
                 <Explain text={b} />

@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { bookSchema, diagramSchema } from "@/lib/content/book";
 
 /**
  * Text conventions inside lesson content:
@@ -27,6 +28,8 @@ const section = z.object({
   body: z.array(z.string().min(1)).default([]),
   table: z.object({ head: z.array(z.string()), rows: z.array(z.array(z.string())) }).optional(),
   examples: z.array(example).default([]),
+  /** A drawing that explains the rule (e.g. a timeline for a tense). */
+  diagram: diagramSchema.optional(),
   /** A quick question at the end of the screen ("Thử ngay"). */
   check: z
     .object({
@@ -100,6 +103,8 @@ export const grammarLessonSchema = z.object({
   sections: z.array(section).min(1),
   mistakes: z.array(mistake).min(3),
   exercises: z.array(exerciseSchema).min(10),
+  /** Textbook-page parts: quick answer, FAQ, sources, review date (docs/page-standard.md). */
+  book: bookSchema.optional(),
 });
 
 export type GrammarLesson = z.infer<typeof grammarLessonSchema>;

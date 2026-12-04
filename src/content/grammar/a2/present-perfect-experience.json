@@ -146,6 +146,23 @@
         ],
         "answer": 0,
         "explain": "Kể số lần trải nghiệm, không nói khi nào → have been."
+      },
+      "diagram": {
+        "type": "timeline",
+        "caption": "Trải nghiệm có thể xảy ra bất cứ lúc nào trước bây giờ; điều quan trọng là bây giờ người nói đã có trải nghiệm đó, không phải lúc nào.",
+        "events": [
+          {
+            "kind": "repeat",
+            "from": -0.85,
+            "to": -0.15,
+            "label": "đã từng (không nói khi nào)"
+          },
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "bây giờ: có trải nghiệm"
+          }
+        ]
       }
     },
     {
@@ -414,5 +431,45 @@
       ],
       "explain": "Has + never + V3."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Kể **đã từng / chưa từng** làm gì trong đời: **have / has + V3**, không nêu thời điểm. Ví dụ: *I've been to Da Lat.*",
+      "Hỏi bằng **Have you ever + V3?**, trả lời phủ định bằng **never** (không thêm *not*): *I've never seen snow.*",
+      "Có thời điểm cụ thể (*yesterday, last year*) thì dùng **quá khứ đơn**: *I visited Hue last year.*"
+    ],
+    "faq": [
+      {
+        "q": "Khi nào dùng hiện tại hoàn thành để kể trải nghiệm?",
+        "a": "Khi bạn nói mình **đã từng** hay **chưa từng** làm gì trong đời mà không nói rõ lúc nào. Người nghe quan tâm đến việc bạn có trải nghiệm đó hay không: *Have you ever tried durian?*"
+      },
+      {
+        "q": "Ever và never đứng ở đâu trong câu?",
+        "a": "Đứng **giữa have/has và V3**: *Have you ever eaten durian?*, *I've never seen snow.* Never đã mang nghĩa phủ định, nên không viết *haven't never*."
+      },
+      {
+        "q": "Been to và gone to khác nhau thế nào?",
+        "a": "*She has been to Da Lat* là cô ấy đã đến Đà Lạt và **đã về**. *She has gone to Da Lat* là cô ấy đã đi và **vẫn đang ở đó**."
+      },
+      {
+        "q": "Có được nói “I have visited Hue last year” không?",
+        "a": "Không. Khi có mốc thời gian đã kết thúc như *last year*, *yesterday*, *in 2020*, dùng quá khứ đơn: *I visited Hue last year.*"
+      },
+      {
+        "q": "V3 là gì và tìm ở đâu?",
+        "a": "V3 là **quá khứ phân từ**. Động từ có quy tắc thêm *-ed* (*work → worked*); động từ bất quy tắc có dạng riêng, là cột thứ ba của bảng động từ bất quy tắc (*go – went – gone*)."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – Present perfect simple",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked"
+      },
+      {
+        "title": "British Council LearnEnglish – Present perfect",
+        "url": "https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/present-perfect"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

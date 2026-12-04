@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { clip } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { BookFooter } from "@/components/book/book-parts";
 import { LessonText } from "@/components/grammar/lesson-text";
 import { KoLessonView } from "@/components/ko/ko-lesson-view";
 import { KoreanVoiceNote } from "@/components/ko/ko-speak";
@@ -34,6 +35,7 @@ export default async function KoGrammarLessonPage({ params }: PageProps<"/ko/gra
       </div>
       <KoLessonView lesson={lesson} kicker={`${level} · Bài ${i + 1}`} next={next ? { id: next.id, title: next.title } : null} />
       <LessonText lesson={lesson} lang="ko" />
+      <BookFooter book={lesson.book} />
     </div>
   );
 }

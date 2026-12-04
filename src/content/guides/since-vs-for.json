@@ -23,7 +23,24 @@
           "en": "I've lived here for two months.",
           "vi": "Tôi sống ở đây được hai tháng rồi."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "timeline",
+        "caption": "Since chỉ điểm bắt đầu (tháng Năm); for chỉ độ dài của cả khoảng thời gian, kéo dài đến bây giờ.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.7,
+            "label": "since May (mốc)"
+          },
+          {
+            "kind": "span",
+            "from": -0.7,
+            "to": 0,
+            "label": "for two months (khoảng)"
+          }
+        ]
+      }
     },
     {
       "heading": "For cũng dùng cho việc đã kết thúc",
@@ -97,5 +114,41 @@
   "related": [
     "present-perfect-for-since",
     "present-perfect-vs-past"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Since** + mốc bắt đầu (*since May, since 2020, since I was ten*): trả lời «từ khi nào?».",
+      "**For** + khoảng thời gian (*for two months, for an hour, for years*): trả lời «bao lâu?».",
+      "Việc còn kéo dài đến bây giờ thường đi với hiện tại hoàn thành: *I've lived here since May / for two months.*"
+    ],
+    "faq": [
+      {
+        "q": "Since hay for: cách nhớ nhanh nhất?",
+        "a": "Hỏi «từ lúc nào?» thì dùng **since** (một mốc). Hỏi «bao lâu?» thì dùng **for** (một khoảng). *Since Monday* nhưng *for three days*."
+      },
+      {
+        "q": "Since có dùng với thì quá khứ đơn không?",
+        "a": "Mệnh đề chính thường ở hiện tại hoàn thành, còn sau **since** có thể là một câu ngắn ở quá khứ đơn chỉ mốc: *I've lived here since I left school.*"
+      },
+      {
+        "q": "For có dùng cho việc đã kết thúc không?",
+        "a": "Có. **For** chỉ độ dài, nên dùng được cả với quá khứ đơn: *I lived there for two years.* (giờ không còn ở đó)."
+      },
+      {
+        "q": "Nói “Tôi học tiếng Anh được 3 năm rồi” thế nào?",
+        "a": "*I've studied English for three years.* hoặc nhấn mạnh quá trình: *I've been studying English for three years.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – For or since?",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/for-or-since"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – since",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/since_1"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { BookFooter, QuickBox } from "@/components/book/book-parts";
+import { DiagramView } from "@/components/book/timeline";
 import { clip, jsonLd, SITE_URL } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -70,6 +72,7 @@ export default async function GuidePage({ params }: PageProps<"/guides/[id]">) {
           <span className="text-ink-soft">{g.minutes} phút đọc</span>
         </p>
         <p className="mt-4 text-lg text-ink-soft text-pretty">{g.summary}</p>
+        {g.book ? <QuickBox items={g.book.quick} /> : null}
         {g.category === "ielts" ? (
           <p className="mt-4 rounded-xl border border-line px-4 py-3 text-sm text-ink-soft text-pretty">
             Tài liệu tự soạn để luyện kỹ năng, không phải tài liệu chính thức của IELTS. Band ghi trên là mức bài này hướng tới, không phải
@@ -81,6 +84,7 @@ export default async function GuidePage({ params }: PageProps<"/guides/[id]">) {
       {g.sections.map((s) => (
         <section key={s.heading} className="mt-10">
           <h2 className="text-xl font-semibold text-balance">{s.heading}</h2>
+          {s.diagram ? <DiagramView diagram={s.diagram} /> : null}
           {s.body.map((p) => (
             <p key={p} className="mt-3 leading-relaxed text-pretty">
               <Explain text={p} />
@@ -183,6 +187,7 @@ export default async function GuidePage({ params }: PageProps<"/guides/[id]">) {
           </ul>
         </section>
       ) : null}
+      <BookFooter book={g.book} />
     </article>
   );
 }

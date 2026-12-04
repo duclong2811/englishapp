@@ -53,6 +53,39 @@ export async function sitemapPaths() {
 /** Private and tool pages that should stay out of search results (they also send noindex). */
 export const DISALLOW = ["/api/", "/admin", "/account", "/login", "/flashcards/saved/", "/ko/flashcards/saved/"];
 
+/** A short Markdown map of the site for AI tools (llmstxt.org). Cheap to publish; the payoff is unproven. */
+async function llmsTxt() {
+  const guides = [];
+  for (const f of await files("src/content/guides/", /\.json$/)) {
+    const g = await json(`src/content/guides/${f}`);
+    guides.push(`- [${g.title}](${SITE}/guides/${g.id}): ${g.summary}`);
+  }
+  return [
+    "# Vở tiếng Anh",
+    "",
+    "> Trang học tiếng Anh (và tiếng Hàn) miễn phí viết cho người Việt: ngữ pháp từ A1 đến C2, hơn 8.000 từ vựng có phiên âm, nghĩa tiếng Việt và câu ví dụ, lộ trình 30 ngày cho người mất gốc, luyện nói với AI. Giải thích bằng tiếng Việt, ví dụ do ban biên soạn tự viết.",
+    "",
+    "## Mục chính",
+    "",
+    `- [Ngữ pháp tiếng Anh A1–C2](${SITE}/lessons): bài học có công thức, ví dụ, lỗi người Việt hay mắc và bài tập.`,
+    `- [Từ vựng theo chủ đề](${SITE}/vocabulary): mỗi từ một trang ${SITE}/vocabulary/word/<từ> với nghĩa, phiên âm, ví dụ.`,
+    `- [Bắt đầu từ số 0](${SITE}/foundation): lộ trình 30 ngày cho người mất gốc, bắt đầu từ phát âm và phiên âm IPA.`,
+    `- [Cẩm nang](${SITE}/guides): so sánh cặp ngữ pháp và từ dễ nhầm, mẹo học, kỹ năng IELTS.`,
+    `- [Luyện nói](${SITE}/speaking): đóng vai hội thoại theo chủ đề với AI.`,
+    `- [Học tiếng Hàn](${SITE}/ko): bảng chữ Hangul, từ vựng sơ cấp có âm Hán Việt, ngữ pháp TOPIK 1–2.`,
+    "",
+    "## Cẩm nang",
+    "",
+    ...guides,
+    "",
+    "## Optional",
+    "",
+    `- [Sitemap](${SITE}/sitemap.xml): danh sách đầy đủ các trang.`,
+    `- [Chính sách quyền riêng tư](${SITE}/privacy)`,
+    "",
+  ].join("\n");
+}
+
 const escape = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 if (import.meta.url === `file://${process.argv[1]}`) {
@@ -63,5 +96,6 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   await writeFile(new URL("public/sitemap.xml", root), xml);
   const robots = ["User-agent: *", "Allow: /", ...DISALLOW.map((p) => `Disallow: ${p}`), "", `Sitemap: ${SITE}/sitemap.xml`, ""].join("\n");
   await writeFile(new URL("public/robots.txt", root), robots);
+  await writeFile(new URL("public/llms.txt", root), await llmsTxt());
   console.log(`sitemap: ${paths.length} pages`);
 }

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { BookFooter } from "@/components/book/book-parts";
+import type { Book } from "@/lib/content/book";
 import { clip, jsonLd, SITE_URL } from "@/lib/seo/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -138,6 +140,31 @@ export default async function WordPage({ params }: PageProps<"/vocabulary/word/[
           Câu ví dụ lấy từ Tatoeba (tatoeba.org, giấy phép CC BY 2.0 FR); một số bản dịch đã được chỉnh sửa.
         </p>
       ) : null}
+      <BookFooter
+        book={wordBook(word)}
+        sources={[
+          { title: "CEFR-J Wordlist 1.5 (cấp độ từ)", url: "https://www.cefr-j.org/" },
+          { title: "CMU Pronouncing Dictionary (phát âm)", url: "http://www.speech.cs.cmu.edu/cgi-bin/cmudict" },
+          ...(usesTatoeba ? [{ title: "Tatoeba, CC BY 2.0 FR (một số câu ví dụ)", url: "https://tatoeba.org" }] : []),
+        ]}
+        credit="Nghĩa tiếng Việt và ghi chú do ban biên soạn viết cho người Việt."
+      />
     </article>
   );
+}
+
+/** Questions people ask about a word, answered from its entry (meaning, pronunciation, use). */
+function wordBook(word: { headword: string; ipa: string | null; meanings: { pos: string; vi: string }[]; note: string; examples: { en: string; vi: string }[] }): Book {
+  const ex = word.examples[0];
+  const faq = [
+    { q: `${word.headword} nghĩa là gì?`, a: word.meanings.map((m) => `${POS_VI[m.pos] ?? m.pos}: ${m.vi}`).join("; ") + "." },
+    ...(word.ipa
+      ? [{ q: `${word.headword} phát âm thế nào?`, a: `Phiên âm Anh–Mỹ của ${word.headword} là /${word.ipa}/. Bấm nút nghe ở đầu trang để nghe mẫu và đọc theo.` }]
+      : []),
+    {
+      q: `Cách dùng ${word.headword} trong câu?`,
+      a: `${word.note}${ex ? ` Ví dụ: *${ex.en}* (${ex.vi})` : ""}`.trim(),
+    },
+  ].filter((f) => f.a.length >= 20);
+  return { quick: [], faq, sources: [], updated: "" };
 }
