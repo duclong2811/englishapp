@@ -931,8 +931,8 @@
       "lesson": "would-like"
     },
     {
-      "id": "ban-cu-tu-nhien",
-      "vi": "Bạn cứ tự nhiên",
+      "id": "cu-lam-di",
+      "vi": "Cứ làm đi",
       "en": "Go ahead.",
       "alts": [
         {
@@ -949,8 +949,8 @@
       "level": "A1",
       "topic": "requests",
       "also": [
-        "Cứ tự nhiên",
-        "Cứ làm đi"
+        "Bạn cứ làm đi",
+        "Được, cứ dùng đi"
       ]
     },
     {

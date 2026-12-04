@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Explain } from "@/components/grammar/rich-text";
-import { PhraseCommunity } from "@/components/phrases/community";
+import { PhraseComments } from "@/components/phrases/comments";
 import { PhraseList } from "@/components/phrases/phrase-list";
 import { SpeakButton } from "@/components/speak-button";
 import { getSyllabus } from "@/lib/grammar/lessons";
@@ -148,7 +148,7 @@ export default async function PhrasePage({ params }: PageProps<"/cau/[id]">) {
         </p>
       ) : null}
 
-      <PhraseCommunity phraseId={p.id} />
+      <PhraseComments phraseId={p.id} />
 
       <section aria-labelledby="related" className="mt-10">
         <h2 id="related" className="text-xl font-semibold">

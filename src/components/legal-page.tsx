@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 
 export const CONTACT_EMAIL = "duclong.reg@gmail.com";
-export const UPDATED = "2/12/2026";
+export const UPDATED = "4/12/2026";
 
 /** A plain reading page for the privacy policy and the terms of use. */
 export function LegalPage({ title, children }: { title: string; children: ReactNode }) {

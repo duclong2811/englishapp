@@ -24,6 +24,22 @@ describe("phrase content", () => {
     expect(wordings.filter((w, i) => wordings.indexOf(w) !== i)).toEqual([]);
   });
 
+  it("does not say the same thing twice in slightly different words", () => {
+    // Particles that change the tone but not what is said ("nhé", "đi", "rồi"…). Very short wordings are skipped.
+    const filler = new Set("nhe nha a oi vay di roi day".split(" "));
+    const core = (s: string) => fold(s).split(" ").filter((w) => !filler.has(w)).join(" ");
+    const seen = new Map<string, string>();
+    const clashes: string[] = [];
+    for (const p of getPhrases()) {
+      for (const w of new Set([p.vi, ...p.also].map(core).filter((w) => w.split(" ").length >= 2))) {
+        const other = seen.get(w);
+        if (other && other !== p.id) clashes.push(`${p.id} ~ ${other} («${w}»)`);
+        else seen.set(w, p.id);
+      }
+    }
+    expect(clashes).toEqual([]);
+  });
+
   it("links only to grammar lessons that exist", () => {
     for (const p of getPhrases()) if (p.lesson) expect(lessonExists(p.lesson), `${p.id} → ${p.lesson}`).toBe(true);
   });

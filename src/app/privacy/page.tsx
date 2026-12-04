@@ -36,6 +36,10 @@ export default function PrivacyPage() {
           <strong>Nhắc học và thông báo:</strong> giờ nhắc, múi giờ và thông tin đăng ký nhận thông báo của trình duyệt, nếu bạn bật.
         </li>
         <li>
+          <strong>Bình luận và câu hỏi ở Tra câu:</strong> nội dung bạn viết, thời gian gửi và các lượt báo cáo. Bình luận được duyệt sẽ hiện
+          công khai kèm tên hiển thị của bạn (không bao giờ hiện email). Bạn tự xóa được bình luận của mình bất cứ lúc nào.
+        </li>
+        <li>
           <strong>Sử dụng AI:</strong> số lượt dùng mỗi ngày để áp giới hạn miễn phí.
         </li>
         <li>

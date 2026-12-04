@@ -26,7 +26,7 @@ git checkout -b phrases-batch-05
 
 ## 3. Chọn câu
 
-1. Chạy `npm run phrases:list` để xem câu đã có, số câu mỗi chủ đề và tên file tiếp theo. Không viết lại ý đã có, kể cả khi đổi chữ («Xin lỗi tôi đến trễ» đã có trong `also` của «Xin lỗi vì đến muộn»).
+1. Chạy `npm run phrases:list` để xem câu đã có, số câu mỗi chủ đề và tên file tiếp theo. Không viết lại ý đã có, kể cả khi đổi chữ (test chặn câu chỉ khác nhau ở «nhé», «đi», «rồi»…) («Xin lỗi tôi đến trễ» đã có trong `also` của «Xin lỗi vì đến muộn»).
 2. Chọn câu **người Việt thật sự hay cần nói**: trong đời sống, công việc, du lịch, học tập, nhắn tin. Ưu tiên câu hay bị dịch sai từng chữ (ví dụ «Cố lên», «Mời mọi người ăn», «Tôi về rồi đây»).
 3. Cân đối chủ đề: mỗi đợt nên có câu ở ít nhất 8 chủ đề, chủ đề ít câu được ưu tiên.
 4. Cấp độ: khoảng 60% A1–A2, 30% B1, 10% B2 trở lên.
@@ -82,6 +82,6 @@ Các chủ đề (`topic`): `greetings`, `thanks-sorry`, `daily`, `eating`, `sho
 - Không có câu thô tục, phân biệt, chính trị, tôn giáo nhạy cảm, hay nội dung người lớn.
 - Kiểm tra chính tả tiếng Việt có dấu đầy đủ.
 
-## 6. Câu hỏi của người học
+## 6. Câu hỏi và bình luận của người học
 
-Người học có thể gửi câu hỏi ở `/cau`; quản trị viên duyệt và trả lời ở `/admin/phrases`. Khi chủ repo đưa danh sách câu hỏi đã duyệt, hãy ưu tiên đưa những câu đó vào đợt tiếp theo (viết lại theo đúng định dạng trên, không chép câu trả lời nguyên văn nếu chưa đúng chuẩn).
+Người học có thể gửi câu hỏi ở `/cau` và bình luận dưới mỗi câu; quản trị viên duyệt ở `/admin/phrases`. Khi chủ repo đưa danh sách câu hỏi đã duyệt, hãy ưu tiên đưa những câu đó vào đợt tiếp theo (viết lại theo đúng định dạng trên, không chép câu trả lời nguyên văn nếu chưa đúng chuẩn).

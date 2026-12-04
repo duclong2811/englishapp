@@ -12,7 +12,7 @@ export default function PhraseReviewPage() {
       </Link>
       <h1 className="mb-2 mt-3 text-3xl font-semibold tracking-tight">Duyệt Tra câu</h1>
       <p className="mb-6 text-ink-soft text-pretty">
-        Câu hỏi và cách nói người học gửi. Chỉ bài đã duyệt mới hiện công khai. Câu hỏi hay thì báo Claude hoặc GPT đưa vào lô câu tiếp theo.
+        Bình luận, câu hỏi và cách nói người học gửi. Câu hỏi hay thì báo Claude hoặc GPT đưa vào lô câu tiếp theo.
       </p>
       <PhraseReview />
     </>

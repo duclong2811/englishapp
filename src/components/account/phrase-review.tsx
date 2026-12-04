@@ -6,6 +6,7 @@ import { postJson } from "@/lib/account/viewer";
 import type { FullPost, PostStatus } from "@/lib/phrases/posts";
 import { ago } from "./admin-format";
 import { AdminOnly } from "./admin-page";
+import { CommentQueue } from "./comment-review";
 import { card, input, primary, secondary } from "./ui";
 
 const TABS: { id: PostStatus; label: string }[] = [
@@ -16,7 +17,34 @@ const TABS: { id: PostStatus; label: string }[] = [
 
 /** Review queue for Tra câu: questions get an answer before they are published; suggestions are published as written. */
 export function PhraseReview() {
-  return <AdminOnly>{() => <Queue />}</AdminOnly>;
+  return <AdminOnly>{() => <Sections />}</AdminOnly>;
+}
+
+function Sections() {
+  const [view, setView] = useState<"comments" | "questions">("comments");
+  return (
+    <div className="flex flex-col gap-6">
+      <div role="group" aria-label="Loại bài gửi" className="flex gap-1 border-b border-line">
+        {(
+          [
+            ["comments", "Bình luận"],
+            ["questions", "Câu hỏi và câu góp"],
+          ] as const
+        ).map(([id, label]) => (
+          <button
+            key={id}
+            type="button"
+            aria-pressed={view === id}
+            onClick={() => setView(id)}
+            className={`-mb-px min-h-11 border-b-2 px-4 font-semibold ${view === id ? "border-accent text-accent" : "border-transparent text-ink-soft hover:text-ink"}`}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+      {view === "comments" ? <CommentQueue /> : <Queue />}
+    </div>
+  );
 }
 
 function Queue() {

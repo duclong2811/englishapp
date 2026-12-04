@@ -1,5 +1,6 @@
 import "server-only";
 import { getCloudflareContext } from "@opennextjs/cloudflare";
+import { PHRASE_COMMENTS_SCHEMA } from "@/lib/phrases/comments";
 import { PHRASE_POSTS_SCHEMA } from "@/lib/phrases/posts";
 import { PUSH_SCHEMA } from "@/lib/push/schema";
 
@@ -17,6 +18,7 @@ export interface SqlDb {
 const SCHEMA = [
   ...PUSH_SCHEMA,
   ...PHRASE_POSTS_SCHEMA,
+  ...PHRASE_COMMENTS_SCHEMA,
   `CREATE TABLE IF NOT EXISTS users (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     email TEXT NOT NULL UNIQUE,

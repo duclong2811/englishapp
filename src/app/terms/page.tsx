@@ -29,6 +29,13 @@ export default function TermsPage() {
         hoặc làm quá tải hệ thống.
       </p>
 
+      <h2>Bình luận và câu hỏi</h2>
+      <p>
+        Khi bình luận, hỏi hay góp câu ở Tra câu, bạn chịu trách nhiệm về nội dung mình viết. Không đăng quảng cáo, đường link, thông tin cá
+        nhân của người khác, nội dung thô tục, xúc phạm hay trái pháp luật. Ban biên soạn có thể duyệt, ẩn hoặc xóa bất kỳ bình luận nào, và
+        khóa tài khoản vi phạm. Bạn cho phép app hiển thị nội dung bạn gửi và dùng ý trong đó để biên soạn thêm câu mẫu.
+      </p>
+
       <h2>Nội dung</h2>
       <p>
         Bài học và giải thích do app tự soạn. Danh sách từ tiếng Hàn dựa trên danh sách của Viện Quốc ngữ Hàn Quốc (giấy phép KOGL loại 1);
