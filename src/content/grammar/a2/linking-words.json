@@ -355,11 +355,11 @@
       },
       {
         "q": "Có nói Because it rained, so I stayed home không?",
-        "a": "Trong mẫu câu này, chỉ chọn một từ nối: *Because it rained, I stayed home* hoặc *It rained, so I stayed home*."
+        "a": "Không. Chỉ chọn một từ nối: *Because it rained, I stayed home* hoặc *It rained, so I stayed home*."
       },
       {
         "q": "Although có đi cùng but trong một câu không?",
-        "a": "Không trong mẫu câu cơ bản: *Although it rained, we went out*. Cũng có thể nói *It rained, but we went out*."
+        "a": "Không. Chọn một trong hai: *Although it rained, we went out* hoặc *It rained, but we went out*."
       },
       {
         "q": "And có phải chỉ nối hai ý cùng chiều không?",
@@ -373,7 +373,7 @@
       },
       {
         "title": "Cambridge Dictionary — Conjunctions: causes, reasons and results",
-        "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/conjunctions-causes-reasons-results-and-purpose"
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions-causes-reasons-results-and-purpose"
       }
     ],
     "updated": "2026-12-04"

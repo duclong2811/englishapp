@@ -386,18 +386,18 @@
         "a": "Khi *that* là vật/người nhận việc làm và phía sau đã có người làm: *the book (that) I bought*."
       },
       {
-        "q": "The man called me là đủ để nói “người đã gọi tôi” chưa?",
-        "a": "Nếu muốn dùng cụm này để xác định người nào trước phần còn lại của câu, cần *who*: *The man who called me is my uncle*."
+        "q": "The man called me is my uncle sai ở đâu?",
+        "a": "Câu có hai động từ mà không có từ nối. Thêm *who* để nói rõ người nào: *The man who called me is my uncle.*"
       },
       {
         "q": "Where khác which ra sao khi nói về quán?",
-        "a": "Nói việc xảy ra ở quán, dùng *where*: *the café where we met*. *Which* dùng khi nó giữ một vai trò như vật trong phần sau."
+        "a": "Nói việc xảy ra ở quán thì dùng *where*: *the café where we met*. Nói về chính cái quán thì dùng *which*: *the café which opened last week*."
       }
     ],
     "sources": [
       {
         "title": "British Council — Defining relative clauses",
-        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses?page=5"
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses"
       }
     ],
     "updated": "2026-12-04"
