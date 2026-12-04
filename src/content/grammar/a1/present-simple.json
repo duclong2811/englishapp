@@ -1,7 +1,7 @@
 {
   "id": "present-simple",
   "level": "A1",
-  "title": "Thì hiện tại đơn: I work, she works",
+  "title": "Khi nào dùng hiện tại đơn và thêm -s hay -es?",
   "summary": "Nói về thói quen, công việc và sự thật. Khi nào động từ thêm -s và cách thêm -s, -es.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Cách dùng",
       "heading": "Khi nào dùng hiện tại đơn?",
-      "rule": "Hiện tại đơn dùng cho việc **đúng nói chung**: lặp lại, kéo dài, luôn đúng, theo lịch. Việc **đang xảy ra ngay lúc nói** thì không dùng hiện tại đơn.",
+      "rule": "Dùng {{hien-tai-don}} cho thói quen, điều đang đúng, sự thật chung hoặc lịch có sẵn.",
       "check": {
         "prompt": "Câu nào nói về thói quen?",
         "options": [
@@ -50,7 +50,7 @@
         "explain": "Every morning = sáng nào cũng vậy → lặp lại → hiện tại đơn. Now = ngay lúc này → hiện tại tiếp diễn (bài 17)."
       },
       "body": [
-        "Có bốn trường hợp chính, ở các màn tiếp theo. Trước hết hãy so sánh hai câu dưới đây."
+        "*I work in a bank* cho biết chỗ làm. *I am working now* dùng {{hien-tai-tiep-dien}} để nói việc đang diễn ra lúc này."
       ],
       "examples": [
         {
@@ -63,7 +63,8 @@
           "vi": "Bây giờ tôi đang làm việc.",
           "why": "Đang diễn ra ngay lúc nói → hiện tại tiếp diễn, không phải hiện tại đơn."
         }
-      ]
+      ],
+      "easy": "Bạn đi bộ đến trường hằng ngày: *I walk to school*. Khi bạn đang đi và kể đúng lúc đó, có thể nói *I’m walking to school*."
     },
     {
       "part": "Cách dùng",
@@ -81,7 +82,7 @@
         "never"
       ],
       "check": {
-        "prompt": "We ___ football on Sundays.",
+        "prompt": "Chọn dạng hiện tại đơn để kể một thói quen: We ___ soccer on Sundays.",
         "options": [
           "play",
           "are playing"
@@ -90,7 +91,7 @@
         "explain": "On Sundays = mọi Chủ nhật → việc lặp lại → hiện tại đơn: play."
       },
       "body": [
-        "Việc bạn làm nhiều lần: hằng ngày, hằng tuần, thỉnh thoảng. Gặp các từ dưới đây là gần như chắc chắn dùng hiện tại đơn."
+        "Những từ như *every day* và *usually* giúp bạn nhận ra câu đang kể thói quen. Hãy đọc cả câu để biết người nói muốn kể điều gì."
       ],
       "examples": [
         {
@@ -113,7 +114,20 @@
           "vi": "Bố tôi không bao giờ hút thuốc.",
           "why": "“Never” cũng nói về thói quen: việc không bao giờ làm."
         }
-      ]
+      ],
+      "easy": "Trên lịch, bạn đánh dấu giờ thức dậy mỗi ngày. Lần nào cũng sáu giờ thì nói *I get up at six every day*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Các dấu lặp trên dòng thời gian là những lần thức dậy lúc sáu giờ mỗi ngày.",
+        "events": [
+          {
+            "kind": "repeat",
+            "from": -0.85,
+            "to": 0.85,
+            "label": "mỗi ngày: thức dậy lúc sáu giờ"
+          }
+        ]
+      }
     },
     {
       "part": "Cách dùng",
@@ -153,23 +167,24 @@
           "vi": "Anh trai tôi nói được ba thứ tiếng.",
           "why": "Khả năng của anh ấy, đúng lâu dài, dù lúc này anh ấy không nói."
         }
-      ]
+      ],
+      "easy": "Bạn giới thiệu nơi mình sống với bạn mới: *I live in Hanoi*. Bạn không cần kể mình đang làm gì lúc này."
     },
     {
       "part": "Cách dùng",
       "heading": "3. Sự thật, điều luôn đúng",
-      "rule": "Điều **luôn luôn đúng** (tự nhiên, khoa học, hiểu biết chung) → hiện tại đơn.",
+      "rule": "Dùng hiện tại đơn để nêu sự thật hoặc điều thường đúng.",
       "check": {
-        "prompt": "Water ___ at 100 degrees.",
+        "prompt": "Ice ___ in warm water.",
         "options": [
-          "boil",
-          "boils"
+          "melt",
+          "melts"
         ],
         "answer": 1,
-        "explain": "Sự thật khoa học → hiện tại đơn. Water = it → boils."
+        "explain": "Ice là thứ được nói tới, đi với melts."
       },
       "body": [
-        "Điều đúng ở mọi lúc, mọi nơi: tự nhiên, khoa học, hiểu biết chung."
+        "*The sun rises in the east* nêu một sự thật. Hai câu bên dưới cũng nói điều đúng nói chung."
       ],
       "examples": [
         {
@@ -178,16 +193,17 @@
           "why": "Luôn đúng: hôm qua, hôm nay, ngày mai đều vậy."
         },
         {
-          "en": "Water [[boils]] at 100 degrees.",
-          "vi": "Nước sôi ở 100 độ.",
-          "why": "Sự thật khoa học, không phụ thuộc thời điểm."
+          "en": "Ice [[melts]] in warm water.",
+          "vi": "Đá tan trong nước ấm.",
+          "why": "Câu nói điều thường đúng, nên dùng hiện tại đơn."
         },
         {
-          "en": "Cats [[like]] fish.",
-          "vi": "Mèo thích cá.",
-          "why": "Điều đúng nói chung về loài mèo. Cats là số nhiều nên like giữ nguyên."
+          "en": "Plants [[need]] water.",
+          "vi": "Cây cần nước.",
+          "why": "Nói chung về cây cối, nên dùng need."
         }
-      ]
+      ],
+      "easy": "Khi kể một điều ai cũng có thể kiểm tra, nói *The sun rises in the east*: mặt trời mọc ở hướng đông."
     },
     {
       "part": "Cách dùng",
@@ -221,12 +237,13 @@
           "vi": "Lớp tiếng Anh của chúng tôi bắt đầu lúc 6 giờ chiều thứ Ba.",
           "why": "Thời khóa biểu lặp lại hằng tuần."
         }
-      ]
+      ],
+      "easy": "Nhìn lịch xe buýt: xe rời bến lúc bảy giờ, nên bạn nói *The bus leaves at seven*."
     },
     {
       "part": "Chia động từ",
       "heading": "Ngôi thứ ba số ít: động từ thêm -s",
-      "rule": "**He, she, it** (hoặc một người, một vật) → động từ **thêm -s/-es**. Các chủ ngữ khác → **giữ nguyên**.",
+      "rule": "Khi {{chu-ngu}} là {{ngoi-thu-ba}}, đa số {{dong-tu}} thêm -s hoặc -es. Dạng riêng thường gặp là *has* và *is*.",
       "formula": [
         {
           "label": "I, you, we, they, số nhiều",
@@ -247,8 +264,7 @@
         "explain": "My parents = they, không phải ngôi thứ ba số ít → giữ nguyên: live."
       },
       "body": [
-        "**Ngôi thứ ba số ít** là người hoặc vật được nhắc tới (không phải “tôi”, không phải “bạn”) và chỉ có **một**: he, she, it, hoặc *my mother*, *Tom*, *the cat*.",
-        "Tiếng Việt nói “tôi làm”, “cô ấy làm”, động từ không đổi, nên đây là lỗi người Việt mắc nhiều nhất. Mẹo kiểm tra: **thay chủ ngữ bằng he, she hoặc it được thì động từ thêm -s**."
+        "Thử thay phần đứng đầu bằng *he*, *she* hoặc *it*. Nếu được, thường thêm đuôi: *Mai reads*. Với *I/you/we/they*, dùng dạng gốc như *We read*."
       ],
       "examples": [
         {
@@ -266,12 +282,13 @@
           "vi": "Con mèo ngủ trên ghế sofa.",
           "why": "The cat = it → ngôi thứ ba số ít → sleep thêm -s."
         }
-      ]
+      ],
+      "easy": "Nếu cả nhóm cùng đọc, nói *We read*. Nếu chỉ Mai đọc, thêm một chữ: *Mai reads*."
     },
     {
       "part": "Chia động từ",
       "heading": "Cách thêm -s hay -es",
-      "rule": "Thường **+s**. Tận cùng s, ss, sh, ch, x, o → **+es**. Phụ âm + y → **ies**. Have → **has**.",
+      "rule": "Thường thêm **-s**. Với *watch*, *wash*, *fix* dùng **-es**. Với chữ {{phu-am}} trước *y*, đổi *y* thành **-ies**.",
       "check": {
         "prompt": "He ___ English every evening.",
         "options": [
@@ -282,7 +299,7 @@
         "explain": "Study tận cùng phụ âm d + y → đổi y thành i rồi thêm -es: studies."
       },
       "body": [
-        "Phần lớn động từ chỉ thêm -s. Động từ tận cùng bằng âm “xì” (-s, -ss, -sh, -ch, -x) thêm -es vì *watchs* rất khó đọc; thêm e để đọc thành /ɪz/: *watches*. Go và do cũng thêm -es."
+        "Phần lớn từ chỉ thêm *-s*. *Go* thành *goes*, *do* thành *does*, còn *have* đổi thành *has*."
       ],
       "table": {
         "head": [
@@ -295,7 +312,7 @@
             "work → works, play → plays, live → lives"
           ],
           [
-            "Tận cùng -s, -ss, -sh, -ch, -x, -o: thêm -es",
+            "Tận cùng -s, -ss, -sh, -ch, -x; riêng go và do: thêm -es",
             "go → goes, do → does, watch → watches, wash → washes, fix → fixes, miss → misses"
           ],
           [
@@ -312,12 +329,19 @@
           ]
         ]
       },
-      "examples": []
+      "examples": [
+        {
+          "en": "Mai [[watches]] TV after school.",
+          "vi": "Mai xem tivi sau giờ học.",
+          "why": "Watch thêm -es khi nói về Mai."
+        }
+      ],
+      "easy": "Nói về Mai: *Mai reads*, nhưng *Mai watches TV*. Với *have*, nhớ dạng riêng: *Mai has a book*."
     },
     {
       "part": "Chia động từ",
       "heading": "Đọc đuôi -s",
-      "rule": "Đuôi -s đọc ba cách: **/s/, /z/, /ɪz/**. Đừng nuốt âm cuối.",
+      "rule": "Đuôi -s có ba cách đọc theo âm cuối: s, z hoặc thêm một tiếng ngắn như trong *watches*.",
       "check": {
         "prompt": "Từ nào đọc đuôi /ɪz/?",
         "options": [
@@ -329,13 +353,21 @@
         "explain": "Watch tận cùng âm /tʃ/ → thêm -es → đọc /ɪz/: watches."
       },
       "body": [
-        "Đuôi -s đọc ba cách: /s/ như *works*, *eats*; /z/ như *plays*, *lives*; /ɪz/ như *watches*, *washes*. Đừng bỏ âm cuối khi nói, vì người nghe dựa vào nó để biết bạn đang nói về ai."
+        "Nghe {{ipa|cách đọc}}: âm s không rung trong *works*, âm z có rung trong *plays*. Trong *watches*, thêm một tiếng ngắn như «iz»."
+      ],
+      "easy": "Thử đọc ba từ khi kể về một bạn: *eats* kết thúc như âm s, *plays* có tiếng rung, còn *watches* có thêm một tiếng nhỏ.",
+      "examples": [
+        {
+          "en": "Nam [[plays]] soccer.",
+          "vi": "Nam đá bóng.",
+          "why": "Đuôi của plays đọc như âm z có rung."
+        }
       ]
     },
     {
       "part": "Lưu ý",
       "heading": "Không dùng be với động từ thường",
-      "rule": "Câu đã có động từ thường thì **không dùng am, is, are**.",
+      "rule": "Trong mẫu hiện tại đơn với từ chỉ việc làm, dùng từ đó trực tiếp sau người hoặc vật. Không chèn *am/is/are*.",
       "formula": [
         {
           "label": "Sai",
@@ -369,7 +401,8 @@
           "vi": "Sáng nào bố tôi cũng đọc báo.",
           "why": "My dad = he → reads. Không nói “My dad is read”."
         }
-      ]
+      ],
+      "easy": "Muốn kể bố đọc báo mỗi sáng, nói *My dad reads the paper*. Chữ *reads* đã nói việc bố làm."
     }
   ],
   "mistakes": [
@@ -463,7 +496,7 @@
       "answers": [
         "goes"
       ],
-      "explain": "My sister = she → ngôi thứ ba số ít → phải thêm đuôi. Go tận cùng -o → thêm -es: goes."
+      "explain": "My sister = she → ngôi thứ ba số ít → phải thêm đuôi. Go đổi thành goes."
     },
     {
       "type": "fill",
@@ -560,7 +593,34 @@
         "My father goes to work by bus.",
         "My dad goes to work by bus."
       ],
-      "explain": "Bố tôi = my father = he → ngôi thứ ba số ít. Go tận cùng -o → thêm -es: goes. “Bằng xe buýt” = by bus."
+      "explain": "Bố tôi = my father = he → ngôi thứ ba số ít. Go đổi thành goes. “Bằng xe buýt” = by bus."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng hiện tại đơn để kể thói quen, điều đang đúng hoặc lịch có sẵn: *I walk to school every day*.",
+      "Với *he/she/it*, đa số từ chỉ việc làm thêm **-s/-es**: *She walks*. Một số dạng cần nhớ riêng: *she has*, *he is*."
+    ],
+    "faq": [
+      {
+        "q": "Tom và Mai đi học thì dùng walks hay walk?",
+        "a": "Dùng *walk* vì có hai người: *Tom and Mai walk to school*."
+      },
+      {
+        "q": "Nói ngày mai xe buýt rời lúc bảy giờ bằng hiện tại đơn được không?",
+        "a": "Được nếu nói lịch đã có: *The bus leaves at seven tomorrow*."
+      },
+      {
+        "q": "Có nói I am walk to school không?",
+        "a": "Không. Nói *I walk to school* để kể thói quen. Nếu đang trên đường đi, nói *I’m walking to school*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Present simple",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
