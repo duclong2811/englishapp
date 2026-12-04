@@ -12,7 +12,7 @@
     {
       "heading": "Đảo để nhấn trong văn trang trọng",
       "body": [
-        "Đảo ngữ trong bài này đưa **trợ động từ** lên trước chủ ngữ. Mẫu này có thể tạo điểm nhấn trong văn trang trọng hoặc lời phát biểu được chuẩn bị. Trong hội thoại thường ngày, dùng trật tự thông thường nếu bạn chỉ cần nói rõ ý. Đảo ngữ không phải điều cần chèn vào câu trả lời Nói để gây ấn tượng."
+        "{{dao-ngu}} ở đây đưa {{tro-dong-tu}} như *had* lên trước {{chu-ngu}} như *I*. Mẫu này thường dùng để nhấn trong văn trang trọng hoặc bài phát biểu đã chuẩn bị."
       ],
       "examples": [
         {
@@ -23,7 +23,8 @@
           "en": "Never had I seen such a long queue.",
           "vi": "Chưa bao giờ tôi thấy hàng người chờ dài đến vậy."
         }
-      ]
+      ],
+      "easy": "Kể cho bạn nghe, nói *I had never seen so many kites*. Nếu viết bài và muốn nhấn «chưa bao giờ», có thể mở đầu bằng *Never had I…*."
     },
     {
       "heading": "Đặt đúng vị trí trợ động từ",
@@ -52,12 +53,16 @@
           "en": "Only after I checked the date did I see my mistake.",
           "vi": "Chỉ sau khi kiểm tra ngày tháng, tôi mới nhận ra mình nhầm."
         }
+      ],
+      "easy": "Nói xong việc kiểm tra ngày rồi mới đổi chỗ khi kể điều phát hiện: *Only after I checked the date did I see my mistake*.",
+      "body": [
+        "Đọc hết cụm mở đầu như *only after…*. Sau đó đổi chỗ trong {{menh-de|phần chính của câu}}. Nếu thêm *do/does/did*, dùng {{v1|từ gốc}} sau người hoặc vật được nhắc tới."
       ]
     },
     {
       "heading": "Nâng cao (C2) — đảo trong điều kiện trang trọng",
       "body": [
-        "Có thể dùng **were + chủ ngữ + to V** để mở một giả định trang trọng. Mẫu này thay cho vế *if* tương ứng. Nó không phải mẫu đảo tự do cho mọi câu điều kiện."
+        "Mẫu *were + chủ ngữ + to + từ gốc* có thể thay cho một {{dieu-kien|vế if giả định}} trong văn trang trọng. Mẫu này chỉ dùng với những cấu trúc phù hợp."
       ],
       "examples": [
         {
@@ -69,7 +74,8 @@
           "vi": "Nếu kế hoạch thay đổi, chúng tôi sẽ báo cho mọi người."
         }
       ],
-      "tip": "Trước khi dùng đảo ngữ, đọc phiên bản trật tự thường trước. Nếu ngữ cảnh không cần nhấn hay không trang trọng, giữ phiên bản thường."
+      "tip": "Viết thử câu theo trật tự thường trước. Chỉ đổi chỗ nếu cần nhấn trong văn cảnh trang trọng.",
+      "easy": "Khi viết thông báo về chuyến đi, *Were the plans to change…* mở đầu một tình huống «nếu kế hoạch thay đổi»."
     }
   ],
   "quiz": [
@@ -119,5 +125,36 @@
     "inversion-advanced",
     "conditional-inversion",
     "inversion-formal"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Trong văn trang trọng, có thể đưa **never** lên đầu rồi đặt **had** trước người được nói tới: *Never had I seen so many kites*.",
+      "Khi kể với bạn bè, dùng trật tự quen thuộc: *I had never seen so many kites*. Với *only after*, đổi trật tự ở phần nêu kết quả."
+    ],
+    "faq": [
+      {
+        "q": "Sau rarely có phải lúc nào cũng thêm do không?",
+        "a": "Không. Nếu câu đã có từ như *can*, đưa từ đó lên trước: *Rarely can we hear the birds from here*."
+      },
+      {
+        "q": "Đặt did ngay sau Only after được không?",
+        "a": "Hãy nói xong mốc trước: *Only after the bell rang did we leave*. Phần *did we leave* mới đổi trật tự."
+      },
+      {
+        "q": "Có nên chèn đảo ngữ vào hội thoại để gây ấn tượng không?",
+        "a": "Không cần. *I had never seen so much snow* là cách tự nhiên để kể với bạn bè."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Inversion after negative adverbials",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials"
+      },
+      {
+        "title": "British Council LearnEnglish – Inversion and conditionals",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

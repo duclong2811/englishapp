@@ -11,7 +11,7 @@
     {
       "heading": "So sánh hơn dùng để đối chiếu",
       "body": [
-        "Với những tính từ ngắn như *small* (nhỏ), thường thêm **-er**. Với tính từ dài như *expensive* (đắt), đặt **more** trước tính từ. Khi nêu đối tượng đem so, dùng **than**."
+        "*Smaller* là dạng {{so-sanh-hon}} của {{tinh-tu}} *small*. Với nhiều từ ngắn, thêm *-er*. Với từ dài như *expensive*, dùng *more*. Khi nói rõ thứ đem so, thêm *than*."
       ],
       "examples": [
         {
@@ -22,12 +22,13 @@
           "en": "This bike is more expensive than that one.",
           "vi": "Xe đạp này đắt hơn chiếc kia."
         }
-      ]
+      ],
+      "easy": "Đặt hai chiếc cặp cạnh nhau và chỉ chiếc nhỏ hơn: *This bag is smaller*."
     },
     {
       "heading": "So sánh nhất chọn một người hoặc vật trong nhóm",
       "body": [
-        "Dùng **the + tính từ đuôi -est** hoặc **the most + tính từ**. Nếu cần, nói rõ nhóm bằng một cụm như *in the class* (trong lớp)."
+        "Dạng {{so-sanh-nhat}} thường là *the* + từ thêm *-est* hoặc *the most* + từ dài. Thêm *in the class* nếu muốn nói rõ nhóm là cả lớp."
       ],
       "examples": [
         {
@@ -38,7 +39,8 @@
           "en": "This is the most expensive bike in the shop.",
           "vi": "Đây là chiếc xe đạp đắt nhất trong cửa hàng."
         }
-      ]
+      ],
+      "easy": "Cả lớp đứng thành hàng. Nếu Mai cao hơn tất cả các bạn còn lại, nói *Mai is the tallest*."
     },
     {
       "heading": "Hai dạng thường gặp cần nhớ",
@@ -67,7 +69,11 @@
           "vi": "Chỗ ngồi này tốt hơn chỗ kia."
         }
       ],
-      "tip": "Chọn một cách tạo dạng cho mỗi tính từ. Dùng *smaller* (nhỏ hơn) hoặc *more expensive* (đắt hơn), không ghép more với đuôi -er."
+      "tip": "Với *small*, chỉ thêm *-er*: *smaller*. Đừng ghép thành *more smaller*.",
+      "easy": "Hai ghế ở trước mặt, bạn chọn ghế tốt hơn và nói *This seat is better*. Nếu chọn ghế tốt nhất trong cả hàng, dùng *the best*.",
+      "body": [
+        "Một số từ đổi theo mẫu riêng. Học *good → better → the best* và *bad → worse → the worst* như hai bộ."
+      ]
     }
   ],
   "quiz": [
@@ -115,5 +121,32 @@
   "related": [
     "comparatives",
     "superlatives"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **-er** hoặc **more** khi nói một thứ hơn thứ đem so: *My bag is smaller than yours.*",
+      "Dùng **the …-est** hoặc **the most** khi chọn mức cao nhất trong nhóm: *Mai is the tallest in our class.*"
+    ],
+    "faq": [
+      {
+        "q": "Có dùng more smaller cho «nhỏ hơn» không?",
+        "a": "Không. *Smaller* đã có nghĩa là «nhỏ hơn»: *This cup is smaller*."
+      },
+      {
+        "q": "Khi không nói rõ so với cái gì thì có cần than không?",
+        "a": "Không. Bạn có thể nói *I need a bigger box* nếu cả hai đã biết chiếc hộp cũ."
+      },
+      {
+        "q": "Vì sao big thành bigger và biggest?",
+        "a": "Trong hai dạng này, *big* viết gấp đôi g trước đuôi: *bigger*, *biggest*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Comparative and superlative adjectives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

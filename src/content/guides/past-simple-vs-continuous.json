@@ -12,19 +12,20 @@
     {
       "heading": "Kể sự việc bằng quá khứ đơn",
       "body": [
-        "Dùng **quá khứ đơn** khi kể việc đã xảy ra trong quá khứ. Khi kể một chuỗi sự việc, bạn có thể dùng quá khứ đơn cho từng việc theo thứ tự."
+        "Dùng {{qua-khu-don}} để kể từng việc như một sự kiện. Với câu dưới đây, Mai mở cửa trước rồi bật đèn."
       ],
       "examples": [
         {
           "en": "Mai opened the door and turned on the light.",
           "vi": "Mai mở cửa và bật đèn."
         }
-      ]
+      ],
+      "easy": "Khi kể lại lúc vào phòng, bạn có thể kể từng việc theo thứ tự: *I opened the door and turned on the light*."
     },
     {
       "heading": "Nhìn vào lúc việc đang diễn ra",
       "body": [
-        "Dùng **was/were + động từ đuôi -ing** để nhìn vào một việc đang diễn ra ở thời điểm quá khứ được nhắc đến. Câu không nhất thiết cho biết việc đó bắt đầu hoặc kết thúc khi nào."
+        "{{qua-khu-tiep-dien}} có dạng *was/were* + {{v-ing}}. Nó cho thấy việc đang diễn ra lúc được nhắc đến. Câu không nhất thiết cho biết việc đó bắt đầu hoặc kết thúc khi nào."
       ],
       "examples": [
         {
@@ -35,12 +36,30 @@
           "en": "I was washing the dishes when Lan called.",
           "vi": "Tôi đang rửa bát thì Lan gọi."
         }
-      ]
+      ],
+      "easy": "Hãy tưởng tượng điện thoại reo giữa lúc bạn đang rửa bát: *I was washing the dishes when Lan called*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Cuộc gọi nằm trong khoảng đang rửa bát. Hai đầu khoảng chỉ để minh họa.",
+        "events": [
+          {
+            "kind": "span",
+            "from": -0.9,
+            "to": -0.15,
+            "label": "đang rửa bát"
+          },
+          {
+            "kind": "point",
+            "from": -0.5,
+            "label": "Lan gọi"
+          }
+        ]
+      }
     },
     {
       "heading": "Nâng cao (B1) — chọn theo ý, không theo when hay while",
       "body": [
-        "Hai việc có thể cùng đang diễn ra, hoặc một việc xảy ra trong lúc việc kia đang diễn ra. **When** và **while** giúp nối thời điểm, còn thì cho thấy bạn muốn nhìn từng việc theo cách nào."
+        "*When* và *while* nối các việc theo thời gian. Hãy chọn {{thi}} theo điều muốn kể: hai việc có thể đang diễn ra cùng lúc, hoặc hai sự kiện có thể lần lượt xảy ra."
       ],
       "examples": [
         {
@@ -52,7 +71,8 @@
           "vi": "Khi Mai đến, tôi mở cửa."
         }
       ],
-      "tip": "Trước khi chọn thì, thử nói lại bằng tiếng Việt xem bạn muốn kể «đã làm» hay «đang làm lúc đó»."
+      "tip": "Thử kể lại bằng tiếng Việt: bạn muốn nói «đã làm» hay «đang làm vào lúc ấy»?",
+      "easy": "Hình dung bạn đọc sách ở bàn còn bố pha trà trong bếp cùng lúc: *While I was reading, Dad was making tea*."
     }
   ],
   "quiz": [
@@ -101,5 +121,32 @@
     "past-simple-regular",
     "past-continuous",
     "past-simple-vs-continuous"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **quá khứ đơn** để kể sự việc đã xảy ra: *Lan called me*. Dùng **was/were + -ing** để nói việc đang diễn ra lúc đó: *I was reading*.",
+      "Ghép hai ý để kể một việc xảy ra trong lúc việc kia đang diễn ra: *I was reading when Lan called*."
+    ],
+    "faq": [
+      {
+        "q": "Có bắt buộc dùng was/were + -ing sau while không?",
+        "a": "Không. Với hai việc đang chồng lên nhau, dạng này thường hữu ích: *While I was reading, Dad was making tea*. Chọn theo ý muốn kể."
+      },
+      {
+        "q": "At eight có bắt buộc đi với was reading không?",
+        "a": "Không. *At eight, I opened my book* kể lúc mình mở sách. *At eight, I was reading* nói vào lúc ấy mình đang đọc."
+      },
+      {
+        "q": "Was washing có nói rằng tôi rửa bát xong không?",
+        "a": "Bản thân *I was washing the dishes* chỉ cho biết việc đang diễn ra lúc đó. Muốn nói đã rửa xong, có thể nói *I finished washing the dishes*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Past continuous and past simple",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/past-continuous-past-simple"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

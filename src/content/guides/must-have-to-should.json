@@ -12,27 +12,28 @@
     {
       "heading": "Yêu cầu hay lời khuyên?",
       "body": [
-        "**Must** và **have to** đều có thể nói về điều bắt buộc. *Must* thường nghe dứt khoát, chẳng hạn trong quy định hoặc lời nhắc mạnh. *Have to* thường dùng khi kể về một việc cần làm. Hai cách có thể dùng trong cùng một tình huống. **Should** thường dùng để khuyên."
+        "*Must* và *have to* đều nói việc cần làm. *Must* có thể nghe dứt khoát, còn *have to* hay dùng khi kể mình phải làm gì. *Should* thường dùng để khuyên."
       ],
       "examples": [
         {
           "en": "You must show your ticket.",
-          "vi": "Bạn phải xuất trình vé."
+          "vi": "Bạn phải đưa vé ra xem."
         },
         {
           "en": "I have to show my ticket.",
-          "vi": "Tôi phải xuất trình vé."
+          "vi": "Tôi phải đưa vé ra xem."
         },
         {
           "en": "You should get some rest.",
           "vi": "Bạn nên nghỉ ngơi một chút."
         }
-      ]
+      ],
+      "easy": "Cô giáo nhắc phải mang vé thì đó là yêu cầu: *You must bring your ticket*. Bạn nhắc bạn mình nghỉ một chút thì dùng *You should rest*."
     },
     {
       "heading": "Mustn't và don't have to khác nghĩa",
       "body": [
-        "**Mustn't** nghĩa là không được làm. **Don't have to** nghĩa là không cần làm. Với **don't have to**, bạn vẫn có thể làm nếu muốn hoặc nếu thấy có ích."
+        "Trong {{phu-dinh|câu có «không»}}, *mustn’t* là bị cấm. *Don’t have to* cho bạn quyền chọn."
       ],
       "examples": [
         {
@@ -43,12 +44,13 @@
           "en": "You don't have to pay today.",
           "vi": "Bạn không cần trả tiền hôm nay."
         }
-      ]
+      ],
+      "easy": "Biển «cấm vào» nghĩa là *You mustn’t go in*. Nếu vào hay không đều được, bạn có thể nói *You don’t have to go in*."
     },
     {
       "heading": "Nâng cao (B1) — nói việc bắt buộc trong quá khứ",
       "body": [
-        "Khi kể một việc đã bắt buộc trong quá khứ, dùng **had to**. Sau *must*, *should* và *had to*, dùng động từ gốc."
+        "Khi kể một việc từng bắt buộc trong quá khứ, dùng *had to*. Sau *must*, *should* và *had to*, dùng {{v1|từ gốc}}."
       ],
       "examples": [
         {
@@ -56,7 +58,8 @@
           "vi": "Hôm qua chúng tôi phải rời đi sớm."
         }
       ],
-      "tip": "Với câu phủ định, thử thay bằng «bị cấm» hoặc «có thể bỏ qua» để chọn đúng cụm."
+      "tip": "Thử thay bằng «bị cấm» hoặc «có thể bỏ qua» để chọn *mustn’t* hay *don’t have to*.",
+      "easy": "Hôm qua cả nhóm phải về sớm. Khi kể lại, nói *We had to leave early*."
     }
   ],
   "quiz": [
@@ -104,5 +107,36 @@
   "related": [
     "must-have-to",
     "should"
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **must/have to** cho việc phải làm: *I have to show my ticket*. Dùng **should** để khuyên: *You should rest*.",
+      "**Mustn’t** nghĩa là «không được làm». **Don’t have to** nghĩa là «không cần làm»: *You don’t have to bring a pen*."
+    ],
+    "faq": [
+      {
+        "q": "She have to hay she has to?",
+        "a": "Dùng *she has to*: *She has to bring her book*. Với *must* và *should*, không thêm -s."
+      },
+      {
+        "q": "Nói ngày mai phải dậy sớm thế nào?",
+        "a": "Bạn có thể nói *I’ll have to get up early tomorrow*. Nếu lịch đã rõ, *I have to get up early tomorrow* cũng tự nhiên."
+      },
+      {
+        "q": "Must và have to có nhất thiết trái nhau không?",
+        "a": "Không. Một quy định có thể viết *You must show your ticket*, còn khách kể về cùng việc đó bằng *I have to show my ticket*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "British Council LearnEnglish – Suggestions and obligations",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
