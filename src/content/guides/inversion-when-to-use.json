@@ -57,23 +57,7 @@
       "easy": "Nói xong việc kiểm tra ngày rồi mới đổi chỗ khi kể điều phát hiện: *Only after I checked the date did I see my mistake*.",
       "body": [
         "Đọc hết cụm mở đầu như *only after…*. Sau đó đổi chỗ trong {{menh-de|phần chính của câu}}. Nếu thêm *do/does/did*, dùng {{v1|từ gốc}} sau người hoặc vật được nhắc tới."
-      ],
-      "diagram": {
-        "type": "timeline",
-        "caption": "Kiểm tra ngày xảy ra trước. Phần kể phát hiện xảy ra sau và chứa did.",
-        "events": [
-          {
-            "kind": "point",
-            "from": -0.7,
-            "label": "kiểm tra ngày"
-          },
-          {
-            "kind": "point",
-            "from": -0.3,
-            "label": "nhận ra nhầm"
-          }
-        ]
-      }
+      ]
     },
     {
       "heading": "Nâng cao (C2) — đảo trong điều kiện trang trọng",

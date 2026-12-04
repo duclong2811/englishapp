@@ -59,23 +59,7 @@
         }
       ],
       "tip": "Thử thay bằng «bị cấm» hoặc «có thể bỏ qua» để chọn *mustn’t* hay *don’t have to*.",
-      "easy": "Hôm qua cả nhóm phải về sớm. Khi kể lại, nói *We had to leave early*.",
-      "diagram": {
-        "type": "timeline",
-        "caption": "Had to nói về yêu cầu ở mốc hôm qua trong ví dụ.",
-        "events": [
-          {
-            "kind": "point",
-            "from": -0.65,
-            "label": "hôm qua: phải rời đi sớm"
-          },
-          {
-            "kind": "point",
-            "from": 0,
-            "label": "bây giờ: kể lại"
-          }
-        ]
-      }
+      "easy": "Hôm qua cả nhóm phải về sớm. Khi kể lại, nói *We had to leave early*."
     }
   ],
   "quiz": [
@@ -150,7 +134,7 @@
       },
       {
         "title": "British Council LearnEnglish – Suggestions and obligations",
-        "url": "https://learnenglish.britishcouncil.org/comment/185490"
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations"
       }
     ],
     "updated": "2026-12-04"
