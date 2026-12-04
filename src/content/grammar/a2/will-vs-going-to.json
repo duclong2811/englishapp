@@ -41,7 +41,7 @@
       "heading": "Quyết định lúc nói hay kế hoạch có sẵn?",
       "rule": "Quyết định **ngay lúc nói** → **will**. Kế hoạch đã **định từ trước** → **be going to**.",
       "body": [
-        "Hãy tự hỏi: *người nói vừa nghĩ ra, hay đã định sẵn?*. Câu *Tôi sẽ học tiếng Nhật* có thể là cả hai, tùy lúc nào bạn quyết định."
+        "*I’ll carry it* là lời giúp xuất hiện ngay lúc thấy chiếc túi. *I’m going to study Japanese* cho biết người nói đã có dự định từ trước."
       ],
       "table": {
         "head": [
@@ -88,13 +88,37 @@
         ],
         "answer": 0,
         "explain": "Đã định trước nên mới mua bột → going to."
+      },
+      "easy": "Bạn vừa thấy túi nặng và nói *I’ll carry it*: quyết định ngay. Bạn đã mua sách để học thì nói *I’m going to study*: đã định trước.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Will: quyết định ngay lúc nói. Going to: dự định có trước lúc nói. Cả hai việc hướng tới tương lai.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.55,
+            "label": "đã định: going to"
+          },
+          {
+            "kind": "point",
+            "from": 0,
+            "label": "vừa quyết: will"
+          },
+          {
+            "kind": "point",
+            "from": 0.7,
+            "label": "làm việc đó"
+          }
+        ]
       }
     },
     {
       "part": "Dự đoán",
       "heading": "Dự đoán theo ý kiến hay theo dấu hiệu?",
-      "rule": "Đoán theo **ý kiến, cảm nghĩ** → **will**. Đoán vì **thấy dấu hiệu ngay bây giờ** → **going to**.",
-      "body": [],
+      "rule": "Khi dự đoán, **will** thường nêu điều mình nghĩ; **be going to** thường nêu điều sắp xảy ra dựa trên dấu hiệu đang thấy.",
+      "body": [
+        "*Look at that sky!* cho biết người nói đang nhìn thấy dấu hiệu. Dùng *going to* để cho người nghe thấy căn cứ của dự đoán; ranh giới này là cách chọn ý, không phải lệnh cấm dùng *will*."
+      ],
       "examples": [
         {
           "en": "Look at that sky! [[It's going to]] rain.",
@@ -120,13 +144,16 @@
         ],
         "answer": 0,
         "explain": "Thấy cái cốc sắp rơi ngay bây giờ → is going to."
-      }
+      },
+      "easy": "Bạn chỉ nghĩ trời sẽ mưa: *I think it will rain*. Bạn thấy mây đen kéo đến: *It’s going to rain*."
     },
     {
       "part": "Các cách khác",
       "heading": "Hứa, đề nghị, từ chối: luôn là will",
-      "rule": "Lời **hứa**, **đề nghị giúp**, **từ chối** ngay lúc nói → **will / won't**, không dùng going to.",
-      "body": [],
+      "rule": "Trong lời hứa hoặc lời đề nghị giúp ngay lúc nói, thường dùng **will / won’t**: *I won’t tell anyone*, *I’ll help you*.",
+      "body": [
+        "*I won’t tell anyone* nói người nói cam kết không kể. Với việc đã lên kế hoạch trước, *going to* vẫn có thể đúng; vì vậy không coi *will* là lựa chọn duy nhất cho mọi ngữ cảnh."
+      ],
       "examples": [
         {
           "en": "I [[won't]] tell anyone.",
@@ -147,7 +174,8 @@
         ],
         "answer": 0,
         "explain": "Lời hứa → will."
-      }
+      },
+      "easy": "Bạn bè nhờ giữ kín chuyện, bạn hứa *I won’t tell anyone*. Lời hứa được đưa ra ngay lúc trò chuyện."
     }
   ],
   "mistakes": [
@@ -344,5 +372,40 @@
       ],
       "explain": "Kế hoạch đã có → going to."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Will** thường dùng khi vừa quyết định: *That bag is heavy. I’ll carry it.* **Be going to** thường nói dự định đã có: *I’m going to paint my room*.",
+      "Khi dự đoán, *I think it will rain* là điều mình nghĩ; *Look at those clouds! It’s going to rain* dựa vào dấu hiệu đang thấy."
+    ],
+    "faq": [
+      {
+        "q": "Mình đã lên kế hoạch từ hôm qua thì dùng will hay going to?",
+        "a": "Thường dùng *be going to*: *I’m going to visit my aunt tomorrow*. Quyết định đã có trước lúc nói."
+      },
+      {
+        "q": "Nhìn thấy mây đen thì nói thế nào?",
+        "a": "*It’s going to rain* cho thấy bạn nhìn thấy dấu hiệu. *I think it will rain* nhấn mạnh dự đoán của bạn."
+      },
+      {
+        "q": "Will có bị cấm khi có dấu hiệu không?",
+        "a": "Không. Người nói có thể chọn cách diễn đạt khác nhau. Bài này dạy cách chọn tự nhiên theo ý muốn nhấn mạnh."
+      },
+      {
+        "q": "Lời hứa dùng going to được không?",
+        "a": "Khi hứa ngay lúc nói, *I’ll help you* rất tự nhiên. *I’m going to help you* cũng có thể nói về dự định giúp đã có từ trước."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Future forms",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-forms-will-be-going-present-continuous"
+      },
+      {
+        "title": "British Council LearnEnglish – Will and would",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/will-would"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

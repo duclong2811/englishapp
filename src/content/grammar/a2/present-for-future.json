@@ -39,15 +39,14 @@
     {
       "part": "Lịch hẹn",
       "heading": "Lịch hẹn đã sắp xếp → hiện tại tiếp diễn",
-      "rule": "Việc tương lai **đã hẹn, đã sắp xếp** (có giờ, có người, đã đặt) → **am / is / are + V-ing** + thời gian tương lai.",
+      "rule": "Dùng {{hien-tai-tiep-dien}} (am/is/are + {{v-ing}}) cho một cuộc hẹn hoặc việc tương lai đã sắp xếp: *I’m seeing the dentist tomorrow*.",
       "formula": [
         {
           "text": "S + [am / is / are + V-ing] + thời gian tương lai"
         }
       ],
       "body": [
-        "Giống như việc đã ghi vào lịch hoặc sổ tay. Câu luôn có thời gian tương lai (tonight, tomorrow, on Friday) để không nhầm với việc đang diễn ra bây giờ.",
-        "Rất hay dùng với come, go, meet, have (a party), leave, fly, see (the doctor)."
+        "*I’m seeing the dentist tomorrow* nói về cuộc hẹn đã định. Từ *tomorrow* giúp người nghe biết đây là tương lai, không phải việc đang diễn ra bây giờ."
       ],
       "examples": [
         {
@@ -74,13 +73,32 @@
         ],
         "answer": 0,
         "explain": "Lịch đã hẹn → are coming."
+      },
+      "easy": "Bạn đã hẹn nha sĩ vào ngày mai, nên có thể nói *I’m seeing the dentist tomorrow*. Việc chưa diễn ra, nhưng lịch đã có.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Cuộc hẹn được sắp xếp trước bây giờ; người nói dùng hiện tại tiếp diễn để kể việc sẽ diễn ra ngày mai.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.6,
+            "label": "đã hẹn"
+          },
+          {
+            "kind": "point",
+            "from": 0.65,
+            "label": "gặp nha sĩ ngày mai"
+          }
+        ]
       }
     },
     {
       "part": "Lịch trình",
       "heading": "Lịch trình cố định → hiện tại đơn",
-      "rule": "Giờ của **tàu, xe, máy bay, phim, lớp học** theo lịch cố định → **hiện tại đơn**, dù nói về tương lai.",
-      "body": [],
+      "rule": "Với giờ của tàu, xe, phim hoặc lớp học đã ghi trong lịch, dùng {{hien-tai-don}} dù sự kiện ở tương lai: *The train leaves at six tomorrow*.",
+      "body": [
+        "*The film starts at 8* nêu giờ cố định của buổi chiếu. Đây là lịch của sự kiện, khác với cuộc hẹn riêng bạn đã sắp xếp."
+      ],
       "examples": [
         {
           "en": "The train [[leaves]] at 6:30 tomorrow morning.",
@@ -106,13 +124,16 @@
         ],
         "answer": 0,
         "explain": "Giờ bay theo lịch → leaves."
-      }
+      },
+      "easy": "Nhìn giờ trên vé tàu: *The train leaves at six*. Dù chuyến tàu là ngày mai, giờ đã in sẵn trên lịch."
     },
     {
       "part": "So sánh",
       "heading": "Ba cách nói tương lai",
       "rule": "Lịch hẹn cụ thể → **V-ing**; dự định, ý định → **going to**; quyết định lúc nói, dự đoán → **will**.",
-      "body": [],
+      "body": [
+        "*I’m playing tennis with Nam at five* nói lịch hẹn cụ thể. *I’m going to play more sport this year* nói một dự định rộng hơn, chưa cần có giờ hẹn."
+      ],
       "table": {
         "head": [
           "Cách nói",
@@ -157,7 +178,8 @@
         ],
         "answer": 0,
         "explain": "Đã đặt bàn → lịch hẹn → I'm having."
-      }
+      },
+      "easy": "Đã hẹn bạn Nam lúc 5 giờ: *I’m playing tennis with Nam at five*. Mới định tập thể thao nhiều hơn: *I’m going to play more sport*."
     }
   ],
   "mistakes": [
@@ -359,5 +381,40 @@
       ],
       "explain": "Lịch trình → hiện tại đơn."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **am/is/are + V-ing** cho việc tương lai **đã sắp xếp**: *I’m seeing the dentist tomorrow*.",
+      "Với giờ tàu, phim hoặc lớp học theo lịch cố định, dùng **hiện tại đơn**: *The train leaves at six tomorrow*."
+    ],
+    "faq": [
+      {
+        "q": "I’m seeing the dentist tomorrow có nghĩa là đang khám bây giờ không?",
+        "a": "Không. *Tomorrow* cho biết cuộc hẹn là ngày mai; *I’m seeing* nói việc đã sắp xếp."
+      },
+      {
+        "q": "Lịch tàu ngày mai dùng leaves hay is leaving?",
+        "a": "Khi nêu giờ theo lịch chạy cố định, dùng *The train leaves at six tomorrow*."
+      },
+      {
+        "q": "Going to và V-ing khi nói tương lai khác nhau thế nào?",
+        "a": "*Going to* thường nói dự định: *I’m going to play more sport*. *V-ing* thường nói việc đã hẹn: *I’m playing tennis with Nam at five*."
+      },
+      {
+        "q": "Có cần nêu tomorrow không?",
+        "a": "Nên nêu thời gian hoặc để ngữ cảnh làm rõ. *I’m meeting Lan on Friday* giúp người nghe biết đó là lịch sắp tới."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Present continuous",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-continuous"
+      },
+      {
+        "title": "British Council LearnEnglish – Future forms",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-forms-will-be-going-present-continuous"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
