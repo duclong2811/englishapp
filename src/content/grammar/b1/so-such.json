@@ -39,7 +39,7 @@
     {
       "part": "So, such",
       "heading": "So + tính từ, such + danh từ",
-      "rule": "**so + tính từ / trạng từ** (so tired, so fast). **such + (a/an) + tính từ + danh từ** (such a nice day, such kind people).",
+      "rule": "**so + {{tinh-tu}} / {{trang-tu}}** (so tired, so fast). **such + (a/an) + tính từ + {{danh-tu}}** (such a nice day, such kind people).",
       "formula": [
         {
           "text": "[so] + adj / adv"
@@ -81,7 +81,8 @@
         ],
         "answer": 0,
         "explain": "Có danh từ (day) → such a."
-      }
+      },
+      "easy": "Nhìn từ đứng ngay sau. Chỉ có tính từ (*boring*) thì dùng *so*. Có danh từ ở cuối (*film*) thì dùng *such*: *such a boring film*."
     },
     {
       "part": "Kết quả",
@@ -114,7 +115,8 @@
         ],
         "answer": 0,
         "explain": "Chỉ có tính từ (strong) → so."
-      }
+      },
+      "easy": "Thêm *that* để nói «đến nỗi mà» và kết quả: *I was so tired that I fell asleep on the bus.* Khi nói, có thể bỏ *that*."
     },
     {
       "part": "So many, so much",
@@ -142,7 +144,8 @@
         ],
         "answer": 0,
         "explain": "Food không đếm được → so much."
-      }
+      },
+      "easy": "Đếm được (*people, cars*) → *so many*. Không đếm được (*work, money*) → *so much*. Giống quy tắc của *many* và *much*."
     }
   ],
   "mistakes": [
@@ -341,5 +344,36 @@
       ],
       "explain": "So + adj + that."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**so + tính từ** (*so cold*), **such (a/an) + tính từ + danh từ** (*such a cold day*).",
+      "Nói kết quả: **so / such … that…** (đến nỗi mà)."
+    ],
+    "faq": [
+      {
+        "q": "It was so a beautiful day sai vì sao?",
+        "a": "Có danh từ *day* ở cuối nên dùng *such*: *It was such a beautiful day.* Hoặc bỏ danh từ: *The day was so beautiful.*"
+      },
+      {
+        "q": "They are such a nice people sai ở đâu?",
+        "a": "*people* là số nhiều, không đi với *a*: *They are such nice people.*"
+      },
+      {
+        "q": "so và very khác nhau thế nào?",
+        "a": "*so* mạnh hơn, mang cảm xúc, và có thể nối *that* để nói kết quả. *very* không đi với *that* theo cách đó."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Intensifiers: so and such",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/intensifiers-so-such"
+      },
+      {
+        "title": "British Council LearnEnglish – Intensifiers",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/intensifiers"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

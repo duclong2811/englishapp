@@ -39,7 +39,7 @@
     {
       "part": "Người + to V",
       "heading": "Want, ask, expect, would like + người + to V",
-      "rule": "**want / would like / ask / expect / need / help + người + to V** = muốn, nhờ, mong ai làm gì.",
+      "rule": "**want / would like / ask / expect / need / help + người + {{to-v|to V}}** = muốn, nhờ, mong ai làm gì.",
       "formula": [
         {
           "text": "S + [want] + người + [to V]"
@@ -75,7 +75,8 @@
         ],
         "answer": 0,
         "explain": "Want + me + to V."
-      }
+      },
+      "easy": "Muốn **người khác** làm gì thì đặt người đó ngay sau động từ, rồi *to* + động từ: *I want you to meet my parents.* Không viết *want that you…*"
     },
     {
       "part": "Make, let",
@@ -134,7 +135,8 @@
         ],
         "answer": 0,
         "explain": "Let + người + V (không có to)."
-      }
+      },
+      "easy": "*make* (bắt) và *let* (cho phép) đi thẳng với động từ gốc, không có *to*: *made us rewrite*, *let me go*."
     },
     {
       "part": "Bị động",
@@ -162,7 +164,8 @@
         ],
         "answer": 0,
         "explain": "Bị động của let → allowed."
-      }
+      },
+      "easy": "Đổi sang bị động thì *make* lấy lại *to*: *We were made to wait.* *let* không có dạng bị động, thay bằng *were allowed to*."
     }
   ],
   "mistakes": [
@@ -358,5 +361,32 @@
       ],
       "explain": "Want + me + to V."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Muốn, nhờ ai làm gì: **want / ask / expect + người + to V**: *I want you to help me.*",
+      "**make / let + người + V** (không có to). Bị động: **be made to V**, **be allowed to V**."
+    ],
+    "faq": [
+      {
+        "q": "I want that you help me có đúng không?",
+        "a": "Không. Viết *I want you to help me.*"
+      },
+      {
+        "q": "My mom made me to clean my room sai ở đâu?",
+        "a": "Sau *make + người* không có *to*: *My mom made me clean my room.*"
+      },
+      {
+        "q": "help me do hay help me to do?",
+        "a": "Cả hai đều đúng. *help me do* hay dùng hơn khi nói."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Verbs followed by the infinitive",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verbs-followed-infinitive"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

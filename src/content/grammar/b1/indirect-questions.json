@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "Mở đầu lịch sự + câu kể",
-      "rule": "**Could you tell me / Do you know + từ để hỏi + chủ ngữ + động từ** (trật tự câu kể, không dùng do/does/did).",
+      "rule": "**Could you tell me / Do you know + từ để hỏi + {{chu-ngu}} + {{dong-tu}}** (trật tự câu kể, không dùng do/does/did).",
       "formula": [
         {
           "text": "Where is the bank? → Could you tell me where [the bank is]?"
@@ -76,7 +76,8 @@
         ],
         "answer": 0,
         "explain": "Trật tự câu kể: the toilet is."
-      }
+      },
+      "easy": "Thêm *Could you tell me* ở đầu cho lịch sự, rồi phần sau viết như câu kể: người trước, động từ sau. *Where is the station?* → *Could you tell me where the station is?*"
     },
     {
       "part": "If / whether",
@@ -104,7 +105,8 @@
         ],
         "answer": 0,
         "explain": "Câu Yes/No → if."
-      }
+      },
+      "easy": "Câu hỏi trả lời có/không thì nối bằng *if*: *Is the shop open?* → *Do you know if the shop is open?*"
     },
     {
       "part": "Cách khác",
@@ -131,7 +133,8 @@
         ],
         "answer": 0,
         "explain": "I wonder + câu kể, dấu chấm."
-      }
+      },
+      "easy": "*I wonder…* là câu kể, không phải câu hỏi, nên cuối câu là dấu chấm: *I wonder why she didn't come.*"
     }
   ],
   "mistakes": [
@@ -332,5 +335,36 @@
       ],
       "explain": "Could you tell me + how to get / the way."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Hỏi lịch sự: **Could you tell me / Do you know + từ để hỏi (hoặc if) + chủ ngữ + động từ**: *Could you tell me where the bank is?*",
+      "Không dùng do/does/did và không đảo động từ trong phần sau."
+    ],
+    "faq": [
+      {
+        "q": "Could you tell me where is the bank? sai ở đâu?",
+        "a": "Phần sau phải là trật tự câu kể: *where the bank is*."
+      },
+      {
+        "q": "Sao Do you know what time the film starts lại có dấu hỏi?",
+        "a": "Vì phần mở đầu *Do you know* là câu hỏi. Còn *I wonder what time it starts* là câu kể, nên dùng dấu chấm."
+      },
+      {
+        "q": "Câu hỏi gián tiếp có lùi thì không?",
+        "a": "Không, khi bạn tự hỏi ngay bây giờ: *Do you know where she lives?* Chỉ lùi thì khi kể lại câu hỏi của người khác trong quá khứ."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Questions and negatives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives"
+      },
+      {
+        "title": "British Council LearnEnglish – Reported speech: questions",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

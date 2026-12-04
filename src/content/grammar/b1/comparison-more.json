@@ -39,7 +39,7 @@
     {
       "part": "Mức chênh lệch",
       "heading": "Much, far, a lot, a bit + so sánh hơn",
-      "rule": "Chênh **nhiều**: **much / far / a lot** + so sánh hơn. Chênh **ít**: **a bit / a little / slightly** + so sánh hơn.",
+      "rule": "Chênh **nhiều**: **much / far / a lot** + {{so-sanh-hon}}. Chênh **ít**: **a bit / a little / slightly** + so sánh hơn.",
       "body": [
         "Không dùng **very** trước so sánh hơn. *Far* nhấn mạnh hơn *much*."
       ],
@@ -69,7 +69,8 @@
         ],
         "answer": 0,
         "explain": "Không dùng very trước so sánh hơn → much."
-      }
+      },
+      "easy": "Muốn nói «hơn nhiều» thì thêm *much* trước: *much faster*. «Hơn một chút» thì thêm *a bit*: *a bit cheaper*. Không dùng *very* trước so sánh hơn."
     },
     {
       "part": "Càng … càng",
@@ -107,7 +108,8 @@
         ],
         "answer": 0,
         "explain": "Càng … càng → the + so sánh hơn."
-      }
+      },
+      "easy": "Hai vế, mỗi vế mở đầu bằng *the* + so sánh hơn, nghĩa là «càng… càng…»: *The more you read, the more you learn.*"
     },
     {
       "part": "Ngày càng",
@@ -135,7 +137,8 @@
         ],
         "answer": 0,
         "explain": "Bad → worse and worse."
-      }
+      },
+      "easy": "Lặp lại so sánh hơn để nói «ngày càng»: từ ngắn *bigger and bigger*, từ dài *more and more expensive*."
     }
   ],
   "mistakes": [
@@ -330,5 +333,32 @@
       ],
       "explain": "Much / far / a lot + so sánh hơn."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Hơn nhiều: **much / far / a lot + so sánh hơn**. Hơn một chút: **a bit / slightly + so sánh hơn**.",
+      "Càng… càng…: **The + so sánh hơn, the + so sánh hơn**. Ngày càng: **bigger and bigger**, **more and more + tính từ dài**."
+    ],
+    "faq": [
+      {
+        "q": "This is very better sai vì sao?",
+        "a": "*very* không đứng trước so sánh hơn. Viết *This is much better.*"
+      },
+      {
+        "q": "It's getting more and more hot có đúng không?",
+        "a": "Không. *hot* là từ ngắn nên dùng *hotter and hotter*."
+      },
+      {
+        "q": "a bit more better có đúng không?",
+        "a": "Không, *better* đã là so sánh hơn rồi. Viết *a bit better*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Comparative and superlative adjectives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

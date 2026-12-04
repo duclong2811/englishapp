@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "Khẳng định + đuôi phủ định, phủ định + đuôi khẳng định",
-      "rule": "Câu **khẳng định** → đuôi **phủ định**; câu **phủ định** → đuôi **khẳng định**. Đuôi dùng **trợ động từ** của câu + **đại từ**.",
+      "rule": "Câu **khẳng định** → đuôi **phủ định**; câu **phủ định** → đuôi **khẳng định**. Đuôi dùng **{{tro-dong-tu}}** của câu + **{{dai-tu}}**.",
       "formula": [
         {
           "text": "Câu khẳng định, + [trợ động từ + n't] + đại từ?"
@@ -105,7 +105,8 @@
         ],
         "answer": 0,
         "explain": "Hiện tại đơn, khẳng định → don't they."
-      }
+      },
+      "easy": "Đuôi luôn ngược với câu trước: câu có «có» thì đuôi có *not*, câu có *not* thì đuôi không có. Lấy lại *is, do, did, can…* của câu, rồi thêm *he, she, you…*"
     },
     {
       "part": "Đặc biệt",
@@ -138,7 +139,8 @@
         ],
         "answer": 0,
         "explain": "Let's → shall we."
-      }
+      },
+      "easy": "Ba trường hợp đặc biệt nên học thuộc: *I'm…, aren't I?*; *Let's…, shall we?*; nhờ ai làm gì: *Open the window, will you?*"
     },
     {
       "part": "Ngữ điệu",
@@ -167,7 +169,8 @@
         ],
         "answer": 0,
         "explain": "Chắc chắn, chỉ bắt chuyện → giọng xuống."
-      }
+      },
+      "easy": "Giọng đi xuống ở cuối: mình đã biết, chỉ muốn người kia đồng ý. Giọng đi lên: mình chưa chắc, hỏi thật."
     }
   ],
   "mistakes": [
@@ -364,5 +367,32 @@
       ],
       "explain": "Phủ định → đuôi khẳng định."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Câu khẳng định đi với đuôi phủ định, câu phủ định đi với đuôi khẳng định: *She works here, doesn't she?* / *You didn't call, did you?*",
+      "Đuôi dùng trợ động từ của câu + đại từ."
+    ],
+    "faq": [
+      {
+        "q": "You like coffee, isn't it? sai vì sao?",
+        "a": "Câu dùng *like* (hiện tại đơn, ngôi *you*), nên đuôi dùng *do*: *You like coffee, don't you?*"
+      },
+      {
+        "q": "Có viết Lan is here, isn't Lan? không?",
+        "a": "Không. Đuôi luôn dùng đại từ: *Lan is here, isn't she?*"
+      },
+      {
+        "q": "Trả lời câu hỏi đuôi thế nào?",
+        "a": "Trả lời theo sự thật, không theo đuôi. *You don't eat meat, do you?* Nếu bạn không ăn thịt: *No, I don't.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Question tags",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

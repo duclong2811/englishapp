@@ -39,7 +39,7 @@
     {
       "part": "Tương phản",
       "heading": "Although + câu, despite + danh từ / V-ing",
-      "rule": "**although / even though + câu** (S + V). **despite / in spite of + danh từ hoặc V-ing** (không có câu).",
+      "rule": "**although / even though + câu** (S + V). **despite / in spite of + {{danh-tu}} hoặc {{v-ing}}** (không có câu).",
       "formula": [
         {
           "text": "[Although] + S + V, …"
@@ -80,7 +80,8 @@
         ],
         "answer": 0,
         "explain": "Theo sau là danh từ → Despite."
-      }
+      },
+      "easy": "Sau *although* là một câu đủ người và động từ: *although it was late*. Sau *despite* chỉ là một cụm danh từ: *despite the traffic*, *despite being tired*."
     },
     {
       "part": "However",
@@ -107,7 +108,8 @@
         ],
         "answer": 0,
         "explain": "However đầu câu mới, sau nó có dấu phẩy."
-      }
+      },
+      "easy": "*however* nối hai câu riêng, thường đứng đầu câu sau và có dấu phẩy: *The hotel was cheap. However, it was clean.*"
     },
     {
       "part": "Mục đích",
@@ -142,7 +144,8 @@
         ],
         "answer": 0,
         "explain": "Theo sau là câu (he wouldn't forget) → so that."
-      }
+      },
+      "easy": "Nói mục đích: *to* + động từ là đủ: *I'm saving money to buy a car.* Hai người khác nhau thì dùng *so that*: *I spoke slowly so that she could understand.*"
     }
   ],
   "mistakes": [
@@ -350,5 +353,32 @@
       ],
       "explain": "To + V chỉ mục đích."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Tương phản: **although + câu**, **despite + danh từ / V-ing**, **However,** để mở câu thứ hai.",
+      "Mục đích: **to / in order to + V**, hoặc **so that + chủ ngữ + can / could…**"
+    ],
+    "faq": [
+      {
+        "q": "Despite it rained sai vì sao?",
+        "a": "Sau *despite* không có câu. Viết *Despite the rain* hoặc *Although it rained*."
+      },
+      {
+        "q": "I went to the shop for buy milk sai ở đâu?",
+        "a": "Mục đích dùng *to*: *I went to the shop to buy milk.*"
+      },
+      {
+        "q": "Có viết It was cheap, however it was good không?",
+        "a": "Nên tách câu: *It was cheap. However, it was good.* Hoặc dùng *but*: *It was cheap, but it was good.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Contrasting ideas: although, despite and others",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

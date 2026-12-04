@@ -39,7 +39,7 @@
     {
       "part": "Stop",
       "heading": "Stop + V-ing hay stop + to V",
-      "rule": "**stop + V-ing** = **thôi, bỏ** làm việc đó. **stop + to V** = **dừng lại để** làm việc khác.",
+      "rule": "**stop + {{v-ing}}** = **thôi, bỏ** làm việc đó. **stop + {{to-v|to V}}** = **dừng lại để** làm việc khác.",
       "body": [],
       "examples": [
         {
@@ -61,7 +61,8 @@
         ],
         "answer": 0,
         "explain": "Dừng lại để nghỉ → stop + to V."
-      }
+      },
+      "easy": "*stopped smoking*: bỏ thuốc, không hút nữa. *stopped to buy water*: đang đi thì dừng lại **để** mua nước. *to* ở đây có nghĩa «để»."
     },
     {
       "part": "Remember, forget",
@@ -122,6 +123,23 @@
         ],
         "answer": 0,
         "explain": "Việc cần làm → forget + to V."
+      },
+      "easy": "*to V* hướng về việc **sắp phải làm**: *Remember to send the email.* *V-ing* nhìn lại việc **đã làm**: *I remember meeting her.*",
+      "diagram": {
+        "type": "timeline",
+        "caption": "remember meeting: nhớ lại việc đã xảy ra. remember to send: nhớ việc sắp phải làm.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.6,
+            "label": "đã gặp: remember meeting"
+          },
+          {
+            "kind": "point",
+            "from": 0.5,
+            "label": "sẽ gửi: remember to send"
+          }
+        ]
       }
     },
     {
@@ -154,7 +172,8 @@
         ],
         "answer": 0,
         "explain": "Thử một cách xem có đỡ nóng không → try + V-ing."
-      }
+      },
+      "easy": "*try to V*: cố gắng làm một việc khó. *try V-ing*: thử một cách xem có hiệu quả không. *regret V-ing*: tiếc vì đã làm."
     }
   ],
   "mistakes": [
@@ -343,5 +362,32 @@
       ],
       "explain": "Việc cần làm → forget + to V."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Một số động từ đổi nghĩa theo V-ing hay to V: **stop, remember, forget, try, regret**.",
+      "Mẹo: **to V** thường hướng tới việc sắp làm hoặc mục đích; **V-ing** nói về việc đã làm hoặc đang làm."
+    ],
+    "faq": [
+      {
+        "q": "I stopped to smoke two years ago sai vì sao?",
+        "a": "Câu này nghĩa là «dừng lại để hút thuốc». Muốn nói bỏ thuốc: *I stopped smoking two years ago.*"
+      },
+      {
+        "q": "Remember locking the door khi dặn ai có đúng không?",
+        "a": "Không. Dặn việc sắp phải làm thì dùng *to V*: *Remember to lock the door.*"
+      },
+      {
+        "q": "regret to tell nghĩa là gì?",
+        "a": "Là cách trang trọng để báo tin xấu: *We regret to tell you…* (Chúng tôi rất tiếc phải báo…). Tiếc việc đã làm thì dùng *regret telling*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Verbs followed by -ing or infinitive to change meaning",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/verbs-followed-ing-or-infinitive-change-meaning"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

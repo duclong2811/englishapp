@@ -39,7 +39,7 @@
     {
       "part": "Whose",
       "heading": "Whose: của người, vật đó",
-      "rule": "**whose + danh từ** = **của người (vật) đó**, thay cho his, her, their trong câu thứ hai.",
+      "rule": "**whose + {{danh-tu}}** = **của người (vật) đó**, thay cho his, her, their trong câu thứ hai. Đây là một loại {{menh-de-quan-he|mệnh đề quan hệ}}.",
       "formula": [
         {
           "text": "người + [whose] + danh từ + V…"
@@ -74,7 +74,8 @@
         ],
         "answer": 0,
         "explain": "Sách của nhà văn ấy → whose + books."
-      }
+      },
+      "easy": "Ghép hai câu *That's the girl. Her phone was stolen.* thành một: thay *her* bằng *whose*: *That's the girl whose phone was stolen.* Sau *whose* luôn là một danh từ."
     },
     {
       "part": "Where, when",
@@ -102,7 +103,8 @@
         ],
         "answer": 0,
         "explain": "Year là thời gian → when."
-      }
+      },
+      "easy": "*where* thay cho «ở đó» (*the restaurant where we met*). *when* thay cho «lúc đó» (*the day when my son was born*). Sau hai từ này là một câu đủ người và động từ."
     },
     {
       "part": "Dấu phẩy",
@@ -153,7 +155,8 @@
         ],
         "answer": 0,
         "explain": "Có dấu phẩy → which, không dùng that."
-      }
+      },
+      "easy": "Thông tin giữa hai dấu phẩy chỉ là kể thêm: bỏ đi, người nghe vẫn biết đang nói về ai. *My mother, who is 60, still works.* Ở kiểu câu này không dùng *that*."
     }
   ],
   "mistakes": [
@@ -349,5 +352,36 @@
       ],
       "explain": "Tên riêng → có dấu phẩy, which / where."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**whose + danh từ** = của người đó; **where** = nơi mà; **when** = lúc mà: *the house where I grew up*.",
+      "Mệnh đề giữa hai dấu phẩy chỉ thêm thông tin, dùng **who / which**, không dùng **that**."
+    ],
+    "faq": [
+      {
+        "q": "That's the man who his car was stolen sai ở đâu?",
+        "a": "*who his* là hai từ cùng chỉ một người. Gộp lại thành *whose*: *That's the man whose car was stolen.*"
+      },
+      {
+        "q": "Khi nào phải có dấu phẩy?",
+        "a": "Khi người hoặc vật đã rõ là ai, phần sau chỉ kể thêm: *Hanoi, which is the capital, is busy.* Chỉ có một Hà Nội nên cần dấu phẩy."
+      },
+      {
+        "q": "This is the house which I grew up thiếu gì?",
+        "a": "Thiếu *in*. Viết *the house where I grew up* hoặc *the house which I grew up in*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Relative clauses: non-defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-non-defining-relative-clauses"
+      },
+      {
+        "title": "British Council LearnEnglish – Relative pronouns and relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
