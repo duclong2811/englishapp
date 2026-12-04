@@ -12,7 +12,9 @@ export const metadata: Metadata = {
 
 export default function GuidesPage() {
   const guides = getGuides().map(({ id, category, title, summary, levels, band, minutes }) => ({ id, category, title, summary, levels, band, minutes }));
-  const categories = (Object.keys(GUIDE_CATEGORIES) as GuideCategory[]).map((id) => ({ id, ...GUIDE_CATEGORIES[id] }));
+  const categories = (Object.keys(GUIDE_CATEGORIES) as GuideCategory[])
+    .filter((id) => guides.some((g) => g.category === id))
+    .map((id) => ({ id, ...GUIDE_CATEGORIES[id] }));
   return (
     <>
       <PageHeading

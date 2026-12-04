@@ -1,0 +1,3099 @@
+{
+ "about": "Cẩm nang backlog. Topics in priority order; a topic is done once src/content/guides/<id>.json exists. List the next ones with npm run guides:next -- 15. Titles and angles are starting points. Topics were compiled from questions learners commonly ask (the kind that recur on learner forums and in search) and from gaps in the app; write everything yourself.",
+ "topics": [
+  {
+   "id": "fewer-vs-less",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Fewer hay less khi nói «ít hơn»?",
+   "angle": "Tiếng Việt chỉ có một chữ «ít»; tiếng Anh tách theo đếm được hay không."
+  },
+  {
+   "id": "your-vs-youre",
+   "category": "mistakes",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Your hay you're: viết sai thế nào cũng thấy?",
+   "angle": "Lỗi chính tả phổ biến cả với người bản xứ; người Việt nghe giống nhau nên dễ viết nhầm."
+  },
+  {
+   "id": "its-vs-it-is",
+   "category": "mistakes",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Its hay it's: khi nào có dấu nháy?",
+   "angle": "Dấu nháy trong tiếng Anh có hai việc; người Việt hay nghĩ cứ sở hữu là có 's."
+  },
+  {
+   "id": "there-their-theyre",
+   "category": "mistakes",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "There, their hay they're?",
+   "angle": "Ba từ đọc giống hệt; mẹo nhớ bằng nghĩa tiếng Việt."
+  },
+  {
+   "id": "then-vs-than",
+   "category": "mistakes",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Then hay than khi so sánh?",
+   "angle": "«Hơn» và «sau đó» viết gần giống; lỗi rất hay gặp trong bài viết."
+  },
+  {
+   "id": "who-vs-whom",
+   "category": "grammar",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Who hay whom: còn ai dùng whom?",
+   "angle": "Mẹo thay bằng he/him; giải thích khi nào bỏ whom cũng không sao."
+  },
+  {
+   "id": "lie-vs-lay",
+   "category": "words",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Lie hay lay: nằm hay đặt?",
+   "angle": "Bảng dạng quá khứ rối (lay là quá khứ của lie); người bản xứ cũng nhầm."
+  },
+  {
+   "id": "a-lot-vs-alot",
+   "category": "mistakes",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "A lot hay alot?",
+   "angle": "Lỗi viết liền; kèm lots of, plenty of."
+  },
+  {
+   "id": "i-vs-me",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "My friend and I hay my friend and me?",
+   "angle": "Người Việt dùng «tôi» cho mọi vị trí; mẹo bỏ người kia ra để thử."
+  },
+  {
+   "id": "good-vs-well",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Good hay well: «tốt» hay «giỏi»?",
+   "angle": "*I'm good* và *I'm well* đều đúng nhưng khác sắc thái; *speak English good* là sai."
+  },
+  {
+   "id": "already-yet-still",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Already, yet hay still: «rồi», «chưa», «vẫn»?",
+   "angle": "Ba chữ tiếng Việt quen nhưng vị trí trong câu tiếng Anh khác."
+  },
+  {
+   "id": "ago-vs-before",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Ago hay before khi nói «trước đây»?",
+   "angle": "«Ba năm trước» là *three years ago*, không phải *before three years*."
+  },
+  {
+   "id": "during-vs-while",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "During hay while: «trong khi»?",
+   "angle": "During + danh từ, while + câu; người Việt hay ghép sai."
+  },
+  {
+   "id": "each-vs-every",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Each hay every: «mỗi» hay «mọi»?",
+   "angle": "Hai chữ dịch lẫn nhau; khác ở số lượng và cách nhìn từng cái."
+  },
+  {
+   "id": "also-too-as-well",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Also, too hay as well: «cũng» đặt ở đâu?",
+   "angle": "Vị trí trong câu khác nhau; *me too* và *me neither*."
+  },
+  {
+   "id": "so-vs-very",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "So hay very: «rất», «quá»?",
+   "angle": "*so* mang cảm xúc và nối được *that*; *very beautiful* với *so beautiful*."
+  },
+  {
+   "id": "too-vs-enough",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Too hay enough: «quá» hay «đủ»?",
+   "angle": "Vị trí khác nhau: *too hot*, *hot enough*, *enough money*."
+  },
+  {
+   "id": "in-vs-on-vs-at-place",
+   "category": "words",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "In, on, at với nơi chốn",
+   "angle": "Mẹo hình học: trong, trên mặt, tại điểm; *at home*, *in the street* hay *on the street*."
+  },
+  {
+   "id": "by-vs-until",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "By hay until: «trước» hay «đến tận»?",
+   "angle": "*Finish by Friday* khác *wait until Friday*; người Việt dịch cả hai là «đến»."
+  },
+  {
+   "id": "look-forward-to-ing",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Look forward to + V-ing: vì sao không phải V gốc?",
+   "angle": "Một chữ *to* làm nhiều người sai trong email."
+  },
+  {
+   "id": "i-am-agree",
+   "category": "mistakes",
+   "levels": [
+    "A2"
+   ],
+   "title": "Vì sao I am agree là sai?",
+   "angle": "Lỗi từ thói quen «tôi đồng ý»; kèm *I'm not agree*."
+  },
+  {
+   "id": "very-like",
+   "category": "mistakes",
+   "levels": [
+    "A2"
+   ],
+   "title": "Vì sao I very like là sai?",
+   "angle": "*very* không đứng trước động từ; cách nói «rất thích»."
+  },
+  {
+   "id": "discuss-about",
+   "category": "mistakes",
+   "levels": [
+    "B1"
+   ],
+   "title": "Discuss about, explain me: thừa và thiếu giới từ",
+   "angle": "Những động từ không cần giới từ mà người Việt hay thêm."
+  },
+  {
+   "id": "people-is",
+   "category": "mistakes",
+   "levels": [
+    "A2"
+   ],
+   "title": "People is hay people are?",
+   "angle": "Danh từ số nhiều không có -s: people, police, children."
+  },
+  {
+   "id": "informations",
+   "category": "mistakes",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Informations, advices, homeworks có đúng không?",
+   "angle": "Danh từ không đếm được mà tiếng Việt đếm được."
+  },
+  {
+   "id": "how-to-say-lam-on",
+   "category": "words",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "«Làm ơn», «vui lòng» nói thế nào cho tự nhiên?",
+   "angle": "Please đặt ở đâu; khi nào dùng *Could you…* thay cho *please*."
+  },
+  {
+   "id": "thank-you-replies",
+   "category": "words",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "Đáp lại lời cảm ơn thế nào ngoài You're welcome?",
+   "angle": "Các cách đáp theo mức thân mật; *Not at all* có sai không."
+  },
+  {
+   "id": "how-are-you-answers",
+   "category": "words",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "Trả lời How are you? sao cho tự nhiên?",
+   "angle": "Câu sách giáo khoa *I'm fine, thank you, and you?* và các cách tự nhiên hơn."
+  },
+  {
+   "id": "would-you-mind-answer",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Would you mind…? trả lời Yes hay No?",
+   "angle": "Trả lời *No* lại là đồng ý; người Việt hay hiểu ngược."
+  },
+  {
+   "id": "negative-questions-answer",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Trả lời câu hỏi phủ định: Yes hay No?",
+   "angle": "*Don't you like it?* – tiếng Việt trả lời theo câu hỏi, tiếng Anh theo sự thật."
+  },
+  {
+   "id": "bring-vs-take",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Bring hay take: mang đến hay mang đi?",
+   "angle": "Nhìn hướng di chuyển so với người nói."
+  },
+  {
+   "id": "come-vs-go",
+   "category": "words",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "Come hay go: đến hay đi?",
+   "angle": "*I'm coming* khi đi về phía người nghe; người Việt hay nói *I'm going*."
+  },
+  {
+   "id": "teach-vs-learn-vs-study",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Learn, study hay teach?",
+   "angle": "*Learn English* và *study English*; *teach me* không phải *learn me*."
+  },
+  {
+   "id": "win-vs-beat",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Win hay beat: thắng ai, thắng gì?",
+   "angle": "*Win the match*, *beat the team*; người Việt hay nói *win them*."
+  },
+  {
+   "id": "lose-vs-loose",
+   "category": "mistakes",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Lose hay loose?",
+   "angle": "Một chữ o làm đổi nghĩa; lỗi chính tả phổ biến."
+  },
+  {
+   "id": "advice-vs-advise",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Advice hay advise?",
+   "angle": "Danh từ và động từ, đọc khác nhau."
+  },
+  {
+   "id": "practice-vs-practise",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Practice hay practise: Anh hay Mỹ?",
+   "angle": "Khác biệt chính tả Anh – Mỹ, kèm licence/license."
+  },
+  {
+   "id": "accept-vs-except",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Accept hay except?",
+   "angle": "Đọc gần giống, nghĩa khác hẳn."
+  },
+  {
+   "id": "then-vs-after",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Then, after hay afterwards: «sau đó» nói thế nào?",
+   "angle": "*After* cần danh từ hoặc câu theo sau; *afterwards* đứng một mình."
+  },
+  {
+   "id": "trip-travel-journey",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Trip, travel hay journey: «chuyến đi»?",
+   "angle": "*travel* thường là động từ; *a travel* là lỗi hay gặp."
+  },
+  {
+   "id": "job-vs-work",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Job hay work: «công việc»?",
+   "angle": "*work* không đếm được; *a job*, không nói *a work*."
+  },
+  {
+   "id": "house-vs-home",
+   "category": "words",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "House hay home: «nhà»?",
+   "angle": "*go home* không có *to*; *house* là toà nhà."
+  },
+  {
+   "id": "wear-vs-put-on",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Wear, put on hay dress: «mặc»?",
+   "angle": "Trạng thái và hành động; *dress* đi với người."
+  },
+  {
+   "id": "watch-vs-clock",
+   "category": "words",
+   "levels": [
+    "A1"
+   ],
+   "title": "Watch hay clock: «đồng hồ»?",
+   "angle": "Đồng hồ đeo tay, treo tường; *o'clock*."
+  },
+  {
+   "id": "cook-vs-cooker",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Cook hay cooker: đầu bếp hay cái bếp?",
+   "angle": "Lỗi từ quy tắc -er; *chef* và *cook*."
+  },
+  {
+   "id": "customer-vs-client",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Customer, client hay guest: «khách hàng»?",
+   "angle": "Theo ngành: cửa hàng, dịch vụ, khách sạn."
+  },
+  {
+   "id": "salary-wage-income",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Salary, wage hay income: «lương», «thu nhập»?",
+   "angle": "Tháng, giờ và tổng thu nhập."
+  },
+  {
+   "id": "price-cost-fee-charge",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Price, cost, fee hay charge: «giá», «phí»?",
+   "angle": "Bốn chữ cùng chỉ tiền nhưng dùng khác chỗ."
+  },
+  {
+   "id": "fun-vs-interesting",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Interesting, fun hay funny: «hay», «vui»?",
+   "angle": "«Phim hay» là *a good film*, không phải *an interesting film* lúc nào cũng đúng."
+  },
+  {
+   "id": "nervous-vs-anxious",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Nervous, anxious hay worried: «lo lắng»?",
+   "angle": "Ba mức độ và hoàn cảnh khác nhau."
+  },
+  {
+   "id": "embarrassed-vs-ashamed",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Embarrassed, ashamed hay shy: «ngại», «xấu hổ»?",
+   "angle": "Ngượng vì tình huống, hổ thẹn vì lỗi, nhút nhát vì tính cách."
+  },
+  {
+   "id": "alone-vs-lonely",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Alone hay lonely: «một mình» hay «cô đơn»?",
+   "angle": "Trạng thái khách quan và cảm xúc."
+  },
+  {
+   "id": "miss-vs-lose",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Miss hay lose: «lỡ», «mất», «nhớ»?",
+   "angle": "*miss the bus*, *lose the keys*, *miss you*."
+  },
+  {
+   "id": "arrive-in-vs-at",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Arrive in hay arrive at? Có arrive to không?",
+   "angle": "Giới từ theo nơi đến; *arrive home* không giới từ."
+  },
+  {
+   "id": "married-to-vs-with",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Married to hay married with?",
+   "angle": "Giới từ đi kèm tính từ, lỗi dịch từ «cưới với»."
+  },
+  {
+   "id": "good-at-vs-in",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Good at hay good in?",
+   "angle": "Cụm tính từ + giới từ hay dùng: interested in, afraid of."
+  },
+  {
+   "id": "depend-on",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Depend on hay depend of?",
+   "angle": "Giới từ theo sau động từ: depend on, listen to, wait for."
+  },
+  {
+   "id": "hope-vs-wish-vs-want",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Hope, wish hay want: «mong», «ước», «muốn»?",
+   "angle": "Ba mức chắc chắn của mong muốn."
+  },
+  {
+   "id": "can-vs-be-able-to",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Can hay be able to?",
+   "angle": "Khi nào bắt buộc dùng *be able to*."
+  },
+  {
+   "id": "maybe-vs-may-be",
+   "category": "mistakes",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Maybe hay may be?",
+   "angle": "Một từ và hai từ; vị trí trong câu."
+  },
+  {
+   "id": "everyday-vs-every-day",
+   "category": "mistakes",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Everyday hay every day?",
+   "angle": "Tính từ và trạng từ; lỗi chính tả phổ biến."
+  },
+  {
+   "id": "sometime-vs-sometimes",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Sometime, sometimes hay some time?",
+   "angle": "Ba cách viết, ba nghĩa."
+  },
+  {
+   "id": "into-vs-in",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "In hay into: «ở trong» hay «vào trong»?",
+   "angle": "Vị trí và chuyển động."
+  },
+  {
+   "id": "on-time-vs-in-time",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "On time hay in time?",
+   "angle": "Đúng giờ và kịp lúc."
+  },
+  {
+   "id": "at-the-end-vs-in-the-end",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "At the end hay in the end?",
+   "angle": "Cuối một khoảng và cuối cùng thì."
+  },
+  {
+   "id": "especially-vs-specially",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Especially hay specially?",
+   "angle": "Nhất là và đặc biệt dành cho."
+  },
+  {
+   "id": "actually-vs-currently",
+   "category": "mistakes",
+   "levels": [
+    "B1"
+   ],
+   "title": "Actually có nghĩa là «hiện tại» không?",
+   "angle": "Từ «bạn giả»: actually = thật ra; currently = hiện nay."
+  },
+  {
+   "id": "false-friends-vietnamese",
+   "category": "mistakes",
+   "levels": [
+    "B1"
+   ],
+   "title": "Những từ tiếng Anh dễ hiểu sai nghĩa với người Việt",
+   "angle": "Sensible, actually, eventually, sympathetic… và nghĩa thật."
+  },
+  {
+   "id": "eventually-vs-finally",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Eventually, finally hay at last?",
+   "angle": "Ba cách nói «cuối cùng» với sắc thái khác."
+  },
+  {
+   "id": "possible-vs-possibly",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Possible, possibly hay probably?",
+   "angle": "Có thể, có lẽ, nhiều khả năng."
+  },
+  {
+   "id": "near-vs-nearby",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Near, nearby hay close to?",
+   "angle": "Vị trí trong câu khác nhau."
+  },
+  {
+   "id": "hard-vs-hardly",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Hard hay hardly: chăm chỉ hay hầu như không?",
+   "angle": "Thêm -ly làm đổi hẳn nghĩa: late/lately, near/nearly."
+  },
+  {
+   "id": "big-large-great",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Big, large hay great: «lớn»?",
+   "angle": "Cụm từ cố định: *a great deal*, *large size*."
+  },
+  {
+   "id": "small-vs-little",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Small hay little: «nhỏ»?",
+   "angle": "Sắc thái cảm xúc của *little*."
+  },
+  {
+   "id": "say-hi-vs-greet",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "«Chào» trong tiếng Anh: hello, hi, hey, greet",
+   "angle": "Mức thân mật và khi nào dùng *greet*."
+  },
+  {
+   "id": "ok-vs-okay",
+   "category": "words",
+   "levels": [
+    "A1"
+   ],
+   "title": "OK, okay, alright: viết thế nào cho đúng?",
+   "angle": "Các cách viết và mức thân mật."
+  },
+  {
+   "id": "sorry-vs-excuse-me",
+   "category": "words",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "Sorry hay excuse me khi xin lỗi?",
+   "angle": "Trước và sau khi làm phiền."
+  },
+  {
+   "id": "please-vs-thank-you-word-order",
+   "category": "words",
+   "levels": [
+    "A1"
+   ],
+   "title": "Please đặt ở đầu hay cuối câu?",
+   "angle": "Vị trí và ngữ điệu."
+  },
+  {
+   "id": "ill-vs-sick",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Ill hay sick: «ốm» theo kiểu Anh và Mỹ",
+   "angle": "*I feel sick* ở Anh là buồn nôn."
+  },
+  {
+   "id": "holiday-vs-vacation",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Holiday hay vacation: «kỳ nghỉ»?",
+   "angle": "Anh và Mỹ, kèm *day off*."
+  },
+  {
+   "id": "british-vs-american-words",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Từ vựng Anh – Mỹ khác nhau: 30 cặp hay gặp",
+   "angle": "flat/apartment, lift/elevator… và nên chọn bên nào."
+  },
+  {
+   "id": "british-vs-american-spelling",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Chính tả Anh – Mỹ: colour hay color?",
+   "angle": "Các quy tắc -our/-or, -ise/-ize; đề IELTS chấp nhận cả hai nếu thống nhất."
+  },
+  {
+   "id": "phrasal-verbs-get",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Get dùng thế nào? 15 nghĩa thường gặp",
+   "angle": "Get up, get on, get over… theo tình huống."
+  },
+  {
+   "id": "phrasal-verbs-take",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Take dùng thế nào? Các cụm hay gặp",
+   "angle": "Take off, take up, take after…"
+  },
+  {
+   "id": "phrasal-verbs-put",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Put on, put off, put up with: cụm với put",
+   "angle": "Cụm hay gặp với ví dụ đời thường."
+  },
+  {
+   "id": "phrasal-verbs-look",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Look after, look for, look up: cụm với look",
+   "angle": "Nghĩa và vị trí tân ngữ."
+  },
+  {
+   "id": "phrasal-verbs-turn",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Turn on, turn off, turn down: cụm với turn",
+   "angle": "Thiết bị và lời từ chối."
+  },
+  {
+   "id": "phrasal-verbs-separable",
+   "category": "grammar",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Turn it off hay turn off it?",
+   "angle": "Cụm động từ tách được và vị trí đại từ."
+  },
+  {
+   "id": "make-up-meanings",
+   "category": "words",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Make up có bao nhiêu nghĩa?",
+   "angle": "Trang điểm, làm lành, bịa chuyện, chiếm."
+  },
+  {
+   "id": "collocations-heavy-strong",
+   "category": "words",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Heavy rain, strong coffee: từ đi đôi với nhau",
+   "angle": "Collocation người Việt hay dịch sai: big rain, powerful coffee."
+  },
+  {
+   "id": "collocations-make-take-have",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Have a shower, take a photo: động từ hay đi đôi",
+   "angle": "Have, take, make, do với danh từ."
+  },
+  {
+   "id": "numbers-big",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Đọc số lớn: nghìn, triệu, tỷ thế nào?",
+   "angle": "Dấu phẩy và dấu chấm ngược với tiếng Việt; *a billion*."
+  },
+  {
+   "id": "dates-and-years",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Đọc ngày tháng năm trong tiếng Anh",
+   "angle": "Anh và Mỹ viết khác; năm 2025 đọc thế nào."
+  },
+  {
+   "id": "telling-time",
+   "category": "words",
+   "levels": [
+    "A1"
+   ],
+   "title": "Nói giờ: half past, quarter to là gì?",
+   "angle": "Cách nói giờ kiểu Anh và kiểu số."
+  },
+  {
+   "id": "money-vnd",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Nói giá tiền Việt Nam bằng tiếng Anh",
+   "angle": "100k, 2 triệu đồng nói thế nào cho người nước ngoài hiểu."
+  },
+  {
+   "id": "vietnamese-food-english",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Món Việt nói tiếng Anh thế nào?",
+   "angle": "Giữ tên gốc hay dịch; cách giải thích phở, bánh mì, bún chả."
+  },
+  {
+   "id": "vietnamese-holidays-english",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Giới thiệu Tết và lễ Việt Nam bằng tiếng Anh",
+   "angle": "Lunar New Year, Mid-Autumn Festival và cách giải thích phong tục."
+  },
+  {
+   "id": "family-words-vietnamese",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Cô, dì, chú, bác tiếng Anh gọi là gì?",
+   "angle": "Tiếng Anh chỉ có aunt, uncle; cách nói rõ bên nội, bên ngoại."
+  },
+  {
+   "id": "addressing-people",
+   "category": "words",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Xưng hô trong tiếng Anh: anh, chị, em là gì?",
+   "angle": "Không có đại từ theo tuổi; gọi tên, Mr, Ms, sir."
+  },
+  {
+   "id": "mr-mrs-ms-miss",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "Mr, Mrs, Ms hay Miss?",
+   "angle": "Khi nào dùng; Ms an toàn nhất."
+  },
+  {
+   "id": "sir-madam",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "Sir và madam dùng khi nào?",
+   "angle": "Dịch vụ, thư từ; không dùng *sir* với tên riêng như kiểu «anh Nam»."
+  },
+  {
+   "id": "there-is-vs-it-is",
+   "category": "grammar",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "There is hay it is: «có» và «nó là»?",
+   "angle": "«Có» trong tiếng Việt không dịch thành *have*."
+  },
+  {
+   "id": "have-vs-there-is",
+   "category": "mistakes",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "Vì sao «Ở đây có nhiều cây» không phải here has many trees?",
+   "angle": "Lỗi dịch «có» thành have."
+  },
+  {
+   "id": "be-going-to-vs-present-continuous",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "I'm going to visit hay I'm visiting?",
+   "angle": "Kế hoạch và lịch đã hẹn."
+  },
+  {
+   "id": "present-perfect-continuous-vs-simple",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "I've been working hay I've worked?",
+   "angle": "Quá trình và kết quả."
+  },
+  {
+   "id": "past-perfect-when-to-use",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Khi nào phải dùng quá khứ hoàn thành?",
+   "angle": "Không phải lúc nào kể hai việc cũng cần had."
+  },
+  {
+   "id": "future-in-english-overview",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Tiếng Anh nói tương lai bằng mấy cách?",
+   "angle": "Will, going to, hiện tại tiếp diễn, hiện tại đơn – chọn thế nào."
+  },
+  {
+   "id": "tenses-overview-vietnamese",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "12 thì tiếng Anh: người Việt cần học hết không?",
+   "angle": "Thì hay dùng nhất và cách học theo nhu cầu."
+  },
+  {
+   "id": "stative-verbs-list",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Những động từ không dùng với -ing",
+   "angle": "Know, like, want… và ngoại lệ."
+  },
+  {
+   "id": "articles-the-zero",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Khi nào không dùng the?",
+   "angle": "Tên nước, bữa ăn, nói chung chung."
+  },
+  {
+   "id": "the-with-places",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "The với tên riêng: the USA nhưng không the Vietnam?",
+   "angle": "Quy tắc với nước, sông, núi, khách sạn."
+  },
+  {
+   "id": "countable-uncountable-tricky",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Danh từ đếm được hay không: những từ dễ nhầm",
+   "angle": "Hair, money, news, furniture, luggage."
+  },
+  {
+   "id": "much-many-few-little",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "A few, few, a little, little khác nhau thế nào?",
+   "angle": "Có a và không có a đổi nghĩa."
+  },
+  {
+   "id": "possessive-s-vs-of",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Lan's book hay the book of Lan?",
+   "angle": "Khi nào dùng 's, khi nào dùng of."
+  },
+  {
+   "id": "adjective-order",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Thứ tự tính từ: a big red car hay a red big car?",
+   "angle": "Quy tắc thứ tự và mẹo nhớ."
+  },
+  {
+   "id": "adverb-position",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Trạng từ đặt ở đâu trong câu?",
+   "angle": "Always, often, also, only – vị trí đúng."
+  },
+  {
+   "id": "only-position",
+   "category": "grammar",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Only đặt ở đâu để không đổi nghĩa?",
+   "angle": "*I only eat rice* và *Only I eat rice*."
+  },
+  {
+   "id": "question-word-order",
+   "category": "grammar",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "Câu hỏi tiếng Anh: vì sao phải đảo trợ động từ?",
+   "angle": "Người Việt hỏi bằng ngữ điệu, quên do/does."
+  },
+  {
+   "id": "subject-questions",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Who called you? Vì sao không có did?",
+   "angle": "Câu hỏi về chủ ngữ không dùng trợ động từ."
+  },
+  {
+   "id": "embedded-questions",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Do you know where is the bank? sai ở đâu?",
+   "angle": "Câu hỏi gián tiếp giữ trật tự câu kể."
+  },
+  {
+   "id": "short-answers",
+   "category": "grammar",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "Yes, I do; No, she isn't: trả lời ngắn cho đúng",
+   "angle": "Không trả lời *Yes, I like*."
+  },
+  {
+   "id": "so-do-i-neither-do-i",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "So do I, neither do I: «tôi cũng vậy»",
+   "angle": "Đổi trợ động từ theo câu trước."
+  },
+  {
+   "id": "conditionals-zero-first",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "If it rains hay if it will rain?",
+   "angle": "Không dùng will sau if khi nói tương lai."
+  },
+  {
+   "id": "unless-vs-if-not",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Unless có giống if not không?",
+   "angle": "Khi thay được và khi không."
+  },
+  {
+   "id": "in-case-vs-if",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "In case hay if: «phòng khi» hay «nếu»?",
+   "angle": "Chuẩn bị trước và làm khi xảy ra."
+  },
+  {
+   "id": "although-despite-however",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Although, despite hay however?",
+   "angle": "Ba cách nói «mặc dù / tuy nhiên» và cấu trúc theo sau."
+  },
+  {
+   "id": "because-vs-because-of",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Because hay because of?",
+   "angle": "Theo sau là câu hay danh từ."
+  },
+  {
+   "id": "so-vs-so-that",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "So hay so that: «nên» hay «để»?",
+   "angle": "Kết quả và mục đích."
+  },
+  {
+   "id": "to-vs-for-purpose",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "To hay for khi nói mục đích?",
+   "angle": "*for buy* là lỗi phổ biến."
+  },
+  {
+   "id": "gerund-as-subject",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Swimming is fun: V-ing làm chủ ngữ",
+   "angle": "Người Việt hay viết *Swim is fun*."
+  },
+  {
+   "id": "verb-patterns-common",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Want to, enjoy -ing, let + V: mẫu động từ hay gặp",
+   "angle": "Bảng 30 động từ hay dùng nhất."
+  },
+  {
+   "id": "make-let-have-get",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Make, let, have, get: bắt, cho phép, nhờ",
+   "angle": "Ai làm gì và có to hay không."
+  },
+  {
+   "id": "reported-questions",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "She asked me where I lived: kể lại câu hỏi",
+   "angle": "Bỏ do/does và đổi trật tự."
+  },
+  {
+   "id": "passive-get",
+   "category": "grammar",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Get hurt, get married: bị động với get",
+   "angle": "Khi nào dùng get thay be."
+  },
+  {
+   "id": "relative-whose-where",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Whose, where, when trong mệnh đề quan hệ",
+   "angle": "Nối câu không cần his/there."
+  },
+  {
+   "id": "relative-commas",
+   "category": "grammar",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Mệnh đề quan hệ có dấu phẩy và không dấu phẩy",
+   "angle": "Đổi nghĩa câu thế nào."
+  },
+  {
+   "id": "modal-past-should-have",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Should have, could have, must have: nói về quá khứ",
+   "angle": "Tiếc, trách, đoán."
+  },
+  {
+   "id": "must-vs-have-to-negative",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Mustn't và don't have to khác nhau thế nào?",
+   "angle": "Cấm và không bắt buộc."
+  },
+  {
+   "id": "had-better",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Had better: lời khuyên hay lời cảnh cáo?",
+   "angle": "Mạnh hơn should; không dùng với sếp."
+  },
+  {
+   "id": "would-like-vs-like",
+   "category": "grammar",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "Would like hay like?",
+   "angle": "Muốn bây giờ và thích nói chung."
+  },
+  {
+   "id": "used-to-questions-negatives",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Did you use to hay did you used to?",
+   "angle": "Chính tả câu hỏi và phủ định."
+  },
+  {
+   "id": "comparatives-tricky",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "More easier, more better: so sánh hơn sai ở đâu?",
+   "angle": "Không dùng more với -er; bất quy tắc."
+  },
+  {
+   "id": "the-more-the-better",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "The more…, the more: càng… càng…",
+   "angle": "Cấu trúc và lỗi bỏ the."
+  },
+  {
+   "id": "as-as-comparisons",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "As… as và not as… as",
+   "angle": "So sánh bằng và kém."
+  },
+  {
+   "id": "emphasis-do-did",
+   "category": "grammar",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "I do like it: thêm do để nhấn mạnh",
+   "angle": "Khi nào dùng và ngữ điệu."
+  },
+  {
+   "id": "cleft-it-was",
+   "category": "grammar",
+   "levels": [
+    "B2"
+   ],
+   "title": "It was Lan who…: câu chẻ để nhấn mạnh",
+   "angle": "Sửa hiểu lầm bằng câu chẻ."
+  },
+  {
+   "id": "ellipsis-short-replies",
+   "category": "grammar",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "I'd love to, I hope so: rút gọn trong câu trả lời",
+   "angle": "Không lặp lại cả câu."
+  },
+  {
+   "id": "question-tags-intonation",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Câu hỏi đuôi: isn't it lên giọng hay xuống giọng?",
+   "angle": "Ngữ điệu đổi ý câu."
+  },
+  {
+   "id": "imperatives-polite",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Câu mệnh lệnh có bất lịch sự không?",
+   "angle": "Thêm please, could you, let's."
+  },
+  {
+   "id": "lets-vs-let-us",
+   "category": "grammar",
+   "levels": [
+    "A2"
+   ],
+   "title": "Let's hay let us?",
+   "angle": "Rủ rê và xin phép."
+  },
+  {
+   "id": "any-in-positive",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Any trong câu khẳng định nghĩa là gì?",
+   "angle": "«Bất kỳ» và cách dùng."
+  },
+  {
+   "id": "no-vs-not",
+   "category": "grammar",
+   "levels": [
+    "A2"
+   ],
+   "title": "No hay not: «không» nào cho đúng?",
+   "angle": "*I have no money* và *I don't have money*."
+  },
+  {
+   "id": "double-negatives",
+   "category": "mistakes",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "I don't have nothing: vì sao hai lần phủ định là sai?",
+   "angle": "Tiếng Việt «không có gì» và tiếng Anh."
+  },
+  {
+   "id": "plural-of-compound-nouns",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Mothers-in-law hay mother-in-laws?",
+   "angle": "Số nhiều danh từ ghép."
+  },
+  {
+   "id": "irregular-plurals",
+   "category": "grammar",
+   "levels": [
+    "A2"
+   ],
+   "title": "Child – children, person – people: số nhiều bất quy tắc",
+   "angle": "Danh sách hay gặp và mẹo nhớ."
+  },
+  {
+   "id": "irregular-verbs-top-50",
+   "category": "grammar",
+   "levels": [
+    "A2"
+   ],
+   "title": "50 động từ bất quy tắc cần thuộc trước",
+   "angle": "Nhóm theo cách biến đổi để dễ nhớ."
+  },
+  {
+   "id": "prepositions-after-adjectives",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Afraid of, interested in: tính từ + giới từ",
+   "angle": "Bảng cụm hay dùng."
+  },
+  {
+   "id": "prepositions-of-movement",
+   "category": "grammar",
+   "levels": [
+    "A2"
+   ],
+   "title": "Across, through, along: giới từ chỉ chuyển động",
+   "angle": "Hình dung đường đi."
+  },
+  {
+   "id": "since-for-ago-compared",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Since, for và ago: ba cách nói thời gian",
+   "angle": "Ago với quá khứ đơn."
+  },
+  {
+   "id": "ed-endings",
+   "category": "mistakes",
+   "levels": [
+    "A2"
+   ],
+   "title": "Đuôi -ed đọc là /t/, /d/ hay /ɪd/?",
+   "angle": "Người Việt hay đọc thành «ét»."
+  },
+  {
+   "id": "v-vs-w",
+   "category": "mistakes",
+   "levels": [
+    "A2"
+   ],
+   "title": "Phân biệt âm v và w",
+   "angle": "*vest* và *west*; người miền Nam hay lẫn."
+  },
+  {
+   "id": "l-vs-n",
+   "category": "mistakes",
+   "levels": [
+    "A2"
+   ],
+   "title": "Âm l và n: light hay night?",
+   "angle": "Lỗi của người nói phương ngữ lẫn l/n."
+  },
+  {
+   "id": "sh-vs-s",
+   "category": "mistakes",
+   "levels": [
+    "A2"
+   ],
+   "title": "Âm s và sh: see hay she?",
+   "angle": "Tiếng Việt «x» và «s»."
+  },
+  {
+   "id": "ch-vs-tr",
+   "category": "mistakes",
+   "levels": [
+    "A2"
+   ],
+   "title": "Âm ch trong chair đọc thế nào?",
+   "angle": "Không đọc như «ch» tiếng Việt."
+  },
+  {
+   "id": "long-short-vowels",
+   "category": "mistakes",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Ship hay sheep: nguyên âm dài và ngắn",
+   "angle": "Cặp tối thiểu hay gặp."
+  },
+  {
+   "id": "schwa-sound",
+   "category": "mistakes",
+   "levels": [
+    "B1"
+   ],
+   "title": "Âm ə (schwa): âm phổ biến nhất tiếng Anh",
+   "angle": "Vì sao *banana* không đọc «ba-na-na»."
+  },
+  {
+   "id": "silent-letters",
+   "category": "mistakes",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Chữ câm: vì sao không đọc k trong know?",
+   "angle": "Nhóm chữ câm hay gặp."
+  },
+  {
+   "id": "linking-sounds",
+   "category": "mistakes",
+   "levels": [
+    "B1"
+   ],
+   "title": "Nối âm: vì sao người bản xứ nói nghe dính liền?",
+   "angle": "*an apple*, *turn it off*."
+  },
+  {
+   "id": "sentence-stress",
+   "category": "mistakes",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Nhấn từ nào trong câu?",
+   "angle": "Từ mang nghĩa được nhấn; từ chức năng đọc nhẹ."
+  },
+  {
+   "id": "weak-forms",
+   "category": "mistakes",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Can, to, for đọc nhẹ thế nào?",
+   "angle": "Dạng yếu và vì sao nghe khó."
+  },
+  {
+   "id": "contractions-speaking",
+   "category": "mistakes",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "I'm, don't, gonna: rút gọn khi nói",
+   "angle": "Rút gọn có làm mất điểm không."
+  },
+  {
+   "id": "vietnamese-tones-english",
+   "category": "mistakes",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Vì sao nói tiếng Anh như có dấu thanh?",
+   "angle": "Thói quen thanh điệu và cách sửa ngữ điệu."
+  },
+  {
+   "id": "pronounce-hard-words",
+   "category": "mistakes",
+   "levels": [
+    "B1"
+   ],
+   "title": "20 từ người Việt hay đọc sai",
+   "angle": "Comfortable, vegetable, clothes, island…"
+  },
+  {
+   "id": "pronounce-brand-names",
+   "category": "mistakes",
+   "levels": [
+    "B1"
+   ],
+   "title": "Đọc tên thương hiệu đúng: Nike, Adidas, Samsung",
+   "angle": "Cách đọc phổ biến và tranh cãi."
+  },
+  {
+   "id": "ipa-for-beginners",
+   "category": "study",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "Đọc phiên âm IPA cho người mới",
+   "angle": "Bảng ký hiệu và cách tra từ điển."
+  },
+  {
+   "id": "missing-be-verb",
+   "category": "mistakes",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "I happy, she teacher: thiếu động từ to be",
+   "angle": "Lỗi từ cách nói tiếng Việt."
+  },
+  {
+   "id": "missing-subject",
+   "category": "mistakes",
+   "levels": [
+    "A2"
+   ],
+   "title": "Is raining, is good: thiếu chủ ngữ it",
+   "angle": "Tiếng Anh luôn cần chủ ngữ."
+  },
+  {
+   "id": "he-she-mixup",
+   "category": "mistakes",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "Nhầm he và she khi nói",
+   "angle": "Tiếng Việt «anh ấy, chị ấy» nhưng khi nói nhanh hay lẫn."
+  },
+  {
+   "id": "open-close-light",
+   "category": "mistakes",
+   "levels": [
+    "A2"
+   ],
+   "title": "Open the light, close the TV: sai ở đâu?",
+   "angle": "Turn on/off cho thiết bị."
+  },
+  {
+   "id": "play-vs-go-vs-do-sports",
+   "category": "mistakes",
+   "levels": [
+    "A2"
+   ],
+   "title": "Play, go hay do với môn thể thao?",
+   "angle": "*play football*, *go swimming*, *do yoga*."
+  },
+  {
+   "id": "how-to-say-dep-trai",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "«Đẹp trai», «xinh» nói thế nào cho tự nhiên?",
+   "angle": "Handsome, pretty, beautiful, cute và khác biệt."
+  },
+  {
+   "id": "how-to-say-met",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "«Mệt» tiếng Anh: tired hay exhausted?",
+   "angle": "Các mức độ mệt."
+  },
+  {
+   "id": "how-to-say-ban",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "«Bận» tiếng Anh: busy và các cách khác",
+   "angle": "Swamped, tied up, have a lot on."
+  },
+  {
+   "id": "how-to-say-chan",
+   "category": "words",
+   "levels": [
+    "A2"
+   ],
+   "title": "«Chán» tiếng Anh nói thế nào?",
+   "angle": "Bored, fed up, sick of."
+  },
+  {
+   "id": "how-to-say-oke",
+   "category": "words",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "«Ok», «được», «ừ» trong tiếng Anh",
+   "angle": "Sure, alright, sounds good."
+  },
+  {
+   "id": "vietnamese-english-word-order",
+   "category": "mistakes",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Trật tự từ tiếng Anh khác tiếng Việt thế nào?",
+   "angle": "Tính từ trước danh từ, cụm danh từ."
+  },
+  {
+   "id": "translation-tools-tips",
+   "category": "study",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Dùng Google Dịch và AI để học mà không phụ thuộc",
+   "angle": "Khi nào nên dùng và cách kiểm tra."
+  },
+  {
+   "id": "where-to-start-english",
+   "category": "study",
+   "levels": [
+    "A1"
+   ],
+   "title": "Mất gốc tiếng Anh nên bắt đầu từ đâu?",
+   "angle": "Lộ trình 3 tháng đầu cho người mất gốc."
+  },
+  {
+   "id": "learn-english-adults",
+   "category": "study",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "Người đi làm học tiếng Anh thế nào cho hiệu quả?",
+   "angle": "Ít thời gian, nhiều mục tiêu."
+  },
+  {
+   "id": "how-long-to-learn",
+   "category": "study",
+   "levels": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "title": "Học tiếng Anh mất bao lâu?",
+   "angle": "Thời gian ước tính theo cấp độ, không hứa hẹn."
+  },
+  {
+   "id": "cefr-levels-explained",
+   "category": "study",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "title": "A1, B1, C1 là gì? Mình đang ở trình độ nào?",
+   "angle": "Khung CEFR và cách tự đánh giá."
+  },
+  {
+   "id": "vocabulary-how-many-words",
+   "category": "study",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Cần biết bao nhiêu từ để giao tiếp?",
+   "angle": "Con số tham khảo và nên học từ nào trước."
+  },
+  {
+   "id": "learn-grammar-or-speaking-first",
+   "category": "study",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "Nên học ngữ pháp hay luyện nói trước?",
+   "angle": "Cân bằng hai mặt."
+  },
+  {
+   "id": "think-in-english",
+   "category": "study",
+   "levels": [
+    "B1"
+   ],
+   "title": "Làm sao suy nghĩ bằng tiếng Anh?",
+   "angle": "Bỏ dịch trong đầu từng bước."
+  },
+  {
+   "id": "speaking-without-partner",
+   "category": "study",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Luyện nói một mình khi không có bạn nói chuyện",
+   "angle": "Tự nói, thu âm, AI."
+  },
+  {
+   "id": "fear-of-speaking",
+   "category": "study",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Sợ nói tiếng Anh vì ngại sai: làm sao vượt qua?",
+   "angle": "Tâm lý và cách luyện từng bước."
+  },
+  {
+   "id": "listening-fast-speech",
+   "category": "study",
+   "levels": [
+    "B1"
+   ],
+   "title": "Người bản xứ nói nhanh quá, làm sao nghe kịp?",
+   "angle": "Nối âm, dạng yếu và luyện nghe."
+  },
+  {
+   "id": "podcasts-for-learners",
+   "category": "study",
+   "levels": [
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "title": "Học qua podcast: chọn thế nào và nghe ra sao?",
+   "angle": "Tiêu chí chọn, cách nghe chủ động."
+  },
+  {
+   "id": "reading-graded-readers",
+   "category": "study",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Đọc sách tiếng Anh: bắt đầu từ sách nào?",
+   "angle": "Sách phân cấp, quy tắc 95% từ đã biết."
+  },
+  {
+   "id": "youtube-learning",
+   "category": "study",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Học tiếng Anh qua YouTube sao cho không lan man?",
+   "angle": "Mục tiêu và ghi chép."
+  },
+  {
+   "id": "songs-for-learning",
+   "category": "study",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Học tiếng Anh qua bài hát có hiệu quả không?",
+   "angle": "Ưu, nhược và cách dùng."
+  },
+  {
+   "id": "motivation-habits",
+   "category": "study",
+   "levels": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "title": "Học tiếng Anh hay bỏ cuộc: giữ động lực thế nào?",
+   "angle": "Thói quen nhỏ thay vì động lực."
+  },
+  {
+   "id": "flashcards-how-to",
+   "category": "study",
+   "levels": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "title": "Làm thẻ từ thế nào cho nhớ lâu?",
+   "angle": "Mặt trước, mặt sau, ví dụ, hình."
+  },
+  {
+   "id": "learn-with-ai-chat",
+   "category": "study",
+   "levels": [
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "title": "Luyện tiếng Anh với AI: cách hỏi cho hiệu quả",
+   "angle": "Câu lệnh mẫu và giới hạn."
+  },
+  {
+   "id": "dictionary-how-to-use",
+   "category": "study",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Tra từ điển Anh – Anh thế nào cho hiệu quả?",
+   "angle": "Đọc ví dụ, phiên âm, nhãn trang trọng."
+  },
+  {
+   "id": "children-english-at-home",
+   "category": "study",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "title": "Cha mẹ không giỏi tiếng Anh dạy con thế nào?",
+   "angle": "Thói quen ở nhà, không ép."
+  },
+  {
+   "id": "english-for-travel-prep",
+   "category": "study",
+   "levels": [
+    "A2"
+   ],
+   "title": "Chuẩn bị tiếng Anh trước chuyến du lịch 2 tuần",
+   "angle": "Câu cần thuộc theo tình huống."
+  },
+  {
+   "id": "toeic-vs-ielts",
+   "category": "study",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "TOEIC hay IELTS: nên thi cái nào?",
+   "angle": "Mục đích, đối tượng, cấu trúc."
+  },
+  {
+   "id": "vstep-overview",
+   "category": "study",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "VSTEP là gì và khác IELTS thế nào?",
+   "angle": "Kỳ thi tiếng Anh Việt Nam."
+  },
+  {
+   "id": "ielts-band-score-explained",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Điểm IELTS được tính thế nào?",
+   "angle": "Làm tròn điểm tổng và thang điểm từng kỹ năng."
+  },
+  {
+   "id": "ielts-academic-vs-general",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Academic hay General Training?",
+   "angle": "Chọn theo mục đích du học, định cư."
+  },
+  {
+   "id": "ielts-computer-vs-paper",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Thi IELTS trên máy hay trên giấy?",
+   "angle": "Khác biệt khi làm bài."
+  },
+  {
+   "id": "ielts-listening-multiple-choice",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Listening: câu trắc nghiệm nhiều bẫy",
+   "angle": "Nghe đáp án bị loại dần."
+  },
+  {
+   "id": "ielts-listening-spelling",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Listening: lỗi chính tả làm mất điểm",
+   "angle": "Từ hay viết sai và số."
+  },
+  {
+   "id": "ielts-listening-part-4",
+   "category": "ielts",
+   "levels": [
+    "B2"
+   ],
+   "title": "IELTS Listening Part 4: nghe bài giảng không hội thoại",
+   "angle": "Theo dõi cấu trúc bài nói."
+  },
+  {
+   "id": "ielts-reading-multiple-choice",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Reading: câu hỏi trắc nghiệm",
+   "angle": "Loại đáp án đúng chữ sai ý."
+  },
+  {
+   "id": "ielts-reading-sentence-completion",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Reading: điền câu và tóm tắt",
+   "angle": "Giới hạn từ và ngữ pháp chỗ trống."
+  },
+  {
+   "id": "ielts-reading-matching-information",
+   "category": "ielts",
+   "levels": [
+    "B2"
+   ],
+   "title": "IELTS Reading: nối thông tin với đoạn",
+   "angle": "Khác matching headings ở đâu."
+  },
+  {
+   "id": "ielts-reading-vocabulary",
+   "category": "ielts",
+   "levels": [
+    "B2"
+   ],
+   "title": "IELTS Reading: đoán nghĩa từ lạ",
+   "angle": "Dùng ngữ cảnh thay vì dừng lại."
+  },
+  {
+   "id": "ielts-writing-task-1-line-graph",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Writing Task 1: biểu đồ đường",
+   "angle": "Xu hướng và điểm đặc biệt."
+  },
+  {
+   "id": "ielts-writing-task-1-table",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Writing Task 1: bảng số liệu",
+   "angle": "Chọn số nổi bật."
+  },
+  {
+   "id": "ielts-writing-task-1-pie-chart",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Writing Task 1: biểu đồ tròn",
+   "angle": "Tỉ lệ và cách diễn đạt phần trăm."
+  },
+  {
+   "id": "ielts-writing-task-1-letter",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS General Task 1: viết thư",
+   "angle": "Thư trang trọng, thân mật và mức độ."
+  },
+  {
+   "id": "ielts-writing-opinion-essay",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Writing Task 2: dạng nêu ý kiến",
+   "angle": "Giữ một lập trường xuyên suốt."
+  },
+  {
+   "id": "ielts-writing-discussion-essay",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Writing Task 2: bàn hai quan điểm",
+   "angle": "Cân bằng hai phía và ý kiến riêng."
+  },
+  {
+   "id": "ielts-writing-problem-solution",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Writing Task 2: nguyên nhân và giải pháp",
+   "angle": "Ghép giải pháp với nguyên nhân."
+  },
+  {
+   "id": "ielts-writing-coherence",
+   "category": "ielts",
+   "levels": [
+    "B2"
+   ],
+   "title": "IELTS Writing: mạch lạc và từ nối",
+   "angle": "Lạm dụng từ nối bị trừ điểm."
+  },
+  {
+   "id": "ielts-writing-complex-sentences",
+   "category": "ielts",
+   "levels": [
+    "B2"
+   ],
+   "title": "IELTS Writing: câu phức không cần cầu kỳ",
+   "angle": "Câu phức đúng hơn câu dài sai."
+  },
+  {
+   "id": "ielts-writing-word-count",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Writing: viết thiếu hoặc thừa số từ có sao?",
+   "angle": "Quy định và cách phân bổ."
+  },
+  {
+   "id": "ielts-writing-common-errors",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "10 lỗi làm mất điểm IELTS Writing",
+   "angle": "Lỗi lặp lại của người Việt."
+  },
+  {
+   "id": "ielts-speaking-fluency",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Speaking: nói trôi chảy mà không học thuộc",
+   "angle": "Ngập ngừng tự nhiên và câu đệm."
+  },
+  {
+   "id": "ielts-speaking-vocabulary",
+   "category": "ielts",
+   "levels": [
+    "B2"
+   ],
+   "title": "IELTS Speaking: dùng từ vựng ít phổ biến đúng cách",
+   "angle": "Collocation thay vì từ khó."
+  },
+  {
+   "id": "ielts-speaking-grammar",
+   "category": "ielts",
+   "levels": [
+    "B2"
+   ],
+   "title": "IELTS Speaking: thể hiện ngữ pháp đa dạng",
+   "angle": "Câu điều kiện, mệnh đề quan hệ tự nhiên."
+  },
+  {
+   "id": "ielts-speaking-topics-hometown",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Speaking: nói về quê hương",
+   "angle": "Ý tưởng và từ vựng cho người Việt."
+  },
+  {
+   "id": "ielts-speaking-topics-work-study",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Speaking: nói về công việc và học tập",
+   "angle": "Trả lời mở đầu Part 1."
+  },
+  {
+   "id": "ielts-speaking-describe-person",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Speaking Part 2: tả một người",
+   "angle": "Khung ý và từ tả tính cách."
+  },
+  {
+   "id": "ielts-speaking-describe-place",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Speaking Part 2: tả một nơi",
+   "angle": "Khung ý và từ tả cảnh."
+  },
+  {
+   "id": "ielts-speaking-describe-event",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "IELTS Speaking Part 2: kể một sự kiện",
+   "angle": "Dùng thì quá khứ đúng."
+  },
+  {
+   "id": "ielts-test-day",
+   "category": "ielts",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Ngày thi IELTS: cần chuẩn bị gì?",
+   "angle": "Giấy tờ, giờ giấc, tâm lý."
+  },
+  {
+   "id": "idioms-everyday-20",
+   "category": "idioms",
+   "levels": [
+    "B1"
+   ],
+   "title": "20 thành ngữ tiếng Anh dùng hằng ngày",
+   "angle": "Nghĩa, ví dụ và mức thân mật."
+  },
+  {
+   "id": "idioms-vietnamese-equivalents",
+   "category": "idioms",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Thành ngữ Việt có câu tương đương tiếng Anh",
+   "angle": "Một số câu giống hệt, một số không có."
+  },
+  {
+   "id": "idioms-body-parts",
+   "category": "idioms",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Thành ngữ với bộ phận cơ thể: cost an arm and a leg",
+   "angle": "Nhóm theo chủ đề để nhớ."
+  },
+  {
+   "id": "idioms-animals",
+   "category": "idioms",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Thành ngữ với con vật: let the cat out of the bag",
+   "angle": "Ý nghĩa và nguồn gốc ngắn."
+  },
+  {
+   "id": "idioms-colors",
+   "category": "idioms",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Thành ngữ với màu sắc: feel blue, red tape",
+   "angle": "Màu mang nghĩa khác tiếng Việt."
+  },
+  {
+   "id": "idioms-food",
+   "category": "idioms",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Thành ngữ với đồ ăn: piece of cake, spill the beans",
+   "angle": "Dùng khi nói chuyện thân mật."
+  },
+  {
+   "id": "idioms-weather",
+   "category": "idioms",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Thành ngữ với thời tiết: under the weather",
+   "angle": "Ý nghĩa và ví dụ."
+  },
+  {
+   "id": "idioms-time-money",
+   "category": "idioms",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Thành ngữ về thời gian và tiền bạc",
+   "angle": "Time flies, break the bank…"
+  },
+  {
+   "id": "idioms-work",
+   "category": "idioms",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Thành ngữ hay dùng ở công sở",
+   "angle": "Call it a day, on the same page…"
+  },
+  {
+   "id": "idioms-in-ielts",
+   "category": "idioms",
+   "levels": [
+    "B2"
+   ],
+   "title": "Có nên dùng thành ngữ trong IELTS Speaking?",
+   "angle": "Dùng ít, đúng ngữ cảnh."
+  },
+  {
+   "id": "slang-gen-z",
+   "category": "idioms",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Tiếng lóng giới trẻ: lit, cap, slay nghĩa là gì?",
+   "angle": "Hiểu để nghe, cẩn thận khi dùng."
+  },
+  {
+   "id": "slang-british",
+   "category": "idioms",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Tiếng lóng Anh: mate, cheers, gutted",
+   "angle": "Khác tiếng lóng Mỹ."
+  },
+  {
+   "id": "slang-american",
+   "category": "idioms",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Tiếng lóng Mỹ: awesome, dude, hang out",
+   "angle": "Mức thân mật."
+  },
+  {
+   "id": "texting-abbreviations",
+   "category": "idioms",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "BTW, LOL, IDK: viết tắt khi nhắn tin",
+   "angle": "Khi nào không nên dùng."
+  },
+  {
+   "id": "filler-words",
+   "category": "idioms",
+   "levels": [
+    "B1"
+   ],
+   "title": "Well, you know, like: từ đệm khi nói",
+   "angle": "Dùng tự nhiên mà không lạm dụng."
+  },
+  {
+   "id": "small-talk-topics",
+   "category": "idioms",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Small talk: nói chuyện phiếm với người nước ngoài",
+   "angle": "Chủ đề an toàn và chủ đề nên tránh."
+  },
+  {
+   "id": "polite-disagreement",
+   "category": "idioms",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Phản đối lịch sự trong tiếng Anh",
+   "angle": "Mẫu câu mềm, tránh *You're wrong*."
+  },
+  {
+   "id": "saying-no-politely",
+   "category": "idioms",
+   "levels": [
+    "B1"
+   ],
+   "title": "Từ chối khéo bằng tiếng Anh",
+   "angle": "Không cần nói thẳng *No*."
+  },
+  {
+   "id": "compliments-responses",
+   "category": "idioms",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Khen và đáp lời khen tự nhiên",
+   "angle": "Người Việt hay chối lời khen."
+  },
+  {
+   "id": "apologizing-levels",
+   "category": "idioms",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Xin lỗi các mức độ: sorry, my bad, I apologise",
+   "angle": "Chọn theo mức lỗi."
+  },
+  {
+   "id": "swear-words-avoid",
+   "category": "idioms",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Những từ nên tránh khi nói tiếng Anh",
+   "angle": "Từ nghe thô mà người học vô tình dùng."
+  },
+  {
+   "id": "sensitive-topics",
+   "category": "idioms",
+   "levels": [
+    "B1"
+   ],
+   "title": "Những câu hỏi bị coi là bất lịch sự với người nước ngoài",
+   "angle": "Tuổi, lương, cân nặng, hôn nhân."
+  },
+  {
+   "id": "cultural-differences-talk",
+   "category": "idioms",
+   "levels": [
+    "B1"
+   ],
+   "title": "Khác biệt văn hóa khi giao tiếp tiếng Anh",
+   "angle": "Khen, chê, từ chối, đúng giờ."
+  },
+  {
+   "id": "phone-call-phrases",
+   "category": "idioms",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Gọi điện bằng tiếng Anh không lúng túng",
+   "angle": "Mở đầu, giữ máy, kết thúc."
+  },
+  {
+   "id": "restaurant-english",
+   "category": "idioms",
+   "levels": [
+    "A2"
+   ],
+   "title": "Tiếng Anh ở nhà hàng từ lúc vào đến lúc trả tiền",
+   "angle": "Chuỗi câu theo tình huống."
+  },
+  {
+   "id": "airport-english",
+   "category": "idioms",
+   "levels": [
+    "A2"
+   ],
+   "title": "Tiếng Anh ở sân bay: từ làm thủ tục đến nhập cảnh",
+   "angle": "Câu hỏi thường gặp và cách trả lời."
+  },
+  {
+   "id": "hotel-english",
+   "category": "idioms",
+   "levels": [
+    "A2"
+   ],
+   "title": "Tiếng Anh ở khách sạn",
+   "angle": "Nhận phòng, sự cố, trả phòng."
+  },
+  {
+   "id": "doctor-english",
+   "category": "idioms",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Đi khám bệnh bằng tiếng Anh",
+   "angle": "Mô tả triệu chứng."
+  },
+  {
+   "id": "shopping-english",
+   "category": "idioms",
+   "levels": [
+    "A2"
+   ],
+   "title": "Mua sắm bằng tiếng Anh: hỏi giá, mặc cả, đổi trả",
+   "angle": "Theo cửa hàng và chợ."
+  },
+  {
+   "id": "directions-english",
+   "category": "idioms",
+   "levels": [
+    "A2"
+   ],
+   "title": "Hỏi và chỉ đường bằng tiếng Anh",
+   "angle": "Câu hỏi và mốc."
+  },
+  {
+   "id": "email-opening-closing",
+   "category": "work",
+   "levels": [
+    "B1"
+   ],
+   "title": "Mở đầu và kết thúc email công việc",
+   "angle": "Dear, Hi, Best regards: chọn theo người nhận."
+  },
+  {
+   "id": "email-common-phrases",
+   "category": "work",
+   "levels": [
+    "B1"
+   ],
+   "title": "30 câu hay dùng trong email công việc",
+   "angle": "Theo mục đích: nhờ, nhắc, xin lỗi."
+  },
+  {
+   "id": "email-mistakes-vietnamese",
+   "category": "work",
+   "levels": [
+    "B1"
+   ],
+   "title": "Lỗi người Việt hay mắc khi viết email tiếng Anh",
+   "angle": "Quá trang trọng, dịch sát, viết hoa."
+  },
+  {
+   "id": "email-follow-up",
+   "category": "work",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Nhắc việc qua email mà không làm phật lòng",
+   "angle": "Mẫu email nhắc lần 1, lần 2."
+  },
+  {
+   "id": "email-complaint",
+   "category": "work",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Viết email khiếu nại lịch sự mà rõ ràng",
+   "angle": "Bố cục và câu mẫu."
+  },
+  {
+   "id": "cv-english",
+   "category": "work",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Viết CV tiếng Anh: những gì cần và không cần",
+   "angle": "Khác CV Việt Nam ở đâu."
+  },
+  {
+   "id": "cover-letter",
+   "category": "work",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Viết thư xin việc bằng tiếng Anh",
+   "angle": "Bố cục ba đoạn."
+  },
+  {
+   "id": "job-interview-questions",
+   "category": "work",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Phỏng vấn tiếng Anh: 15 câu hỏi hay gặp",
+   "angle": "Cách trả lời có cấu trúc."
+  },
+  {
+   "id": "tell-me-about-yourself",
+   "category": "work",
+   "levels": [
+    "B1"
+   ],
+   "title": "Trả lời Tell me about yourself thế nào?",
+   "angle": "Khung hiện tại, quá khứ, tương lai."
+  },
+  {
+   "id": "strengths-weaknesses",
+   "category": "work",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Trả lời câu hỏi điểm mạnh, điểm yếu",
+   "angle": "Tránh câu sáo rỗng."
+  },
+  {
+   "id": "salary-negotiation",
+   "category": "work",
+   "levels": [
+    "B2"
+   ],
+   "title": "Đàm phán lương bằng tiếng Anh",
+   "angle": "Câu mẫu lịch sự."
+  },
+  {
+   "id": "meeting-phrases",
+   "category": "work",
+   "levels": [
+    "B1"
+   ],
+   "title": "Họp bằng tiếng Anh: mở đầu, phát biểu, kết thúc",
+   "angle": "Mẫu câu theo vai trò."
+  },
+  {
+   "id": "presentation-phrases",
+   "category": "work",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Thuyết trình bằng tiếng Anh: câu dẫn dắt",
+   "angle": "Mở bài, chuyển ý, kết luận."
+  },
+  {
+   "id": "online-meeting-english",
+   "category": "work",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Họp online: You're on mute và các câu hay dùng",
+   "angle": "Sự cố kỹ thuật và lịch sự."
+  },
+  {
+   "id": "small-talk-at-work",
+   "category": "work",
+   "levels": [
+    "B1"
+   ],
+   "title": "Nói chuyện phiếm với đồng nghiệp nước ngoài",
+   "angle": "Đầu tuần, giờ nghỉ, tiệc công ty."
+  },
+  {
+   "id": "asking-for-help-at-work",
+   "category": "work",
+   "levels": [
+    "B1"
+   ],
+   "title": "Nhờ đồng nghiệp giúp bằng tiếng Anh",
+   "angle": "Mức lịch sự theo vị trí."
+  },
+  {
+   "id": "giving-feedback",
+   "category": "work",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Góp ý cho đồng nghiệp mà không làm mất lòng",
+   "angle": "Khen trước, góp ý sau."
+  },
+  {
+   "id": "business-abbreviations",
+   "category": "work",
+   "levels": [
+    "B1"
+   ],
+   "title": "ASAP, FYI, EOD: viết tắt trong công việc",
+   "angle": "Ý nghĩa và khi nào dùng."
+  },
+  {
+   "id": "customer-service-english",
+   "category": "work",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Tiếng Anh cho nhân viên phục vụ, bán hàng",
+   "angle": "Chào, hỏi nhu cầu, xử lý phàn nàn."
+  },
+  {
+   "id": "linkedin-profile",
+   "category": "work",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Viết hồ sơ LinkedIn bằng tiếng Anh",
+   "angle": "Headline và phần giới thiệu."
+  },
+  {
+   "id": "work-from-home-english",
+   "category": "work",
+   "levels": [
+    "B1"
+   ],
+   "title": "Tiếng Anh khi làm việc từ xa",
+   "angle": "Nhắn tin, báo cáo, hẹn lịch."
+  },
+  {
+   "id": "negotiation-phrases",
+   "category": "work",
+   "levels": [
+    "B2"
+   ],
+   "title": "Đàm phán bằng tiếng Anh: đề xuất và nhượng bộ",
+   "angle": "Câu điều kiện trong đàm phán."
+  },
+  {
+   "id": "job-titles-english",
+   "category": "work",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Chức danh công việc tiếng Anh: trưởng phòng, giám đốc là gì?",
+   "angle": "Manager, director, head of…"
+  },
+  {
+   "id": "resignation-email",
+   "category": "work",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Viết email xin nghỉ việc",
+   "angle": "Ngắn gọn, lịch sự, cảm ơn."
+  },
+  {
+   "id": "leave-request-email",
+   "category": "work",
+   "levels": [
+    "B1"
+   ],
+   "title": "Viết email xin nghỉ phép",
+   "angle": "Ngày, lý do, người thay."
+  },
+  {
+   "id": "who-vs-that-people",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "The man who hay the man that?",
+   "angle": "Cả hai đều đúng trong câu xác định; văn trang trọng ưu tiên who."
+  },
+  {
+   "id": "not-only-but-also",
+   "category": "grammar",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Not only… but also dùng thế nào?",
+   "angle": "Cân đối hai vế và đảo ngữ khi đứng đầu."
+  },
+  {
+   "id": "either-neither-both",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Either, neither hay both?",
+   "angle": "Một trong hai, không cái nào, cả hai."
+  },
+  {
+   "id": "all-vs-whole",
+   "category": "words",
+   "levels": [
+    "B1"
+   ],
+   "title": "All hay whole: «cả», «toàn bộ»?",
+   "angle": "*the whole day* và *all day*."
+  },
+  {
+   "id": "most-vs-most-of",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Most people hay most of people?",
+   "angle": "Khi nào cần of the."
+  },
+  {
+   "id": "some-of-vs-some",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Some students hay some of the students?",
+   "angle": "Nói chung và nói về nhóm cụ thể."
+  },
+  {
+   "id": "one-of-the-plural",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "One of my friend hay one of my friends?",
+   "angle": "Sau one of luôn là số nhiều."
+  },
+  {
+   "id": "number-of-vs-amount-of",
+   "category": "grammar",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "A number of hay an amount of?",
+   "angle": "Đếm được và không đếm được; động từ số ít hay số nhiều."
+  },
+  {
+   "id": "news-is-or-are",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "The news is hay the news are?",
+   "angle": "Danh từ có -s nhưng số ít."
+  },
+  {
+   "id": "police-are",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "The police is hay the police are?",
+   "angle": "Danh từ tập hợp."
+  },
+  {
+   "id": "everyone-is",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Everyone is hay everyone are?",
+   "angle": "Đại từ bất định đi với số ít."
+  },
+  {
+   "id": "they-singular",
+   "category": "grammar",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "They có dùng cho một người không?",
+   "angle": "*they* số ít khi không biết giới tính."
+  },
+  {
+   "id": "ought-to",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Ought to có khác should không?",
+   "angle": "Gần nghĩa; ít dùng khi nói."
+  },
+  {
+   "id": "need-to-vs-neednt",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Need to, don't need to và needn't",
+   "angle": "Ba cách nói không cần."
+  },
+  {
+   "id": "be-supposed-to",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Be supposed to nghĩa là gì?",
+   "angle": "Lẽ ra phải, được cho là."
+  },
+  {
+   "id": "would-for-habits",
+   "category": "grammar",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Would kể thói quen ngày xưa",
+   "angle": "Khác used to ở đâu."
+  },
+  {
+   "id": "present-tense-for-future-schedules",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "The train leaves at 6: hiện tại đơn nói tương lai",
+   "angle": "Lịch trình cố định."
+  },
+  {
+   "id": "will-for-promises-offers",
+   "category": "grammar",
+   "levels": [
+    "A2"
+   ],
+   "title": "I'll help you: will cho lời hứa, lời đề nghị",
+   "angle": "Quyết định ngay lúc nói."
+  },
+  {
+   "id": "shall-i-shall-we",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Shall I, shall we: khi nào dùng shall?",
+   "angle": "Đề nghị và rủ rê."
+  },
+  {
+   "id": "could-vs-was-able-to",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Could hay was able to khi kể việc đã làm được?",
+   "angle": "Một lần cụ thể dùng was able to."
+  },
+  {
+   "id": "might-vs-may",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Might hay may: «có thể» nào?",
+   "angle": "Mức độ và trang trọng."
+  },
+  {
+   "id": "why-dont-you",
+   "category": "grammar",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "title": "Why don't you…? là hỏi hay gợi ý?",
+   "angle": "Gợi ý thân mật."
+  },
+  {
+   "id": "how-about-what-about",
+   "category": "grammar",
+   "levels": [
+    "A2"
+   ],
+   "title": "How about và what about: «còn… thì sao?»",
+   "angle": "Gợi ý và hỏi lại."
+  },
+  {
+   "id": "its-time-to",
+   "category": "grammar",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "It's time to và it's time we…",
+   "angle": "Hai cấu trúc khác nhau."
+  },
+  {
+   "id": "so-such-that",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "So… that và such… that",
+   "angle": "Đến nỗi mà."
+  },
+  {
+   "id": "enough-to-too-to",
+   "category": "grammar",
+   "levels": [
+    "B1"
+   ],
+   "title": "Old enough to và too young to",
+   "angle": "Cấu trúc đủ để, quá để."
+  },
+  {
+   "id": "verb-ing-vs-to-meaning-change",
+   "category": "grammar",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Stop smoking và stop to smoke khác nhau thế nào?",
+   "angle": "Động từ đổi nghĩa theo dạng sau."
+  },
+  {
+   "id": "like-vs-as",
+   "category": "words",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Like hay as: «như»?",
+   "angle": "*work as a teacher* và *like a teacher*."
+  },
+  {
+   "id": "as-if-as-though",
+   "category": "grammar",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "As if, as though: «như thể»",
+   "angle": "Thì theo sau và mức thật."
+  },
+  {
+   "id": "whether-vs-if",
+   "category": "grammar",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "title": "Whether hay if: «liệu… có»?",
+   "angle": "Khi nào chỉ dùng whether."
+  }
+ ]
+}

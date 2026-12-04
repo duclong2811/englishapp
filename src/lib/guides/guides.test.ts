@@ -1,9 +1,10 @@
 import { describe, expect, it, vi } from "vitest";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { GRAMMAR_LEVELS } from "@/content/grammar/syllabus";
 import { ILLUSTRATIONS } from "@/content/illustrations";
 import { getGuides } from "./index";
+import { GUIDE_CATEGORIES } from "./schema";
 
 vi.mock("server-only", () => ({}));
 
@@ -35,5 +36,22 @@ describe("guides", () => {
     const art = ILLUSTRATIONS[`guide-${g.id}`] ?? ILLUSTRATIONS[`guide-${g.category}`];
     expect(art, "illustration for the guide or its category").toBeTruthy();
     expect(existsSync(join(process.cwd(), "public", "illustrations", `${art}.svg`))).toBe(true);
+  });
+});
+
+describe("guide backlog (docs/guide-backlog.json)", () => {
+  const { topics } = JSON.parse(readFileSync(join(process.cwd(), "docs", "guide-backlog.json"), "utf8")) as {
+    topics: { id: string; category: string; levels: string[]; title: string; angle: string }[];
+  };
+  it("has unique kebab-case ids and valid fields", () => {
+    expect(new Set(topics.map((t) => t.id)).size).toBe(topics.length);
+    for (const t of topics) {
+      expect(t.id).toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+      expect(Object.keys(GUIDE_CATEGORIES)).toContain(t.category);
+      expect(t.levels.length).toBeGreaterThan(0);
+      for (const l of t.levels) expect(LEVELS).toContain(l);
+      expect(t.title.length).toBeGreaterThan(4);
+      expect(t.angle.length).toBeGreaterThan(10);
+    }
   });
 });

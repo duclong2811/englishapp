@@ -16,7 +16,7 @@ The schema is in `src/lib/guides/schema.ts`; the test is in `src/lib/guides/guid
 | Field | Rule |
 |---|---|
 | `id` | kebab-case and the same as the file name, e.g. `ielts-reading-tfng` |
-| `category` | `grammar`, `words`, `mistakes`, `study` or `ielts` |
+| `category` | `grammar`, `words`, `mistakes`, `study`, `ielts`, `idioms` (natural phrases, idioms, slang, situations) or `work` (email, meetings, interviews) |
 | `title` | Vietnamese, 5–90 characters, phrased as a question or promise ("Make hay do?") |
 | `summary` | Vietnamese, 30–200 characters, saying what the learner will be able to do |
 | `levels` | the CEFR levels the guide is written for, lowest to highest, no gaps, e.g. `["B1","B2"]`. **Required: this tells the learner who the guide is for.** |
@@ -47,61 +47,10 @@ In `body`, `points`, table cells and `tip`, write `**bold**` for key words, `*En
 
 ## Wanted next
 
-Write the guides one batch at a time, in order. One batch is one pull request of 6 guides. Skip any id that already exists in `src/content/guides/`. For grammar guides, fill `related` with the matching lesson ids from `src/content/grammar/syllabus.ts`.
+Topics come from `docs/guide-backlog.json` (about 300, in priority order). Run `npm run guides:next -- 15` to list the next ones not written yet (add a category to filter, e.g. `npm run guides:next -- 10 work`). Take them in that order. A topic counts as done once `src/content/guides/<id>.json` exists, so use the backlog id as the file id.
 
-| Batch | id | category | levels | band |
-|---|---|---|---|---|
-| 1 | `ielts-listening-overview` | ielts | B1–B2 | 4.5–6.5 |
-| 1 | `ielts-listening-form-completion` | ielts | B1–B2 | 5.0–6.5 |
-| 1 | `ielts-reading-skimming-scanning` | ielts | B1–C1 | 5.0–7.0 |
-| 1 | `ielts-reading-tfng` | ielts | B2–C1 | 5.5–7.5 |
-| 1 | `ielts-reading-matching-headings` | ielts | B2–C1 | 6.0–7.5 |
-| 1 | `ielts-writing-task-1-charts` | ielts | B2–C1 | 5.5–7.5 |
-| 2 | `ielts-speaking-part-1` | ielts | B1–B2 | 5.0–6.5 |
-| 2 | `ielts-speaking-part-3` | ielts | B2–C1 | 6.0–7.5 |
-| 2 | `ielts-pronunciation-vietnamese` | ielts | B1–C1 | 5.0–7.0 |
-| 2 | `ielts-study-plan` | ielts | B1–C1 | 4.5–7.0 |
-| 2 | `ielts-writing-task-1-process-map` | ielts | B2–C1 | 6.0–7.5 |
-| 2 | `ielts-writing-task-2-question-types` | ielts | B2–C1 | 5.5–7.5 |
-| 3 | `some-vs-any` | grammar | A1–A2 | none |
-| 3 | `much-many-a-lot` | grammar | A1–A2 | none |
-| 3 | `a-an-the` | grammar | A1–B1 | none |
-| 3 | `present-simple-vs-continuous` | grammar | A1–A2 | none |
-| 3 | `since-vs-for` | grammar | A2–B1 | none |
-| 3 | `comparatives-superlatives` | grammar | A2 | none |
-| 4 | `past-simple-vs-continuous` | grammar | A2–B1 | none |
-| 4 | `must-have-to-should` | grammar | A2–B1 | none |
-| 4 | `if-types-compared` | grammar | B1–B2 | none |
-| 4 | `gerund-vs-infinitive` | grammar | B1–B2 | none |
-| 4 | `who-which-that` | grammar | B1 | none |
-| 4 | `passive-when-to-use` | grammar | B1–B2 | none |
-| 5 | `look-see-watch` | words | A1–A2 | none |
-| 5 | `hear-vs-listen` | words | A1–A2 | none |
-| 5 | `borrow-vs-lend` | words | A2 | none |
-| 5 | `fun-vs-funny` | words | A2 | none |
-| 5 | `bored-vs-boring` | words | A2–B1 | none |
-| 5 | `remember-vs-remind` | words | A2–B1 | none |
-| 6 | `other-another-others` | words | A2–B1 | none |
-| 6 | `rise-vs-raise` | words | B1–B2 | none |
-| 6 | `sensitive-vs-sensible` | words | B1–B2 | none |
-| 6 | `affect-vs-effect` | words | B2 | none |
-| 6 | `economic-vs-economical` | words | B2–C1 | none |
-| 6 | `reported-speech-tenses` | grammar | B1–B2 | none |
-| 7 | `final-sounds` | mistakes | A1–B2 | none |
-| 7 | `th-sounds` | mistakes | A1–B1 | none |
-| 7 | `s-endings` | mistakes | A1–A2 | none |
-| 7 | `word-stress` | mistakes | A2–B2 | none |
-| 7 | `literal-translation` | mistakes | A2–B2 | none |
-| 7 | `question-intonation` | mistakes | A2–B1 | none |
-| 8 | `learn-with-shadowing` | study | A2–C1 | none |
-| 8 | `learn-collocations` | study | A2–C1 | none |
-| 8 | `learn-with-films` | study | B1–C2 | none |
-| 8 | `keep-an-english-journal` | study | A2–C1 | none |
-| 8 | `record-yourself-speaking` | study | A2–C1 | none |
-| 8 | `intermediate-plateau` | study | B1–C1 | none |
-| 9 | `wish-vs-if-only` | grammar | B2–C1 | none |
-| 9 | `inversion-when-to-use` | grammar | C1–C2 | none |
-| 9 | `ielts-listening-maps-diagrams` | ielts | B1–B2 | 5.0–6.5 |
-| 9 | `ielts-reading-time-management` | ielts | B1–C1 | 5.0–7.0 |
-| 9 | `ielts-paraphrasing` | ielts | B2–C1 | 6.0–7.5 |
-| 9 | `ielts-common-vietnamese-mistakes` | ielts | B1–C1 | 5.0–7.0 |
+- One pull request holds 5 guides.
+- The backlog title and angle are a starting point. Keep the id; rewrite the title if a clearer question fits.
+- If a topic would only repeat an existing guide, skip it and say so in the pull request; the reviewer removes it from the backlog.
+- Topics were gathered from questions learners commonly ask online. Never copy a forum post, website or textbook: write every sentence and example yourself.
+- For grammar guides, fill `related` with the matching lesson ids from `src/content/grammar/syllabus.ts`.

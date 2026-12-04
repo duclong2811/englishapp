@@ -7,6 +7,8 @@ export const GUIDE_CATEGORIES = {
   mistakes: { title: "Lỗi người Việt hay mắc", description: "Lỗi phát âm, ngữ pháp và cách nói thường gặp." },
   study: { title: "Mẹo học", description: "Cách học hiệu quả, mỗi ngày một chút." },
   ielts: { title: "Luyện thi IELTS", description: "Kỹ năng làm bài Nghe, Nói, Đọc, Viết. Tài liệu tự soạn, không phải tài liệu chính thức." },
+  idioms: { title: "Cách nói tự nhiên", description: "Thành ngữ, tiếng lóng và câu nói theo tình huống." },
+  work: { title: "Tiếng Anh công việc", description: "Email, họp, phỏng vấn và giao tiếp nơi làm việc." },
 } as const;
 
 export type GuideCategory = keyof typeof GUIDE_CATEGORIES;
