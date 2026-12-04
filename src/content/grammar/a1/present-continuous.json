@@ -1,8 +1,8 @@
 {
   "id": "present-continuous",
   "level": "A1",
-  "title": "Thì hiện tại tiếp diễn: I am working",
-  "summary": "Nói việc đang diễn ra lúc này hoặc trong giai đoạn này: am, is, are + V-ing.",
+  "title": "Hiện tại tiếp diễn: nói việc đang xảy ra thế nào?",
+  "summary": "Dùng am, is hoặc are với động từ thêm -ing để nói việc đang xảy ra lúc này hoặc chỉ tạm thời.",
   "dialogue": [
     {
       "who": "A",
@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "am, is, are + V-ing",
-      "rule": "Hiện tại tiếp diễn = **am / is / are + động từ thêm -ing**.",
+      "rule": "{{hien-tai-tiep-dien|Hiện tại tiếp diễn}} dùng **am / is / are** + {{v-ing}}: *I am reading*.",
       "formula": [
         {
           "text": "I + [am] + [V-ing]"
@@ -80,7 +80,8 @@
         ],
         "answer": 1,
         "explain": "Cần đủ be + V-ing: are eating."
-      }
+      },
+      "easy": "Bạn đang đọc sách? Nói *I am reading*. Trước chữ *reading* phải có *am*; với *she* đổi thành *is*, với *they* đổi thành *are*."
     },
     {
       "part": "Cách dùng",
@@ -95,7 +96,9 @@
         "today",
         "this week"
       ],
-      "body": [],
+      "body": [
+        "*Now* hay *this week* chỉ gợi ý. Hãy hỏi việc có đang diễn ra hoặc chỉ tạm thời không; *I need help now* vẫn không dùng -ing."
+      ],
       "examples": [
         {
           "en": "Look! It [[is snowing]]!",
@@ -121,6 +124,19 @@
         ],
         "answer": 1,
         "explain": "Listen! → đang diễn ra → is playing."
+      },
+      "easy": "Nhìn bạn đang cầm bút viết, ta nói *You are writing now*. Nếu bạn chỉ ở nhà bác trong tuần này, cũng dùng kiểu câu ấy: *I am staying here this week*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Khoảng đang đọc sách đi qua điểm bây giờ; hành động đã bắt đầu và chưa kết thúc.",
+        "events": [
+          {
+            "kind": "span",
+            "from": -0.35,
+            "to": 0.35,
+            "label": "I am reading now"
+          }
+        ]
       }
     },
     {
@@ -168,12 +184,13 @@
         ],
         "answer": 1,
         "explain": "Câu hỏi tiếp diễn: Are + you + V-ing."
-      }
+      },
+      "easy": "Muốn nói “không đang đọc”, thêm *not*: *I am not reading*. Muốn hỏi, đưa *am/is/are* lên trước: *Are you reading?*"
     },
     {
       "part": "Lưu ý",
       "heading": "Một số động từ không dùng -ing",
-      "rule": "Động từ chỉ **cảm xúc, suy nghĩ, sở hữu** (like, love, want, know, need, understand, have = có) thường **không** dùng ở thì tiếp diễn.",
+      "rule": "Với *want, know, need, like, understand*, khi nói về cảm giác hoặc điều mình biết, **thường dùng hiện tại đơn**, kể cả khi có *now*.",
       "body": [],
       "examples": [
         {
@@ -195,7 +212,8 @@
         ],
         "answer": 0,
         "explain": "Know chỉ suy nghĩ → không dùng -ing."
-      }
+      },
+      "easy": "Bạn muốn nước ngay lúc này vẫn nói *I want water now*. Chữ *want* thường không đi cùng *am … -ing*."
     }
   ],
   "mistakes": [
@@ -398,5 +416,36 @@
       ],
       "explain": "They → are + V-ing. “Ăn tối” = have dinner."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nói việc đang xảy ra: **am/is/are + V-ing**. *I am reading now* = Tôi đang đọc sách.",
+      "Việc chỉ tạm thời cũng dùng cách này: *I am staying here this week* = Tuần này tôi ở đây."
+    ],
+    "faq": [
+      {
+        "q": "I eating now có đúng không?",
+        "a": "Chưa. Cần cả *am* và đuôi *-ing*: *I am eating now*."
+      },
+      {
+        "q": "Nói “cô ấy đang học” thì dùng am hay is?",
+        "a": "Dùng *is* với *she*: *She is studying*."
+      },
+      {
+        "q": "Có now thì luôn thêm -ing không?",
+        "a": "Không. *Want, need, know* thường dùng dạng đơn: *I need help now*."
+      },
+      {
+        "q": "I am reading và I read khác nhau thế nào?",
+        "a": "*I am reading* nói việc đang diễn ra. *I read every night* nói việc làm đều đặn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish — Present continuous",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-continuous"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
