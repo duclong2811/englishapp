@@ -1,8 +1,8 @@
 {
   "id": "this-that",
   "level": "A1",
-  "title": "This, that, these, those",
-  "summary": "Chỉ người và vật ở gần hay ở xa, một hay nhiều: this, that, these, those.",
+  "title": "Chọn this, that, these hay those?",
+  "summary": "Chỉ đúng một hoặc nhiều người, đồ vật ở gần hay ở xa và hỏi tên đồ vật.",
   "dialogue": [
     {
       "who": "A",
@@ -38,10 +38,11 @@
   "sections": [
     {
       "part": "Gần hay xa",
-      "heading": "This, these: ở gần. That, those: ở xa",
-      "rule": "Ở **gần** người nói → **this** (một), **these** (nhiều). Ở **xa** → **that** (một), **those** (nhiều).",
+      "heading": "Chỉ ở gần hay ở xa? Một hay nhiều?",
+      "rule": "Khi chỉ người hay vật, chọn theo khoảng cách: **this/these** ở gần, **that/those** ở xa, rồi chọn dạng cho một hay nhiều.",
       "body": [
-        "Tiếng Việt dùng “này” và “kia” cho cả một lẫn nhiều. Tiếng Anh tách theo **số lượng** nữa: “quyển sách này” là *this book*, “những quyển sách này” là *these books*."
+        "*These pens* là «mấy cái bút này», còn *those pens* là «mấy cái bút kia». Tiếng Anh đổi từ theo số lượng.",
+        "Dùng *this/that* với dạng {{so-it}} và *these/those* với dạng {{so-nhieu}}. Với {{khong-dem-duoc}} như *water*, cũng dùng *this/that*."
       ],
       "table": {
         "head": [
@@ -76,7 +77,7 @@
         {
           "en": "[[These]] apples are sweet.",
           "vi": "Những quả táo này ngọt.",
-          "why": "Ở gần, nhiều quả → these, và động từ dùng are."
+          "why": "Ở gần và có nhiều quả, nên chọn these và are."
         },
         {
           "en": "[[Those]] people are my neighbors.",
@@ -94,23 +95,24 @@
         ],
         "answer": 3,
         "explain": "Ở xa (kia) và nhiều (cars) → those."
-      }
+      },
+      "easy": "Hãy tưởng tượng một quả táo trong tay và một quả ở cuối bàn. Bạn nói *this apple* với quả trong tay và *that apple* với quả ở xa."
     },
     {
       "part": "Cách dùng",
-      "heading": "Đứng trước danh từ hoặc đứng một mình",
-      "rule": "This, that… có thể **đứng trước danh từ** (*this book*) hoặc **đứng một mình** thay cho danh từ (*This is my book*).",
+      "heading": "Có cần nói tên đồ vật sau this không?",
+      "rule": "Bốn từ này có thể đứng trước {{danh-tu|tên người hoặc vật}} hoặc đứng một mình khi người nghe biết bạn đang chỉ gì.",
       "formula": [
         {
-          "text": "this / that + [danh từ số ít] + is"
+          "text": "this / that (+ tên một vật) + [is] + …"
         },
         {
-          "text": "these / those + [danh từ số nhiều] + are"
+          "text": "these / those (+ tên nhiều vật) + [are] + …"
         }
       ],
       "body": [
-        "Nhớ hòa hợp với động từ: *this, that* đi với **is**; *these, those* đi với **are**.",
-        "Khi giới thiệu người, dùng *This is…*: *This is my friend, Lan.* Khi nghe điện thoại, nói *This is Nam* = Tôi là Nam đây."
+        "Trong câu có *be*, dùng *is* với *this/that* và *are* với *these/those*.",
+        "Dùng *This is…* để giới thiệu người bên cạnh hoặc xưng tên mình qua điện thoại: *This is Nam* là «Nam đây»."
       ],
       "examples": [
         {
@@ -137,14 +139,15 @@
         ],
         "answer": 1,
         "explain": "Shoes là số nhiều, ở gần → these."
-      }
+      },
+      "easy": "Khi chỉ vào sách, bạn có thể nói *This book is new*. Nếu cả hai đang nhìn quyển sách đó, *This is new* cũng đủ."
     },
     {
       "part": "Câu hỏi",
-      "heading": "What is this? What are those?",
-      "rule": "Hỏi đồ vật: *What is this/that?* → trả lời *It is…*. *What are these/those?* → trả lời *They are…*.",
+      "heading": "Hỏi «Đây là gì?» và trả lời",
+      "rule": "Hỏi **What is this/that?** về một vật, **What are these/those?** về nhiều vật.",
       "body": [
-        "Khi trả lời, người ta thường không lặp lại this, that mà dùng **it** (một) hoặc **they** (nhiều)."
+        "Bạn thường dùng *it* để đáp về một vật, *they* để đáp về nhiều vật: *What are those? They’re kites.* nghĩa là «Mấy cái kia là gì? Là diều»."
       ],
       "examples": [
         {
@@ -166,7 +169,8 @@
         ],
         "answer": 1,
         "explain": "Hỏi về nhiều vật → trả lời bằng they."
-      }
+      },
+      "easy": "Bạn chưa biết đồ bạn mình đang cầm là gì thì hỏi *What is this?*. Bạn ấy có thể đáp *It’s a toy*."
     }
   ],
   "mistakes": [
@@ -188,7 +192,7 @@
     {
       "wrong": "This my sister.",
       "right": "This is my sister.",
-      "why": "Thiếu is: câu tiếng Anh cần động từ."
+      "why": "Trong câu này, is nối This với my sister."
     },
     {
       "wrong": "What is these?",
@@ -244,7 +248,7 @@
     {
       "type": "fill",
       "prompt": "___ are my parents.",
-      "hint": "những người này, đứng cạnh tôi",
+      "hint": "Chỉ bố mẹ đang ở cạnh bạn.",
       "answers": [
         "These"
       ],
@@ -253,7 +257,7 @@
     {
       "type": "fill",
       "prompt": "___ is my friend Mai.",
-      "hint": "giới thiệu người bên cạnh",
+      "hint": "Giới thiệu Mai đang đứng cạnh bạn.",
       "answers": [
         "This"
       ],
@@ -356,5 +360,36 @@
       ],
       "explain": "Giới thiệu người → This is."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Khi chỉ vào đồ vật, **this** là một cái ở gần, **that** là một cái ở xa: *this cup* (cái cốc này), *that cup* (cái cốc kia).",
+      "**These** là nhiều cái ở gần, **those** là nhiều cái ở xa: *these cups* (những cái cốc này), *those cups* (những cái cốc kia)."
+    ],
+    "faq": [
+      {
+        "q": "Đang cầm đôi giày thì dùng this shoes hay these shoes?",
+        "a": "Dùng *these shoes* vì *shoes* là hai chiếc giày. Nếu chỉ vào một chiếc, bạn nói *this shoe*."
+      },
+      {
+        "q": "Sao giới thiệu bạn lại nói This is Mai?",
+        "a": "Bạn có thể dùng *This is…* để giới thiệu người đang ở cạnh mình. Chẳng hạn *This is Nam* là «Đây là Nam»."
+      },
+      {
+        "q": "Không nói tên đồ vật ngay sau these có được không?",
+        "a": "Có, nếu người nghe đã biết bạn chỉ vào đâu. Khi đưa hai cái bánh cho bạn, bạn có thể nói *These are for you*."
+      },
+      {
+        "q": "Nói «nước này» là this water hay these water?",
+        "a": "Nói *this water*. *Water* chỉ nước nói chung, còn nếu chỉ vào nhiều chai ở gần thì nói *these bottles*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Demonstratives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/demonstratives"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

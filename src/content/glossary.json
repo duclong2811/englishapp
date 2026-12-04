@@ -1,7 +1,7 @@
 {
   "about": "Thuật ngữ ngữ pháp giải thích cho người mới tinh. Trong nội dung, viết {{khóa}} hoặc {{khóa|chữ hiện ra}}; chạm vào sẽ hiện lời giải thích. Lời giải thích: 1–2 câu, không dùng thuật ngữ khác chưa giải thích, có ví dụ.",
   "terms": {
-    "chu-ngu": { "term": "chủ ngữ", "short": "Người hoặc vật mà câu nói đến. Trong *The door was opened* (Cửa được mở), chủ ngữ là *the door*." },
+    "chu-ngu": { "term": "chủ ngữ", "short": "Người hoặc vật mà câu nói đến. Trong *She is happy* (Cô ấy vui), chủ ngữ là *She*." },
     "dong-tu": { "term": "động từ", "short": "Từ chỉ việc làm hoặc trạng thái: *go* (đi), *eat* (ăn), *like* (thích), *be* (là)." },
     "tan-ngu": { "term": "tân ngữ", "short": "Người hoặc vật chịu tác động của việc làm, thường đứng sau động từ. Trong *I drink water*, tân ngữ là *water*." },
     "danh-tu": { "term": "danh từ", "short": "Từ chỉ người, vật, nơi chốn, ý tưởng: *mother*, *book*, *Hanoi*, *love*." },
@@ -44,6 +44,7 @@
     "qua-khu-tiep-dien": { "term": "quá khứ tiếp diễn", "short": "Dạng *was/were* rồi đến từ có đuôi *-ing*, cho biết việc đang diễn ra lúc đó. Ví dụ *I was reading* là «Lúc ấy mình đang đọc sách»." },
     "dao-ngu": { "term": "đảo ngữ", "short": "Đổi vị trí của các từ trong câu. Ví dụ đưa *had* lên trước *I* trong *Never had I seen so many kites* để nhấn «chưa bao giờ»." },
     "chu-dong": { "term": "câu chủ động", "short": "Câu thường nói người hoặc vật làm việc gì trước. Ví dụ *Lan opened the door* là «Lan mở cửa»." },
-    "khuyet-thieu": { "term": "động từ khuyết thiếu", "short": "Từ nhỏ như *can* đi trước từ chỉ việc làm để thêm ý như «có thể». Ví dụ *I can swim* là «Mình biết bơi»." }
+    "khuyet-thieu": { "term": "động từ khuyết thiếu", "short": "Từ nhỏ như *can* đi trước từ chỉ việc làm để thêm ý như «có thể». Ví dụ *I can swim* là «Mình biết bơi»." },
+    "so-huu": {"term":"từ chỉ sở hữu", "short":"Từ cho biết đồ vật, người hay thứ gì đó gắn với ai. Ví dụ: *my bag* là cặp của tôi, *my sister* là chị hoặc em gái tôi."}
   }
 }
