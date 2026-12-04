@@ -1,8 +1,8 @@
 {
   "id": "prepositions-time",
   "level": "A1",
-  "title": "Giới từ chỉ thời gian: in, on, at",
-  "summary": "At + giờ, on + ngày, in + tháng, năm, mùa; các cụm cố định và khi nào không dùng giới từ.",
+  "title": "In, on, at: nói thời gian thế nào?",
+  "summary": "Chọn at cho giờ, on cho ngày, in cho tháng hoặc năm và biết khi nào không cần giới từ.",
   "dialogue": [
     {
       "who": "A",
@@ -39,9 +39,9 @@
     {
       "part": "At, on, in",
       "heading": "At + giờ, on + ngày, in + tháng, năm",
-      "rule": "**at** + giờ; **on** + thứ, ngày tháng; **in** + tháng, năm, mùa, buổi.",
+      "rule": "Với thời gian, {{gioi-tu}} **at** thường đi với giờ, **on** với thứ hoặc ngày cụ thể, **in** với tháng, năm, mùa và buổi trong ngày.",
       "body": [
-        "Mẹo nhớ: khoảng thời gian **dài** (tháng, năm, mùa) → **in**; **một ngày** → **on**; **một điểm giờ** → **at**."
+        "*The class starts at 8 a.m.* chỉ một giờ cụ thể. *I have English on Tuesdays* chỉ thứ; *My son was born in 2018* chỉ năm."
       ],
       "table": {
         "head": [
@@ -98,13 +98,16 @@
         ],
         "answer": 2,
         "explain": "Tháng → in."
-      }
+      },
+      "easy": "Nhìn lịch học: *at 8 a.m.* là đúng giờ 8; *on Monday* là cả ngày thứ Hai; *in July* là cả tháng Bảy."
     },
     {
       "part": "Cụm cố định",
       "heading": "Buổi trong ngày và các cụm cố định",
       "rule": "*in the morning, in the afternoon, in the evening* nhưng **at night**. Có thứ cụ thể thì dùng **on**: *on Monday morning*.",
-      "body": [],
+      "body": [
+        "*I study in the evening* dùng **in** với buổi tối. Khi nêu cả thứ, nói *on Friday afternoon*. Ở Mỹ, thường nói *on the weekend*."
+      ],
       "table": {
         "head": [
           "Cách nói",
@@ -155,13 +158,16 @@
         ],
         "answer": 1,
         "explain": "Có thứ cụ thể → on."
-      }
+      },
+      "easy": "Buổi sáng nói *in the morning*, nhưng đêm nói *at night*. Nếu nói rõ sáng thứ Hai, dùng *on Monday morning*."
     },
     {
       "part": "Không giới từ",
       "heading": "Khi nào không dùng giới từ?",
       "rule": "Trước **today, tomorrow, yesterday, every…, next…, last…, this…** thì **không dùng** in, on, at.",
-      "body": [],
+      "body": [
+        "*We have a test next week* không thêm **in**. Tương tự, không đặt **at/on/in** trước *today*, *yesterday*, *this Monday*, *last week* hay *every day*."
+      ],
       "examples": [
         {
           "en": "See you [[tomorrow]].",
@@ -188,7 +194,8 @@
         ],
         "answer": 0,
         "explain": "Có every → bỏ giới từ."
-      }
+      },
+      "easy": "Hãy nhớ *See you tomorrow*: trước *tomorrow* không cần thêm từ nào. *Next week* và *every Sunday* cũng đứng một mình như vậy."
     }
   ],
   "mistakes": [
@@ -381,5 +388,36 @@
       ],
       "explain": "Tháng → in."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nói **giờ** dùng *at* (*at 7*), **ngày hoặc thứ** dùng *on* (*on Monday*), **tháng hoặc năm** dùng *in* (*in July, in 2026*).",
+      "Trước *today, tomorrow, yesterday, this, next, last, every* không thêm *at/on/in*: *See you tomorrow.*"
+    ],
+    "faq": [
+      {
+        "q": "Monday morning dùng on hay in?",
+        "a": "Dùng **on** khi có thứ cụ thể: *on Monday morning*. Chỉ nói chung buổi sáng thì *in the morning*."
+      },
+      {
+        "q": "Tại sao at night nhưng in the evening?",
+        "a": "Đây là hai cụm thường dùng: *at night* và *in the evening*. Học theo cả cụm để dễ nhớ."
+      },
+      {
+        "q": "Có nói on tomorrow không?",
+        "a": "Không. Nói *See you tomorrow.* Từ *tomorrow* tự chỉ thời gian nên không cần **on**."
+      },
+      {
+        "q": "Cuối tuần dùng on hay at?",
+        "a": "Trong cách nói Mỹ thường dùng *on the weekend*. Cách nói Anh cũng dùng *at the weekend*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Prepositions of time: at, in, on",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
