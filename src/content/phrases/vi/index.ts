@@ -14,5 +14,8 @@ import batch12 from "./batch-12.json";
 import batch13 from "./batch-13.json";
 import batch14 from "./batch-14.json";
 import batch15 from "./batch-15.json";
+import batch16 from "./batch-16.json";
+import batch17 from "./batch-17.json";
+import batch18 from "./batch-18.json";
 
-export const phraseBatches: unknown[] = [batch01, batch02, batch03, batch04, batch05, batch06, batch07, batch08, batch09, batch10, batch11, batch12, batch13, batch14, batch15];
+export const phraseBatches: unknown[] = [batch01, batch02, batch03, batch04, batch05, batch06, batch07, batch08, batch09, batch10, batch11, batch12, batch13, batch14, batch15, batch16, batch17, batch18];

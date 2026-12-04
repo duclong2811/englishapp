@@ -1,0 +1,887 @@
+{
+  "batch": 16,
+  "phrases": [
+    {
+      "id": "toi-la-con-ca",
+      "vi": "Tôi là con cả",
+      "en": "I'm the eldest child.",
+      "alts": [
+        {
+          "en": "I'm an only child.",
+          "note": "tôi là con một"
+        },
+        {
+          "en": "I'm the youngest.",
+          "note": "tôi là con út"
+        }
+      ],
+      "note": "Con út: *the youngest*; con một: *an only child*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings",
+      "lesson": "superlatives"
+    },
+    {
+      "id": "toi-song-voi-bo-me",
+      "vi": "Tôi sống với bố mẹ",
+      "en": "I live with my parents.",
+      "alts": [
+        {
+          "en": "I still live at home.",
+          "note": "vẫn ở nhà bố mẹ"
+        }
+      ],
+      "note": "Ở Anh, Mỹ người trưởng thành thường ở riêng; nói thêm lý do nếu muốn: *It's common in Vietnam.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings",
+      "lesson": "present-simple"
+    },
+    {
+      "id": "bo-me-toi-da-nghi-huu",
+      "vi": "Bố mẹ tôi đã nghỉ hưu",
+      "en": "My parents are retired.",
+      "alts": [
+        {
+          "en": "My dad retired last year.",
+          "note": "bố tôi nghỉ hưu năm ngoái"
+        }
+      ],
+      "note": "*retired* = đã nghỉ hưu. Sắp nghỉ: *about to retire*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "toi-giong-me",
+      "vi": "Tôi giống mẹ",
+      "en": "I take after my mum.",
+      "alts": [
+        {
+          "en": "I look like my mother.",
+          "note": "giống về ngoại hình"
+        }
+      ],
+      "note": "*take after* = giống (tính cách, ngoại hình) người lớn trong nhà.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "greetings"
+    },
+    {
+      "id": "ong-ba-toi-song-o-que",
+      "vi": "Ông bà tôi sống ở quê",
+      "en": "My grandparents live in the countryside.",
+      "alts": [
+        {
+          "en": "My grandparents live in my hometown.",
+          "note": "sống ở quê nhà"
+        }
+      ],
+      "note": "Quê: *hometown* (nơi sinh) hoặc *the countryside* (nông thôn).",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "nha-toi-co-ba-the-he",
+      "vi": "Nhà tôi có ba thế hệ",
+      "en": "Three generations live under one roof.",
+      "alts": [
+        {
+          "en": "We live with my grandparents.",
+          "note": "sống cùng ông bà"
+        }
+      ],
+      "note": "Mô tả gia đình nhiều thế hệ, rất phổ biến ở Việt Nam.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "greetings"
+    },
+    {
+      "id": "con-toi-dang-hoc-lop-3",
+      "vi": "Con tôi đang học lớp 3",
+      "en": "My son is in third grade.",
+      "alts": [
+        {
+          "en": "My daughter's in Year 3.",
+          "note": "kiểu Anh"
+        }
+      ],
+      "note": "Người Anh: *Year 3*. Mẫu giáo: *kindergarten*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    },
+    {
+      "id": "vo-toi-dang-mang-bau",
+      "vi": "Vợ tôi đang mang bầu",
+      "en": "My wife is expecting.",
+      "alts": [
+        {
+          "en": "We're having a baby.",
+          "note": "chúng tôi sắp có em bé"
+        }
+      ],
+      "note": "*expecting* = đang có em bé, nói khéo.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "greetings"
+    },
+    {
+      "id": "con-ngoan-nghe-loi-me",
+      "vi": "Con ngoan, nghe lời mẹ",
+      "en": "Be good and listen to Mum.",
+      "alts": [
+        {
+          "en": "Do as you're told.",
+          "note": "làm theo lời bố mẹ"
+        }
+      ],
+      "note": "Người Mỹ viết *Mom*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "con-mac-ao-am-vao",
+      "vi": "Con mặc áo ấm vào",
+      "en": "Put your jacket on.",
+      "alts": [
+        {
+          "en": "Wrap up warm!",
+          "note": "mặc ấm vào, kiểu Anh"
+        }
+      ],
+      "note": "Dặn con khi trời lạnh.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "imperatives"
+    },
+    {
+      "id": "con-co-bai-tap-khong",
+      "vi": "Con có bài tập không?",
+      "en": "Do you have any homework?",
+      "alts": [
+        {
+          "en": "How was school today?",
+          "note": "hôm nay ở trường thế nào"
+        }
+      ],
+      "note": "Cha mẹ hỏi con sau giờ học.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "some-any"
+    },
+    {
+      "id": "dung-choi-dien-thoai-nua",
+      "vi": "Đừng chơi điện thoại nữa",
+      "en": "Put your phone down.",
+      "alts": [
+        {
+          "en": "That's enough screen time.",
+          "note": "đủ thời gian dùng màn hình rồi"
+        }
+      ],
+      "note": "Bảo con bớt dùng điện thoại. *screen time* = thời gian dùng màn hình.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "con-xin-loi-ban-di",
+      "vi": "Con xin lỗi bạn đi",
+      "en": "Say sorry to your friend.",
+      "alts": [
+        {
+          "en": "Can you say sorry?",
+          "note": "con xin lỗi được không"
+        }
+      ],
+      "note": "Cha mẹ dạy con xin lỗi khi làm bạn buồn.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "con-co-muon-di-cong-vien-khong",
+      "vi": "Con có muốn đi công viên không?",
+      "en": "Do you want to go to the park?",
+      "alts": [
+        {
+          "en": "Shall we go to the playground?",
+          "note": "đi sân chơi nhé"
+        }
+      ],
+      "note": "Rủ con đi chơi cuối tuần. Sân chơi: *playground*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "me-doc-truyen-cho-con-nghe-nhe",
+      "vi": "Mẹ đọc truyện cho con nghe nhé",
+      "en": "Shall I read you a story?",
+      "alts": [
+        {
+          "en": "Time for a bedtime story.",
+          "note": "đến giờ kể chuyện"
+        }
+      ],
+      "note": "Kể chuyện trước khi ngủ: *a bedtime story*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "con-lam-tot-lam-me-tu-hao-ve-con",
+      "vi": "Con làm tốt lắm, mẹ tự hào về con",
+      "en": "You did so well. I'm proud of you.",
+      "alts": [
+        {
+          "en": "Well done, sweetheart!",
+          "note": "giỏi lắm con"
+        }
+      ],
+      "note": "Khen con cụ thể vào việc con đã cố gắng.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "chao-hang-xom",
+      "vi": "Chào hàng xóm",
+      "en": "Hi, I'm your new neighbour.",
+      "alts": [
+        {
+          "en": "We just moved in next door.",
+          "note": "chúng tôi mới chuyển đến bên cạnh"
+        }
+      ],
+      "note": "Tự giới thiệu với hàng xóm mới. Người Mỹ viết *neighbor*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "ban-co-the-nhan-hang-giup-toi-khong",
+      "vi": "Bạn có thể nhận hàng giúp tôi không?",
+      "en": "Could you take in a parcel for me?",
+      "alts": [
+        {
+          "en": "Could you sign for a delivery for me?",
+          "note": "ký nhận giúp"
+        }
+      ],
+      "note": "Nhờ hàng xóm nhận bưu kiện khi vắng nhà.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "requests"
+    },
+    {
+      "id": "toi-di-vang-vai-ngay",
+      "vi": "Tôi đi vắng vài ngày",
+      "en": "I'll be away for a few days.",
+      "alts": [
+        {
+          "en": "Could you keep an eye on the house?",
+          "note": "trông nhà giúp"
+        }
+      ],
+      "note": "Báo hàng xóm để họ để ý giúp nhà.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "requests"
+    },
+    {
+      "id": "xe-ban-chan-loi-ra-cua-toi",
+      "vi": "Xe bạn chắn lối ra của tôi",
+      "en": "Your car is blocking my way out.",
+      "alts": [
+        {
+          "en": "Would you mind moving your car?",
+          "note": "dời xe giúp được không"
+        }
+      ],
+      "note": "Nhờ dời xe lịch sự: *Could you move it, please?*",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "requests"
+    },
+    {
+      "id": "xin-loi-vi-tieng-on-toi-qua",
+      "vi": "Xin lỗi vì tiếng ồn tối qua",
+      "en": "Sorry about the noise last night.",
+      "alts": [
+        {
+          "en": "We had a few friends over.",
+          "note": "nhà có bạn đến chơi"
+        }
+      ],
+      "note": "Xin lỗi hàng xóm sau bữa tiệc.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "em-nho-anh",
+      "vi": "Em nhớ anh",
+      "en": "I miss you so much.",
+      "alts": [
+        {
+          "en": "Can't wait to see you.",
+          "note": "mong gặp lắm"
+        }
+      ],
+      "note": "Tiếng Anh không đổi theo «anh/em»; *I* và *you* cho mọi người.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "feelings"
+    },
+    {
+      "id": "chung-toi-dang-hen-ho",
+      "vi": "Chúng tôi đang hẹn hò",
+      "en": "We're dating.",
+      "alts": [
+        {
+          "en": "We've been together for two years.",
+          "note": "bên nhau hai năm rồi"
+        }
+      ],
+      "note": "Chính thức: *We're in a relationship.*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "anh-ay-cau-hon-toi",
+      "vi": "Anh ấy cầu hôn tôi",
+      "en": "He proposed to me!",
+      "alts": [
+        {
+          "en": "We got engaged!",
+          "note": "chúng tôi đính hôn rồi"
+        }
+      ],
+      "note": "Đính hôn: *We got engaged.*",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "chung-toi-sap-cuoi",
+      "vi": "Chúng tôi sắp cưới",
+      "en": "We're getting married.",
+      "alts": [
+        {
+          "en": "The wedding's in June.",
+          "note": "đám cưới vào tháng Sáu"
+        }
+      ],
+      "note": "Hỏi ngày cưới: *When's the big day?*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings",
+      "lesson": "present-for-future"
+    },
+    {
+      "id": "chung-toi-da-ly-hon",
+      "vi": "Chúng tôi đã ly hôn",
+      "en": "We're divorced.",
+      "alts": [
+        {
+          "en": "We split up last year.",
+          "note": "chia tay năm ngoái"
+        }
+      ],
+      "note": "Ly thân: *separated*. Chủ đề nhạy cảm, hỏi khéo.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-dang-tham-thuong-trom-nho",
+      "vi": "Tôi đang thầm thương trộm nhớ",
+      "en": "I have a crush on someone.",
+      "alts": [
+        {
+          "en": "I like someone at work.",
+          "note": "thích một người ở công ty"
+        }
+      ],
+      "note": "*crush* = thầm thích ai.",
+      "register": "informal",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "anh-ay-khong-tra-loi-tin-nhan-cua-toi",
+      "vi": "Anh ấy không trả lời tin nhắn của tôi",
+      "en": "He's ignoring my messages.",
+      "alts": [
+        {
+          "en": "He's ghosting me.",
+          "note": "lặn mất tăm, tiếng lóng"
+        }
+      ],
+      "note": "*ghost someone* = biến mất không trả lời, rất thân mật.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "chung-toi-cai-nhau",
+      "vi": "Chúng tôi cãi nhau",
+      "en": "We had an argument.",
+      "alts": [
+        {
+          "en": "We had a fight.",
+          "note": "cãi nhau, thân mật"
+        }
+      ],
+      "note": "*fight* cũng dùng cho cãi nhau (không đánh nhau): *We had a fight.*",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "chung-toi-lam-lanh-roi",
+      "vi": "Chúng tôi làm lành rồi",
+      "en": "We made up.",
+      "alts": [
+        {
+          "en": "We sorted it out.",
+          "note": "giải quyết xong rồi"
+        }
+      ],
+      "note": "*make up* = làm lành.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "ban-co-den-dam-cuoi-toi-khong",
+      "vi": "Bạn có đến đám cưới tôi không?",
+      "en": "Will you come to my wedding?",
+      "alts": [
+        {
+          "en": "I'd love for you to be there.",
+          "note": "rất mong bạn đến"
+        }
+      ],
+      "note": "Mời cưới. Thiệp: *wedding invitation*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "dam-cuoi-to-chuc-o-dau",
+      "vi": "Đám cưới tổ chức ở đâu?",
+      "en": "Where's the wedding?",
+      "alts": [
+        {
+          "en": "Where's the reception?",
+          "note": "tiệc ở đâu"
+        }
+      ],
+      "note": "Hỏi địa điểm tổ chức đám cưới khi nhận thiệp mời.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "greetings"
+    },
+    {
+      "id": "chuc-hai-ban-tram-nam-hanh-phuc",
+      "vi": "Chúc hai bạn trăm năm hạnh phúc",
+      "en": "Wishing you a lifetime of love and happiness.",
+      "alts": [
+        {
+          "en": "Congratulations to the happy couple!",
+          "note": "chúc mừng đôi uyên ương"
+        }
+      ],
+      "note": "Lời chúc trong thiệp cưới.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "greetings"
+    },
+    {
+      "id": "toi-mung-cuoi-bao-nhieu",
+      "vi": "Tôi mừng cưới bao nhiêu?",
+      "en": "How much should I give as a wedding gift?",
+      "alts": [
+        {
+          "en": "Is cash OK as a gift?",
+          "note": "mừng tiền được không"
+        }
+      ],
+      "note": "Ở Anh, Mỹ hay tặng quà theo danh sách *wedding registry* thay vì tiền mặt.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "shopping"
+    },
+    {
+      "id": "toi-rat-tiec-khi-nghe-tin-bo-ban-mat",
+      "vi": "Tôi rất tiếc khi nghe tin bố bạn mất",
+      "en": "I'm so sorry to hear about your father.",
+      "alts": [
+        {
+          "en": "If there's anything I can do, just let me know.",
+          "note": "cần gì cứ nói"
+        }
+      ],
+      "note": "Chia buồn. Không cần nói nhiều; *If there's anything I can do, let me know.*",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "tang-le-vao-ngay-mai",
+      "vi": "Tang lễ vào ngày mai",
+      "en": "The funeral is tomorrow.",
+      "alts": [
+        {
+          "en": "We're holding a memorial service.",
+          "note": "lễ tưởng niệm"
+        }
+      ],
+      "note": "*funeral* = tang lễ.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "tet-nay-ban-co-ve-que-khong",
+      "vi": "Tết này bạn có về quê không?",
+      "en": "Are you going home for Tết?",
+      "alts": [
+        {
+          "en": "Any plans for Lunar New Year?",
+          "note": "Tết có kế hoạch gì không"
+        }
+      ],
+      "note": "Hỏi bạn bè, đồng nghiệp về kế hoạch nghỉ Tết.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings",
+      "lesson": "present-for-future"
+    },
+    {
+      "id": "li-xi-cho-con-ne",
+      "vi": "Lì xì cho con nè",
+      "en": "Here's some lucky money for you.",
+      "alts": [
+        {
+          "en": "Here's a red envelope for you.",
+          "note": "phong bao lì xì"
+        }
+      ],
+      "note": "*lucky money* = tiền lì xì. Phong bao đỏ: *red envelope*.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "ca-nha-sum-hop",
+      "vi": "Cả nhà sum họp",
+      "en": "The whole family gets together.",
+      "alts": [
+        {
+          "en": "It's a big family reunion.",
+          "note": "đoàn tụ gia đình"
+        }
+      ],
+      "note": "Mô tả dịp Tết, giỗ khi cả gia đình quây quần.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "hom-nay-la-ngay-gio-ong-toi",
+      "vi": "Hôm nay là ngày giỗ ông tôi",
+      "en": "It's the anniversary of my grandfather's death.",
+      "alts": [
+        {
+          "en": "We remember him with a family meal.",
+          "note": "tưởng nhớ bằng bữa cơm gia đình"
+        }
+      ],
+      "note": "Giải thích phong tục giỗ cho người nước ngoài.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "me-nau-ngon-nhat",
+      "vi": "Mẹ nấu ngon nhất",
+      "en": "Mum's cooking is the best.",
+      "alts": [
+        {
+          "en": "Nothing beats home cooking.",
+          "note": "không gì bằng cơm nhà"
+        }
+      ],
+      "note": "Khen món mẹ nấu. *home cooking* = cơm nhà.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating",
+      "lesson": "superlatives"
+    },
+    {
+      "id": "ca-nha-an-com-thoi",
+      "vi": "Cả nhà ăn cơm thôi",
+      "en": "Dinner's ready, everyone!",
+      "alts": [
+        {
+          "en": "Come and eat!",
+          "note": "vào ăn đi"
+        }
+      ],
+      "note": "Gọi cả nhà vào bữa khi cơm đã dọn lên bàn.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "con-an-rau-di",
+      "vi": "Con ăn rau đi",
+      "en": "Eat your vegetables.",
+      "alts": [
+        {
+          "en": "Just try one bite.",
+          "note": "thử một miếng thôi"
+        }
+      ],
+      "note": "Cha mẹ dặn con ăn rau. Trẻ con kén ăn: *a picky eater*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "eating"
+    },
+    {
+      "id": "ai-rua-bat-hom-nay",
+      "vi": "Ai rửa bát hôm nay?",
+      "en": "Whose turn is it to wash up?",
+      "alts": [
+        {
+          "en": "Who's doing the dishes?",
+          "note": "ai rửa bát"
+        }
+      ],
+      "note": "Phân công việc nhà. *wash up* = rửa bát (Anh).",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating"
+    },
+    {
+      "id": "ba-toi-dang-nam-vien",
+      "vi": "Bà tôi đang nằm viện",
+      "en": "My grandmother is in hospital.",
+      "alts": [
+        {
+          "en": "She's been admitted to hospital.",
+          "note": "đã nhập viện"
+        }
+      ],
+      "note": "Người Mỹ: *in the hospital*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health"
+    },
+    {
+      "id": "bo-toi-phai-mo",
+      "vi": "Bố tôi phải mổ",
+      "en": "My dad needs an operation.",
+      "alts": [
+        {
+          "en": "He's having surgery next week.",
+          "note": "tuần sau mổ"
+        }
+      ],
+      "note": "*surgery* (Mỹ) / *operation* (Anh).",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "con-toi-bi-sot-tu-toi-qua",
+      "vi": "Con tôi bị sốt từ tối qua",
+      "en": "My son's had a fever since last night.",
+      "alts": [
+        {
+          "en": "She's been sick since yesterday.",
+          "note": "ốm từ hôm qua"
+        }
+      ],
+      "note": "Hiện tại hoàn thành với *since* vì vẫn đang sốt.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health",
+      "lesson": "present-perfect-for-since"
+    },
+    {
+      "id": "chuc-ong-ba-song-lau",
+      "vi": "Chúc ông bà sống lâu",
+      "en": "Wishing you a long and healthy life.",
+      "alts": [
+        {
+          "en": "Many happy returns, Grandma!",
+          "note": "chúc bà sinh nhật vui"
+        }
+      ],
+      "note": "Lời chúc người lớn tuổi dịp Tết, sinh nhật.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "anh-don-con-giup-em-nhe",
+      "vi": "Anh đón con giúp em nhé",
+      "en": "Can you pick up the kids today?",
+      "alts": [
+        {
+          "en": "Could you do the school run today?",
+          "note": "đưa đón con đi học, kiểu Anh"
+        }
+      ],
+      "note": "Phân công đón con. Tiếng Anh không có «anh/em», chỉ dùng *you*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "trong-em-giup-chi-mot-lat",
+      "vi": "Trông em giúp chị một lát",
+      "en": "Can you watch your brother for a bit?",
+      "alts": [
+        {
+          "en": "Keep an eye on your sister.",
+          "note": "để ý em gái"
+        }
+      ],
+      "note": "Nhờ anh chị lớn trông em nhỏ một lúc.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "bo-me-cho-con-di-choi-nhe",
+      "vi": "Bố mẹ cho con đi chơi nhé",
+      "en": "Can I go out with my friends?",
+      "alts": [
+        {
+          "en": "Can I stay out late tonight?",
+          "note": "về muộn được không"
+        }
+      ],
+      "note": "Con xin phép đi chơi.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "gia-dinh-la-quan-trong-nhat",
+      "vi": "Gia đình là quan trọng nhất",
+      "en": "Family comes first.",
+      "alts": [
+        {
+          "en": "Nothing is more important than family.",
+          "note": "không gì quan trọng hơn gia đình"
+        }
+      ],
+      "note": "Câu nói phổ biến về giá trị gia đình.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions"
+    },
+    {
+      "id": "moi-nha-moi-canh",
+      "vi": "Mỗi nhà mỗi cảnh",
+      "en": "Every family has its problems.",
+      "alts": [
+        {
+          "en": "No family is perfect.",
+          "note": "không gia đình nào hoàn hảo"
+        }
+      ],
+      "note": "Không có thành ngữ tương đương phổ biến; nói thẳng ý.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "con-nha-tong-khong-giong-long-cung-giong-canh",
+      "vi": "Con nhà tông không giống lông cũng giống cánh",
+      "en": "Like father, like son.",
+      "alts": [
+        {
+          "en": "The apple doesn't fall far from the tree.",
+          "note": "táo rụng không xa gốc"
+        }
+      ],
+      "note": "Con giống bố (hoặc *Like mother, like daughter*).",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "cam-on-bo-me-da-nuoi-day-con",
+      "vi": "Cảm ơn bố mẹ đã nuôi dạy con",
+      "en": "Thank you for everything you've done for me.",
+      "alts": [
+        {
+          "en": "I couldn't have done it without you, Mum and Dad.",
+          "note": "không có bố mẹ con không làm được"
+        }
+      ],
+      "note": "Lời cảm ơn cha mẹ dịp đặc biệt.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "con-xin-loi-da-lam-bo-me-lo",
+      "vi": "Con xin lỗi đã làm bố mẹ lo",
+      "en": "Sorry I made you worry.",
+      "alts": [
+        {
+          "en": "I didn't mean to worry you.",
+          "note": "con không cố ý làm bố mẹ lo"
+        }
+      ],
+      "note": "Con xin lỗi cha mẹ khi về muộn hoặc không báo tin.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "con-goi-ve-cho-me-day",
+      "vi": "Con gọi về cho mẹ đây",
+      "en": "Hi Mum, just calling to check in.",
+      "alts": [
+        {
+          "en": "Just wanted to hear your voice.",
+          "note": "chỉ muốn nghe giọng mẹ"
+        }
+      ],
+      "note": "*check in* = gọi hỏi thăm.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "nha-minh-lap-nhom-chat-gia-dinh-nhe",
+      "vi": "Nhà mình lập nhóm chat gia đình nhé",
+      "en": "Let's start a family group chat.",
+      "alts": [
+        {
+          "en": "I'll add everyone to the group.",
+          "note": "tôi thêm mọi người vào nhóm"
+        }
+      ],
+      "note": "Rủ cả nhà lập nhóm chat để tiện nhắn tin cho nhau.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "phone"
+    }
+  ]
+}

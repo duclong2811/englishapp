@@ -1,0 +1,868 @@
+{
+  "batch": 17,
+  "phrases": [
+    {
+      "id": "de-toi-nghi-mot-chut",
+      "vi": "Để tôi nghĩ một chút",
+      "en": "Let me think about that for a moment.",
+      "alts": [
+        {
+          "en": "That's an interesting question.",
+          "note": "câu hay, mua thêm thời gian"
+        },
+        {
+          "en": "I've never really thought about that before.",
+          "note": "chưa từng nghĩ tới"
+        }
+      ],
+      "note": "Câu đệm trong IELTS Speaking khi cần vài giây suy nghĩ. Tốt hơn là im lặng hoặc *ờ… ờ…*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "thanh-that-ma-noi",
+      "vi": "Thành thật mà nói",
+      "en": "To be perfectly honest,",
+      "alts": [
+        {
+          "en": "Honestly speaking,",
+          "note": "cũng tự nhiên"
+        }
+      ],
+      "note": "Mở đầu câu trả lời tự nhiên, hợp IELTS Speaking Part 1 và 3.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-se-noi-ve",
+      "vi": "Tôi sẽ nói về",
+      "en": "I'd like to talk about…",
+      "alts": [
+        {
+          "en": "The person I'm going to describe is…",
+          "note": "người tôi sẽ tả là"
+        }
+      ],
+      "note": "Mở đầu IELTS Speaking Part 2 sau một phút chuẩn bị.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "vi-du-nhu",
+      "vi": "Ví dụ như",
+      "en": "For example,",
+      "alts": [
+        {
+          "en": "For instance,",
+          "note": "trang trọng hơn chút"
+        },
+        {
+          "en": "Take my brother, for example.",
+          "note": "lấy ví dụ cụ thể"
+        }
+      ],
+      "note": "Đưa ví dụ để câu trả lời dài và thuyết phục hơn. Thay đổi: *For instance*, *such as*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "mot-mat-thi-mat-khac-thi",
+      "vi": "Một mặt thì, mặt khác thì",
+      "en": "On the one hand…, on the other hand…",
+      "alts": [
+        {
+          "en": "While some people think…, others believe…",
+          "note": "người này nghĩ, người kia cho rằng"
+        }
+      ],
+      "note": "So sánh hai mặt trong IELTS Speaking Part 3 và Writing Task 2.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "dieu-do-phu-thuoc-vao-nhieu-yeu-to",
+      "vi": "Điều đó phụ thuộc vào nhiều yếu tố",
+      "en": "It depends on a number of factors.",
+      "alts": [
+        {
+          "en": "There are a few things to consider.",
+          "note": "có vài điều cần xét"
+        }
+      ],
+      "note": "Trả lời câu hỏi khó trong Part 3, rồi nêu từng yếu tố.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-khong-chac-lam-nhung-toi-doan-la",
+      "vi": "Tôi không chắc lắm, nhưng tôi đoán là",
+      "en": "I'm not entirely sure, but I'd guess…",
+      "alts": [
+        {
+          "en": "I don't know much about it, but…",
+          "note": "tôi không rành lắm, nhưng"
+        }
+      ],
+      "note": "Không biết câu trả lời vẫn nói được; giám khảo chấm cách nói, không chấm kiến thức.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "nhu-toi-da-noi",
+      "vi": "Như tôi đã nói",
+      "en": "As I mentioned,",
+      "alts": [
+        {
+          "en": "As I said earlier,",
+          "note": "như đã nói lúc nãy"
+        }
+      ],
+      "note": "Nhắc lại ý đã nói để nối mạch.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "noi-chung-la",
+      "vi": "Nói chung là",
+      "en": "Generally speaking,",
+      "alts": [
+        {
+          "en": "On the whole,",
+          "note": "nhìn chung"
+        },
+        {
+          "en": "By and large,",
+          "note": "phần lớn"
+        }
+      ],
+      "note": "Nói khái quát trước khi đi vào chi tiết.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "dieu-nay-rat-pho-bien-o-viet-nam",
+      "vi": "Điều này rất phổ biến ở Việt Nam",
+      "en": "This is really common in Vietnam.",
+      "alts": [
+        {
+          "en": "In Vietnam, most people…",
+          "note": "ở Việt Nam, hầu hết mọi người"
+        }
+      ],
+      "note": "Giới thiệu văn hóa Việt trong bài nói.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "khi-toi-con-nho",
+      "vi": "Khi tôi còn nhỏ",
+      "en": "When I was a kid,",
+      "alts": [
+        {
+          "en": "Back when I was at school,",
+          "note": "hồi còn đi học"
+        }
+      ],
+      "note": "Kể chuyện quá khứ, hay dùng trong Part 2.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study",
+      "lesson": "past-simple-regular"
+    },
+    {
+      "id": "toi-nghi-dieu-nay-se-thay-doi-trong-tuong-lai",
+      "vi": "Tôi nghĩ điều này sẽ thay đổi trong tương lai",
+      "en": "I think this will change in the future.",
+      "alts": [
+        {
+          "en": "It's likely that…",
+          "note": "có khả năng là"
+        }
+      ],
+      "note": "Dự đoán trong Part 3. Đa dạng hóa: *It's likely that…*",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study",
+      "lesson": "will-future"
+    },
+    {
+      "id": "xin-loi-ban-co-the-nhac-lai-cau-hoi-khong",
+      "vi": "Xin lỗi, bạn có thể nhắc lại câu hỏi không?",
+      "en": "Sorry, could you repeat the question?",
+      "alts": [
+        {
+          "en": "Could you rephrase that, please?",
+          "note": "hỏi theo cách khác được không"
+        }
+      ],
+      "note": "Được phép hỏi lại trong IELTS Speaking, không bị trừ điểm.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "noi-ro-hon-la",
+      "vi": "Nói rõ hơn là",
+      "en": "What I mean is,",
+      "alts": [
+        {
+          "en": "In other words,",
+          "note": "nói cách khác"
+        }
+      ],
+      "note": "Giải thích lại ý vừa nói cho rõ.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "hom-nay-em-duoc-diem-10",
+      "vi": "Hôm nay em được điểm 10",
+      "en": "I got full marks today!",
+      "alts": [
+        {
+          "en": "I got a perfect score.",
+          "note": "kiểu Mỹ"
+        }
+      ],
+      "note": "*full marks* = điểm tuyệt đối. Người Mỹ: *a perfect score*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study"
+    },
+    {
+      "id": "thay-giao-bai-nhieu-qua",
+      "vi": "Thầy giao bài nhiều quá",
+      "en": "We've got so much homework.",
+      "alts": [
+        {
+          "en": "The teacher gave us loads of homework.",
+          "note": "thầy giao nhiều bài"
+        }
+      ],
+      "note": "Than thở về bài tập.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-di-hoc-muon",
+      "vi": "Tôi đi học muộn",
+      "en": "I was late for school.",
+      "alts": [
+        {
+          "en": "I missed the first lesson.",
+          "note": "lỡ tiết đầu"
+        }
+      ],
+      "note": "*late for* + nơi, sự kiện.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study",
+      "lesson": "was-were"
+    },
+    {
+      "id": "toi-bi-phat",
+      "vi": "Tôi bị phạt",
+      "en": "I got detention.",
+      "alts": [
+        {
+          "en": "I got in trouble at school.",
+          "note": "bị rắc rối ở trường"
+        }
+      ],
+      "note": "*detention* = bị giữ lại sau giờ học (phạt).",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "mon-hoc-yeu-thich-cua-toi-la-toan",
+      "vi": "Môn học yêu thích của tôi là toán",
+      "en": "My favourite subject is maths.",
+      "alts": [
+        {
+          "en": "I'm good at maths.",
+          "note": "giỏi toán"
+        }
+      ],
+      "note": "Người Mỹ: *favorite*, *math*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-ghet-hoc-thuoc-long",
+      "vi": "Tôi ghét học thuộc lòng",
+      "en": "I hate learning things by heart.",
+      "alts": [
+        {
+          "en": "I'm not good at memorising.",
+          "note": "không giỏi ghi nhớ"
+        }
+      ],
+      "note": "*learn by heart* = học thuộc lòng.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study",
+      "lesson": "like-ing"
+    },
+    {
+      "id": "chung-ta-co-kiem-tra-khong",
+      "vi": "Chúng ta có kiểm tra không?",
+      "en": "Is there a test?",
+      "alts": [
+        {
+          "en": "Do we have a quiz today?",
+          "note": "hôm nay kiểm tra không"
+        }
+      ],
+      "note": "Kiểm tra bất ngờ: *a pop quiz*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study",
+      "lesson": "there-is-are"
+    },
+    {
+      "id": "toi-duoc-hoc-bong",
+      "vi": "Tôi được học bổng",
+      "en": "I got a scholarship.",
+      "alts": [
+        {
+          "en": "I won a full scholarship.",
+          "note": "học bổng toàn phần"
+        }
+      ],
+      "note": "Học bổng toàn phần: *a full scholarship*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "toi-dang-lam-bai-nhom",
+      "vi": "Tôi đang làm bài nhóm",
+      "en": "I'm doing a group project.",
+      "alts": [
+        {
+          "en": "We're working on it as a team.",
+          "note": "làm theo nhóm"
+        }
+      ],
+      "note": "Làm việc nhóm: *teamwork*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study"
+    },
+    {
+      "id": "han-nop-bai-la-bao-gio",
+      "vi": "Hạn nộp bài là bao giờ?",
+      "en": "When's it due?",
+      "alts": [
+        {
+          "en": "When do we have to hand it in?",
+          "note": "khi nào phải nộp"
+        }
+      ],
+      "note": "Hỏi hạn nộp bài tập.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-thuc-khuya-on-bai",
+      "vi": "Tôi thức khuya ôn bài",
+      "en": "I stayed up late studying.",
+      "alts": [
+        {
+          "en": "I pulled an all-nighter.",
+          "note": "thức trắng đêm học"
+        }
+      ],
+      "note": "*stay up* + V-ing = thức khuya làm gì đó.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "toi-sap-tot-nghiep",
+      "vi": "Tôi sắp tốt nghiệp",
+      "en": "I'm graduating soon.",
+      "alts": [
+        {
+          "en": "My graduation is next month.",
+          "note": "tháng sau tốt nghiệp"
+        }
+      ],
+      "note": "Lễ tốt nghiệp: *graduation*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study",
+      "lesson": "present-for-future"
+    },
+    {
+      "id": "toi-hieu-nhung-khong-noi-duoc",
+      "vi": "Tôi hiểu nhưng không nói được",
+      "en": "I understand, but I can't speak well.",
+      "alts": [
+        {
+          "en": "My listening is better than my speaking.",
+          "note": "nghe tốt hơn nói"
+        }
+      ],
+      "note": "Tình trạng phổ biến; luyện nói hằng ngày để cải thiện.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "toi-hay-bi-do-khi-noi",
+      "vi": "Tôi hay bị đơ khi nói",
+      "en": "I freeze when I speak English.",
+      "alts": [
+        {
+          "en": "I get nervous and forget everything.",
+          "note": "hồi hộp rồi quên hết"
+        }
+      ],
+      "note": "*freeze* = đứng hình. Bình thường với người mới học.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-nghe-nguoi-ban-xu-khong-kip",
+      "vi": "Tôi nghe người bản xứ không kịp",
+      "en": "Native speakers talk too fast for me.",
+      "alts": [
+        {
+          "en": "I can't keep up with native speakers.",
+          "note": "không theo kịp người bản xứ"
+        }
+      ],
+      "note": "*too fast for me* = quá nhanh với tôi.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study",
+      "lesson": "too-enough"
+    },
+    {
+      "id": "tu-nay-dung-trong-truong-hop-nao",
+      "vi": "Từ này dùng trong trường hợp nào?",
+      "en": "When do you use this word?",
+      "alts": [
+        {
+          "en": "Can you use it in a sentence?",
+          "note": "đặt câu với từ này"
+        }
+      ],
+      "note": "Hỏi cách dùng từ, quan trọng hơn chỉ biết nghĩa.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "hai-tu-nay-khac-nhau-the-nao",
+      "vi": "Hai từ này khác nhau thế nào?",
+      "en": "What's the difference between these two words?",
+      "alts": [
+        {
+          "en": "Are these the same?",
+          "note": "có giống nhau không"
+        }
+      ],
+      "note": "Hỏi phân biệt từ dễ nhầm.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "toi-xem-phim-khong-phu-de",
+      "vi": "Tôi xem phim không phụ đề",
+      "en": "I watch films without subtitles.",
+      "alts": [
+        {
+          "en": "I watch with English subtitles.",
+          "note": "xem phụ đề tiếng Anh"
+        }
+      ],
+      "note": "Phụ đề: *subtitles*. Luyện nghe hiệu quả khi đã quen.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "toi-luyen-nghe-bang-podcast",
+      "vi": "Tôi luyện nghe bằng podcast",
+      "en": "I practise listening with podcasts.",
+      "alts": [
+        {
+          "en": "I listen to English podcasts every day.",
+          "note": "nghe podcast mỗi ngày"
+        }
+      ],
+      "note": "Người Mỹ viết *practice*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "ngu-phap-la-diem-yeu-cua-toi",
+      "vi": "Ngữ pháp là điểm yếu của tôi",
+      "en": "Grammar is my weak point.",
+      "alts": [
+        {
+          "en": "I always make grammar mistakes.",
+          "note": "hay sai ngữ pháp"
+        }
+      ],
+      "note": "Điểm mạnh: *strong point*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "cac-em-mo-sach-trang-20",
+      "vi": "Các em mở sách trang 20",
+      "en": "Open your books to page 20.",
+      "alts": [
+        {
+          "en": "Turn to page 20, please.",
+          "note": "lật sang trang 20"
+        }
+      ],
+      "note": "Người Anh: *at page 20*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study",
+      "lesson": "imperatives"
+    },
+    {
+      "id": "cac-em-lam-viec-theo-cap",
+      "vi": "Các em làm việc theo cặp",
+      "en": "Work in pairs.",
+      "alts": [
+        {
+          "en": "Get into groups of four.",
+          "note": "chia nhóm bốn người"
+        }
+      ],
+      "note": "Theo nhóm: *in groups*.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study"
+    },
+    {
+      "id": "ai-tra-loi-duoc-cau-nay",
+      "vi": "Ai trả lời được câu này?",
+      "en": "Who can answer this?",
+      "alts": [
+        {
+          "en": "Any volunteers?",
+          "note": "ai xung phong"
+        }
+      ],
+      "note": "Thầy cô hỏi cả lớp, mời học sinh xung phong.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study"
+    },
+    {
+      "id": "cac-em-giu-trat-tu",
+      "vi": "Các em giữ trật tự",
+      "en": "Quiet, please.",
+      "alts": [
+        {
+          "en": "Settle down, everyone.",
+          "note": "mọi người ổn định"
+        }
+      ],
+      "note": "Nhắc lớp giữ trật tự.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study"
+    },
+    {
+      "id": "hom-nay-den-day-thoi",
+      "vi": "Hôm nay đến đây thôi",
+      "en": "That's all for today, everyone.",
+      "alts": [
+        {
+          "en": "See you next week.",
+          "note": "hẹn tuần sau"
+        }
+      ],
+      "note": "Thầy cô nói khi kết thúc giờ học.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-o-ky-tuc-xa",
+      "vi": "Tôi ở ký túc xá",
+      "en": "I live in a dorm.",
+      "alts": [
+        {
+          "en": "I live in halls.",
+          "note": "kiểu Anh"
+        }
+      ],
+      "note": "Người Anh: *halls of residence*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "toi-dang-tim-viec-lam-them",
+      "vi": "Tôi đang tìm việc làm thêm",
+      "en": "I'm looking for a part-time job.",
+      "alts": [
+        {
+          "en": "I work part-time at a café.",
+          "note": "làm thêm ở quán cà phê"
+        }
+      ],
+      "note": "Việc bán thời gian cho sinh viên.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "toi-hoc-nam-hai",
+      "vi": "Tôi học năm hai",
+      "en": "I'm in my second year.",
+      "alts": [
+        {
+          "en": "I'm a sophomore.",
+          "note": "kiểu Mỹ"
+        }
+      ],
+      "note": "Người Mỹ: *I'm a sophomore.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-chon-chuyen-nganh-kinh-te",
+      "vi": "Tôi chọn chuyên ngành kinh tế",
+      "en": "I'm majoring in economics.",
+      "alts": [
+        {
+          "en": "I'm doing a degree in economics.",
+          "note": "học bằng kinh tế"
+        }
+      ],
+      "note": "*major in* = học chuyên ngành.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-dang-thuc-tap",
+      "vi": "Tôi đang thực tập",
+      "en": "I'm doing an internship.",
+      "alts": [
+        {
+          "en": "I'm an intern at a bank.",
+          "note": "thực tập ở ngân hàng"
+        }
+      ],
+      "note": "*intern* = thực tập sinh.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "study"
+    },
+    {
+      "id": "giao-su-huong-dan-cua-toi-rat-nghiem",
+      "vi": "Giáo sư hướng dẫn của tôi rất nghiêm",
+      "en": "My supervisor is really strict.",
+      "alts": [
+        {
+          "en": "My professor is very demanding.",
+          "note": "giáo sư rất khắt khe"
+        }
+      ],
+      "note": "*supervisor* = người hướng dẫn luận văn.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "study"
+    },
+    {
+      "id": "toi-ap-luc-thi-cu",
+      "vi": "Tôi áp lực thi cử",
+      "en": "I'm stressed about my exams.",
+      "alts": [
+        {
+          "en": "Exam season is killing me.",
+          "note": "mùa thi mệt chết"
+        }
+      ],
+      "note": "Than thở với bạn bè trong mùa thi.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-mung-vi-da-qua-mon",
+      "vi": "Tôi mừng vì đã qua môn",
+      "en": "I'm so relieved I passed.",
+      "alts": [
+        {
+          "en": "Phew, I passed!",
+          "note": "phù, qua rồi"
+        }
+      ],
+      "note": "*relieved* = nhẹ nhõm.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-thay-chan-hoc",
+      "vi": "Tôi thấy chán học",
+      "en": "I've lost my motivation.",
+      "alts": [
+        {
+          "en": "I don't feel like studying.",
+          "note": "không muốn học"
+        }
+      ],
+      "note": "*motivation* = động lực.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "ban-giang-lai-cho-toi-bai-nay-duoc-khong",
+      "vi": "Bạn giảng lại cho tôi bài này được không?",
+      "en": "Could you go over this with me?",
+      "alts": [
+        {
+          "en": "Could you help me with my homework?",
+          "note": "giúp làm bài tập"
+        }
+      ],
+      "note": "Nhờ bạn giỏi giảng lại.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "requests"
+    },
+    {
+      "id": "cho-toi-muon-sach-tham-khao",
+      "vi": "Cho tôi mượn sách tham khảo",
+      "en": "Could I borrow your textbook?",
+      "alts": [
+        {
+          "en": "Do you have the book for this course?",
+          "note": "có sách của môn này không"
+        }
+      ],
+      "note": "*textbook* = sách giáo khoa.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "ban-co-the-viet-thu-gioi-thieu-cho-toi-khong",
+      "vi": "Bạn có thể viết thư giới thiệu cho tôi không?",
+      "en": "Could you write me a reference letter?",
+      "alts": [
+        {
+          "en": "Would you be willing to be my referee?",
+          "note": "làm người giới thiệu, kiểu Anh"
+        }
+      ],
+      "note": "Xin thầy cô thư giới thiệu khi xin học bổng, việc làm.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "requests"
+    },
+    {
+      "id": "hoc-di-doi-voi-hanh",
+      "vi": "Học đi đôi với hành",
+      "en": "Practice what you learn.",
+      "alts": [
+        {
+          "en": "Theory and practice should go hand in hand.",
+          "note": "lý thuyết đi đôi thực hành"
+        }
+      ],
+      "note": "Không có thành ngữ tương đương; dùng câu này hoặc nói *Theory should go hand in hand with practice.*",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "bang-cap-khong-phai-la-tat-ca",
+      "vi": "Bằng cấp không phải là tất cả",
+      "en": "A degree isn't everything.",
+      "alts": [
+        {
+          "en": "Skills matter more than certificates.",
+          "note": "kỹ năng quan trọng hơn bằng cấp"
+        }
+      ],
+      "note": "Ý kiến phổ biến khi bàn về giáo dục.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "khong-bao-gio-la-qua-muon-de-hoc",
+      "vi": "Không bao giờ là quá muộn để học",
+      "en": "It's never too late to learn.",
+      "alts": [
+        {
+          "en": "You're never too old to learn.",
+          "note": "không bao giờ quá già để học"
+        }
+      ],
+      "note": "Động viên người lớn tuổi đi học.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions",
+      "lesson": "too-enough"
+    },
+    {
+      "id": "em-cam-on-thay-co",
+      "vi": "Em cảm ơn thầy cô",
+      "en": "Thank you, teacher.",
+      "alts": [
+        {
+          "en": "Thank you, Ms Lan.",
+          "note": "gọi tên cô"
+        }
+      ],
+      "note": "Người Anh, Mỹ thường gọi tên thầy cô: *Thank you, Mr Smith.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "chuc-mung-ngay-nha-giao-viet-nam",
+      "vi": "Chúc mừng ngày Nhà giáo Việt Nam",
+      "en": "Happy Vietnamese Teachers' Day!",
+      "alts": [
+        {
+          "en": "Thank you for everything you've taught us.",
+          "note": "cảm ơn những gì thầy cô đã dạy"
+        }
+      ],
+      "note": "Ngày 20/11. Giải thích cho người nước ngoài: *a day to thank teachers*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "greetings"
+    }
+  ]
+}

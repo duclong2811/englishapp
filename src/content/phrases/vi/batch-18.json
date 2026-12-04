@@ -1,0 +1,831 @@
+{
+  "batch": 18,
+  "phrases": [
+    {
+      "id": "ban-bi-nhu-the-nay-bao-lau-roi",
+      "vi": "Bạn bị như thế này bao lâu rồi?",
+      "en": "How long have you had these symptoms?",
+      "alts": [
+        {
+          "en": "When did it start?",
+          "note": "bắt đầu từ khi nào"
+        }
+      ],
+      "note": "Câu bác sĩ hay hỏi. *symptoms* = triệu chứng.",
+      "reply": {
+        "en": "About three days.",
+        "vi": "Khoảng ba ngày rồi."
+      },
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health",
+      "lesson": "present-perfect-for-since"
+    },
+    {
+      "id": "dau-o-cho-nao",
+      "vi": "Đau ở chỗ nào?",
+      "en": "Where does it hurt?",
+      "alts": [
+        {
+          "en": "Can you show me where it hurts?",
+          "note": "chỉ chỗ đau"
+        }
+      ],
+      "note": "Bác sĩ hỏi vị trí đau. Trả lời: *Here.* rồi chỉ vào chỗ đau.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "health"
+    },
+    {
+      "id": "dau-nhoi-hay-dau-am-i",
+      "vi": "Đau nhói hay đau âm ỉ?",
+      "en": "Is it a sharp pain or a dull ache?",
+      "alts": [
+        {
+          "en": "It comes and goes.",
+          "note": "lúc đau lúc không"
+        }
+      ],
+      "note": "Mô tả cơn đau giúp bác sĩ chẩn đoán đúng.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "health"
+    },
+    {
+      "id": "toi-dau-tu-hom-qua",
+      "vi": "Tôi đau từ hôm qua",
+      "en": "It's been hurting since yesterday.",
+      "alts": [
+        {
+          "en": "It started yesterday.",
+          "note": "bắt đầu từ hôm qua"
+        }
+      ],
+      "note": "Hiện tại hoàn thành tiếp diễn với *since* vì vẫn còn đau.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health",
+      "lesson": "present-perfect-continuous"
+    },
+    {
+      "id": "toi-co-can-lam-xet-nghiem-khong",
+      "vi": "Tôi có cần làm xét nghiệm không?",
+      "en": "Do I need any tests?",
+      "alts": [
+        {
+          "en": "Do I need an X-ray?",
+          "note": "có cần chụp X-quang không"
+        }
+      ],
+      "note": "Hỏi bác sĩ về xét nghiệm, chụp chiếu. Chụp X-quang: *an X-ray*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "bao-lau-thi-toi-khoi",
+      "vi": "Bao lâu thì tôi khỏi?",
+      "en": "How long will it take to recover?",
+      "alts": [
+        {
+          "en": "When will I feel better?",
+          "note": "khi nào thì đỡ"
+        }
+      ],
+      "note": "Hỏi thời gian hồi phục.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "toi-co-can-kieng-gi-khong",
+      "vi": "Tôi có cần kiêng gì không?",
+      "en": "Is there anything I should avoid?",
+      "alts": [
+        {
+          "en": "Can I still exercise?",
+          "note": "vẫn tập thể dục được không"
+        }
+      ],
+      "note": "Hỏi bác sĩ về đồ ăn, hoạt động nên tránh.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "don-thuoc-cua-toi-day",
+      "vi": "Đơn thuốc của tôi đây",
+      "en": "Here's my prescription.",
+      "alts": [
+        {
+          "en": "Can I get this without a prescription?",
+          "note": "mua không cần đơn được không"
+        }
+      ],
+      "note": "Đưa đơn thuốc ở hiệu thuốc. Kê đơn: *prescribe*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "uong-thuoc-truoc-hay-sau-an",
+      "vi": "Uống thuốc trước hay sau ăn?",
+      "en": "Should I take it before or after meals?",
+      "alts": [
+        {
+          "en": "Do I take it with food?",
+          "note": "uống cùng bữa ăn không"
+        }
+      ],
+      "note": "Hỏi cách uống thuốc ở hiệu thuốc.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health"
+    },
+    {
+      "id": "thuoc-nay-co-tac-dung-phu-khong",
+      "vi": "Thuốc này có tác dụng phụ không?",
+      "en": "Are there any side effects?",
+      "alts": [
+        {
+          "en": "Will it make me drowsy?",
+          "note": "có gây buồn ngủ không"
+        }
+      ],
+      "note": "*side effects* = tác dụng phụ, ví dụ buồn ngủ.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "toi-muon-lay-cao-rang",
+      "vi": "Tôi muốn lấy cao răng",
+      "en": "I'd like to have my teeth cleaned.",
+      "alts": [
+        {
+          "en": "I'm due for a check-up and clean.",
+          "note": "đến hẹn khám và lấy cao răng"
+        }
+      ],
+      "note": "*have + vật + V3*: nhờ nha sĩ làm.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health",
+      "lesson": "have-something-done"
+    },
+    {
+      "id": "rang-toi-bi-e-buot",
+      "vi": "Răng tôi bị ê buốt",
+      "en": "My teeth are sensitive.",
+      "alts": [
+        {
+          "en": "It hurts when I drink something cold.",
+          "note": "đau khi uống đồ lạnh"
+        }
+      ],
+      "note": "Ê buốt khi uống lạnh: *sensitive to cold*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "toi-bi-sau-rang",
+      "vi": "Tôi bị sâu răng",
+      "en": "I have a cavity.",
+      "alts": [
+        {
+          "en": "I think I need a filling.",
+          "note": "chắc phải trám răng"
+        }
+      ],
+      "note": "Trám răng: *a filling*; nhổ răng: *extraction*.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "toi-so-di-nha-si",
+      "vi": "Tôi sợ đi nha sĩ",
+      "en": "I'm scared of the dentist.",
+      "alts": [
+        {
+          "en": "I get really nervous at the dentist.",
+          "note": "rất hồi hộp khi đi nha sĩ"
+        }
+      ],
+      "note": "Nhiều người lớn cũng sợ, cứ nói để nha sĩ làm nhẹ tay.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health"
+    },
+    {
+      "id": "toi-moi-bat-dau-tap-gym",
+      "vi": "Tôi mới bắt đầu tập gym",
+      "en": "I've just joined a gym.",
+      "alts": [
+        {
+          "en": "I'm new to the gym.",
+          "note": "mới đi tập"
+        }
+      ],
+      "note": "*join a gym* = đăng ký phòng tập.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health",
+      "lesson": "present-perfect-just-yet"
+    },
+    {
+      "id": "ban-tap-bao-nhieu-lan-mot-tuan",
+      "vi": "Bạn tập bao nhiêu lần một tuần?",
+      "en": "How often do you work out?",
+      "alts": [
+        {
+          "en": "How many times a week do you train?",
+          "note": "tập mấy buổi một tuần"
+        }
+      ],
+      "note": "*How often* hỏi tần suất.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "health",
+      "lesson": "frequency-adverbs"
+    },
+    {
+      "id": "toi-bi-dau-co-sau-khi-tap",
+      "vi": "Tôi bị đau cơ sau khi tập",
+      "en": "I'm sore from the workout.",
+      "alts": [
+        {
+          "en": "My legs are killing me.",
+          "note": "chân đau chết đi được"
+        }
+      ],
+      "note": "*sore* = đau mỏi cơ. Rất bình thường sau buổi tập đầu.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "toi-dang-giam-can",
+      "vi": "Tôi đang giảm cân",
+      "en": "I'm trying to lose weight.",
+      "alts": [
+        {
+          "en": "I've lost five kilos.",
+          "note": "đã giảm năm cân"
+        }
+      ],
+      "note": "Tăng cân: *put on weight*. Tránh hỏi người khác về cân nặng.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health"
+    },
+    {
+      "id": "toi-chay-bo-moi-sang",
+      "vi": "Tôi chạy bộ mỗi sáng",
+      "en": "I go jogging every morning.",
+      "alts": [
+        {
+          "en": "I run five kilometres a day.",
+          "note": "chạy năm cây số mỗi ngày"
+        }
+      ],
+      "note": "*jogging* = chạy chậm; *running* = chạy.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "health",
+      "lesson": "present-simple"
+    },
+    {
+      "id": "toi-tap-yoga-de-thu-gian",
+      "vi": "Tôi tập yoga để thư giãn",
+      "en": "I do yoga to relax.",
+      "alts": [
+        {
+          "en": "Yoga helps me unwind.",
+          "note": "yoga giúp tôi thư giãn"
+        }
+      ],
+      "note": "*do yoga*, không dùng *play yoga*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "health"
+    },
+    {
+      "id": "toi-can-mot-huan-luyen-vien",
+      "vi": "Tôi cần một huấn luyện viên",
+      "en": "I need a personal trainer.",
+      "alts": [
+        {
+          "en": "Do you offer personal training?",
+          "note": "có huấn luyện viên riêng không"
+        }
+      ],
+      "note": "*PT* là viết tắt hay dùng ở phòng tập.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "health"
+    },
+    {
+      "id": "toi-an-it-do-chien-ran",
+      "vi": "Tôi ăn ít đồ chiên rán",
+      "en": "I try to avoid fried food.",
+      "alts": [
+        {
+          "en": "I'm cutting out junk food.",
+          "note": "bỏ đồ ăn vặt"
+        }
+      ],
+      "note": "*avoid* + danh từ hoặc V-ing.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating"
+    },
+    {
+      "id": "toi-uong-du-hai-lit-nuoc-moi-ngay",
+      "vi": "Tôi uống đủ hai lít nước mỗi ngày",
+      "en": "I drink two litres of water a day.",
+      "alts": [
+        {
+          "en": "I try to stay hydrated.",
+          "note": "cố uống đủ nước"
+        }
+      ],
+      "note": "Người Mỹ viết *liters*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating"
+    },
+    {
+      "id": "toi-khong-an-tinh-bot-buoi-toi",
+      "vi": "Tôi không ăn tinh bột buổi tối",
+      "en": "I don't eat carbs in the evening.",
+      "alts": [
+        {
+          "en": "I'm on a low-carb diet.",
+          "note": "ăn ít tinh bột"
+        }
+      ],
+      "note": "*carbs* = tinh bột (cơm, bánh mì).",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "eating"
+    },
+    {
+      "id": "do-an-nay-co-nhieu-duong-khong",
+      "vi": "Đồ ăn này có nhiều đường không?",
+      "en": "Is there a lot of sugar in this?",
+      "alts": [
+        {
+          "en": "Is this sugar-free?",
+          "note": "có không đường không"
+        }
+      ],
+      "note": "Hỏi trước khi mua đồ uống, bánh.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "eating",
+      "lesson": "how-much-many"
+    },
+    {
+      "id": "toi-ngu-khong-ngon",
+      "vi": "Tôi ngủ không ngon",
+      "en": "I didn't sleep well.",
+      "alts": [
+        {
+          "en": "I had a bad night.",
+          "note": "đêm qua tệ"
+        }
+      ],
+      "note": "Ngủ ngon: *I slept like a log.*",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-hay-gap-ac-mong",
+      "vi": "Tôi hay gặp ác mộng",
+      "en": "I keep having nightmares.",
+      "alts": [
+        {
+          "en": "I had a weird dream.",
+          "note": "mơ một giấc mơ lạ"
+        }
+      ],
+      "note": "*keep + V-ing* = cứ lặp đi lặp lại.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-ngu-trua-mot-chut",
+      "vi": "Tôi ngủ trưa một chút",
+      "en": "I'm going to take a nap.",
+      "alts": [
+        {
+          "en": "I need a power nap.",
+          "note": "ngủ một giấc ngắn lấy sức"
+        }
+      ],
+      "note": "*nap* = giấc ngủ ngắn.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "daily",
+      "lesson": "going-to"
+    },
+    {
+      "id": "toi-ngu-ngon-nhu-em-be",
+      "vi": "Tôi ngủ ngon như em bé",
+      "en": "I slept like a baby.",
+      "alts": [
+        {
+          "en": "I slept like a log.",
+          "note": "ngủ say như chết"
+        }
+      ],
+      "note": "Thành ngữ chỉ giấc ngủ rất ngon.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "daily"
+    },
+    {
+      "id": "toi-can-noi-chuyen-voi-ai-do",
+      "vi": "Tôi cần nói chuyện với ai đó",
+      "en": "I need someone to talk to.",
+      "alts": [
+        {
+          "en": "Can we talk?",
+          "note": "mình nói chuyện được không"
+        }
+      ],
+      "note": "Khi buồn, nói ra giúp nhẹ lòng.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-dang-trai-qua-giai-doan-kho-khan",
+      "vi": "Tôi đang trải qua giai đoạn khó khăn",
+      "en": "I'm going through a hard time.",
+      "alts": [
+        {
+          "en": "Things have been tough lately.",
+          "note": "dạo này khó khăn"
+        }
+      ],
+      "note": "*go through* = trải qua.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "ban-khong-co-don-dau",
+      "vi": "Bạn không cô đơn đâu",
+      "en": "You're not alone.",
+      "alts": [
+        {
+          "en": "I'm here for you.",
+          "note": "tôi luôn ở đây"
+        }
+      ],
+      "note": "An ủi người đang buồn.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-can-thoi-gian-mot-minh",
+      "vi": "Tôi cần thời gian một mình",
+      "en": "I need some time to myself.",
+      "alts": [
+        {
+          "en": "I need some me time.",
+          "note": "thân mật"
+        }
+      ],
+      "note": "*me time* = thời gian cho bản thân, thân mật.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-dang-lo-au",
+      "vi": "Tôi đang lo âu",
+      "en": "I've been feeling anxious.",
+      "alts": [
+        {
+          "en": "I can't stop worrying.",
+          "note": "không ngừng lo"
+        }
+      ],
+      "note": "*anxious* = lo âu. Nặng hơn nên gặp chuyên gia.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "moi-chuyen-roi-se-on",
+      "vi": "Mọi chuyện rồi sẽ ổn",
+      "en": "Everything will be fine.",
+      "alts": [
+        {
+          "en": "It'll all work out.",
+          "note": "rồi đâu sẽ vào đấy"
+        }
+      ],
+      "note": "Trấn an người đang lo lắng về một chuyện sắp tới.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "feelings",
+      "lesson": "will-future"
+    },
+    {
+      "id": "toi-thay-duoc-an-ui",
+      "vi": "Tôi thấy được an ủi",
+      "en": "That makes me feel better.",
+      "alts": [
+        {
+          "en": "Thanks, I needed that.",
+          "note": "cảm ơn, tôi cần nghe điều đó"
+        }
+      ],
+      "note": "Đáp lại lời động viên.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-dang-co-gang-suy-nghi-tich-cuc",
+      "vi": "Tôi đang cố gắng suy nghĩ tích cực",
+      "en": "I'm trying to stay positive.",
+      "alts": [
+        {
+          "en": "I'm looking on the bright side.",
+          "note": "nhìn vào mặt tích cực"
+        }
+      ],
+      "note": "*stay positive* = giữ thái độ tích cực.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-dang-rat-vui",
+      "vi": "Tôi đang rất vui",
+      "en": "I'm in a great mood.",
+      "alts": [
+        {
+          "en": "I'm having a great day.",
+          "note": "hôm nay tuyệt"
+        }
+      ],
+      "note": "Nói khi tâm trạng đang rất tốt, mọi thứ suôn sẻ.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-bi-ton-thuong",
+      "vi": "Tôi bị tổn thương",
+      "en": "That really hurt me.",
+      "alts": [
+        {
+          "en": "My feelings are hurt.",
+          "note": "tôi bị tổn thương"
+        }
+      ],
+      "note": "Nói khi lời nói của ai làm mình buồn.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-ghen",
+      "vi": "Tôi ghen",
+      "en": "I'm jealous.",
+      "alts": [
+        {
+          "en": "I got a bit jealous.",
+          "note": "hơi ghen"
+        }
+      ],
+      "note": "Ghen trong tình yêu cũng dùng *jealous*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-phat-chan-vi-cho-doi",
+      "vi": "Tôi phát chán vì chờ đợi",
+      "en": "I'm tired of waiting.",
+      "alts": [
+        {
+          "en": "I'm sick of waiting.",
+          "note": "chán ngấy chờ đợi"
+        }
+      ],
+      "note": "*tired of* + V-ing = chán làm gì.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings",
+      "lesson": "verb-ing-to"
+    },
+    {
+      "id": "toi-mung-phat-khoc",
+      "vi": "Tôi mừng phát khóc",
+      "en": "I'm so happy I could cry.",
+      "alts": [
+        {
+          "en": "These are happy tears.",
+          "note": "đây là nước mắt hạnh phúc"
+        }
+      ],
+      "note": "Diễn tả vui mừng tột độ.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "feelings"
+    },
+    {
+      "id": "toi-thay-tu-tin-hon",
+      "vi": "Tôi thấy tự tin hơn",
+      "en": "I feel more confident.",
+      "alts": [
+        {
+          "en": "I've got my confidence back.",
+          "note": "lấy lại tự tin"
+        }
+      ],
+      "note": "Tự tin: *confident*.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "feelings",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "toi-bi-bat-ngo",
+      "vi": "Tôi bị bất ngờ",
+      "en": "That caught me off guard.",
+      "alts": [
+        {
+          "en": "I didn't see that coming.",
+          "note": "không ngờ tới"
+        }
+      ],
+      "note": "*off guard* = bất ngờ, không kịp phòng bị.",
+      "register": "neutral",
+      "level": "B2",
+      "topic": "feelings"
+    },
+    {
+      "id": "ban-co-the-o-lai-voi-toi-khong",
+      "vi": "Bạn có thể ở lại với tôi không?",
+      "en": "Could you stay with me for a while?",
+      "alts": [
+        {
+          "en": "Please don't go yet.",
+          "note": "đừng đi vội"
+        }
+      ],
+      "note": "Nhờ người thân ở cạnh khi buồn, ốm.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "requests"
+    },
+    {
+      "id": "om-cai-nao",
+      "vi": "Ôm cái nào",
+      "en": "Come here, let me give you a hug.",
+      "alts": [
+        {
+          "en": "Do you need a hug?",
+          "note": "cần ôm không"
+        }
+      ],
+      "note": "An ủi bạn thân bằng cái ôm.",
+      "register": "informal",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "ke-cho-toi-nghe-chuyen-gi-vay",
+      "vi": "Kể cho tôi nghe chuyện gì vậy",
+      "en": "Tell me what happened.",
+      "alts": [
+        {
+          "en": "Do you want to talk about it?",
+          "note": "muốn kể không"
+        }
+      ],
+      "note": "Mời người kia tâm sự.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "requests"
+    },
+    {
+      "id": "suc-khoe-la-vang",
+      "vi": "Sức khỏe là vàng",
+      "en": "Health is wealth.",
+      "alts": [
+        {
+          "en": "Your health comes first.",
+          "note": "sức khỏe là trên hết"
+        }
+      ],
+      "note": "Câu nói phổ biến về giá trị sức khỏe.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "opinions"
+    },
+    {
+      "id": "phong-benh-hon-chua-benh",
+      "vi": "Phòng bệnh hơn chữa bệnh",
+      "en": "Prevention is better than cure.",
+      "alts": [
+        {
+          "en": "An apple a day keeps the doctor away.",
+          "note": "mỗi ngày một quả táo, khỏi gặp bác sĩ"
+        }
+      ],
+      "note": "Thành ngữ tiếng Anh y hệt tiếng Việt.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions",
+      "lesson": "comparatives"
+    },
+    {
+      "id": "an-uong-dieu-do-la-quan-trong",
+      "vi": "Ăn uống điều độ là quan trọng",
+      "en": "A balanced diet is important.",
+      "alts": [
+        {
+          "en": "Everything in moderation.",
+          "note": "cái gì cũng vừa phải"
+        }
+      ],
+      "note": "*balanced diet* = chế độ ăn cân bằng.",
+      "register": "neutral",
+      "level": "B1",
+      "topic": "opinions"
+    },
+    {
+      "id": "cam-on-da-den-tham-toi",
+      "vi": "Cảm ơn đã đến thăm tôi",
+      "en": "Thanks for visiting me.",
+      "alts": [
+        {
+          "en": "It was so nice of you to come.",
+          "note": "bạn đến thật tốt"
+        }
+      ],
+      "note": "Nói với người đến thăm khi nằm viện.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "cam-on-bac-si",
+      "vi": "Cảm ơn bác sĩ",
+      "en": "Thank you, doctor.",
+      "alts": [
+        {
+          "en": "Thank you, Dr Nguyen.",
+          "note": "gọi tên bác sĩ"
+        }
+      ],
+      "note": "Gọi bác sĩ: *Doctor* hoặc *Dr* + họ.",
+      "register": "neutral",
+      "level": "A1",
+      "topic": "thanks-sorry"
+    },
+    {
+      "id": "toi-goi-de-dat-lich-kham",
+      "vi": "Tôi gọi để đặt lịch khám",
+      "en": "I'm calling to book an appointment.",
+      "alts": [
+        {
+          "en": "Do you have anything available this week?",
+          "note": "tuần này có lịch trống không"
+        }
+      ],
+      "note": "Gọi phòng khám đặt lịch.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    },
+    {
+      "id": "toi-muon-huy-lich-hen",
+      "vi": "Tôi muốn hủy lịch hẹn",
+      "en": "I need to cancel my appointment.",
+      "alts": [
+        {
+          "en": "Could I move my appointment?",
+          "note": "dời lịch được không"
+        }
+      ],
+      "note": "Báo hủy trước để phòng khám xếp người khác.",
+      "register": "neutral",
+      "level": "A2",
+      "topic": "phone"
+    }
+  ]
+}
