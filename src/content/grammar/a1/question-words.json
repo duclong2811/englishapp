@@ -1,7 +1,7 @@
 {
   "id": "question-words",
   "level": "A1",
-  "title": "Từ để hỏi: what, where, when, who…",
+  "title": "What, where, when, who: hỏi đúng thông tin thế nào?",
   "summary": "Đặt câu hỏi lấy thông tin với what, where, when, who, why, how, which, whose, và trật tự từ trong câu hỏi.",
   "dialogue": [
     {
@@ -44,7 +44,7 @@
     {
       "part": "Từ để hỏi",
       "heading": "Mỗi từ hỏi một loại thông tin",
-      "rule": "**what** cái gì, **where** ở đâu, **when** khi nào, **who** ai, **why** tại sao, **how** thế nào, bằng cách nào, **which** cái nào, **whose** của ai.",
+      "rule": "Mỗi từ hỏi một điều: **what** (gì), **where** (ở đâu), **when** (khi nào), **who** (ai), **why** (vì sao), **how** (thế nào), **which** (cái nào), **whose** (của ai).",
       "body": [],
       "table": {
         "head": [
@@ -121,12 +121,13 @@
         ],
         "answer": 1,
         "explain": "Hỏi thời gian → when."
-      }
+      },
+      "easy": "Muốn biết chỗ bạn ở, bắt đầu bằng *Where*. Muốn biết lúc nào bạn đến, bắt đầu bằng *When*. Mỗi từ hỏi nhắm vào một điều khác."
     },
     {
       "part": "Trật tự từ",
       "heading": "Trật tự từ trong câu hỏi",
-      "rule": "**Từ để hỏi + trợ động từ (be, do, does, did, can) + chủ ngữ + động từ**.",
+      "rule": "Thông thường, đặt từ để hỏi lên đầu rồi đến {{tro-dong-tu|từ giúp hỏi}} hoặc **be/can**, sau đó là {{chu-ngu|người được nói đến}}: *Where do you live?*; *Why are you late?*",
       "formula": [
         {
           "text": "Wh- + [be] + chủ ngữ + …?"
@@ -167,12 +168,13 @@
         ],
         "answer": 1,
         "explain": "Wh- + do + you + live."
-      }
+      },
+      "easy": "Tiếng Việt hỏi “Bạn ở đâu?”; tiếng Anh đưa “ở đâu” ra trước: *Where do you live?* Với *are*, hỏi *Why are you late?*"
     },
     {
       "part": "How + tính từ",
       "heading": "How old, how long, how far…",
-      "rule": "**How + tính từ** để hỏi mức độ: *how old* (bao nhiêu tuổi), *how long* (bao lâu), *how far* (bao xa), *how often* (bao lâu một lần), *how much / how many* (bao nhiêu).",
+      "rule": "**How old** hỏi tuổi, **how long** hỏi thời gian hoặc độ dài, **how far** hỏi khoảng cách, **how often** hỏi mức thường xuyên.",
       "body": [],
       "examples": [
         {
@@ -200,12 +202,13 @@
         ],
         "answer": 0,
         "explain": "Hỏi khoảng cách → how far."
-      }
+      },
+      "easy": "Hỏi bạn bao nhiêu tuổi: *How old are you?* Hỏi đường xa không: *How far is it?*"
     },
     {
       "part": "Who làm chủ ngữ",
       "heading": "Who hỏi người làm: không cần do",
-      "rule": "Khi **who / what** là người, vật **làm** hành động (chủ ngữ), **không dùng do, does, did**: *Who called you?*",
+      "rule": "Khi **who/what** chính là {{chu-ngu|người hoặc vật làm việc}} được hỏi, không thêm **do/does/did**: *Who called you?*",
       "body": [],
       "examples": [
         {
@@ -227,7 +230,8 @@
         ],
         "answer": 0,
         "explain": "Hỏi người làm hành động → Who broke…?, không có did."
-      }
+      },
+      "easy": "Chưa biết ai gọi điện? Hỏi *Who called you?* Chữ *who* thay ngay chỗ tên người gọi, nên không cần *did*."
     }
   ],
   "mistakes": [
@@ -429,5 +433,44 @@
       ],
       "explain": "Wh- + is + the toilet."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Muốn hỏi nơi chốn dùng *where*: *Where do you live?* Hỏi thời gian dùng *when*: *When do you go?*",
+      "Thông thường đặt từ hỏi lên đầu rồi đến *do/does/did* hoặc *be/can*: *Why are you late?* Nhưng hỏi người làm việc thì *Who called?* không cần *did*."
+    ],
+    "faq": [
+      {
+        "q": "Where you live có đúng không?",
+        "a": "Chưa. Với động từ *live*, thêm *do*: *Where do you live?*"
+      },
+      {
+        "q": "Why are you late hay Why you are late?",
+        "a": "Câu hỏi trực tiếp là *Why are you late?*: *are* đứng trước *you*."
+      },
+      {
+        "q": "How old khác how long thế nào?",
+        "a": "*How old* hỏi tuổi: *How old are you?*; *how long* hỏi thời gian hoặc độ dài: *How long is the movie?*"
+      },
+      {
+        "q": "Vì sao Who called you không có did?",
+        "a": "*Who* là người đã gọi. Khi từ hỏi thay người làm việc, không cần *did*: *Who called you?*"
+      },
+      {
+        "q": "Whose dùng để hỏi gì?",
+        "a": "Hỏi đồ vật của ai: *Whose bag is this?*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish — Question forms",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/question-forms"
+      },
+      {
+        "title": "British Council LearnEnglish — Questions and negatives",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

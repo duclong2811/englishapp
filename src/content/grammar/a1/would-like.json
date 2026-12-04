@@ -1,7 +1,7 @@
 {
   "id": "would-like",
   "level": "A1",
-  "title": "Would like: lời mời và yêu cầu lịch sự",
+  "title": "Would like: mời và nói điều mình muốn lịch sự thế nào?",
   "summary": "Gọi món, mời, xin một cách lịch sự với I'd like…, Would you like…?; phân biệt với like và want.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "I'd like",
       "heading": "I'd like: muốn, xin một cách lịch sự",
-      "rule": "**would like** = muốn (lịch sự hơn *want*). Viết tắt: **I'd like**. Theo sau là **danh từ** hoặc **to + động từ**.",
+      "rule": "**Would like** là cách nói “muốn” lịch sự; theo sau là {{danh-tu|tên đồ vật}} hoặc **to +** {{v1|động từ gốc}}: *I’d like water*; *I’d like to go*.",
       "formula": [
         {
           "text": "I'd like + [a / an / some + danh từ]"
@@ -78,7 +78,8 @@
         ],
         "answer": 1,
         "explain": "Would like + to + động từ."
-      }
+      },
+      "easy": "Ở quán, bạn muốn nước: *I’d like some water, please*. Muốn về nhà: *I’d like to go home*. Trước việc muốn làm có chữ *to*."
     },
     {
       "part": "Mời",
@@ -116,12 +117,13 @@
         ],
         "answer": 0,
         "explain": "Lời mời + danh từ → some cake."
-      }
+      },
+      "easy": "Mời bạn trà: *Would you like some tea?* Mời bạn cùng chơi: *Would you like to play?* Với việc làm có chữ *to*."
     },
     {
       "part": "Like hay would like",
       "heading": "Like khác would like",
-      "rule": "**like** = thích (nói chung, lâu dài). **would like** = muốn (ngay bây giờ, hoặc một lần cụ thể).",
+      "rule": "**Like** nói điều mình thích nói chung; **would like** nói điều mình muốn lúc này hoặc một lần cụ thể: *I like tea*; *I’d like tea now*.",
       "body": [],
       "table": {
         "head": [
@@ -147,7 +149,18 @@
           ]
         ]
       },
-      "examples": [],
+      "examples": [
+        {
+          "en": "I [[like]] apples.",
+          "vi": "Tôi thích táo.",
+          "why": "Nói sở thích nói chung."
+        },
+        {
+          "en": "I [[would like]] an apple now.",
+          "vi": "Bây giờ tôi muốn một quả táo.",
+          "why": "Nói điều muốn ở thời điểm này."
+        }
+      ],
       "check": {
         "prompt": "Mời bạn uống nước ngay lúc này:",
         "options": [
@@ -156,7 +169,8 @@
         ],
         "answer": 1,
         "explain": "Mời lúc này → Would you like…?"
-      }
+      },
+      "easy": "Bạn thường thích sữa: *I like milk*. Nhưng lúc này bạn muốn uống nước: *I’d like water now*."
     }
   ],
   "mistakes": [
@@ -352,5 +366,36 @@
       ],
       "explain": "Gọi món lịch sự → I'd like…, please."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nói điều mình muốn lịch sự: *I’d like some water, please*. Muốn làm gì thì thêm *to*: *I’d like to go home*.",
+      "Mời ai đó: *Would you like some tea?*; mời làm gì: *Would you like to play?*"
+    ],
+    "faq": [
+      {
+        "q": "I’d like go có đúng không?",
+        "a": "Không. Trước động từ thêm *to*: *I’d like to go*."
+      },
+      {
+        "q": "Would you like some tea có phải hỏi sở thích không?",
+        "a": "Không, đây là lời mời uống trà lúc này. Hỏi sở thích chung thì nói *Do you like tea?*"
+      },
+      {
+        "q": "She would likes có đúng không?",
+        "a": "Không. Dùng *she would like*: *She would like some water*."
+      },
+      {
+        "q": "Sau would like khi nào không có to?",
+        "a": "Khi theo sau là tên vật hoặc món: *I’d like a sandwich*. Khi theo sau là việc làm: *I’d like to eat*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish — Will and would",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/will-would?page=1"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
