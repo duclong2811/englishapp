@@ -1,7 +1,7 @@
 {
   "id": "past-simple-vs-continuous",
   "level": "A2",
-  "title": "Quá khứ đơn hay quá khứ tiếp diễn? When, while",
+  "title": "Quá khứ đơn hay quá khứ tiếp diễn với when và while?",
   "summary": "Kể việc đang diễn ra thì bị việc khác cắt ngang, và hai việc diễn ra cùng lúc với when, while.",
   "dialogue": [
     {
@@ -38,8 +38,8 @@
   "sections": [
     {
       "part": "Bị cắt ngang",
-      "heading": "Việc dài bị việc ngắn cắt ngang",
-      "rule": "Việc **đang diễn ra** (dài) → quá khứ tiếp diễn. Việc **xảy ra chen vào** (ngắn) → quá khứ đơn.",
+      "heading": "Một việc xảy ra giữa lúc việc khác đang diễn ra",
+      "rule": "Dùng {{qua-khu-tiep-dien}} cho việc đang diễn ra và {{qua-khu-don}} cho sự kiện xảy ra trong lúc đó.",
       "formula": [
         {
           "text": "S + [was / were + V-ing] + when + S + [V2]"
@@ -49,13 +49,13 @@
         }
       ],
       "body": [
-        "Việc dài là bối cảnh, đã bắt đầu từ trước. Việc ngắn xảy ra đột ngột ở giữa. Tiếng Việt hay nói *đang… thì…*: phần *đang* là quá khứ tiếp diễn, phần *thì* là quá khứ đơn."
+        "Tiếng Việt thường kể «đang… thì…». Việc xảy ra chen vào không nhất thiết làm việc kia dừng."
       ],
       "examples": [
         {
           "en": "I [[was having]] a shower when the phone [[rang]].",
           "vi": "Tôi đang tắm thì điện thoại reo.",
-          "why": "Tắm là việc dài (was having); điện thoại reo là việc ngắn chen vào (rang)."
+          "why": "Was having cho thấy việc tắm đã bắt đầu. Rang kể tiếng chuông xảy ra trong lúc đó."
         },
         {
           "en": "When I [[arrived]], they [[were eating]].",
@@ -76,31 +76,48 @@
         ],
         "answer": 0,
         "explain": "Đèn tắt là việc ngắn, đột ngột → went."
+      },
+      "easy": "Bạn đang đọc thì nghe chuông cửa: *I was reading when the doorbell rang*. Việc đọc có trước tiếng chuông.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Tiếng chuông xảy ra khi việc đọc đang diễn ra.",
+        "events": [
+          {
+            "kind": "span",
+            "from": -0.9,
+            "to": -0.2,
+            "label": "đang đọc"
+          },
+          {
+            "kind": "point",
+            "from": -0.55,
+            "label": "chuông cửa reo"
+          }
+        ]
       }
     },
     {
       "part": "When, while",
       "heading": "When hay while?",
-      "rule": "**while** + việc dài (V-ing). **when** thường + việc ngắn (quá khứ đơn).",
+      "rule": "**While** thường nghĩa là «trong lúc». **When** có thể chỉ một lúc hoặc một khoảng.",
       "body": [
-        "*While* nghĩa là *trong lúc*, nên đi với việc đang kéo dài: *while I was driving*. *When* nghĩa là *khi*, hay đi với việc xảy ra tại một lúc: *when the phone rang*.",
-        "Mệnh đề có when hoặc while đứng đầu câu thì thêm dấu phẩy sau nó."
+        "Cả hai từ đều có thể mở {{menh-de|phần câu chỉ thời gian}}. Nếu đặt phần đó ở đầu, thường có dấu phẩy sau phần đó."
       ],
       "examples": [
         {
           "en": "[[While]] I was driving, I saw an accident.",
           "vi": "Trong lúc lái xe, tôi thấy một vụ tai nạn.",
-          "why": "While + việc dài (was driving)."
+          "why": "While mở phần nói việc đang diễn ra."
         },
         {
           "en": "My phone rang [[when]] I was in the meeting.",
           "vi": "Điện thoại tôi reo khi tôi đang họp.",
-          "why": "When + việc diễn ra tại một lúc."
+          "why": "When ở đây cho biết khoảng thời gian đang họp."
         },
         {
           "en": "Someone stole my bag [[while]] I was sleeping on the train.",
           "vi": "Có người lấy trộm túi của tôi trong lúc tôi ngủ trên tàu.",
-          "why": "While + was sleeping (việc dài)."
+          "why": "While I was sleeping chỉ khoảng thời gian tôi đang ngủ."
         }
       ],
       "check": {
@@ -111,12 +128,13 @@
         ],
         "answer": 0,
         "explain": "Trước mệnh đề (I was waiting) dùng while; during + danh từ."
-      }
+      },
+      "easy": "Hình dung tiếng chuông vang lên giữa lúc bạn đọc. Bạn có thể nói *The bell rang while I was reading* hoặc *The bell rang when I was reading*."
     },
     {
       "part": "Cùng lúc",
       "heading": "Hai việc dài diễn ra cùng lúc",
-      "rule": "Hai việc **cùng đang diễn ra** song song → cả hai dùng quá khứ tiếp diễn, nối bằng **while**.",
+      "rule": "Dùng hai dạng *was/were + -ing* khi muốn tả cả hai việc đang diễn ra cùng lúc.",
       "body": [],
       "examples": [
         {
@@ -131,19 +149,20 @@
         }
       ],
       "check": {
-        "prompt": "While I was studying, my sister ___ music.",
+        "prompt": "Chọn dạng nhấn mạnh hai việc đang diễn ra cùng lúc: While I was studying, my sister ___ music.",
         "options": [
           "was listening to",
           "listened to"
         ],
         "answer": 0,
         "explain": "Hai việc cùng kéo dài → was listening to."
-      }
+      },
+      "easy": "Bạn đang vẽ, bạn bên cạnh đang tô màu: *I was drawing while she was coloring*."
     },
     {
       "part": "Chuỗi sự việc",
       "heading": "Nhiều việc nối tiếp nhau",
-      "rule": "Các việc xảy ra **lần lượt**, việc này xong mới đến việc kia → tất cả dùng **quá khứ đơn**.",
+      "rule": "Dùng quá khứ đơn khi kể một chuỗi sự kiện theo thứ tự.",
       "body": [
         "So sánh: *When she came, I was cooking* (lúc cô ấy đến tôi đang nấu dở). *When she came, I cooked* (cô ấy đến rồi tôi mới bắt đầu nấu)."
       ],
@@ -160,26 +179,27 @@
         }
       ],
       "check": {
-        "prompt": "When the bell rang, the students ___ the room.",
+        "prompt": "Chuông reo xong các bạn mới ra: When the bell rang, the students ___ the room.",
         "options": [
           "left",
           "were leaving"
         ],
         "answer": 0,
         "explain": "Chuông reo rồi học sinh mới ra → hai việc nối tiếp → left."
-      }
+      },
+      "easy": "Nghe chuông xong, bạn mới đứng dậy: *The bell rang, and I stood up*."
     }
   ],
   "mistakes": [
     {
-      "wrong": "I watched TV when she was calling.",
+      "wrong": "I was watch TV when she called.",
       "right": "I was watching TV when she called.",
-      "why": "Việc dài (xem TV) dùng was + V-ing; việc ngắn (gọi) dùng quá khứ đơn."
+      "why": "Was cần đi với watching để tả việc xem TV đang diễn ra thì có cuộc gọi."
     },
     {
-      "wrong": "While I cooked, the phone rang.",
+      "wrong": "While I was cook, the phone rang.",
       "right": "While I was cooking, the phone rang.",
-      "why": "While đi với việc đang kéo dài → was cooking."
+      "why": "Trong mẫu was + -ing, cần cooking thay cho cook."
     },
     {
       "wrong": "During I was driving, it started to rain.",
@@ -187,9 +207,9 @@
       "why": "During + danh từ (during the trip); trước mệnh đề dùng while."
     },
     {
-      "wrong": "When I was arriving, they had dinner.",
+      "wrong": "When I arrived, they was having dinner.",
       "right": "When I arrived, they were having dinner.",
-      "why": "Đến là việc ngắn → arrived; ăn tối là việc dài → were having."
+      "why": "Dùng were với they. Were having nói bữa tối đang diễn ra lúc tôi đến."
     },
     {
       "wrong": "I was seeing an accident while I was driving.",
@@ -200,7 +220,7 @@
   "exercises": [
     {
       "type": "choice",
-      "prompt": "I ___ my homework when the lights went out.",
+      "prompt": "Tôi đang làm bài thì đèn tắt: I ___ my homework when the lights went out.",
       "options": [
         "was doing",
         "did",
@@ -226,7 +246,7 @@
       "options": [
         "While",
         "During",
-        "When"
+        "At"
       ],
       "answer": 0,
       "explain": "While + việc đang kéo dài (were having)."
@@ -326,7 +346,7 @@
     },
     {
       "type": "fix",
-      "sentence": "I read a book when you were calling.",
+      "sentence": "I was read a book when you called.",
       "answers": [
         "I was reading a book when you called."
       ],
@@ -334,7 +354,7 @@
     },
     {
       "type": "fix",
-      "sentence": "While I walked home, I met my teacher.",
+      "sentence": "While I was walk home, I met my teacher.",
       "answers": [
         "While I was walking home, I met my teacher."
       ],
@@ -342,11 +362,11 @@
     },
     {
       "type": "fix",
-      "sentence": "When the alarm was ringing, I got up.",
+      "sentence": "When the alarm ringed, I got up.",
       "answers": [
         "When the alarm rang, I got up."
       ],
-      "explain": "Chuông reo rồi mới dậy → hai việc nối tiếp → rang."
+      "explain": "Quá khứ của ring là rang. Câu kể lúc chuông reo rồi mình đứng dậy."
     },
     {
       "type": "translate",
@@ -372,5 +392,32 @@
       ],
       "explain": "While + were eating; mưa bắt đầu → started."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **was/were + -ing** cho việc đang diễn ra, và **quá khứ đơn** cho sự kiện xảy ra trong lúc đó: *I was reading when Lan called*.",
+      "Dùng hai dạng tiếp diễn khi muốn tả hai việc cùng đang diễn ra. Dùng quá khứ đơn để kể từng việc nối tiếp: *I got up and opened the window*."
+    ],
+    "faq": [
+      {
+        "q": "Sau when có dùng was reading được không?",
+        "a": "Có. *The bell rang when I was reading* nói chuông reo trong lúc mình đang đọc."
+      },
+      {
+        "q": "While có bắt buộc đi với -ing không?",
+        "a": "Không. *I saw Mai while I was at school* dùng *was at school* để nói khoảng thời gian."
+      },
+      {
+        "q": "Điện thoại reo có nhất thiết làm mình ngừng đọc không?",
+        "a": "Không. *I was reading when the phone rang* chỉ cho biết cuộc gọi đến lúc mình đang đọc."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Past continuous and past simple",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/past-continuous-past-simple"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
