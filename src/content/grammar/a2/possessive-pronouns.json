@@ -1,7 +1,7 @@
 {
   "id": "possessive-pronouns",
   "level": "A2",
-  "title": "Mine, yours… và whose",
+  "title": "Mine hay my? Yours hay your? Hỏi của ai bằng whose",
   "summary": "Dùng đại từ sở hữu mine, yours, his, hers, ours, theirs thay cho tính từ sở hữu + danh từ, và hỏi Whose…?",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "Tính từ sở hữu và đại từ sở hữu",
-      "rule": "**Tính từ sở hữu** + danh từ (my bag). **Đại từ sở hữu** đứng **một mình**, thay cho cả cụm (mine = my bag).",
+      "rule": "**My, your, her...** đứng trước tên đồ vật; {{dai-tu-so-huu|mine, yours, hers...}} đứng **một mình** để thay cho cả cụm: *my bag → mine*.",
       "body": [
         "Đại từ sở hữu **không** có danh từ theo sau và **không** có dấu nháy (yours, không phải *your's*)."
       ],
@@ -107,7 +107,8 @@
         ],
         "answer": 0,
         "explain": "Đứng một mình, không có danh từ sau → mine."
-      }
+      },
+      "easy": "Nói “cặp của mình”: *my bag*. Nếu ai cũng biết đang nói về chiếc cặp, chỉ cần *mine*: *This bag is mine*."
     },
     {
       "part": "Cách dùng",
@@ -139,7 +140,8 @@
         ],
         "answer": 0,
         "explain": "Đứng một mình → theirs."
-      }
+      },
+      "easy": "Bạn vừa nói về chiếc bút. Câu sau không cần nhắc lại chữ *pen*: *Your pen is blue. Mine is red*."
     },
     {
       "part": "Whose",
@@ -169,7 +171,8 @@
         ],
         "answer": 0,
         "explain": "Hỏi của ai → Whose."
-      }
+      },
+      "easy": "Thấy một chiếc áo mà chưa biết của ai? Hỏi *Whose coat is this?* Nếu là áo của mình, đáp *It is mine*."
     }
   ],
   "mistakes": [
@@ -357,5 +360,36 @@
       ],
       "explain": "Whose + danh từ."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Đứng trước tên đồ vật dùng *my, your, her*: *my bag*. Đứng một mình dùng *mine, yours, hers*: *This bag is mine*.",
+      "Hỏi “của ai?” dùng *whose*: *Whose coat is this?* — *It is mine*."
+    ],
+    "faq": [
+      {
+        "q": "This is my có đúng không?",
+        "a": "Không, nếu không nói thêm tên đồ vật. Hãy nói *This is mine* hoặc *This is my bag*."
+      },
+      {
+        "q": "Yours có dấu nháy không?",
+        "a": "Không. Viết *yours*, không viết *your’s*."
+      },
+      {
+        "q": "His đứng trước tên đồ vật hay đứng một mình?",
+        "a": "Cả hai: *his bag* và *This bag is his*."
+      },
+      {
+        "q": "Whose và who’s khác nhau thế nào?",
+        "a": "*Whose* hỏi “của ai”: *Whose pen?*; *who’s* là *who is*: *Who’s there?*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish — Possessives: pronouns",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/possessives-pronouns"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

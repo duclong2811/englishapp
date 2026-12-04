@@ -1,7 +1,7 @@
 {
   "id": "some-any-compounds",
   "level": "A2",
-  "title": "Something, anyone, nobody, everywhere…",
+  "title": "Something, anything, nobody: chọn từ ghép nào?",
   "summary": "Dùng something, anything, nothing, everything và các từ ghép với -one, -body, -where trong câu khẳng định, phủ định, câu hỏi.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Bảng từ",
       "heading": "Some-, any-, no-, every- + thing, one / body, where",
-      "rule": "Ghép **some / any / no / every** với **-thing** (vật), **-one / -body** (người), **-where** (nơi chốn).",
+      "rule": "Ghép **some-, any-, no-, every-** với **-thing** để nói vật, **-one/-body** để nói người, **-where** để nói nơi chốn.",
       "body": [
         "**-one** và **-body** cùng nghĩa (someone = somebody). Lưu ý **no one** viết tách hai chữ."
       ],
@@ -102,12 +102,13 @@
         ],
         "answer": 0,
         "explain": "Nơi chốn → somewhere."
-      }
+      },
+      "easy": "Bạn không biết ai đang gõ cửa? Nói *someone*. Không biết đồ gì ở trong hộp? Nói *something*. Không biết chỗ nào? Nói *somewhere*."
     },
     {
       "part": "Some hay any",
       "heading": "Some- trong câu khẳng định, any- trong phủ định và câu hỏi",
-      "rule": "**some-** → câu **khẳng định**. **any-** → câu **phủ định** và **câu hỏi**.",
+      "rule": "Trong câu kể thông thường dùng **some-**; trong câu hỏi trung tính và câu có **not** thường dùng **any-**; lời mời có thể dùng **some-**.",
       "body": [
         "Giống some / any ở A1. Ngoại lệ: lời **mời, đề nghị** dùng some- dù là câu hỏi: *Would you like something to drink?*"
       ],
@@ -129,14 +130,15 @@
         }
       ],
       "check": {
-        "prompt": "Is there ___ in the fridge?",
+        "prompt": "Bạn hỏi trung tính, chưa biết trong tủ có đồ gì: Is there ___ at all in the fridge?",
         "options": [
           "anything",
           "something"
         ],
         "answer": 0,
-        "explain": "Câu hỏi bình thường → anything."
-      }
+        "explain": "Câu hỏi trung tính với at all thường dùng anything; lời mời hoặc câu hỏi chờ câu trả lời “có” có thể dùng something."
+      },
+      "easy": "Có quà cho bạn: *I have something for you*. Hỏi mà chưa biết có hay không: *Did you see anything?* Mời ăn: *Would you like something to eat?*"
     },
     {
       "part": "No-",
@@ -170,12 +172,13 @@
         ],
         "answer": 0,
         "explain": "Đã có didn't → anything."
-      }
+      },
+      "easy": "*Nothing* đã có nghĩa “không có gì”. Vậy nói *I saw nothing*, hoặc *I did not see anything*. Đừng thêm *not* vào câu có *nothing*."
     },
     {
       "part": "Chia động từ",
       "heading": "Everyone, nobody + động từ số ít",
-      "rule": "**everyone, everything, nobody, someone…** đi với động từ **số ít** (is, has, V-s).",
+      "rule": "Các từ như **everyone, someone, nobody, everything** đứng làm {{chu-ngu|người hoặc vật được nói đến}} thì đi với động từ {{so-it|số ít}}: *Everyone is here*.",
       "body": [],
       "examples": [
         {
@@ -197,7 +200,8 @@
         ],
         "answer": 0,
         "explain": "Everybody → động từ số ít: knows."
-      }
+      },
+      "easy": "Dù *everyone* nói về nhiều người, trong câu tiếng Anh nó đi với *is*: *Everyone is here*."
     }
   ],
   "mistakes": [
@@ -384,5 +388,40 @@
       ],
       "explain": "Một từ phủ định."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "*Someone* là ai đó; *something* là thứ gì đó; *somewhere* là nơi nào đó. Đổi *some-* thành *any-* trong câu hỏi trung tính: *Did you see anyone?*.",
+      "*Nobody* và *nothing* đã có nghĩa phủ định: *Nobody came*, không thêm *did not*."
+    ],
+    "faq": [
+      {
+        "q": "Someone và somebody có khác nhau không?",
+        "a": "Cả hai đều là “ai đó”. Bạn có thể nói *Someone is here* hoặc *Somebody is here*."
+      },
+      {
+        "q": "Câu hỏi có dùng something được không?",
+        "a": "Có, nhất là khi mời: *Would you like something to eat?* Câu hỏi trung tính thường dùng *anything*."
+      },
+      {
+        "q": "Nobody didn’t come có đúng không?",
+        "a": "Không. *Nobody* đã có nghĩa “không ai”: *Nobody came*. Cũng có thể nói *No one came*."
+      },
+      {
+        "q": "Vì sao everyone is, không phải everyone are?",
+        "a": "Trong câu, *everyone* đi với dạng cho một người: *Everyone is ready*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish — Indefinite pronouns",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-pronouns"
+      },
+      {
+        "title": "British Council LearnEnglish — Quantifiers",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/quantifiers"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
