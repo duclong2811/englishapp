@@ -1,7 +1,7 @@
 {
   "id": "narrative-tenses",
   "level": "B2",
-  "title": "Kể chuyện: had been doing và các thì quá khứ",
+  "title": "Kể chuyện quá khứ: việc chính, bối cảnh và việc xảy ra trước",
   "summary": "Kể chuyện mạch lạc bằng quá khứ đơn, quá khứ tiếp diễn, quá khứ hoàn thành và quá khứ hoàn thành tiếp diễn.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Bốn thì kể chuyện",
       "heading": "Mỗi thì một việc",
-      "rule": "**Quá khứ đơn**: các sự việc chính. **Quá khứ tiếp diễn**: bối cảnh đang diễn ra. **Quá khứ hoàn thành**: việc xảy ra trước. **Quá khứ hoàn thành tiếp diễn**: việc kéo dài đến trước đó.",
+      "rule": "Trong một chuyện, {{qua-khu-don|quá khứ đơn}} kể việc chính, {{qua-khu-tiep-dien|quá khứ tiếp diễn}} tả bối cảnh; **had + V3** kể việc đã xảy ra trước đó.",
       "body": [],
       "table": {
         "head": [
@@ -86,12 +86,35 @@
         ],
         "answer": 0,
         "explain": "Việc đang diễn ra thì bị cắt ngang → quá khứ tiếp diễn."
+      },
+      "easy": "Kể “Tôi đến thì trời đang mưa”: *I arrived. It was raining*. Nếu trời đã mưa trước khi tôi đến, bạn có thể thêm *It had started raining*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Bối cảnh đang kéo dài khi một việc chính xảy ra; một việc khác đã xong trước đó.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.8,
+            "label": "had lost the key"
+          },
+          {
+            "kind": "span",
+            "from": -0.65,
+            "to": -0.2,
+            "label": "was looking for it"
+          },
+          {
+            "kind": "point",
+            "from": -0.4,
+            "label": "friend arrived"
+          }
+        ]
       }
     },
     {
       "part": "Had been doing",
       "heading": "Quá khứ hoàn thành tiếp diễn",
-      "rule": "**had been + V-ing**: một việc **kéo dài** trước một mốc quá khứ, thường để giải thích **kết quả nhìn thấy** lúc đó.",
+      "rule": "**Had been +** {{v-ing|dạng -ing}} cho biết một việc đã kéo dài trước một mốc quá khứ: *I had been waiting for an hour*.",
       "formula": [
         {
           "text": "S + [had been] + V-ing"
@@ -126,6 +149,24 @@
         ],
         "answer": 0,
         "explain": "Kết quả lúc đó (đất ướt) ← mưa kéo dài trước → had been raining."
+      },
+      "easy": "Bạn chờ xe cả tiếng rồi xe mới đến. Nói *I had been waiting for an hour when the bus came*.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Việc chờ xe kéo dài trước lúc xe đến.",
+        "events": [
+          {
+            "kind": "span",
+            "from": -0.85,
+            "to": -0.35,
+            "label": "had been waiting"
+          },
+          {
+            "kind": "point",
+            "from": -0.35,
+            "label": "bus came"
+          }
+        ]
       }
     },
     {
@@ -153,7 +194,8 @@
         ],
         "answer": 0,
         "explain": "Có số lượng (five reports) → had written."
-      }
+      },
+      "easy": "Bạn đã viết xong ba lá thư: *I had written three letters*. Bạn muốn nhấn ngồi viết suốt buổi: *I had been writing all morning*."
     }
   ],
   "mistakes": [
@@ -357,5 +399,40 @@
       ],
       "explain": "Thời lượng đến mốc → had been waiting."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Kể việc chính bằng quá khứ đơn: *I arrived*. Tả việc đang diễn ra lúc đó bằng quá khứ tiếp diễn: *It was raining*.",
+      "Việc đã xảy ra trước một lúc trong quá khứ dùng *had + V3*; việc kéo dài trước lúc ấy dùng *had been + V-ing*: *I had been waiting when the bus came*."
+    ],
+    "faq": [
+      {
+        "q": "Kể hai việc quá khứ có luôn cần had không?",
+        "a": "Không. Nếu kể lần lượt rõ ràng, quá khứ đơn thường đủ: *I got home and ate dinner*."
+      },
+      {
+        "q": "Had done khác had been doing thế nào?",
+        "a": "*Had done* thường nhấn kết quả hoặc số lượng đã xong; *had been doing* nhấn quá trình kéo dài."
+      },
+      {
+        "q": "Câu She was tired because she had been working all day nhấn gì?",
+        "a": "Nó nhấn việc làm kéo dài trước lúc cô ấy mệt, giải thích vì sao cô ấy mệt."
+      },
+      {
+        "q": "Bối cảnh trong chuyện dùng thì nào?",
+        "a": "Việc đang diễn ra quanh lúc chuyện chính xảy ra thường dùng quá khứ tiếp diễn: *It was raining when I arrived*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council — Past continuous",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-continuous"
+      },
+      {
+        "title": "Cambridge Dictionary — Past perfect continuous",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-perfect-continuous"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

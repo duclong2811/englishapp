@@ -1,7 +1,7 @@
 {
   "id": "future-in-past",
   "level": "B2",
-  "title": "Was going to, was about to: dự định trong quá khứ",
+  "title": "Was going to, was about to, would: nhìn tương lai từ quá khứ",
   "summary": "Nói dự định, việc sắp xảy ra trong quá khứ: was going to, was about to, would; thường để kể kế hoạch không thành.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Dự định",
       "heading": "Was / were going to",
-      "rule": "**was/were going to + V** = **đã định** làm gì trong quá khứ. Thường dùng khi kế hoạch **không thành**.",
+      "rule": "**Was/were going to + động từ gốc** kể một dự định đã có ở quá khứ; câu sau sẽ cho biết việc ấy có thành hay không.",
       "formula": [
         {
           "text": "S + [was / were going to] + V"
@@ -67,6 +67,23 @@
         ],
         "answer": 0,
         "explain": "Dự định trong quá khứ → were going to."
+      },
+      "easy": "Hôm qua bạn định gọi cho bạn nhưng quên. Nói *I was going to call you, but I forgot*. Có dự định không có nghĩa là chắc đã làm.",
+      "diagram": {
+        "type": "timeline",
+        "caption": "Dự định xuất hiện trong quá khứ, trước thời điểm dự kiến gọi điện.",
+        "events": [
+          {
+            "kind": "point",
+            "from": -0.7,
+            "label": "was going to call"
+          },
+          {
+            "kind": "point",
+            "from": -0.3,
+            "label": "planned call"
+          }
+        ]
       }
     },
     {
@@ -95,7 +112,8 @@
         ],
         "answer": 0,
         "explain": "Sắp sửa ngay lúc đó → was about to."
-      }
+      },
+      "easy": "Bạn vừa cầm cặp, chuẩn bị bước ra cửa thì chuông reo. Nói *I was about to leave when the phone rang*."
     },
     {
       "part": "Would",
@@ -125,7 +143,8 @@
         ],
         "answer": 0,
         "explain": "Kể lại từ quá khứ → would."
-      }
+      },
+      "easy": "Hôm qua bạn nghĩ hôm nay bạn ấy sẽ đến: *I thought she would come*. *Would* là điều sẽ xảy ra khi nhìn từ lúc bạn nghĩ."
     }
   ],
   "mistakes": [
@@ -327,5 +346,36 @@
       ],
       "explain": "Sắp làm thì bị cắt ngang → was about to."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Was/were going to** kể dự định trong quá khứ: *I was going to call you, but I forgot*. Dự định ấy có thể đã thành hoặc chưa.",
+      "**Was/were about to** là sắp sửa làm ngay: *I was about to leave*. Trong lời kể, **would** có thể nói điều lúc ấy còn ở phía trước: *I knew she would come*."
+    ],
+    "faq": [
+      {
+        "q": "Was going to có nghĩa là việc không xảy ra không?",
+        "a": "Không hẳn. Nó chỉ kể dự định đã có lúc đó; phần sau cho biết việc có thành hay không."
+      },
+      {
+        "q": "Was about to khác was going to thế nào?",
+        "a": "*Was about to* là sắp làm ngay lúc ấy. *Was going to* chỉ dự định, có thể xa hơn."
+      },
+      {
+        "q": "Would ở đây có phải câu điều kiện không?",
+        "a": "Không. Trong *I knew she would come*, *would* là “sẽ” nhìn từ lúc tôi biết trong quá khứ."
+      },
+      {
+        "q": "I was going to call và I called khác nhau gì?",
+        "a": "Câu đầu nói tôi đã định gọi; câu sau xác nhận tôi đã gọi."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary — Future in the past",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/future-in-the-past"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
