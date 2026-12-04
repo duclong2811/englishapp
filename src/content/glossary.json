@@ -1,7 +1,7 @@
 {
   "about": "Thuật ngữ ngữ pháp giải thích cho người mới tinh. Trong nội dung, viết {{khóa}} hoặc {{khóa|chữ hiện ra}}; chạm vào sẽ hiện lời giải thích. Lời giải thích: 1–2 câu, không dùng thuật ngữ khác chưa giải thích, có ví dụ.",
   "terms": {
-    "chu-ngu": { "term": "chủ ngữ", "short": "Người hoặc vật làm việc trong câu, thường đứng đầu câu. Trong *She reads books*, chủ ngữ là *She*." },
+    "chu-ngu": { "term": "chủ ngữ", "short": "Người hoặc vật mà câu nói đến. Trong *She is happy* (Cô ấy vui), chủ ngữ là *She*." },
     "dong-tu": { "term": "động từ", "short": "Từ chỉ việc làm hoặc trạng thái: *go* (đi), *eat* (ăn), *like* (thích), *be* (là)." },
     "tan-ngu": { "term": "tân ngữ", "short": "Người hoặc vật chịu tác động của việc làm, thường đứng sau động từ. Trong *I drink water*, tân ngữ là *water*." },
     "danh-tu": { "term": "danh từ", "short": "Từ chỉ người, vật, nơi chốn, ý tưởng: *mother*, *book*, *Hanoi*, *love*." },
@@ -30,6 +30,11 @@
     "rut-gon": { "term": "dạng rút gọn", "short": "Hai từ viết gộp lại, có dấu nháy thay cho chữ bị bỏ: *I am → I'm*, *do not → don't*." },
     "ipa": { "term": "phiên âm IPA", "short": "Bộ ký hiệu ghi cách đọc, đặt giữa hai dấu gạch chéo: *cat* đọc là `/kæt/`. Từ điển nào cũng dùng." },
     "trong-am": { "term": "trọng âm", "short": "Âm tiết được đọc to và rõ hơn trong một từ. Trong phiên âm, dấu `ˈ` đứng trước âm tiết đó: *today* `/təˈdeɪ/`." },
-    "bi-dong": { "term": "câu bị động", "short": "Câu nói về người hoặc vật **chịu** việc làm, dùng *be + V3*: *The cake was eaten* (Cái bánh đã bị ăn)." }
+    "bi-dong": { "term": "câu bị động", "short": "Câu nói về người hoặc vật **chịu** việc làm, dùng *be + V3*: *The cake was eaten* (Cái bánh đã bị ăn)." },
+    "so-it": {"term":"số ít", "short":"Cách nói về một người hoặc một vật: *a pen* là một cái bút."},
+    "khong-dem-duoc": {"term":"danh từ không đếm được", "short":"Từ chỉ thứ thường đong, đo hoặc chia phần thay vì đếm từng cái. Ví dụ: *water* (nước), *two cups of water* (hai cốc nước)."},
+    "nguyen-am": {"term":"nguyên âm", "short":"Âm nghe rõ khi phát giọng mà luồng hơi không bị chặn trong miệng. Ví dụ: âm đầu của *egg* là nguyên âm."},
+    "phu-am": {"term":"phụ âm", "short":"Âm tạo ra khi môi, lưỡi hoặc răng chặn hay thu hẹp đường hơi. Ví dụ: âm đầu của *pen* là phụ âm."},
+    "so-huu": {"term":"từ chỉ sở hữu", "short":"Từ cho biết đồ vật, người hay thứ gì đó gắn với ai. Ví dụ: *my bag* là cặp của tôi, *my sister* là chị hoặc em gái tôi."}
   }
 }

@@ -1,8 +1,8 @@
 {
   "id": "articles-plurals",
   "level": "A1",
-  "title": "A, an và danh từ số nhiều",
-  "summary": "Khi nào cần a hoặc an, chọn a hay an, và cách thêm -s, -es cho danh từ số nhiều.",
+  "title": "Khi nào dùng a, an và khi nào thêm -s, -es?",
+  "summary": "Chọn a hoặc an khi nói về một thứ và đổi dạng từ khi nói về hai hay nhiều thứ.",
   "dialogue": [
     {
       "who": "A",
@@ -38,11 +38,11 @@
   "sections": [
     {
       "part": "A hay an",
-      "heading": "Danh từ số ít cần a hoặc an",
-      "rule": "Danh từ đếm được **số ít** không đứng một mình: phải có **a/an** (hoặc the, my, this…).",
+      "heading": "Một thứ: khi nào cần a hoặc an?",
+      "rule": "Dùng {{mao-tu|a hoặc an}} trước một từ chỉ một thứ đếm được ({{dem-duoc}}) khi người nghe chưa cần biết đó là cái nào cụ thể.",
       "formula": [
         {
-          "text": "[a / an] + danh từ số ít"
+          "text": "[a / an] + từ chỉ một người hoặc vật"
         }
       ],
       "check": {
@@ -55,14 +55,14 @@
         "explain": "Nghề nghiệp số ít cần a: a nurse."
       },
       "body": [
-        "Tiếng Việt nói “Tôi là giáo viên”, “Tôi có xe máy”, không cần chữ “một”. Tiếng Anh thì **danh từ đếm được số ít không đứng một mình**: phía trước phải có *a/an*, *the*, *my*, *this*… Khi nói về một thứ bất kỳ hoặc lần đầu nhắc đến, dùng **a** hoặc **an**.",
-        "Nhớ nhất là với nghề nghiệp: *I am a teacher*, *She is an engineer*."
+        "*I am a nurse* là «Tôi là y tá». Khi nói nghề theo mẫu này, tiếng Anh thường cần *a* hoặc *an* dù tiếng Việt không nói «một».",
+        "Trước một từ {{so-it}} chỉ thứ đếm được, thường cần từ như *a*, *an*, *the*, *my* hoặc *this*. Đã có *my* thì không đặt thêm *a/an*."
       ],
       "examples": [
         {
           "en": "I am [[a]] nurse.",
           "vi": "Tôi là y tá.",
-          "why": "Nghề nghiệp, số ít → cần a. Tiếng Việt không có “một” nhưng tiếng Anh bắt buộc."
+          "why": "Nghề nghiệp, số ít → cần a. Tiếng Việt không cần nói «một» trong câu này."
         },
         {
           "en": "He has [[a]] motorbike.",
@@ -72,19 +72,20 @@
         {
           "en": "It's [[an]] old house.",
           "vi": "Đó là một ngôi nhà cũ.",
-          "why": "Từ ngay sau là old, bắt đầu bằng âm nguyên âm → an (không xét house)."
+          "why": "Nghe âm đầu của old, từ đứng ngay sau chỗ điền, nên chọn an."
         },
         {
           "en": "[[My]] phone is new.",
           "vi": "Điện thoại của tôi mới.",
           "why": "Đã có my đứng trước nên không cần a nữa."
         }
-      ]
+      ],
+      "easy": "Khi bạn nhờ bạn cùng bàn cho mượn một cây bút bất kỳ, nói *a pen*. Nếu nhắc đến bút của mình, nói *my pen*."
     },
     {
       "part": "A hay an",
-      "heading": "A hay an? Nghe âm đầu, không nhìn chữ cái",
-      "rule": "Nghe **âm đầu**, không nhìn chữ cái: âm nguyên âm → **an**, âm phụ âm → **a**.",
+      "heading": "Nghe âm đầu để chọn a hay an",
+      "rule": "Dùng **an** trước âm {{nguyen-am}}, **a** trước âm {{phu-am}} của từ ngay sau đó.",
       "check": {
         "prompt": "It takes ___ hour.",
         "options": [
@@ -95,8 +96,8 @@
         "explain": "H trong hour không đọc → âm đầu là nguyên âm → an."
       },
       "body": [
-        "Dùng **an** khi từ tiếp theo **bắt đầu bằng một nguyên âm khi đọc** (thường là a, e, i, o, u). Còn lại dùng **a**.",
-        "Có vài từ cần để ý: *hour* đọc âm h câm nên là *an hour*; *university*, *uniform* đọc như “diu-” nên là *a university*."
+        "*An old bag* là «một chiếc cặp cũ». Nghe từ đứng ngay sau chỗ cần điền là *old*, nên dùng *an*.",
+        "Trong *hour*, chữ h không phát âm: *an hour*. *University* và *uniform* bắt đầu bằng âm y như đầu từ tiếng Anh *yes*: *a university*, *a uniform*."
       ],
       "table": {
         "head": [
@@ -132,14 +133,15 @@
         {
           "en": "[[a]] university",
           "vi": "một trường đại học",
-          "why": "Chữ đầu là u nhưng đọc “diu-” (âm /j/ là phụ âm) → a."
+          "why": "Chữ đầu là u nhưng âm đầu giống y trong yes, nên dùng a."
         }
-      ]
+      ],
+      "easy": "Thử đọc tên món trước khi gọi: *an egg* bắt đầu bằng âm e, còn *a banana* bắt đầu bằng âm b."
     },
     {
       "part": "Số nhiều",
-      "heading": "Số nhiều: thêm -s hoặc -es",
-      "rule": "Từ hai trở lên → **danh từ số nhiều** (+s, +es…), và **không có a/an**.",
+      "heading": "Hai thứ trở lên: đổi dạng và bỏ a/an",
+      "rule": "Khi đếm từ hai trở lên, dùng dạng {{so-nhieu}} và không dùng *a/an*.",
       "formula": [
         {
           "text": "two, three… + [danh từ số nhiều]"
@@ -156,7 +158,7 @@
         "explain": "Two → số nhiều → books, không có a."
       },
       "body": [
-        "Tiếng Việt nói “một quyển sách”, “hai quyển sách”, danh từ không đổi. Tiếng Anh thì **từ hai trở lên phải đổi sang số nhiều**, và số nhiều **không dùng a/an**."
+        "*One box* là «một cái hộp», còn *two boxes* là «hai cái hộp». Xem bảng để chọn đuôi hoặc nhận ra từ đổi hẳn."
       ],
       "table": {
         "head": [
@@ -169,8 +171,12 @@
             "book → books, car → cars"
           ],
           [
-            "Tận cùng -s, -ss, -sh, -ch, -x, -o: thêm -es",
-            "bus → buses, class → classes, dish → dishes, watch → watches, box → boxes, potato → potatoes"
+            "Thường thêm -es sau -s, -ss, -sh, -ch, -x",
+            "bus → buses, class → classes, dish → dishes, watch → watches, box → boxes"
+          ],
+          [
+            "Một số từ đuôi -o thêm -es",
+            "potato → potatoes, nhưng photo → photos"
           ],
           [
             "Phụ âm + y: đổi y thành -ies",
@@ -181,11 +187,11 @@
             "boy → boys, day → days"
           ],
           [
-            "Tận cùng -f, -fe: đổi thành -ves",
+            "Một số từ đuôi -f, -fe đổi thành -ves",
             "knife → knives, leaf → leaves"
           ],
           [
-            "Bất quy tắc: phải học thuộc",
+            "Một số từ đổi theo cách riêng",
             "man → men, woman → women, child → children, person → people, foot → feet, tooth → teeth, mouse → mice"
           ]
         ]
@@ -194,7 +200,7 @@
         {
           "en": "two [[books]]",
           "vi": "hai quyển sách",
-          "why": "Từ hai trở lên → thêm -s. Không có a."
+          "why": "Hai trở lên → thêm -s. Không có a."
         },
         {
           "en": "three [[buses]]",
@@ -211,12 +217,13 @@
           "vi": "hai đứa trẻ",
           "why": "Child là bất quy tắc: không thêm -s mà đổi thành children."
         }
-      ]
+      ],
+      "easy": "Đếm bút trong hộp: một cây là *one pen*, hai cây thì thêm tiếng cuối thành *two pens*."
     },
     {
       "part": "Không đếm được",
-      "heading": "Một số danh từ không đếm được",
-      "rule": "Danh từ **không đếm được** (water, rice, money…): **không a/an, không -s**. Dùng *some*.",
+      "heading": "Nước, gạo và những thứ thường đong đo",
+      "rule": "Với {{khong-dem-duoc}} như *water* hay *rice*, có thể dùng *some* hoặc đếm theo cốc, chai, bát.",
       "check": {
         "prompt": "Can I have ___ water?",
         "options": [
@@ -227,18 +234,21 @@
         "explain": "Water không đếm được → some water."
       },
       "body": [
-        "Những thứ như *water*, *rice*, *milk*, *bread*, *money*, *information* không đếm từng cái được. Chúng **không dùng a/an và không thêm -s**. Dùng *some* hoặc một đơn vị: *some water*, *a bottle of water*. Bài “some, any” sẽ học kỹ hơn."
+        "*Some rice* nghĩa là «một ít cơm» trong bữa ăn. Với nghĩa này, *rice* không đi trực tiếp sau *a/an* và không thêm *-s*."
       ],
       "examples": [
         {
           "en": "Can I have [[some]] water?",
-          "vi": "Cho tôi xin ít nước."
+          "vi": "Cho mình xin ít nước được không?",
+          "why": "Some chỉ một lượng nước, không cần nói bao nhiêu."
         },
         {
           "en": "I need [[a bottle of]] milk.",
-          "vi": "Tôi cần một chai sữa."
+          "vi": "Mình cần một chai sữa.",
+          "why": "A đi với bottle vì ta đếm một chai."
         }
-      ]
+      ],
+      "easy": "Bạn rót nước vào chai: đếm được chai chứ không đếm «một nước, hai nước». Một chai nước là *a bottle of water*."
     }
   ],
   "mistakes": [
@@ -250,7 +260,7 @@
     {
       "wrong": "I have two book.",
       "right": "I have two books.",
-      "why": "Từ hai trở lên phải thêm -s."
+      "why": "Two chỉ hai quyển, nên book đổi thành books."
     },
     {
       "wrong": "a apple",
@@ -260,12 +270,12 @@
     {
       "wrong": "an university",
       "right": "a university",
-      "why": "University đọc “diu-ni-…”, bắt đầu bằng âm phụ âm, nên dùng a."
+      "why": "Âm đầu giống y trong yes, nên dùng a."
     },
     {
       "wrong": "three childs",
       "right": "three children",
-      "why": "Child là danh từ bất quy tắc: số nhiều là children."
+      "why": "Dạng chỉ nhiều của child là children, không thêm -s."
     },
     {
       "wrong": "I want a water.",
@@ -282,7 +292,7 @@
         "an"
       ],
       "answer": 1,
-      "explain": "Orange đọc bắt đầu bằng âm nguyên âm /ɒ/ → dùng an."
+      "explain": "Âm đầu của orange là nguyên âm, nên dùng an."
     },
     {
       "type": "choice",
@@ -302,7 +312,7 @@
         "an"
       ],
       "answer": 1,
-      "explain": "Hour đọc là /aʊə/, chữ h câm → bắt đầu bằng âm nguyên âm → an, dù chữ cái đầu là h."
+      "explain": "Chữ h trong hour không đọc. Từ mở đầu bằng một nguyên âm, nên dùng an."
     },
     {
       "type": "choice",
@@ -328,7 +338,7 @@
     },
     {
       "type": "choice",
-      "prompt": "Câu nào đúng?",
+      "prompt": "Ở nhà, bạn muốn xin ít nước. Chọn câu phù hợp với nghĩa này.",
       "options": [
         "I need a water.",
         "I need some water.",
@@ -397,7 +407,7 @@
       "answers": [
         "My brother is an engineer."
       ],
-      "explain": "Nghề nghiệp số ít cần a/an. Engineer bắt đầu bằng âm nguyên âm /e/ → an engineer."
+      "explain": "Nghề nghiệp số ít cần a/an. Âm đầu của engineer là nguyên âm, nên dùng an engineer."
     },
     {
       "type": "fix",
@@ -405,7 +415,7 @@
       "answers": [
         "I have three books and an umbrella."
       ],
-      "explain": "Three → số nhiều → books. Umbrella bắt đầu bằng âm nguyên âm /ʌ/ → an umbrella."
+      "explain": "Three → số nhiều → books. Umbrella mở đầu bằng một nguyên âm, nên dùng an umbrella."
     },
     {
       "type": "translate",
@@ -435,5 +445,45 @@
       ],
       "explain": "Một quả táo → số ít → cần a/an. Apple bắt đầu bằng âm nguyên âm → an apple."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Với một thứ đếm được, nghe âm ngay sau chỗ cần điền: **a** trong *a pen*, **an** trong *an orange*.",
+      "Với từ hai thứ trở lên, thường thêm **-s** hoặc **-es** và bỏ **a/an**: *two pens*, *three boxes*. Có từ đổi riêng: *one child → two children*.",
+      "Với thứ như nước hay gạo, có thể nói *some water* hoặc đếm theo vật đựng: *two cups of water*."
+    ],
+    "faq": [
+      {
+        "q": "Viết a red apple hay an red apple?",
+        "a": "Viết *a red apple*. Từ ngay sau *a* là *red*, bắt đầu bằng âm r."
+      },
+      {
+        "q": "Có dùng a và my cùng lúc không?",
+        "a": "Không đặt cả hai trước cùng một từ chỉ đồ vật. Nói *my bike* (xe đạp của mình) hoặc *a bike* (một chiếc xe đạp)."
+      },
+      {
+        "q": "Có phải từ nào kết thúc bằng o cũng thêm -es không?",
+        "a": "Không. *Potato* thành *potatoes*, nhưng *photo* thành *photos*."
+      },
+      {
+        "q": "Muốn đếm bánh mì thì nói thế nào?",
+        "a": "Bạn có thể đếm theo lát hoặc ổ. *Two slices of bread* là hai lát bánh mì."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Articles: a, an, the",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the"
+      },
+      {
+        "title": "Cambridge Dictionary – Nouns: form",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/nouns-form"
+      },
+      {
+        "title": "Cambridge Dictionary – Nouns: countable and uncountable",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/nouns-uncountable-and-countable"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

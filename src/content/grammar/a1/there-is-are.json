@@ -1,12 +1,12 @@
 {
   "id": "there-is-are",
   "level": "A1",
-  "title": "There is, there are",
-  "summary": "Nói ở đâu đó “có” cái gì: there is, there are, phủ định và câu hỏi. Phân biệt với have.",
+  "title": "Khi nào dùng there is và there are?",
+  "summary": "Nói hoặc hỏi ở đâu có gì bằng there is và there are, rồi phân biệt với have hoặc has.",
   "dialogue": [
     {
       "who": "A",
-      "en": "Is [[there]] a kitchen in the flat?",
+      "en": "Is [[there]] a kitchen in the apartment?",
       "vi": "Căn hộ có bếp không?"
     },
     {
@@ -38,19 +38,19 @@
   "sections": [
     {
       "part": "There is, are",
-      "heading": "There is, there are: ở đâu đó “có” cái gì",
-      "rule": "Nói **có cái gì ở đâu**: *There is* + số ít, *There are* + số nhiều.",
+      "heading": "Nói ở đâu có gì bằng there is hoặc there are",
+      "rule": "Dùng **there is** với một người, một vật hoặc {{khong-dem-duoc}} như *milk*, và **there are** với {{so-nhieu}}.",
       "formula": [
         {
-          "text": "There is + [a/an + danh từ số ít] + nơi chốn"
+          "text": "There is + [một thứ / thứ như sữa] (+ nơi chốn)"
         },
         {
-          "text": "There are + [danh từ số nhiều] + nơi chốn"
+          "text": "There are + [nhiều thứ] (+ nơi chốn)"
         }
       ],
       "body": [
-        "Tiếng Việt nói “Trên bàn **có** một quyển sách”. Người Việt hay dịch thẳng thành “On the table has a book”, nhưng câu này **sai**. Tiếng Anh nói *There is a book on the table*.",
-        "Viết tắt: *there's* = there is. *There are* thường không viết tắt."
+        "*There is a book on the table* nghĩa là «Trên bàn có một quyển sách». Tiếng Anh có thể mở đầu bằng *there is* rồi mới nói vật nằm ở đâu.",
+        "Bạn có thể viết gọn *there is* thành *there’s*. Khi viết về nhiều vật, dùng *there are*."
       ],
       "examples": [
         {
@@ -59,7 +59,7 @@
           "why": "Một ngân hàng (số ít) → there is."
         },
         {
-          "en": "[[There are]] three bedrooms in the flat.",
+          "en": "[[There are]] three bedrooms in the apartment.",
           "vi": "Căn hộ có ba phòng ngủ.",
           "why": "Ba phòng (số nhiều) → there are."
         },
@@ -77,19 +77,20 @@
         ],
         "answer": 1,
         "explain": "Two cats là số nhiều → there are."
-      }
+      },
+      "easy": "Mở hộp bút: thấy một bút thì nói *There is a pen*. Thấy hai bút thì nói *There are two pens*."
     },
     {
       "part": "Have hay there is",
-      "heading": "Have hay there is?",
-      "rule": "**Have** = ai đó **có, sở hữu**. **There is, there are** = cái gì đó **có mặt ở một nơi**.",
+      "heading": "Khi nào dùng have hoặc has?",
+      "rule": "Để nói **ai hoặc thứ gì có gì**, dùng *have/has*. Để báo **có gì ở đó**, dùng *there is/are*.",
       "body": [
-        "Tiếng Việt dùng chữ “có” cho cả hai nghĩa. Hãy hỏi: có **người làm chủ** không? Có thì dùng *have*: *I have a car*. Chỉ nói vật nằm ở đâu thì dùng *there is*: *There is a car in front of my house*."
+        "*I have two brothers* là «Tôi có hai anh em trai». *There are two boys in the yard* là «Trong sân có hai bạn trai»."
       ],
       "examples": [
         {
           "en": "I [[have]] two brothers.",
-          "vi": "Tôi có hai anh trai.",
+          "vi": "Tôi có hai anh em trai.",
           "why": "Nói về điều tôi có → have."
         },
         {
@@ -105,16 +106,17 @@
           "There is a table in the room."
         ],
         "answer": 1,
-        "explain": "Nói vật ở đâu → there is. Không dùng has khi không có người làm chủ."
-      }
+        "explain": "Dùng there is để báo có một cái bàn trong phòng."
+      },
+      "easy": "Khoe cặp mới: *I have a bag* là «Mình có một chiếc cặp». Chỉ vào chỗ trên ghế: *There is a bag on the chair* là «Trên ghế có một chiếc cặp»."
     },
     {
       "part": "Phủ định, câu hỏi",
-      "heading": "Phủ định và câu hỏi",
-      "rule": "Phủ định: *There isn't…*, *There aren't any…*. Câu hỏi: **Is there…? / Are there any…?**",
+      "heading": "Nói «không có» và hỏi «có không?»",
+      "rule": "Thêm **not** sau *is/are* để nói «không có», hoặc đưa **is/are** lên trước *there* để hỏi.",
       "formula": [
         {
-          "label": "Phủ định",
+          "label": "Nói «không có»",
           "text": "There + [isn't / aren't] + …"
         },
         {
@@ -123,12 +125,12 @@
         }
       ],
       "body": [
-        "Với số nhiều, câu phủ định và câu hỏi thường có **any**: *There aren't any shops. Are there any shops?*",
-        "Trả lời ngắn: *Yes, there is.* / *No, there aren't.*"
+        "Khi hỏi hoặc nói không có, thường dùng *any* với từ chỉ nhiều vật hoặc thứ như sữa: *Are there any eggs?*, *There isn’t any milk*.",
+        "Khi đáp có, nói đủ *Yes, there is* hoặc *Yes, there are*. Khi đáp không, có thể nói *No, there isn’t* hoặc *No, there aren’t*."
       ],
       "examples": [
         {
-          "en": "[[There isn't]] a lift in this building.",
+          "en": "[[There isn't]] a elevator in this building.",
           "vi": "Tòa nhà này không có thang máy.",
           "why": "Phủ định, số ít → there isn't a…"
         },
@@ -138,9 +140,9 @@
           "why": "Hỏi số nhiều → Are there any…?"
         },
         {
-          "en": "[[Is there]] a toilet near here? Yes, [[there is]].",
+          "en": "[[Is there]] a restroom near here? Yes, [[there is]].",
           "vi": "Gần đây có nhà vệ sinh không? Có.",
-          "why": "Trả lời ngắn khẳng định không viết tắt."
+          "why": "Câu đáp có kết thúc bằng there is, viết đủ cả hai từ."
         }
       ],
       "check": {
@@ -151,7 +153,8 @@
         ],
         "answer": 1,
         "explain": "Eggs là số nhiều → Are there any…?"
-      }
+      },
+      "easy": "Bạn tìm bút trong cặp. Hỏi *Is there a pen?*, rồi nói *No, there isn’t* nếu trong cặp không có."
     }
   ],
   "mistakes": [
@@ -168,7 +171,7 @@
     {
       "wrong": "Have a cafe near my house.",
       "right": "There is a cafe near my house.",
-      "why": "Không có người làm chủ → there is."
+      "why": "Câu này chỉ báo có quán gần nhà, nên dùng there is."
     },
     {
       "wrong": "Is there any shops?",
@@ -338,5 +341,37 @@
       ],
       "explain": "Hai mươi học sinh → số nhiều → there are."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Dùng **there is** trước một người, một vật hoặc thứ như nước: *There is a kite in the yard* (Trong sân có một chiếc diều).",
+      "Dùng **there are** trước nhiều người hay vật: *There are two bikes outside* (Bên ngoài có hai chiếc xe đạp).",
+      "Muốn hỏi có hay không, đổi chỗ: *Is there a park here?* (Ở đây có công viên không?)."
+    ],
+    "faq": [
+      {
+        "q": "Trong tủ có sữa thì dùng is hay are?",
+        "a": "Dùng *is*: *There is milk in the fridge*. Nếu đếm hai chai thì dùng *There are two bottles of milk in the fridge*."
+      },
+      {
+        "q": "There trong There is có nghĩa là «ở kia» không?",
+        "a": "Trong mẫu này, *there is* mở đầu câu để báo «có». Trong *There is a pen here*, chính *here* cho biết cây bút ở ngay đây."
+      },
+      {
+        "q": "Nghe người ta nói There’s two chairs, viết thế có được không?",
+        "a": "Bạn có thể nghe cách đó trong lúc trò chuyện. Khi viết bài, dùng *There are two chairs* cho hai chiếc ghế."
+      },
+      {
+        "q": "Nói «Nhà mình có hai cửa sổ» bằng has được không?",
+        "a": "Được: *My house has two windows*. Nếu mở đầu bằng *there are*, nói *There are two windows in my house*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Using ‘there is’ and ‘there are’",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/using-there-there-are"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
