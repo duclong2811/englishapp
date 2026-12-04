@@ -1,7 +1,7 @@
 {
   "id": "linking-cause",
   "level": "B2",
-  "title": "Due to, owing to, consequently",
+  "title": "Due to, because, consequently: nối nguyên nhân và kết quả",
   "summary": "Nói nguyên nhân và kết quả: due to/owing to/because of + danh từ, since/as + mệnh đề, therefore/consequently/as a result.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "+ danh từ",
       "heading": "Due to, owing to, because of + danh từ",
-      "rule": "**due to / owing to / because of + danh từ (hoặc V-ing)** = do, vì. **Due to** hay đứng sau **be**: *The delay was due to…*",
+      "rule": "**due to / owing to / because of + {{danh-tu}} (hoặc V-ing)** = do, vì. **Due to** hay đứng sau **be**: *The delay was due to…*",
       "body": [],
       "examples": [
         {
@@ -67,7 +67,8 @@
         ],
         "answer": 0,
         "explain": "+ danh từ → due to."
-      }
+      },
+      "easy": "Nếu sau chữ “vì” là *the rain* (cơn mưa), nói *because of the rain*. Nếu sau đó là *it rained* (trời mưa), nói *because it rained*."
     },
     {
       "part": "+ mệnh đề",
@@ -95,7 +96,8 @@
         ],
         "answer": 0,
         "explain": "+ mệnh đề → since."
-      }
+      },
+      "easy": "*Since it was late, we went home* kể lý do là đã muộn. *Because* là cách nói rõ lý do và dùng được rộng rãi hơn."
     },
     {
       "part": "Kết quả",
@@ -128,7 +130,8 @@
         ],
         "answer": 0,
         "explain": "Kết quả, câu mới → As a result."
-      }
+      },
+      "easy": "Trời mưa nên buổi chơi dừng: *It rained. As a result, the game stopped.* Khi nói với bạn bè, có thể nói ngắn: *It rained, so we stopped.*"
     }
   ],
   "mistakes": [
@@ -333,5 +336,36 @@
       ],
       "explain": "As a result / consequently."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "*The game stopped because of the rain* = trận đấu dừng vì mưa; *because it rained* = vì trời mưa.",
+      "*It rained. Consequently, the game stopped* nối một câu kết quả mới; trong nói thường ngày, *so* tự nhiên hơn."
+    ],
+    "faq": [
+      {
+        "q": "*Due to* và *because* theo sau bởi gì?",
+        "a": "*Due to* thường theo sau bởi một cụm như *the rain*; *because* theo sau bởi một câu như *it rained*."
+      },
+      {
+        "q": "*Since* ở đây có nghĩa “từ khi” không?",
+        "a": "Không. *Since it was late, we left* nghĩa là “vì đã muộn”. Ngữ cảnh giúp phân biệt với nghĩa “từ khi”."
+      },
+      {
+        "q": "*Consequently* có hợp văn nói thân mật không?",
+        "a": "Ít dùng hơn *so*. Khi nói, *It rained, so we stayed home* tự nhiên hơn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Because, because of",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/because-because-of"
+      },
+      {
+        "title": "Cambridge Grammar – As, because or since",
+        "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/because"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

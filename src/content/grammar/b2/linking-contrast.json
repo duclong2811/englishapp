@@ -1,7 +1,7 @@
 {
   "id": "linking-contrast",
   "level": "B2",
-  "title": "Whereas, even though, nevertheless",
+  "title": "Whereas, even though, nevertheless: nối hai ý trái nhau",
   "summary": "Nối ý tương phản: whereas/while (so sánh hai bên), even though (dù), nevertheless/nonetheless (tuy vậy), in spite of the fact that.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "So sánh hai bên",
       "heading": "Whereas, while",
-      "rule": "**whereas / while** nối hai mệnh đề **trái ngược nhau** khi so sánh hai người, hai vật. Thường có dấu phẩy.",
+      "rule": "**whereas / while** nối hai {{menh-de}} **trái ngược nhau** khi so sánh hai người, hai vật. Thường có dấu phẩy.",
       "body": [],
       "examples": [
         {
@@ -62,7 +62,8 @@
         ],
         "answer": 0,
         "explain": "So sánh hai nơi → whereas."
-      }
+      },
+      "easy": "Lan thích trà, Minh thích cà phê: *Lan likes tea, whereas Minh likes coffee*. Hai người khác nhau ở thứ họ thích."
     },
     {
       "part": "Dù",
@@ -90,7 +91,8 @@
         ],
         "answer": 0,
         "explain": "In spite of the fact that + mệnh đề."
-      }
+      },
+      "easy": "*Even though it rained, we played* nghĩa là trời mưa nhưng chúng tôi vẫn chơi. Sau *even though* phải có một câu nhỏ đầy đủ."
     },
     {
       "part": "Tuy vậy",
@@ -118,7 +120,8 @@
         ],
         "answer": 0,
         "explain": "Câu mới, ý trái ngược → Nevertheless."
-      }
+      },
+      "easy": "Bạn có thể chấm hết câu rồi nói tiếp: *It rained. Nevertheless, we played.* Nghĩa là “Tuy vậy, chúng tôi vẫn chơi”."
     }
   ],
   "mistakes": [
@@ -321,5 +324,40 @@
       ],
       "explain": "Whereas / while."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "*Lan likes tea, whereas Minh likes coffee* so sánh hai ý đối lập trong cùng câu.",
+      "*Even though it rained, we played* = dù trời mưa; *It rained. Nevertheless, we played* nối sang câu mới: tuy vậy."
+    ],
+    "faq": [
+      {
+        "q": "*While* có luôn nghĩa trái ngược không?",
+        "a": "Không. *While I cooked, Lan read* nói hai việc cùng lúc. *Lan likes tea, while Minh likes coffee* mới là so sánh trái ngược."
+      },
+      {
+        "q": "Sau *despite* có thể viết ngay một câu đủ chủ ngữ và động từ không?",
+        "a": "Không. Dùng *despite the rain* hoặc *despite the fact that it rained*."
+      },
+      {
+        "q": "Có thể dùng *nevertheless* sau dấu chấm không?",
+        "a": "Có. *It rained. Nevertheless, we went out.* Sau *nevertheless* đầu câu thường có dấu phẩy."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Whereas",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/whereas"
+      },
+      {
+        "title": "Cambridge Grammar – Despite and in spite of",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/despite"
+      },
+      {
+        "title": "Cambridge Dictionary – Nevertheless",
+        "url": "https://dictionary.cambridge.org/dictionary/english/nevertheless"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

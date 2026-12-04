@@ -1,7 +1,7 @@
 {
   "id": "quantifiers-advanced",
   "level": "B2",
-  "title": "Few, a few, hardly any, neither of",
+  "title": "Few, a few, hardly any, neither of: nói “ít” và “không ai”",
   "summary": "Lượng từ dễ nhầm: few/little (ít, gần như không) và a few/a little (một ít); hardly any; each/every; neither/either/none of.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Few, a few",
       "heading": "Few / little và a few / a little",
-      "rule": "**a few** (đếm được) / **a little** (không đếm được) = **một ít, đủ dùng** (tích cực). **few / little** = **rất ít, gần như không** (tiêu cực).",
+      "rule": "**a few** (đếm được) / **a little** (không đếm được) = có một ít; **few / little** = ít hơn mong đợi. Có đủ dùng hay không còn tùy ngữ cảnh.",
       "body": [],
       "table": {
         "head": [
@@ -83,7 +83,8 @@
         ],
         "answer": 0,
         "explain": "Còn một ít (tích cực), không đếm được → a little."
-      }
+      },
+      "easy": "Có ba cái bánh, bạn nói *a few cakes* (vài cái). Nếu bạn cần nhiều hơn mà chỉ có ba, *few cakes* nhấn là quá ít."
     },
     {
       "part": "Hardly any",
@@ -116,12 +117,13 @@
         ],
         "answer": 0,
         "explain": "Hardly ever, không thêm not."
-      }
+      },
+      "easy": "*Hardly any water is left* nghĩa là gần hết nước rồi. *Hardly* đã gần nghĩa “không”, nên không thêm *not*."
     },
     {
       "part": "Neither, either, each",
       "heading": "Neither of, either of, none of, each",
-      "rule": "**either of** = một trong hai; **neither of** = không ai trong hai; **none of** = không ai (ba trở lên). **each** = từng cái (riêng lẻ), **every** = mọi (cả nhóm).",
+      "rule": "**either of** = một trong hai; **neither of** = cả hai đều không; **none of** = không ai hoặc không cái nào trong nhóm (thường từ ba trở lên). **each** nhấn từng cái; **every** nói mọi cái trong nhóm.",
       "body": [],
       "examples": [
         {
@@ -154,7 +156,8 @@
         ],
         "answer": 0,
         "explain": "Hai người, phủ định → Neither."
-      }
+      },
+      "easy": "Có hai bạn đều không đến: *Neither of them came*. Nếu một trong hai bạn đến, nói *Either of them can come*."
     }
   ],
   "mistakes": [
@@ -349,5 +352,36 @@
       ],
       "explain": "Neither of."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "*A few friends came* = có vài người bạn đến; *few friends came* = ít bạn đến hơn mong đợi.",
+      "*Hardly any* = hầu như không có; *neither of the two* = cả hai đều không, còn *either of the two* = một trong hai."
+    ],
+    "faq": [
+      {
+        "q": "*A little* luôn có nghĩa “đủ dùng” không?",
+        "a": "Không. Nó chỉ nói có một ít: *I have a little time*. Đủ hay không còn tùy việc bạn định làm."
+      },
+      {
+        "q": "*Few* và *little* khác gì?",
+        "a": "*Few* đi với thứ đếm từng cái, như *few books*; *little* đi với thứ đong hoặc đo, như *little water*."
+      },
+      {
+        "q": "*Neither of* và *none of* khác gì?",
+        "a": "*Neither of* thường dùng khi có hai; *none of* nói không ai hoặc không cái nào trong một nhóm, nhất là nhóm từ ba trở lên."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Little, a little, few, a few",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/little-a-little"
+      },
+      {
+        "title": "Cambridge Grammar – Either, neither, both",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/either-neither-both"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }
