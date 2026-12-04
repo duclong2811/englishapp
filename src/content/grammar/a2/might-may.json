@@ -39,7 +39,7 @@
     {
       "part": "Cấu tạo",
       "heading": "Might, may + động từ nguyên mẫu",
-      "rule": "**might / may + V** = **có lẽ, có thể** (khoảng 50%, chưa chắc). Giống nhau cho mọi chủ ngữ.",
+      "rule": "**Might / may** + {{v1}} nói điều **có thể** đúng hoặc xảy ra, nhưng người nói chưa chắc: *It might rain*.",
       "formula": [
         {
           "text": "S + [might / may] + V"
@@ -49,8 +49,7 @@
         }
       ],
       "body": [
-        "Might và may gần như cùng nghĩa khi đoán tương lai. May hơi trang trọng hơn một chút.",
-        "Phủ định thường dùng dạng đầy đủ: *might not, may not*. Không rút gọn *mayn't*."
+        "*I might go to Da Lat next month* chưa phải kế hoạch chắc chắn. *It may be cold tonight* cũng nói khả năng; không có tỷ lệ phần trăm cố định cho hai từ."
       ],
       "examples": [
         {
@@ -78,37 +77,40 @@
         ],
         "answer": 0,
         "explain": "Might + V, không đổi."
-      }
+      },
+      "easy": "Bạn chưa biết mai có mưa không: *It might rain*. Chữ *might* báo đây chỉ là khả năng."
     },
     {
       "part": "Mức chắc chắn",
-      "heading": "Will, might, won't: chắc chắn đến đâu?",
-      "rule": "**will** (chắc chắn) → **probably will** → **might / may** (50%) → **probably won't** → **won't** (chắc chắn không).",
-      "body": [],
+      "heading": "Will, might, won't: người nói tin đến đâu?",
+      "rule": "**Will** cho thấy người nói dự đoán hoặc quyết định; **might/may** nêu khả năng chưa chắc. Không thể gán một tỷ lệ chắc chắn cố định cho từng từ.",
+      "body": [
+        "*I will be there at 8* có thể là lời hứa hoặc dự tính rõ ràng. *I might be a bit late* là khả năng đến muộn. *Will* không tự nó bảo đảm sự việc chắc chắn xảy ra."
+      ],
       "table": {
         "head": [
-          "Mức",
+          "Cách người nói thể hiện",
           "Ví dụ"
         ],
         "rows": [
           [
-            "100%",
+            "Dự đoán sẽ mưa",
             "It will rain."
           ],
           [
-            "khoảng 70%",
+            "Nghĩ có lẽ sẽ mưa",
             "It will probably rain."
           ],
           [
-            "khoảng 50%",
+            "Có thể mưa, chưa chắc",
             "It might rain."
           ],
           [
-            "khoảng 30%",
+            "Nghĩ có lẽ sẽ không mưa",
             "It probably won't rain."
           ],
           [
-            "0%",
+            "Dự đoán sẽ không mưa",
             "It won't rain."
           ]
         ]
@@ -117,7 +119,7 @@
         {
           "en": "I [[will]] be there at 8.",
           "vi": "Tôi sẽ có mặt lúc 8 giờ.",
-          "why": "Chắc chắn → will."
+          "why": "Người nói hứa sẽ có mặt lúc 8 giờ → will."
         },
         {
           "en": "I [[might]] be a bit late.",
@@ -133,14 +135,15 @@
         ],
         "answer": 0,
         "explain": "Not sure → might."
-      }
+      },
+      "easy": "Bạn đã hẹn và nói *I’ll be there at eight*. Nếu chưa biết có đến kịp không, nói *I might be late*."
     },
     {
       "part": "Maybe",
       "heading": "Might hay maybe?",
-      "rule": "**might** là động từ, đứng **sau chủ ngữ**. **maybe** là trạng từ, thường đứng **đầu câu**: *Maybe I'll go.*",
+      "rule": "**Might** đứng sau {{chu-ngu|người hoặc vật được nói đến}} (*She might be home*); **maybe** thường đứng đầu câu (*Maybe she is home*).",
       "body": [
-        "*I might go* = *Maybe I'll go*. Không nói *I maybe go*."
+        "*Maybe she’s at home* mở đầu bằng từ “có lẽ”. *She might be at home* đặt *might* sau *she*. Cả hai đều không khẳng định chắc."
       ],
       "examples": [
         {
@@ -162,7 +165,8 @@
         ],
         "answer": 0,
         "explain": "Đầu câu, trước we'll → Maybe."
-      }
+      },
+      "easy": "Bạn đoán bạn ấy ở nhà: *Maybe she is home*. Đổi cách nói: *She might be home*."
     }
   ],
   "mistakes": [
@@ -228,14 +232,14 @@
     },
     {
       "type": "choice",
-      "prompt": "Câu nào chắc chắn nhất?",
+      "prompt": "Câu nào thể hiện người nói tin rằng trời sẽ mưa hơn?",
       "options": [
         "It will rain.",
         "It might rain.",
         "It may rain."
       ],
       "answer": 0,
-      "explain": "Will = chắc chắn."
+      "explain": "Will nêu dự đoán người nói tin hơn; might/may chỉ khả năng chưa chắc. Không có tỷ lệ cố định."
     },
     {
       "type": "fill",
@@ -363,5 +367,36 @@
       ],
       "explain": "Might be hoặc Maybe + câu."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Might / may + động từ gốc** = có lẽ, có thể: *It might rain*. Người nói chưa chắc, không có mức phần trăm cố định.",
+      "**Maybe** thường ở đầu câu: *Maybe she is home*. **Might** đứng sau người/vật được nói đến: *She might be home*."
+    ],
+    "faq": [
+      {
+        "q": "Might có nghĩa chính xác 50% không?",
+        "a": "Không. Nó chỉ báo khả năng chưa chắc; ngữ cảnh quyết định người nói tin điều ấy đến mức nào."
+      },
+      {
+        "q": "May và might khác nhau nhiều không?",
+        "a": "Khi nói điều có thể xảy ra, chúng thường gần nghĩa: *It may rain* và *It might rain*. Không cần gán tỷ lệ riêng."
+      },
+      {
+        "q": "Nói She maybe at home có đúng không?",
+        "a": "Để nói “Có lẽ cô ấy ở nhà”, dùng *Maybe she is at home* hoặc *She might be at home*."
+      },
+      {
+        "q": "Might not có phải cấm không?",
+        "a": "Không. *He might not come* nghĩa là có thể anh ấy sẽ không đến, không phải anh ấy bị cấm đến."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – May and might",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/may-might"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

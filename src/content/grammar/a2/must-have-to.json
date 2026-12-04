@@ -39,7 +39,7 @@
     {
       "part": "Bắt buộc",
       "heading": "Must và have to: phải",
-      "rule": "**must + V** và **have to + V** đều là **phải**. He, she, it → **has to**; must thì không đổi.",
+      "rule": "**Must** + {{v1}} và **have to + động từ gốc** đều có nghĩa “phải”; với *he/she/it* dùng **has to**, ở quá khứ dùng **had to**.",
       "formula": [
         {
           "text": "S + [must] + V"
@@ -49,8 +49,7 @@
         }
       ],
       "body": [
-        "Hai từ gần nghĩa. Khác nhau nhỏ: **must** thường là ý của **người nói** (tôi thấy cần), **have to** thường là **quy định, hoàn cảnh** bên ngoài bắt buộc.",
-        "Must chỉ dùng cho hiện tại và tương lai. Quá khứ dùng **had to**: *I had to work late yesterday.*"
+        "*I must call my mum tonight* có thể là điều người nói tự thấy cần làm. *She has to wear glasses for driving* nêu điều cô ấy cần làm; *had to* nói chuyện đã qua."
       ],
       "examples": [
         {
@@ -78,14 +77,15 @@
         ],
         "answer": 0,
         "explain": "My brother = he → has to."
-      }
+      },
+      "easy": "Bạn tự nhắc mình gọi mẹ: *I must call Mum*. Nội quy bắt đeo thẻ: *I have to wear a badge*. Cả hai đều nói việc cần làm."
     },
     {
       "part": "Không cần",
       "heading": "Don't have to: không cần, không bắt buộc",
-      "rule": "**don't / doesn't have to + V** = **không cần** làm (làm cũng được, không làm cũng được).",
+      "rule": "**Don’t / doesn’t have to + động từ gốc** nghĩa là **không cần** làm, nhưng nếu muốn vẫn có thể làm.",
       "body": [
-        "Đây không phải là cấm. *You don't have to come* = bạn không cần đến (tùy bạn)."
+        "*You don’t have to bring anything* bỏ yêu cầu mang đồ. *Do I have to pay now?* hỏi có bắt buộc trả ngay không."
       ],
       "examples": [
         {
@@ -112,14 +112,15 @@
         ],
         "answer": 0,
         "explain": "Không cần dậy sớm (không cấm) → don't have to."
-      }
+      },
+      "easy": "Bạn đến nhà bạn chơi và được bảo *You don’t have to bring anything*. Không mang gì cũng được; mang quà vẫn không bị cấm."
     },
     {
       "part": "Cấm",
       "heading": "Mustn't: không được (cấm)",
-      "rule": "**mustn't + V** = **không được** làm (bị cấm, rất quan trọng không làm).",
+      "rule": "**Mustn’t + động từ gốc** nghĩa là **không được** làm theo lời cấm hoặc lời dặn mạnh; khác hẳn **don’t have to**.",
       "body": [
-        "Người Việt hay nhầm *mustn't* với *don't have to* vì tiếng Việt đều có chữ *không*. Hãy nhớ: mustn't = **cấm**; don't have to = **không cần**."
+        "*You mustn’t smoke in the hospital* nêu điều bị cấm. *We mustn’t be late for the exam* là lời tự nhắc rất mạnh rằng không được đến muộn."
       ],
       "table": {
         "head": [
@@ -165,7 +166,8 @@
         ],
         "answer": 0,
         "explain": "Lối thoát hiểm → cấm đỗ xe → mustn't."
-      }
+      },
+      "easy": "Biển báo cấm hút thuốc: *You mustn’t smoke here*. Bạn không có quyền làm việc đó, khác với “không cần làm”."
     }
   ],
   "mistakes": [
@@ -354,5 +356,40 @@
       ],
       "explain": "Quá khứ → had to."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "**Must / have to** = phải làm: *I must leave now. I have to work tomorrow*. **Don’t have to** = không cần; **mustn’t** = không được.",
+      "Sau *must* dùng động từ gốc (*must go*); với *she* dùng *has to*; kể việc đã phải làm dùng *had to*."
+    ],
+    "faq": [
+      {
+        "q": "Don’t have to và mustn’t có giống nhau không?",
+        "a": "Không. *You don’t have to come* là không cần đến, nhưng đến vẫn được. *You mustn’t come* là không được đến."
+      },
+      {
+        "q": "He musts go có đúng không?",
+        "a": "Không. *Must* không đổi theo người nói: *He must go*. Với *have to* thì nói *He has to go*."
+      },
+      {
+        "q": "Quá khứ của must khi nói “đã phải” là gì?",
+        "a": "Thường dùng *had to*: *We had to wait*. Không nói *musted*."
+      },
+      {
+        "q": "Must và have to khác nhau thế nào?",
+        "a": "Cả hai nói điều cần làm. *Have to* thường nêu yêu cầu bên ngoài như nội quy; *must* cũng có thể là điều người nói tự thấy rất cần."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "British Council LearnEnglish – Suggestions and obligations",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }

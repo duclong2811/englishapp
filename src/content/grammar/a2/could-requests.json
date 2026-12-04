@@ -39,7 +39,7 @@
     {
       "part": "Nhờ",
       "heading": "Can you…? Could you…?: nhờ ai làm gì",
-      "rule": "Nhờ ai làm gì: **Can you + V?** (thân mật) → **Could you + V?** (lịch sự hơn).",
+      "rule": "Nhờ người khác làm việc gì, dùng **Can you** + {{v1}} hoặc lịch sự hơn **Could you + động từ gốc?**",
       "formula": [
         {
           "text": "[Can / Could] + you + V…?"
@@ -49,8 +49,7 @@
         }
       ],
       "body": [
-        "Could ở đây **không** mang nghĩa quá khứ, chỉ là lịch sự hơn. Với người lạ, sếp, khách hàng nên dùng could.",
-        "Thêm **please** cuối câu hoặc sau you cho lịch sự hơn."
+        "*Could you send me the file, please?* nhờ người nghe gửi tệp. *Could you…?* không phải đang hỏi người ấy có thể làm việc đó trong quá khứ hay không."
       ],
       "examples": [
         {
@@ -77,14 +76,15 @@
         ],
         "answer": 0,
         "explain": "Nhờ người khác làm → Could you…?"
-      }
+      },
+      "easy": "Bạn muốn bạn chuyền lọ muối: *Can you pass me the salt?* Muốn nói nhẹ nhàng hơn: *Could you pass it, please?*"
     },
     {
       "part": "Xin phép",
       "heading": "Can I…? Could I…? May I…?: xin phép",
-      "rule": "Xin phép làm gì: **Can I** (thân mật) → **Could I** (lịch sự) → **May I** (rất lịch sự, trang trọng).",
+      "rule": "Để xin phép cho **mình** làm gì, dùng **Can I…?**, lịch sự hơn **Could I…?**; **May I…?** thường trang trọng hơn.",
       "body": [
-        "Không dùng *May you…?* để nhờ. May chỉ đi với **I** hoặc **we** khi xin phép."
+        "*May I come in?* là lời xin phép trang trọng. *Could I leave a bit early today?* lịch sự khi hỏi người quản lý."
       ],
       "examples": [
         {
@@ -111,13 +111,16 @@
         ],
         "answer": 0,
         "explain": "Xin phép → May I…?"
-      }
+      },
+      "easy": "Muốn dùng điện thoại của bạn, hỏi *Can I use your phone?* Muốn nói lịch sự hơn, hỏi *Could I use it?*"
     },
     {
       "part": "Trả lời",
       "heading": "Đồng ý và từ chối lịch sự",
-      "rule": "Đồng ý: **Sure. / Of course. / No problem.** Từ chối: **Sorry, + lý do**, không nói cụt *No, you can't*.",
-      "body": [],
+      "rule": "Đồng ý lời nhờ có thể nói **Sure / Of course**; từ chối nên nói **Sorry** rồi nêu lý do ngắn.",
+      "body": [
+        "*Could you help me? Of course* là đồng ý. *Sorry, I need it today* giải thích vì sao không thể cho mượn xe."
+      ],
       "table": {
         "head": [
           "Đồng ý",
@@ -162,14 +165,15 @@
         ],
         "answer": 0,
         "explain": "Đồng ý lịch sự."
-      }
+      },
+      "easy": "Bạn nhờ mượn xe, nhưng người kia cần xe hôm nay. Họ nói *Sorry, I need it today* để từ chối rõ mà lịch sự."
     },
     {
       "part": "Would you mind",
       "heading": "Would you mind + V-ing?",
-      "rule": "**Would you mind + V-ing?** = Phiền bạn… được không? (rất lịch sự). Đồng ý thì trả lời **No / Not at all**.",
+      "rule": "Nhờ rất lịch sự bằng **Would you mind** + {{v-ing}}? Nếu đồng ý, có thể đáp **No, not at all** (“Không phiền”).",
       "body": [
-        "Mind nghĩa là *thấy phiền*. Vì vậy trả lời **No, not at all** = không phiền đâu = đồng ý."
+        "*Would you mind closing the door?* hỏi người nghe có phiền làm việc ấy không. Vì vậy *No, not at all* nghĩa là “không phiền”, tức đồng ý."
       ],
       "examples": [
         {
@@ -192,7 +196,8 @@
         ],
         "answer": 0,
         "explain": "Would you mind + V-ing."
-      }
+      },
+      "easy": "Bạn nhờ khép cửa: *Would you mind closing the door?* Người kia nói *No, not at all* nghĩa là họ sẵn lòng."
     }
   ],
   "mistakes": [
@@ -390,5 +395,44 @@
       ],
       "explain": "Xin phép → Can / Could / May I."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "Nhờ ai làm: **Could you + động từ gốc?** (*Could you help me?*). Xin phép mình làm: **Could I…?** (*Could I sit here?*).",
+      "**May I…?** là cách xin phép trang trọng. **Would you mind + V-ing?** là lời nhờ rất lịch sự: *Would you mind closing the door?*"
+    ],
+    "faq": [
+      {
+        "q": "Could you và Could I khác nhau thế nào?",
+        "a": "*Could you…?* nhờ người nghe làm. *Could I…?* xin phép chính mình làm."
+      },
+      {
+        "q": "May you help me có phải lời nhờ lịch sự không?",
+        "a": "Không dùng mẫu ấy cho lời nhờ thường ngày. Nói *Could you help me, please?*; *May I…?* dùng để xin phép cho mình."
+      },
+      {
+        "q": "Đáp No, not at all cho Would you mind có nghĩa là từ chối?",
+        "a": "Không. Nó nghĩa là “Không phiền đâu”, tức đồng ý làm việc được nhờ."
+      },
+      {
+        "q": "Can you có bất lịch sự không?",
+        "a": "Không hẳn. Với người thân quen, *Can you help me?* tự nhiên. *Could you…?* thường nhẹ nhàng hơn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Requests, offers and invitations",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/requests-offers-invitations"
+      },
+      {
+        "title": "British Council LearnEnglish – Permission",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/permission"
+      },
+      {
+        "title": "British Council LearnEnglish – Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      }
+    ],
+    "updated": "2026-12-04"
+  }
 }
