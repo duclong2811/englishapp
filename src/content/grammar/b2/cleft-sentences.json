@@ -1,7 +1,7 @@
 {
   "id": "cleft-sentences",
   "level": "B2",
-  "title": "Câu chẻ: What I need is…, It was … that",
+  "title": "What I need is… và It was… that: nhấn đúng điều muốn nói",
   "summary": "Nhấn mạnh một phần câu: It was Lan who/that…, What I need is…, All I want is…, The reason why… is that…",
   "dialogue": [
     {
@@ -72,7 +72,8 @@
         ],
         "answer": 0,
         "explain": "Nhấn người → who/that."
-      }
+      },
+      "easy": "Nếu bạn bè tưởng Minh gọi, hãy sửa: *It was Lan who called* (Chính Lan đã gọi)."
     },
     {
       "part": "What … is",
@@ -110,7 +111,8 @@
         ],
         "answer": 0,
         "explain": "Mẫu: What + S + V + is."
-      }
+      },
+      "easy": "Khi ai đó hỏi bạn cần gì, nói *What I need is a pen* (Thứ mình cần là bút)."
     },
     {
       "part": "All, the reason",
@@ -138,7 +140,8 @@
         ],
         "answer": 0,
         "explain": "The reason … is that (không dùng is because)."
-      }
+      },
+      "easy": "*All I want is water* nghĩa là mình chỉ muốn nước thôi. *The reason is that I’m tired* đưa ra lý do: mình mệt."
     }
   ],
   "mistakes": [
@@ -335,5 +338,32 @@
       ],
       "explain": "What + S + V + is."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "*It was Lan who called* nhấn người gọi là Lan. *What I need is a pen* nhấn thứ tôi cần là một chiếc bút.",
+      "Các mẫu này giúp sửa điều người nghe tưởng nhầm hoặc đưa thông tin quan trọng ra trước."
+    ],
+    "faq": [
+      {
+        "q": "*It was Lan that called* có đúng không?",
+        "a": "Có. Khi nhấn một người, có thể dùng *who* hoặc *that*: *It was Lan who/that called.*"
+      },
+      {
+        "q": "Khi nào nói *What I need is…*?",
+        "a": "Khi muốn người nghe chú ý vào thứ mình cần: *What I need is a quiet room.*"
+      },
+      {
+        "q": "Câu chẻ có bắt buộc trong giao tiếp không?",
+        "a": "Không. Bạn có thể nói *Lan called*. Dùng mẫu nhấn mạnh khi cần sửa một hiểu lầm hoặc làm nổi bật một ý."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Cleft sentences",
+        "url": "https://dictionary.cambridge.org/uk/grammar/british-grammar/cleft"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

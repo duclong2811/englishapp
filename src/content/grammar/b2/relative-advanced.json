@@ -1,7 +1,7 @@
 {
   "id": "relative-advanced",
   "level": "B2",
-  "title": "Mệnh đề quan hệ rút gọn, all of whom, which",
+  "title": "Rút gọn mệnh đề quan hệ và dùng whom, which thế nào?",
   "summary": "Rút gọn mệnh đề quan hệ bằng V-ing/V3, dùng giới từ + whom/which, some of which, và which thay cả câu.",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "Rút gọn",
       "heading": "Bỏ who/which + be: V-ing và V3",
-      "rule": "**who/which + is/are + V-ing** → **V-ing**; **who/which + is/was + V3** → **V3**. Cũng rút gọn **who + V** chủ động thành **V-ing**.",
+      "rule": "**who/which + is/are + {{v-ing}}** → **V-ing**; **who/which + is/was + {{v3}}** → **V3**. Cũng rút gọn **who + V** chủ động thành **V-ing**.",
       "body": [],
       "examples": [
         {
@@ -67,7 +67,8 @@
         ],
         "answer": 0,
         "explain": "Chủ động → V-ing (= who is wearing)."
-      }
+      },
+      "easy": "Bạn muốn nói “cô bé đang ngồi đó”? Bỏ *who is* trong *the girl who is sitting there* để có *the girl sitting there*."
     },
     {
       "part": "Giới từ + whom/which",
@@ -100,7 +101,8 @@
         ],
         "answer": 0,
         "explain": "Sau giới từ dùng which (không dùng that)."
-      }
+      },
+      "easy": "*The person to whom I spoke* là cách viết trang trọng. Khi trò chuyện, *the person I spoke to* dễ nghe hơn."
     },
     {
       "part": "Some of which",
@@ -133,7 +135,8 @@
         ],
         "answer": 0,
         "explain": "Most of whom (người, sau giới từ)."
-      }
+      },
+      "easy": "*I have three friends, all of whom live nearby* nghĩa là cả ba người bạn đều ở gần. Trong *He was late, which surprised me*, chữ *which* nói về cả chuyện anh ấy đến muộn."
     }
   ],
   "mistakes": [
@@ -336,5 +339,36 @@
       ],
       "explain": "Which chỉ cả mệnh đề."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "*The girl who is sitting there* có thể gọn thành *the girl sitting there*. *The book that was written by Lan* có thể thành *the book written by Lan*.",
+      "*All of whom* nói về tất cả người trong nhóm; dấu phẩy + *which* đôi khi chỉ cả ý vừa nói."
+    ],
+    "faq": [
+      {
+        "q": "Có thể rút gọn mọi câu có *who* không?",
+        "a": "Không. Hãy kiểm tra người hoặc vật được nói đến có thực sự làm hay chịu việc ở phần rút gọn."
+      },
+      {
+        "q": "*To whom* có cần dùng khi nói chuyện không?",
+        "a": "Thường không. *The person I spoke to* tự nhiên hơn trong hội thoại."
+      },
+      {
+        "q": "Dấu phẩy trước *which* có thể chỉ cả câu không?",
+        "a": "Có. *She passed, which made us happy* nói việc cô ấy đỗ làm chúng tôi vui."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – Relative clauses",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/relative-clauses_2"
+      },
+      {
+        "title": "British Council LearnEnglish – Participle clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/c1-grammar/participle-clauses"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

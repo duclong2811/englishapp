@@ -1,7 +1,7 @@
 {
   "id": "participle-clauses",
   "level": "B2",
-  "title": "Mệnh đề phân từ: Walking home, I saw…",
+  "title": "Walking home, I saw…: rút gọn câu bằng V-ing và V3",
   "summary": "Rút gọn mệnh đề bằng V-ing, V3 hoặc having V3 khi hai vế cùng chủ ngữ: Walking home, I saw… Built in 1900, the house…",
   "dialogue": [
     {
@@ -39,7 +39,7 @@
     {
       "part": "V-ing",
       "heading": "V-ing: chủ động, cùng lúc",
-      "rule": "Khi hai vế **cùng chủ ngữ**, bỏ chủ ngữ và dùng **V-ing** cho hành động **chủ động** xảy ra cùng lúc hoặc là nguyên nhân.",
+      "rule": "Khi hai vế **cùng {{chu-ngu}}**, bỏ chủ ngữ và dùng **{{v-ing}}** cho hành động **chủ động** xảy ra cùng lúc hoặc là nguyên nhân.",
       "body": [],
       "examples": [
         {
@@ -67,12 +67,13 @@
         ],
         "answer": 0,
         "explain": "Chủ động (bạn băng qua) → V-ing."
-      }
+      },
+      "easy": "*Walking home, I saw Lan* là “Tôi đang đi bộ về thì gặp Lan”. Người đi bộ và người gặp Lan đều là tôi."
     },
     {
       "part": "V3",
       "heading": "V3: bị động",
-      "rule": "Dùng **V3** khi chủ ngữ **bị / được** làm gì (nghĩa bị động).",
+      "rule": "Dùng **{{v3}}** khi chủ ngữ **bị / được** làm gì (nghĩa bị động).",
       "body": [],
       "examples": [
         {
@@ -95,7 +96,8 @@
         ],
         "answer": 0,
         "explain": "Bãi biển được thăm → V3."
-      }
+      },
+      "easy": "*Made by my sister, the cake was delicious* nói chiếc bánh được chị tôi làm. Bánh không tự làm ra mình."
     },
     {
       "part": "Having V3",
@@ -123,7 +125,8 @@
         ],
         "answer": 0,
         "explain": "Đã xem trước → having seen."
-      }
+      },
+      "easy": "*Having finished my homework, I went out* nói tôi làm xong bài trước, rồi mới ra ngoài."
     },
     {
       "part": "Lưu ý",
@@ -150,7 +153,8 @@
         ],
         "answer": 0,
         "explain": "Chủ ngữ của opening phải là người mở cửa (I)."
-      }
+      },
+      "easy": "Đầu câu nói ai đang đi bộ thì phần sau cũng phải nói về người ấy. *Walking home, I saw rain* đúng: tôi đi bộ; *the rain started* không thể là người đi bộ."
     }
   ],
   "mistakes": [
@@ -348,5 +352,32 @@
       ],
       "explain": "Bị động → V3."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "*Walking home, I saw Lan* gộp hai việc của cùng một người: tôi vừa đi bộ vừa thấy Lan.",
+      "Dùng *V-ing* khi người ấy làm việc, *V3* khi người ấy chịu tác động; *having + V3* cho việc đã xong trước."
+    ],
+    "faq": [
+      {
+        "q": "Có thể dùng V-ing khi hai người làm hai việc khác nhau không?",
+        "a": "Thường không trong mẫu rút gọn ở bài này. *Walking home, I saw Lan* nói chính tôi đi bộ."
+      },
+      {
+        "q": "Khi nào dùng *having finished* thay cho *finishing*?",
+        "a": "Khi muốn nói rõ việc thứ nhất đã xong trước: *Having finished dinner, I washed the dishes.*"
+      },
+      {
+        "q": "Cách rút gọn này có hợp lời nói thường ngày không?",
+        "a": "Có thể gặp, nhưng phổ biến hơn trong văn viết. Khi nói, bạn có thể dùng câu đầy đủ: *When I was walking home, I saw Lan.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "British Council LearnEnglish – Participle clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/c1-grammar/participle-clauses"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }

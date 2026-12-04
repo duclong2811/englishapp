@@ -1,7 +1,7 @@
 {
   "id": "whatever-however",
   "level": "B2",
-  "title": "Whatever, whoever, however: bất cứ",
+  "title": "Whatever, whoever, however: nói “bất cứ” và “dù… đến đâu”",
   "summary": "Whatever, whoever, wherever, whenever, however = bất cứ cái gì/ai/đâu/lúc nào/thế nào; no matter what/how.",
   "dialogue": [
     {
@@ -72,7 +72,8 @@
         ],
         "answer": 0,
         "explain": "Bất cứ đâu → wherever."
-      }
+      },
+      "easy": "*Take whatever you need* cho bạn chọn bất cứ món nào mình cần. *Come whenever you like* là đến lúc nào bạn muốn cũng được."
     },
     {
       "part": "However + tính từ",
@@ -100,7 +101,8 @@
         ],
         "answer": 0,
         "explain": "Dù… đến đâu + tính từ → However."
-      }
+      },
+      "easy": "*However tired you are, finish your homework* nghĩa là dù bạn mệt đến đâu, hãy làm xong bài."
     },
     {
       "part": "No matter",
@@ -128,7 +130,8 @@
         ],
         "answer": 0,
         "explain": "Dù gọi lúc nào → no matter when."
-      }
+      },
+      "easy": "*No matter where you go, call me* nghĩa là đi đâu cũng nhớ gọi cho tôi. Ý gần với *Wherever you go, call me*."
     }
   ],
   "mistakes": [
@@ -322,5 +325,32 @@
       ],
       "explain": "Whoever = bất cứ ai."
     }
-  ]
+  ],
+  "book": {
+    "quick": [
+      "*Take whatever you need* = lấy bất cứ thứ gì bạn cần; *Whoever calls, tell me* = ai gọi cũng báo tôi.",
+      "*However hard you try* = dù bạn cố đến đâu; *no matter how hard you try* diễn đạt ý tương tự."
+    ],
+    "faq": [
+      {
+        "q": "*Whatever* có luôn nghĩa “bất cứ cái gì” không?",
+        "a": "Không. Trong lời đáp *Whatever!* với giọng khó chịu, nó có thể là “tùy” hoặc “sao cũng được”. Bài này tập trung vào nghĩa trong câu đầy đủ."
+      },
+      {
+        "q": "*However* ở đây có nghĩa là “tuy nhiên” không?",
+        "a": "Không. Trong *However hard you try*, nó có nghĩa “dù… đến đâu”. *However, I disagree* mới là “tuy nhiên”."
+      },
+      {
+        "q": "Có thể thay *wherever* bằng *no matter where* không?",
+        "a": "Thường được khi muốn nói “dù ở đâu”: *Wherever you go, call me* và *No matter where you go, call me*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Grammar – However, whatever, whenever, wherever, whoever",
+        "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/however"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
 }
