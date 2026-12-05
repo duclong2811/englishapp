@@ -31,7 +31,7 @@ export function LevelChip({ compact = false }: { compact?: boolean }) {
       >
         <span className="sr-only">Ngôn ngữ và trình độ: </span>
         {compact ? (
-          <span translate="no">{showLevel ? (level ?? "A1–C2") : LANGS[lang].native}</span>
+          <span translate="no">{showLevel ? (level ?? "Cấp độ") : LANGS[lang].native}</span>
         ) : (
           <span className="whitespace-nowrap">
             {LANGS[lang].name}

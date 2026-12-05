@@ -195,7 +195,7 @@ export function AppTopBar() {
   return (
     <div className="sticky top-0 z-30 hidden border-b border-line bg-paper/85 backdrop-blur lg:block">
       <div className="mx-auto flex max-w-6xl items-center gap-3 px-10 py-3">
-        <div className="max-w-md flex-1">{lang === "en" ? <SearchForm id="search-top" /> : null}</div>
+        <div className="max-w-md flex-1">{lang === "en" && pathname !== "/tim" ? <SearchForm id="search-top" /> : null}</div>
         <div className="ml-auto flex items-center gap-2">
           <HabitChip />
           <LevelChip />

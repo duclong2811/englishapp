@@ -10,13 +10,13 @@ const glass = (
   </svg>
 );
 
-/** Looks a phrase up in Tra câu. A plain form, so it works before hydration. */
+/** Site-wide search (/tim). A plain form, so it works before hydration. */
 export function SearchForm({ id }: { id: string }) {
   return (
-    <form action="/cau" role="search" className="flex min-h-11 w-full items-center gap-2 rounded-xl border border-line bg-sheet px-3 text-ink-soft transition-colors focus-within:border-accent">
+    <form action="/tim" role="search" className="flex min-h-11 w-full items-center gap-2 rounded-xl border border-line bg-sheet px-3 text-ink-soft transition-colors focus-within:border-accent">
       {glass}
       <label htmlFor={id} className="sr-only">
-        Tra câu
+        Tìm câu, từ, bài học
       </label>
       <input
         id={id}
@@ -24,7 +24,7 @@ export function SearchForm({ id }: { id: string }) {
         type="search"
         autoComplete="off"
         enterKeyHint="search"
-        placeholder="Tra câu: cảm ơn, xin lỗi, đặt bàn…"
+        placeholder="Tìm câu, từ, bài học…"
         className="min-w-0 flex-1 bg-transparent py-2 text-base text-ink outline-none placeholder:text-ink-soft"
       />
     </form>
@@ -34,7 +34,7 @@ export function SearchForm({ id }: { id: string }) {
 /** Phone top bar: one button that opens search and the reference pages (Tra câu, Cẩm nang). */
 export function LookupMenu() {
   const pathname = usePathname();
-  const active = pathname.startsWith("/cau") || pathname.startsWith("/guides");
+  const active = pathname.startsWith("/cau") || pathname.startsWith("/guides") || pathname.startsWith("/tim");
   return (
     <details
       key={pathname}
