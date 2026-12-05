@@ -92,7 +92,7 @@ export function FlashcardsOverview({ levels }: { levels: LevelDecks[] }) {
               <li key={t.id}>
                 <Link
                   href={`/vocabulary/topic/${t.id}/cards`}
-                  className="flex h-full items-center gap-3 rounded-xl border border-line bg-sheet p-3 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  className="flex h-full items-center gap-3 card rounded-xl p-3 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                 >
                   <Illustration id={t.id} size={40} />
                   <span className="min-w-0 flex-1">
@@ -113,7 +113,7 @@ export function FlashcardsOverview({ levels }: { levels: LevelDecks[] }) {
           </p>
           <ol className="mt-4 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
             {data.units.map((u, i) => (
-              <li key={u.id} className="flex flex-col rounded-2xl border border-line bg-sheet">
+              <li key={u.id} className="flex flex-col card">
                 <header className="flex items-center justify-between gap-3 border-b border-line px-4 py-2">
                   <h3 className="min-w-0 font-semibold text-balance">
                     <span className="text-ink-soft">Chương {i + 1} · </span>

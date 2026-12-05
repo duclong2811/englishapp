@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { PageHeading } from "@/components/empty-state";
-import { SwipeLink } from "@/components/habit/swipe-link";
 import { VocabOverview } from "@/components/vocab/vocab-overview";
 import { getVocabData } from "@/lib/vocab/data";
 
@@ -21,7 +20,6 @@ export default async function VocabularyPage() {
         intro="Học từ theo chủ đề, mỗi lần một bộ khoảng 10 từ, rồi ôn lại đúng lúc sắp quên."
       />
 
-      <SwipeLink />
       <VocabOverview topics={topics} counts={getLevelCounts()} />
     </>
   );

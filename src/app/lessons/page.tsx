@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { PageHeading } from "@/components/empty-state";
 import { SyllabusList } from "@/components/grammar/syllabus-list";
 import { GRAMMAR_LEVELS } from "@/content/grammar/syllabus";
@@ -32,7 +31,6 @@ export default async function LessonsPage() {
         title="Bài học"
         intro="Học ngữ pháp qua hội thoại mẫu, giải thích bằng tiếng Việt và bài tập có chấm điểm."
       />
-      <p className="mb-4">Mất gốc? <Link href="/foundation" className="inline-flex min-h-11 items-center font-semibold text-accent underline">Bắt đầu từ số 0</Link></p>
       <SyllabusList levels={levels} />
     </>
   );

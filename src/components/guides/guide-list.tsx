@@ -64,7 +64,7 @@ export function GuideList({ guides, categories }: { guides: Item[]; categories: 
                 <li key={g.id}>
                   <Link
                     href={`/guides/${g.id}`}
-                    className="flex h-full flex-col gap-2 rounded-xl border border-line bg-sheet p-4 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    className="flex h-full flex-col gap-2 card rounded-xl p-4 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                   >
                     <span className="flex flex-wrap items-center gap-2 text-xs">
                       <span className="rounded-full bg-accent/10 px-2 py-0.5 font-semibold text-accent" translate="no">

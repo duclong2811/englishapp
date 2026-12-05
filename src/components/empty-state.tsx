@@ -2,11 +2,11 @@ import type { ReactNode } from "react";
 
 export function PageHeading({ title, intro }: { title: string; intro: string }) {
   return (
-    <header className="mb-8 max-w-3xl">
+    <header className="mb-6 max-w-3xl">
       <h1 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
         {title}
       </h1>
-      <p className="mt-3 text-lg text-ink-soft text-pretty">{intro}</p>
+      <p className="mt-2 text-ink-soft text-pretty sm:text-lg">{intro}</p>
     </header>
   );
 }

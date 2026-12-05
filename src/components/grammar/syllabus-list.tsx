@@ -15,7 +15,7 @@ const passingScore = 80;
 const primary =
   "inline-flex min-h-12 touch-manipulation items-center justify-center rounded-full bg-accent px-6 font-semibold text-accent-ink hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 const tile =
-  "flex min-h-14 items-center justify-between gap-3 rounded-xl border border-line bg-sheet px-4 py-3 font-medium transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
+  "flex min-h-14 items-center justify-between gap-3 card rounded-xl px-4 py-3 font-medium transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 const smallLink =
   "inline-flex min-h-11 items-center rounded-md px-1 text-sm font-medium text-accent hover:underline focus-visible:outline-2 focus-visible:outline-accent";
 
@@ -45,7 +45,7 @@ export function SyllabusList({ levels }: { levels: LevelUnits[] }) {
       </div>
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
-        <section aria-labelledby="lesson-next" className="oli rounded-2xl border border-line p-6 sm:p-7">
+        <section aria-labelledby="lesson-next" className="card oli-fade flex flex-col items-start justify-center p-6 sm:p-7">
           <h2 id="lesson-next" className="text-sm font-medium text-ink-soft">
             Học tiếp
           </h2>
@@ -80,7 +80,7 @@ export function SyllabusList({ levels }: { levels: LevelUnits[] }) {
         </section>
 
         <div className="flex flex-col gap-3">
-          <div className="rounded-xl border border-line bg-sheet px-4 py-3">
+          <div className="card rounded-xl px-4 py-3">
             <p className="flex items-baseline justify-between text-sm">
               <span className="font-semibold">Tiến độ {current}</span>
               <span className="text-ink-soft tabular-nums">
@@ -98,6 +98,15 @@ export function SyllabusList({ levels }: { levels: LevelUnits[] }) {
               <span className="block h-full rounded-full bg-accent" style={{ width: `${items.length ? (completed / items.length) * 100 : 0}%` }} />
             </span>
           </div>
+          {current === "A1" ? (
+            <Link href="/foundation" className={tile}>
+              <span>
+                <span className="block">Bắt đầu từ số 0</span>
+                <span className="block text-sm font-normal text-ink-soft">Chưa đọc được tiếng Anh? Học phát âm trước.</span>
+              </span>
+              <span aria-hidden="true" className="text-accent">→</span>
+            </Link>
+          ) : null}
           <Link href={`/tests/${lv}`} className={tile}>
             <span>Kiểm tra cấp độ {current}</span>
             <span aria-hidden="true" className="text-accent">→</span>
@@ -118,7 +127,7 @@ export function SyllabusList({ levels }: { levels: LevelUnits[] }) {
         {units.map((unit, index) => {
           const done = unit.items.filter(passed).length;
           return (
-            <li key={unit.id} id={`unit-${unit.id}`} className="flex scroll-mt-20 flex-col rounded-2xl border border-line bg-sheet">
+            <li key={unit.id} id={`unit-${unit.id}`} className="flex scroll-mt-20 flex-col card">
               <header className="flex items-baseline justify-between gap-3 border-b border-line px-4 py-3">
                 <h3 className="min-w-0 font-semibold text-balance">
                   <span className="text-ink-soft">Chương {index + 1} · </span>

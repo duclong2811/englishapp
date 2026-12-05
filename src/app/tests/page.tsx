@@ -21,11 +21,11 @@ export default async function TestsPage() {
   }));
   return (
     <>
-      <ReviewSwitch current="tests" />
       <PageHeading
-        title="Kiểm tra"
-        intro="Đề rút ngẫu nhiên từ kho câu hỏi của từng cấp, mỗi lần một đề mới. Làm xong biết ngay mình yếu phần nào."
+        title="Ôn tập"
+        intro="Đề kiểm tra rút ngẫu nhiên từ kho câu hỏi của từng cấp, mỗi lần một đề mới. Làm xong biết ngay mình yếu phần nào."
       />
+      <ReviewSwitch current="tests" />
       <TestsOverview levels={levels} />
     </>
   );

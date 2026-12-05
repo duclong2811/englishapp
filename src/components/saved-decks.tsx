@@ -39,7 +39,7 @@ export function SavedDecks({ lang = "en" }: { lang?: LangCode }) {
         </button>
       </div>
       {creating ? (
-        <form onSubmit={create} className="mt-3 max-w-xl rounded-xl border border-line bg-sheet p-4">
+        <form onSubmit={create} className="mt-3 max-w-xl card rounded-xl p-4">
           <label htmlFor={inputId} className="font-medium">Tên bộ mới</label>
           <div className="mt-1 flex gap-2">
             <input id={inputId} name="name" autoComplete="off" className={inputStyle} placeholder="Từ hay quên…" required maxLength={40} />
@@ -54,7 +54,7 @@ export function SavedDecks({ lang = "en" }: { lang?: LangCode }) {
       <ul className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-3">
         {decks.map((deck) => (
           <li key={deck.id} className="min-w-0">
-            <Link href={deckHref(lang, deck.id)} className="flex h-full min-h-16 flex-col justify-center rounded-xl border border-line bg-sheet px-3 py-2 hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:px-4">
+            <Link href={deckHref(lang, deck.id)} className="flex h-full min-h-16 flex-col justify-center card rounded-xl px-3 py-2 hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:px-4">
               <span className="break-words font-semibold">{deck.name}</span>
               <span className="text-ink-soft tabular-nums">{activeItems(deck).length} thẻ</span>
             </Link>
@@ -122,7 +122,7 @@ export function SavedDeckPage({ id, lang }: { id: string; lang: LangCode }) {
       <div className="mx-auto max-w-[42rem]">
         <Link href={back} className="back-link">← Bộ thẻ của tôi</Link>
         {!deck || deck.deleted ? (
-          <div className="mt-4 rounded-2xl border border-line bg-sheet p-5">
+          <div className="mt-4 card p-5">
             <h1 className="text-2xl font-semibold text-balance">Không tìm thấy bộ thẻ</h1>
             <p className="mt-2 text-ink-soft">Bạn có thể mở một bộ khác hoặc tạo bộ mới.</p>
           </div>
@@ -133,7 +133,7 @@ export function SavedDeckPage({ id, lang }: { id: string; lang: LangCode }) {
           </>
         ) : (
           <>
-            <header className="oli mt-3 rounded-2xl border border-line p-5 sm:p-7">
+            <header className="card oli-fade mt-3 p-5 sm:p-7">
               <h1 className="break-words text-3xl font-semibold tracking-tight text-balance">{deck.name}</h1>
               <p className="mt-1 text-ink-soft tabular-nums">{cards.length} thẻ</p>
               <div className="mt-4 flex flex-wrap gap-2">
@@ -143,7 +143,7 @@ export function SavedDeckPage({ id, lang }: { id: string; lang: LangCode }) {
               </div>
             </header>
             {renaming ? (
-              <form onSubmit={rename} className="mt-4 rounded-xl border border-line bg-sheet p-4">
+              <form onSubmit={rename} className="mt-4 card rounded-xl p-4">
                 <label htmlFor={nameId} className="font-medium">Tên bộ</label>
                 <div className="mt-1 flex gap-2">
                   <input id={nameId} name="name" autoComplete="off" className={inputStyle} defaultValue={deck.name} required maxLength={40} />
@@ -164,7 +164,7 @@ export function SavedDeckPage({ id, lang }: { id: string; lang: LangCode }) {
             {cards.length ? (
               <section className="mt-6" aria-labelledby="saved-card-list">
                 <h2 id="saved-card-list" className="text-xl font-semibold">Thẻ trong bộ</h2>
-                <ul className="mt-2 divide-y divide-line rounded-xl border border-line bg-sheet">
+                <ul className="mt-2 divide-y divide-line card rounded-xl">
                   {cards.map((card) => (
                     <li key={cardKey(card)} className="flex min-h-14 items-center justify-between gap-2 px-3 py-1 [content-visibility:auto] [contain-intrinsic-block-size:auto_3.5rem]">
                       <CardLabel card={card} />
@@ -178,7 +178,7 @@ export function SavedDeckPage({ id, lang }: { id: string; lang: LangCode }) {
                 </ul>
               </section>
             ) : <p className="mt-5 text-ink-soft">Bộ này chưa có thẻ. Bấm ★ trên từ hoặc quy tắc để lưu.</p>}
-            <dialog ref={confirm} aria-labelledby={confirmId} className="m-auto w-[min(calc(100%-2rem),26rem)] rounded-2xl border border-line bg-sheet p-5 text-ink backdrop:bg-ink/35">
+            <dialog ref={confirm} aria-labelledby={confirmId} className="m-auto w-[min(calc(100%-2rem),26rem)] card p-5 text-ink backdrop:bg-ink/35">
               <h2 id={confirmId} className="break-words text-lg font-semibold">Xóa bộ {deck.name}?</h2>
               <p className="mt-2 text-ink-soft">Bộ và các thẻ trong bộ sẽ bị xóa khỏi danh sách của bạn.</p>
               <div className="mt-4 flex flex-wrap justify-end gap-2">

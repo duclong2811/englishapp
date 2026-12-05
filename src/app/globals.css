@@ -100,8 +100,8 @@ img {
 /* Vở ô li: fine 4-line grid with a stronger line every big square.
    Used once per screen, for the current task. */
 .oli {
-  --grid-small: color-mix(in srgb, var(--line) 45%, transparent);
-  --grid-big: color-mix(in srgb, var(--accent) 14%, var(--line));
+  --grid-small: color-mix(in srgb, var(--line) 35%, transparent);
+  --grid-big: color-mix(in srgb, var(--accent) 9%, var(--line));
   background-color: var(--sheet);
   background-image:
     linear-gradient(to right, var(--grid-big) 1px, transparent 1px),
@@ -133,12 +133,14 @@ img {
   mask-image: linear-gradient(#000 0%, transparent 100%);
 }
 
-/* Raised surface: white card on the paper ground. */
-.card {
-  background: var(--sheet);
-  border: 1px solid var(--line);
-  border-radius: 1rem;
-  box-shadow: 0 1px 2px rgb(22 27 46 / 0.04);
+/* Raised surface: white card on the paper ground. In the components layer so utilities can adjust it. */
+@layer components {
+  .card {
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    box-shadow: 0 1px 2px rgb(22 27 46 / 0.04);
+  }
 }
 
 mark.word {

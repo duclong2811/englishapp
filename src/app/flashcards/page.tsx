@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SavedDecks } from "@/components/saved-decks";
 import { PageHeading } from "@/components/empty-state";
-import { SwipeLink } from "@/components/habit/swipe-link";
+import { ReviewHero } from "@/components/review-hero";
 import { FlashcardsOverview } from "@/components/flashcards-overview";
 import { ReviewSwitch } from "@/components/review-switch";
 import { GRAMMAR_LEVELS, type GrammarLevel } from "@/content/grammar/syllabus";
@@ -40,13 +40,14 @@ export default async function FlashcardsPage() {
   const levels = all.filter((l) => l.units.length || l.topics.length);
   return (
     <>
-      <ReviewSwitch current="flashcards" />
       <PageHeading
-        title="Thẻ ghi nhớ"
-        intro="Tự kiểm tra nhanh: nhìn mặt trước, nhớ lại, lật thẻ. Thẻ nào chưa nhớ sẽ quay lại đến khi bạn nhớ hết."
+        title="Ôn tập"
+        intro="Ôn từ đến hạn, lật thẻ theo chủ đề và bài ngữ pháp, hoặc làm bài kiểm tra theo cấp."
       />
-      <SwipeLink />
+      <ReviewSwitch current="flashcards" />
+      <ReviewHero />
       <SavedDecks />
+      <h2 className="mb-3 text-2xl font-semibold tracking-tight">Thẻ ghi nhớ theo cấp</h2>
       <FlashcardsOverview levels={levels} />
     </>
   );

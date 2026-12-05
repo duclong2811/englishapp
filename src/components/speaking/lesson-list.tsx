@@ -25,7 +25,7 @@ export function SpeakingOverview({ items }: { items: Item[] }) {
   return (
     <div>
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] [&>*]:min-w-0">
-        <section aria-labelledby="speak-next" className="oli rounded-2xl border border-line p-6 sm:p-7">
+        <section aria-labelledby="speak-next" className="card oli-fade flex flex-col items-start justify-center p-6 sm:p-7">
           <h2 id="speak-next" className="text-sm font-medium text-ink-soft">
             Bài nói tiếp theo
           </h2>
@@ -61,7 +61,7 @@ export function SpeakingOverview({ items }: { items: Item[] }) {
         </section>
 
         <div className="flex flex-col gap-3">
-          <div className="rounded-xl border border-line bg-sheet px-4 py-3">
+          <div className="card rounded-xl px-4 py-3">
             <p className="flex items-baseline justify-between text-sm">
               <span className="font-semibold">Đã luyện</span>
               <span className="text-ink-soft tabular-nums">
@@ -81,7 +81,7 @@ export function SpeakingOverview({ items }: { items: Item[] }) {
           </div>
           <Link
             href="/speaking/free"
-            className="flex items-center gap-3 rounded-xl border border-line bg-sheet p-3 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            className="flex items-center gap-3 card rounded-xl p-3 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
             <Illustration id="free-talk" size={40} />
             <span className="min-w-0 flex-1">
@@ -92,7 +92,7 @@ export function SpeakingOverview({ items }: { items: Item[] }) {
               →
             </span>
           </Link>
-          <div className="rounded-xl border border-line bg-sheet px-4 py-3 text-sm">
+          <div className="card rounded-xl px-4 py-3 text-sm">
             <h2 className="font-semibold">Mỗi bài có 2 bước</h2>
             <ol className="mt-2 space-y-1.5 text-ink-soft">
               <li className="flex gap-2">
@@ -146,7 +146,7 @@ export function SpeakingOverview({ items }: { items: Item[] }) {
                 {it.title ? (
                   <Link
                     href={`/speaking/${it.topic}`}
-                    className="flex h-full flex-col gap-2 rounded-xl border border-line bg-sheet p-3 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    className="flex h-full flex-col gap-2 card rounded-xl p-3 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                   >
                     {body}
                   </Link>

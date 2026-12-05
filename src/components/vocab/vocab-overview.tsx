@@ -15,7 +15,7 @@ const primary =
 const secondary =
   "inline-flex min-h-12 items-center justify-center rounded-full border border-line bg-sheet px-6 font-semibold transition-colors hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 const tile =
-  "flex min-h-14 items-center justify-between gap-3 rounded-xl border border-line bg-sheet px-4 py-3 font-medium transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
+  "flex min-h-14 items-center justify-between gap-3 card rounded-xl px-4 py-3 font-medium transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 
 /** Levels that have tests and flashcard decks built from their topics. */
 const TESTED = new Set<Level>(["A1", "A2", "B1", "B2", "C1", "C2"]);
@@ -62,7 +62,7 @@ export function VocabOverview({
       </div>
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
-        <section aria-labelledby="next-heading" className="oli rounded-2xl border border-line p-6 sm:p-7">
+        <section aria-labelledby="next-heading" className="card oli-fade flex flex-col items-start justify-center p-6 sm:p-7">
           <h2 id="next-heading" className="text-sm font-medium text-ink-soft">
             Học tiếp · {level}
           </h2>
@@ -94,7 +94,7 @@ export function VocabOverview({
         </section>
 
         <div className="flex flex-col gap-3">
-          <section aria-labelledby="review-heading" className="rounded-xl border border-line bg-sheet px-4 py-3" aria-live="polite">
+          <section aria-labelledby="review-heading" className="card rounded-xl px-4 py-3" aria-live="polite">
             <h2 id="review-heading" className="flex items-baseline justify-between text-sm">
               <span className="font-semibold">Ôn tập</span>
               <span className="text-ink-soft tabular-nums">
@@ -115,6 +115,13 @@ export function VocabOverview({
               </Link>
             </div>
           </section>
+          <Link href="/swipe" className={tile}>
+            <span>
+              <span className="block">Lướt từ</span>
+              <span className="block text-sm font-normal text-ink-soft">Vuốt qua từng từ, như lướt mạng xã hội.</span>
+            </span>
+            <span aria-hidden="true" className="text-accent">→</span>
+          </Link>
           {levelIds.some((id) => wordImage(id)) ? (
             <Link href="/vocabulary/pictures" className={tile}>
               <span>Nhìn hình chọn từ</span>
@@ -155,7 +162,7 @@ export function VocabOverview({
                 <Link
                   href={`/vocabulary/topic/${t.id}`}
                   title={t.description}
-                  className="flex h-full flex-col gap-3 rounded-xl border border-line bg-sheet p-3 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  className="flex h-full flex-col gap-3 card rounded-xl p-3 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                 >
                   <span className="flex flex-1 items-center gap-3">
                     <Illustration id={t.id} size={40} />

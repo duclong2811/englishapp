@@ -14,7 +14,7 @@ type LevelTests = {
 };
 
 const row =
-  "flex h-full min-h-14 items-center gap-3 rounded-xl border border-line bg-sheet px-3 py-3 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
+  "flex h-full min-h-14 items-center gap-3 card rounded-xl px-3 py-3 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 
 export function TestsOverview({ levels }: { levels: LevelTests[] }) {
   const available = levels.map((l) => l.level);
@@ -32,7 +32,7 @@ export function TestsOverview({ levels }: { levels: LevelTests[] }) {
 
       <div className="grid gap-4 lg:grid-cols-2">
 
-      <section aria-labelledby="skills-test" className="oli rounded-2xl border border-line p-6 sm:p-8">
+      <section aria-labelledby="skills-test" className="card oli-fade p-6 sm:p-8">
         <h2 id="skills-test" className="text-sm font-medium text-ink-soft">
           Luyện viết và nói
         </h2>
@@ -54,7 +54,7 @@ export function TestsOverview({ levels }: { levels: LevelTests[] }) {
         </Link>
       </section>
 
-      <section aria-labelledby="level-test" className="rounded-2xl border border-line bg-sheet p-6 sm:p-8">
+      <section aria-labelledby="level-test" className="card p-6 sm:p-8">
         <h2 id="level-test" className="text-sm font-medium text-ink-soft">
           Kiểm tra cấp độ
         </h2>

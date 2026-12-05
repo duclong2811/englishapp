@@ -50,7 +50,7 @@ export function PhraseFinder({ total }: { total: number }) {
   const typed = q.trim().length >= 2;
 
   return (
-    <section aria-labelledby={`${id}-label`} className="oli rounded-2xl border border-line p-5 sm:p-7">
+    <section aria-labelledby={`${id}-label`} className="card oli-fade p-5 sm:p-7">
       <label id={`${id}-label`} htmlFor={`${id}-q`} className="text-lg font-semibold">
         Bạn muốn nói gì bằng tiếng Anh?
       </label>
@@ -65,7 +65,7 @@ export function PhraseFinder({ total }: { total: number }) {
         spellCheck={false}
         enterKeyHint="search"
         placeholder="Gõ tiếng Việt, có dấu hay không đều được"
-        className="mt-3 block min-h-14 w-full rounded-xl border border-line bg-sheet px-4 text-lg text-ink placeholder:text-ink-soft/70 focus-visible:border-accent focus-visible:outline-2 focus-visible:outline-accent"
+        className="mt-3 block min-h-14 w-full card rounded-xl px-4 text-lg text-ink placeholder:text-ink-soft/70 focus-visible:border-accent focus-visible:outline-2 focus-visible:outline-accent"
       />
       {!typed ? (
         <p className="mt-3 flex flex-wrap items-center gap-2 text-sm text-ink-soft">
@@ -93,7 +93,7 @@ export function PhraseFinder({ total }: { total: number }) {
               <li key={h.id}>
                 <Link
                   href={`/cau/${h.id}`}
-                  className="flex min-h-14 flex-col justify-center rounded-xl border border-line bg-sheet px-4 py-2 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-accent"
+                  className="flex min-h-14 flex-col justify-center card rounded-xl px-4 py-2 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-accent"
                 >
                   <span className="font-medium text-pretty">{h.vi}</span>
                   <span className="en text-lg text-pretty" lang="en">
