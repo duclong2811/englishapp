@@ -25,11 +25,11 @@ The visual idea comes from the Vietnamese school notebook (vở ô li): cool whi
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
-| `paper` | `#FBFCFE` | `#11152A` | page background |
-| `sheet` | `#FFFFFF` | `#181D36` | raised surfaces |
-| `ink` | `#1B2540` | `#E6E9F5` | main text |
-| `ink-soft` | `#56607A` | `#A3AAC2` | secondary text |
-| `line` | `#D9E2F1` | `#2A3358` | borders, grid |
+| `paper` | `#F5F6FA` | `#0F1324` | page background |
+| `sheet` | `#FFFFFF` | `#171C33` | raised surfaces |
+| `ink` | `#161B2E` | `#E6E9F5` | main text |
+| `ink-soft` | `#565E76` | `#A3AAC2` | secondary text |
+| `line` | `#E2E6EF` | `#283056` | borders, grid |
 | `accent` (mực tím) | `#5B3CC4` | `#A995FF` | primary action, active nav |
 | `highlight` | `#FFE97A` | `#FFE25C47` | target word |
 | `correct` | `#1F8A5B` | `#4CC58E` | right answer |

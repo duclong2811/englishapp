@@ -2,11 +2,11 @@
 
 /* Design tokens: see .claude/skills/englishapp-ux/SKILL.md */
 :root {
-  --paper: #fbfcfe;
+  --paper: #f5f6fa;
   --sheet: #ffffff;
-  --ink: #1b2540;
-  --ink-soft: #56607a;
-  --line: #d9e2f1;
+  --ink: #161b2e;
+  --ink-soft: #565e76;
+  --line: #e2e6ef;
   --accent: #5b3cc4;
   --accent-ink: #ffffff;
   --highlight: #ffe97a;
@@ -17,13 +17,13 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #11152a;
-    --sheet: #181d36;
+    --paper: #0f1324;
+    --sheet: #171c33;
     --ink: #e6e9f5;
     --ink-soft: #a3aac2;
-    --line: #2a3358;
+    --line: #283056;
     --accent: #a995ff;
-    --accent-ink: #11152a;
+    --accent-ink: #0f1324;
     --highlight: #ffe25c47;
     --correct: #4cc58e;
     --mistake: #ff7a70;
@@ -111,6 +111,34 @@ img {
     32px 32px,
     32px 32px,
     32px 8px;
+}
+
+/* The same grid as a band that fades out downwards: the header of the current task. */
+.oli-fade {
+  position: relative;
+  isolation: isolate;
+}
+.oli-fade::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 7rem;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--accent) 12%, var(--line)) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--accent) 12%, var(--line)) 1px, transparent 1px);
+  background-size: 16px 16px;
+  -webkit-mask-image: linear-gradient(#000 0%, transparent 100%);
+  mask-image: linear-gradient(#000 0%, transparent 100%);
+}
+
+/* Raised surface: white card on the paper ground. */
+.card {
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgb(22 27 46 / 0.04);
 }
 
 mark.word {

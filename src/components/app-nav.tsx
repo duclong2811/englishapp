@@ -4,7 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
 import { AccountLink } from "@/components/account/account-link";
-import { LanguageSwitcher } from "@/components/language-switcher";
+import { LevelChip } from "@/components/shell/level-chip";
+import { LookupMenu, SearchForm } from "@/components/shell/search";
 import { HabitChip } from "@/components/habit/habit-panel";
 import { LANGS, langFromPath, type LangCode } from "@/lib/langs";
 
@@ -14,7 +15,7 @@ type NavItem = {
   icon: ReactNode;
   /** Other paths that belong to this item. */
   also?: string[];
-  /** Sidebar only; on phones it sits in the top bar so the tab bar keeps five items. */
+  /** A reference page (Tra cứu group): sidebar only; on phones it opens from the search button. */
   sidebarOnly?: boolean;
 };
 
@@ -169,6 +170,41 @@ function isActive(pathname: string, item: NavItem) {
   return [item.href, ...(item.also ?? [])].some((p) => pathname.startsWith(p));
 }
 
+function SideItem({ item, active }: { item: NavItem; active: boolean }) {
+  return (
+    <li>
+      <Link
+        href={item.href}
+        aria-current={active ? "page" : undefined}
+        className={`flex min-h-11 items-center gap-3 rounded-xl px-3 py-2 font-medium transition-colors focus-visible:outline-2 focus-visible:outline-accent [&>svg]:size-[22px] ${
+          active ? "bg-accent/10 text-accent" : "text-ink-soft hover:bg-paper hover:text-ink"
+        }`}
+      >
+        {item.icon}
+        {item.label}
+      </Link>
+    </li>
+  );
+}
+
+/** Desktop bar above the content: search, streak, language and level. */
+export function AppTopBar() {
+  const pathname = usePathname();
+  const lang = langFromPath(pathname);
+  if (pathname === "/swipe" || pathname === "/ko/swipe") return null;
+  return (
+    <div className="sticky top-0 z-30 hidden border-b border-line bg-paper/85 backdrop-blur lg:block">
+      <div className="mx-auto flex max-w-6xl items-center gap-3 px-10 py-3">
+        <div className="max-w-md flex-1">{lang === "en" ? <SearchForm id="search-top" /> : null}</div>
+        <div className="ml-auto flex items-center gap-2">
+          <HabitChip />
+          <LevelChip />
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export function AppNav() {
   const pathname = usePathname();
   const lang = langFromPath(pathname);
@@ -179,67 +215,43 @@ export function AppNav() {
   return (
     <>
       {/* Desktop sidebar */}
-      <aside className="hidden border-r border-line bg-sheet lg:sticky lg:top-0 lg:flex lg:h-dvh lg:flex-col lg:px-4 lg:py-8">
-        <div className="mb-4 flex items-center justify-between">
+      <aside className="hidden border-r border-line bg-sheet lg:sticky lg:top-0 lg:flex lg:h-dvh lg:flex-col lg:px-3 lg:py-6">
         <Link
           href={home}
-          className="inline-flex min-h-11 items-center rounded-md px-3 text-xl font-semibold tracking-tight focus-visible:outline-2 focus-visible:outline-accent"
+          className="mb-6 inline-flex min-h-11 items-center self-start rounded-md px-3 text-xl font-semibold tracking-tight focus-visible:outline-2 focus-visible:outline-accent"
         >
           <Brand lang={lang} />
         </Link>
-        <HabitChip />
-        </div>
-        <div className="mb-8">
-          <LanguageSwitcher />
-        </div>
-        <nav aria-label="Điều hướng chính">
-          <ul className="flex flex-col gap-1">
-            {items.map((item) => {
-              const active = isActive(pathname, item);
-              return (
-                <li key={item.href}>
-                  <Link
-                    href={item.href}
-                    aria-current={active ? "page" : undefined}
-                    className={`flex min-h-11 items-center gap-3 rounded-lg px-3 py-2 font-medium transition-colors focus-visible:outline-2 focus-visible:outline-accent ${
-                      active
-                        ? "bg-accent/10 text-accent"
-                        : "text-ink-soft hover:bg-line/50 hover:text-ink"
-                    }`}
-                  >
-                    {item.icon}
-                    {item.label}
-                  </Link>
-                </li>
-              );
-            })}
+        <nav aria-label="Điều hướng chính" className="flex flex-col gap-5">
+          <ul className="flex flex-col gap-0.5">
+            {items.filter((i) => !i.sidebarOnly).map((item) => (
+              <SideItem key={item.href} item={item} active={isActive(pathname, item)} />
+            ))}
           </ul>
+          {items.some((i) => i.sidebarOnly) ? (
+            <div>
+              <p className="px-3 pb-1 text-sm text-ink-soft">Tra cứu</p>
+              <ul className="flex flex-col gap-0.5">
+                {items.filter((i) => i.sidebarOnly).map((item) => (
+                  <SideItem key={item.href} item={item} active={isActive(pathname, item)} />
+                ))}
+              </ul>
+            </div>
+          ) : null}
         </nav>
         <AccountLink variant="sidebar" />
       </aside>
 
       {/* Mobile top bar */}
       {!swipe && <>
-      <header className="sticky top-0 z-30 flex items-center justify-between gap-1 border-b border-line bg-paper/90 px-2 pb-1.5 pt-[calc(0.375rem+env(safe-area-inset-top))] backdrop-blur min-[360px]:gap-3 min-[360px]:px-4 lg:hidden">
+      <header className="sticky top-0 z-30 flex items-center justify-between gap-1 border-b border-line bg-sheet/90 px-2 pb-1.5 pt-[calc(0.375rem+env(safe-area-inset-top))] backdrop-blur min-[360px]:gap-3 min-[360px]:px-4 lg:hidden">
         <Link href={home} className="inline-flex min-h-11 items-center whitespace-nowrap text-base font-semibold tracking-tight focus-visible:outline-2 focus-visible:outline-accent sm:text-lg">
           <Brand lang={lang} />
         </Link>
-        <div className="flex items-center gap-1">
+        <div className="flex items-center gap-0.5">
           <HabitChip />
-          <LanguageSwitcher compact />
-          {items.filter((i) => i.sidebarOnly).map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              aria-label={item.label}
-              aria-current={isActive(pathname, item) ? "page" : undefined}
-              className={`inline-flex size-11 items-center justify-center rounded-full transition-colors focus-visible:outline-2 focus-visible:outline-accent ${
-                isActive(pathname, item) ? "bg-accent/10 text-accent" : "text-ink-soft hover:text-ink"
-              }`}
-            >
-              {item.icon}
-            </Link>
-          ))}
+          <LevelChip compact />
+          {items.some((i) => i.sidebarOnly) ? <LookupMenu /> : null}
           <AccountLink variant="topbar" />
         </div>
       </header>

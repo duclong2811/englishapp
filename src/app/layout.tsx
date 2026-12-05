@@ -3,7 +3,7 @@ import { Be_Vietnam_Pro, Literata } from "next/font/google";
 import { Suspense } from "react";
 import { SyncProvider } from "@/components/account/sync-provider";
 import { CopyGuard } from "@/components/copy-guard";
-import { AppNav } from "@/components/app-nav";
+import { AppNav, AppTopBar } from "@/components/app-nav";
 import { HabitCelebration } from "@/components/habit/habit-panel";
 import { PushQueue } from "@/components/account/push-queue";
 import { SITE_URL } from "@/lib/seo/site";
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#fbfcfe" },
-    { media: "(prefers-color-scheme: dark)", color: "#11152a" },
+    { media: "(prefers-color-scheme: light)", color: "#f5f6fa" },
+    { media: "(prefers-color-scheme: dark)", color: "#0f1324" },
   ],
   viewportFit: "cover",
 };
@@ -68,12 +68,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <CopyGuard />
           <HabitCelebration />
           <PushQueue />
-          <main
-            id="main"
-            className="pb-safe-tabbar mx-auto w-full max-w-6xl px-4 pt-6 max-lg:has-[[data-swipe]]:pb-[max(1rem,env(safe-area-inset-bottom))] max-lg:has-[[data-swipe]]:pt-[max(1rem,env(safe-area-inset-top))] sm:px-6 lg:px-10 lg:pb-12 lg:pt-12"
-          >
-            {children}
-          </main>
+          <div className="min-w-0">
+            <Suspense fallback={null}>
+              <AppTopBar />
+            </Suspense>
+            <main
+              id="main"
+              className="pb-safe-tabbar mx-auto w-full max-w-6xl px-4 pt-6 max-lg:has-[[data-swipe]]:pb-[max(1rem,env(safe-area-inset-bottom))] max-lg:has-[[data-swipe]]:pt-[max(1rem,env(safe-area-inset-top))] sm:px-6 lg:px-10 lg:pb-12 lg:pt-8"
+            >
+              {children}
+            </main>
+          </div>
         </div>
       </body>
     </html>

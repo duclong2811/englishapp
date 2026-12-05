@@ -2,55 +2,36 @@
 
 import { useCallback, useSyncExternalStore } from "react";
 import { LEVEL_LABELS, LEVELS, type Level } from "@/lib/levels";
+import { readLevel, setLevel, subscribeLevel } from "@/lib/level-store";
 
 function serverLevel() {
   return null;
 }
 
+/**
+ * The level a list page shows: a ?level= in the address (from a link), else the shared level
+ * (src/lib/level-store.ts), else what this page stored before levels were shared, else the fallback.
+ * Choosing a level here changes the shared level for the whole app.
+ */
 export function useLevelSelection(key: string, available: readonly Level[], fallback: Level) {
-  const subscribe = useCallback((listener: () => void) => {
-    function onStorage(event: StorageEvent) {
-      if (event.key === key || event.key === null) listener();
-    }
-
-    window.addEventListener(key, listener);
-    window.addEventListener("popstate", listener);
-    window.addEventListener("storage", onStorage);
-    return () => {
-      window.removeEventListener(key, listener);
-      window.removeEventListener("popstate", listener);
-      window.removeEventListener("storage", onStorage);
-    };
-  }, [key]);
-
-  function getSnapshot() {
+  const getSnapshot = useCallback(() => {
     const query = new URLSearchParams(window.location.search).get("level")?.toUpperCase();
     const fromUrl = available.find((level) => level === query);
     if (fromUrl) return fromUrl;
-
+    const shared = readLevel();
+    if (shared && available.includes(shared)) return shared;
     try {
       const stored = window.localStorage.getItem(key);
       return available.find((level) => level === stored) ?? null;
     } catch {
       return null;
     }
-  }
+  }, [key, available]);
 
-  const current = useSyncExternalStore(subscribe, getSnapshot, serverLevel) ?? fallback;
+  const current = useSyncExternalStore(subscribeLevel, getSnapshot, serverLevel) ?? fallback;
 
   function select(level: Level) {
-    if (!available.includes(level)) return;
-
-    try {
-      window.localStorage.setItem(key, level);
-    } catch {
-      // The URL still keeps the selection when browser storage is unavailable.
-    }
-
-    const url = new URL(window.location.href);
-    url.searchParams.set("level", level.toLowerCase());
-    window.history.replaceState(null, "", url);
-    window.dispatchEvent(new Event(key));
+    if (available.includes(level)) setLevel(level);
   }
 
   return { current, select };

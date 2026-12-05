@@ -7,8 +7,8 @@ export default function manifest(): MetadataRoute.Manifest {
     description: "Học tiếng Anh mỗi ngày: bài học, từ vựng và luyện nói với AI.",
     start_url: "/",
     display: "standalone",
-    background_color: "#fbfcfe",
-    theme_color: "#fbfcfe",
+    background_color: "#f5f6fa",
+    theme_color: "#f5f6fa",
     lang: "vi",
     icons: [
       { src: "/icon-192.png", sizes: "192x192", type: "image/png" },
