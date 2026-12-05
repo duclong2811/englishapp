@@ -1,0 +1,182 @@
+{
+  "id": "discuss-about",
+  "category": "mistakes",
+  "title": "Discuss about, explain me: thừa và thiếu giới từ",
+  "summary": "Một số động từ tiếng Anh không cần giới từ (discuss, enter, contact, marry) mà người Việt hay thêm vào, và một số lại bắt buộc có giới từ (explain to, listen to, wait for).",
+  "levels": [
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Thừa giới từ",
+      "body": [],
+      "table": {
+        "head": [
+          "Sai",
+          "Đúng",
+          "Vì sao"
+        ],
+        "rows": [
+          [
+            "*discuss about the plan*",
+            "*discuss the plan*",
+            "discuss đã có nghĩa «bàn về»"
+          ],
+          [
+            "*contact with me*",
+            "*contact me*",
+            "contact nhận tân ngữ trực tiếp"
+          ],
+          [
+            "*enter into the room*",
+            "*enter the room*",
+            "enter = đi vào"
+          ],
+          [
+            "*marry with her*",
+            "*marry her*",
+            "marry = cưới"
+          ],
+          [
+            "*reach to the top*",
+            "*reach the top*",
+            "reach = đến được"
+          ]
+        ]
+      },
+      "easy": "Những động từ này đã «ôm sẵn» giới từ trong nghĩa. Thêm *about, with, into* nữa là thừa, giống nói «bàn bạc bàn về»."
+    },
+    {
+      "heading": "Thiếu giới từ",
+      "body": [],
+      "table": {
+        "head": [
+          "Sai",
+          "Đúng"
+        ],
+        "rows": [
+          [
+            "*explain me the rule*",
+            "*explain the rule to me*"
+          ],
+          [
+            "*listen music*",
+            "*listen to music*"
+          ],
+          [
+            "*wait the bus*",
+            "*wait for the bus*"
+          ],
+          [
+            "*depend the weather*",
+            "*depend on the weather*"
+          ],
+          [
+            "*say me*",
+            "*tell me* / *say to me*"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Could you explain it to me again?",
+          "vi": "Bạn giải thích lại cho tôi được không?"
+        }
+      ],
+      "tip": "explain + việc + to + người; không bao giờ explain me.",
+      "easy": "*explain* không đi thẳng với người. Phải có *to* dẫn người vào: *explain it to me*."
+    },
+    {
+      "heading": "Danh từ thì khác",
+      "body": [
+        "Cẩn thận: động từ không cần giới từ, nhưng **danh từ** cùng gốc thì cần."
+      ],
+      "points": [
+        "*discuss the plan* nhưng *a discussion about the plan*",
+        "*contact me* nhưng *keep in contact with me*",
+        "*marry her* nhưng *get married to her*"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Chọn câu đúng.",
+      "options": [
+        "We discussed about the price.",
+        "We discussed the price.",
+        "We discussed on the price."
+      ],
+      "answer": 1,
+      "explain": "discuss không cần giới từ."
+    },
+    {
+      "prompt": "Chọn câu đúng.",
+      "options": [
+        "Can you explain me this word?",
+        "Can you explain this word to me?",
+        "Can you explain to me this word me?"
+      ],
+      "answer": 1,
+      "explain": "explain + việc + to + người."
+    },
+    {
+      "prompt": "Điền: *I'm waiting ___ my sister.*",
+      "options": [
+        "for",
+        "to",
+        "—"
+      ],
+      "answer": 0,
+      "explain": "wait for."
+    },
+    {
+      "prompt": "Chọn câu đúng.",
+      "options": [
+        "She married with a doctor.",
+        "She got married with a doctor.",
+        "She married a doctor."
+      ],
+      "answer": 2,
+      "explain": "marry + người, không giới từ."
+    }
+  ],
+  "related": [
+    "verb-object-infinitive"
+  ],
+  "book": {
+    "quick": [
+      "Không giới từ: *discuss, contact, enter, marry, reach, answer*. Có giới từ: *listen to, wait for, explain … to, depend on*.",
+      "*explain the rule to me*, không phải *explain me the rule*."
+    ],
+    "faq": [
+      {
+        "q": "Talk about thì có about mà discuss lại không?",
+        "a": "Đúng vậy. *talk about* cần *about*, *discuss* thì không. Phải nhớ theo từng động từ."
+      },
+      {
+        "q": "Explain to me why… có đúng không?",
+        "a": "Đúng: *Can you explain to me why it's wrong?* Khi tân ngữ dài, *to me* có thể đứng trước."
+      },
+      {
+        "q": "Answer to the question có sai không?",
+        "a": "Động từ: *answer the question* (không giới từ). Danh từ: *the answer to the question*."
+      },
+      {
+        "q": "Học thế nào cho nhớ?",
+        "a": "Học động từ kèm cụm: *wait for the bus*, *discuss a plan*. Ghi vào thẻ cả cụm, không ghi một từ."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – discuss",
+        "url": "https://dictionary.cambridge.org/dictionary/english/discuss"
+      },
+      {
+        "title": "Cambridge Dictionary – explain",
+        "url": "https://dictionary.cambridge.org/dictionary/english/explain"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": "would-you-mind-answer",
+  "category": "grammar",
+  "title": "Would you mind…? trả lời Yes hay No?",
+  "summary": "Would you mind nghĩa là «bạn có phiền không», nên đồng ý thì trả lời No (không phiền). Người Việt hay đáp Yes và vô tình từ chối. Kèm cấu trúc mind + V-ing và mind if.",
+  "levels": [
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Câu hỏi về sự phiền",
+      "body": [
+        "*Would you mind…?* = «Bạn có **phiền** không nếu…?». Đồng ý giúp nghĩa là **không phiền** → trả lời bằng *No*."
+      ],
+      "table": {
+        "head": [
+          "Muốn",
+          "Trả lời"
+        ],
+        "rows": [
+          [
+            "Đồng ý",
+            "*No, not at all.* / *Of course not.* / *No problem.* / *Sure, go ahead.*"
+          ],
+          [
+            "Từ chối",
+            "*Actually, I'd rather you didn't.* / *Sorry, I do mind.*"
+          ]
+        ]
+      },
+      "easy": "Họ hỏi «Có phiền không?». Không phiền thì nói *No*. Nói *Yes* là bảo «Có, phiền đấy»."
+    },
+    {
+      "heading": "Hai cấu trúc",
+      "body": [],
+      "table": {
+        "head": [
+          "Cấu trúc",
+          "Ai làm",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*Would you mind + V-ing?*",
+            "người nghe làm",
+            "*Would you mind opening the window?*"
+          ],
+          [
+            "*Would you mind if I + quá khứ?*",
+            "người nói làm",
+            "*Would you mind if I opened the window?*"
+          ],
+          [
+            "*Do you mind if I + hiện tại?*",
+            "người nói làm (bớt trang trọng)",
+            "*Do you mind if I sit here?*"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Would you mind waiting a moment? – Not at all.",
+          "vi": "Anh chờ một chút được không? – Không sao."
+        },
+        {
+          "en": "Do you mind if I sit here? – No, go ahead.",
+          "vi": "Tôi ngồi đây được không? – Được, cứ ngồi."
+        }
+      ],
+      "tip": "mind + V-ing, không phải mind + to V.",
+      "easy": "Nhờ người khác làm: *mind + V-ing*. Xin phép mình làm: *mind if I…*"
+    },
+    {
+      "heading": "Sure: cách đáp dễ gây rối",
+      "body": [
+        "Nhiều người bản xứ đáp *Sure!* hoặc *Yes, of course* khi đồng ý, vì họ hiểu ý chứ không nghe từng chữ. Kèm hành động (gật đầu, làm luôn) thì không ai hiểu nhầm. Nhưng tự mình nói, hãy dùng *No, not at all* cho rõ."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "*Would you mind closing the door?* Bạn đồng ý. Đáp:",
+      "options": [
+        "Yes, I would.",
+        "No, not at all.",
+        "Yes, I mind."
+      ],
+      "answer": 1,
+      "explain": "Không phiền → No."
+    },
+    {
+      "prompt": "Điền: *Would you mind ___ me with this bag?*",
+      "options": [
+        "to help",
+        "helping",
+        "help"
+      ],
+      "answer": 1,
+      "explain": "mind + V-ing."
+    },
+    {
+      "prompt": "Xin phép ngồi xuống:",
+      "options": [
+        "Do you mind if I sit here?",
+        "Do you mind sitting here?",
+        "Would you mind to sit here?"
+      ],
+      "answer": 0,
+      "explain": "Mình làm → mind if I."
+    },
+    {
+      "prompt": "*Would you mind if I smoked?* Bạn không muốn. Đáp lịch sự:",
+      "options": [
+        "No, not at all.",
+        "Actually, I'd rather you didn't.",
+        "Sure, go ahead."
+      ],
+      "answer": 1,
+      "explain": "Từ chối mềm."
+    }
+  ],
+  "related": [
+    "could-requests",
+    "verb-ing-to"
+  ],
+  "book": {
+    "quick": [
+      "Đồng ý với *Would you mind…?* thì đáp **No, not at all / Of course not**.",
+      "*Would you mind + V-ing* (bạn làm), *Would you mind if I + quá khứ* (tôi làm)."
+    ],
+    "faq": [
+      {
+        "q": "Trả lời Yes có sao không?",
+        "a": "Theo nghĩa đen, *Yes* là «có, tôi phiền». Kèm hành động giúp thì người ta vẫn hiểu, nhưng dễ gây khó xử."
+      },
+      {
+        "q": "Would you mind có lịch sự hơn could you không?",
+        "a": "Có, lịch sự hơn một bậc. Hợp khi nhờ người lạ hoặc nhờ việc hơi phiền."
+      },
+      {
+        "q": "Sao would you mind if I lại dùng quá khứ?",
+        "a": "Quá khứ ở đây làm câu mềm và lịch sự hơn, không nói về thời gian. *Do you mind if I + hiện tại* thân mật hơn."
+      },
+      {
+        "q": "Mind your step nghĩa là gì?",
+        "a": "«Cẩn thận bước chân». *mind* ở đây là «để ý»."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – mind",
+        "url": "https://dictionary.cambridge.org/dictionary/english/mind"
+      },
+      {
+        "title": "Cambridge Dictionary – would",
+        "url": "https://dictionary.cambridge.org/dictionary/english/would"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

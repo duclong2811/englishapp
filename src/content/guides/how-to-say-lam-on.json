@@ -1,0 +1,156 @@
+{
+  "id": "how-to-say-lam-on",
+  "category": "words",
+  "title": "«Làm ơn», «vui lòng» nói thế nào cho tự nhiên?",
+  "summary": "Please không phải lúc nào cũng đủ lịch sự. Người nói tiếng Anh thường nhờ bằng câu hỏi Could you…? Can I…? Please đặt ở đâu và khi nào nghe như ra lệnh.",
+  "levels": [
+    "A1",
+    "A2"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Please chưa chắc đã lịch sự",
+      "body": [
+        "Tiếng Việt «làm ơn đóng cửa» nghe mềm, nhưng *Please close the door* vẫn là câu mệnh lệnh. Với người lạ, sếp hay nhân viên phục vụ, câu **hỏi** nghe lịch sự hơn nhiều."
+      ],
+      "table": {
+        "head": [
+          "Mức",
+          "Câu"
+        ],
+        "rows": [
+          [
+            "Mệnh lệnh",
+            "*Close the door.*"
+          ],
+          [
+            "Mệnh lệnh + please",
+            "*Please close the door.*"
+          ],
+          [
+            "Nhờ thân mật",
+            "*Can you close the door, please?*"
+          ],
+          [
+            "Nhờ lịch sự",
+            "*Could you close the door, please?*"
+          ],
+          [
+            "Rất lịch sự",
+            "*Would you mind closing the door?*"
+          ]
+        ]
+      },
+      "easy": "Câu càng giống câu hỏi thì càng lịch sự. Người nghe cảm thấy mình được chọn, không phải bị sai."
+    },
+    {
+      "heading": "Please đặt ở đâu",
+      "body": [],
+      "points": [
+        "Đầu câu: *Please sit down.* (lời mời hoặc yêu cầu, hơi trang trọng)",
+        "Cuối câu: *Can I have the bill, please?* (tự nhiên nhất)",
+        "Đứng một mình: *Coffee? – Yes, please.*"
+      ],
+      "examples": [
+        {
+          "en": "Can I have a glass of water, please?",
+          "vi": "Cho tôi xin cốc nước được không?"
+        },
+        {
+          "en": "Could you speak more slowly, please?",
+          "vi": "Bạn nói chậm hơn được không?"
+        }
+      ],
+      "tip": "Gọi món: Can I have…, please? tự nhiên hơn I want…",
+      "easy": "Mẹo dễ nhất: mở đầu bằng *Can I…* hoặc *Could you…*, rồi thêm *please* ở cuối."
+    },
+    {
+      "heading": "Biển báo và văn bản",
+      "body": [
+        "«Vui lòng» trên biển báo, thông báo thì dùng *Please* đầu câu là đúng: *Please keep off the grass.* *Please do not smoke.* Trong email: *Please find attached…*, *Please let me know…*"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Bạn muốn nhờ đồng nghiệp lớn tuổi gửi lại file. Câu nào lịch sự nhất?",
+      "options": [
+        "Send me the file again.",
+        "Please send me the file again.",
+        "Could you send me the file again, please?"
+      ],
+      "answer": 2,
+      "explain": "Câu hỏi với could lịch sự hơn mệnh lệnh."
+    },
+    {
+      "prompt": "Gọi món ở nhà hàng, câu tự nhiên nhất:",
+      "options": [
+        "I want a pho.",
+        "Can I have a pho, please?",
+        "Give me pho please."
+      ],
+      "answer": 1,
+      "explain": "Can I have…, please?"
+    },
+    {
+      "prompt": "*Tea? – ___*",
+      "options": [
+        "Yes, please.",
+        "Yes, thanks you.",
+        "Please yes."
+      ],
+      "answer": 0,
+      "explain": "Nhận lời mời: Yes, please."
+    },
+    {
+      "prompt": "Câu nào hợp với biển báo?",
+      "options": [
+        "Could you not smoke?",
+        "Please do not smoke.",
+        "Don't smoke, okay?"
+      ],
+      "answer": 1,
+      "explain": "Biển báo dùng Please + mệnh lệnh."
+    }
+  ],
+  "related": [
+    "could-requests",
+    "imperatives"
+  ],
+  "book": {
+    "quick": [
+      "Nhờ lịch sự: **Could you…, please?** Xin cái gì: **Can I have…, please?**",
+      "*Please* + mệnh lệnh vẫn là ra lệnh; hợp với biển báo hơn là nói với người."
+    ],
+    "faq": [
+      {
+        "q": "Please đầu câu có bất lịch sự không?",
+        "a": "Không bất lịch sự, nhưng vẫn là yêu cầu. Nói với người lạ, câu hỏi *Could you…?* mềm hơn."
+      },
+      {
+        "q": "Kindly có lịch sự hơn please không?",
+        "a": "*Kindly* nghe cứng và đôi khi khó chịu trong email (*Kindly reply*). Dùng *Could you please…?* an toàn hơn."
+      },
+      {
+        "q": "Would you mind trả lời thế nào?",
+        "a": "Đồng ý giúp thì nói *No, not at all* hoặc *Of course not*: nghĩa là «không phiền gì»."
+      },
+      {
+        "q": "Nói «làm ơn» khi hỏi đường?",
+        "a": "*Excuse me, could you tell me where the station is?* Mở bằng *Excuse me* để gây chú ý lịch sự."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – please",
+        "url": "https://dictionary.cambridge.org/dictionary/english/please"
+      },
+      {
+        "title": "Cambridge Dictionary – could",
+        "url": "https://dictionary.cambridge.org/dictionary/english/could"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

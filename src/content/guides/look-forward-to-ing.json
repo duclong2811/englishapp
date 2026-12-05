@@ -1,0 +1,157 @@
+{
+  "id": "look-forward-to-ing",
+  "category": "grammar",
+  "title": "Look forward to + V-ing: vì sao không phải V gốc?",
+  "summary": "Trong look forward to, to là giới từ chứ không phải to của động từ nguyên mẫu, nên theo sau là danh từ hoặc V-ing. Lỗi này rất hay gặp ở câu kết email.",
+  "levels": [
+    "B1"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "To là giới từ",
+      "body": [
+        "Có hai loại *to*: *to* trong động từ nguyên mẫu (*want to go*) và *to* là **giới từ** (*go to school*). Trong **look forward to**, *to* là giới từ, nên sau nó là danh từ hoặc **V-ing**."
+      ],
+      "examples": [
+        {
+          "en": "I look forward to hearing from you.",
+          "vi": "Tôi mong nhận được hồi âm của anh/chị."
+        },
+        {
+          "en": "We're looking forward to the trip.",
+          "vi": "Chúng tôi rất mong đến chuyến đi."
+        },
+        {
+          "en": "I look forward to meeting you.",
+          "vi": "Rất mong được gặp anh/chị."
+        }
+      ],
+      "easy": "Thử thay bằng một danh từ: *look forward to the trip* đúng. Vậy chỗ đó là chỗ của danh từ, động từ phải đổi thành *-ing*."
+    },
+    {
+      "heading": "Phép thử thay danh từ",
+      "body": [
+        "Nếu sau *to* đặt được một danh từ (*it, the party*) thì đó là giới từ → dùng V-ing. Những cụm cùng kiểu:"
+      ],
+      "points": [
+        "*be used to + V-ing*: *I'm used to getting up early.*",
+        "*object to + V-ing*: *I object to paying extra.*",
+        "*when it comes to + V-ing*",
+        "*in addition to + V-ing*",
+        "*be committed to + V-ing*"
+      ],
+      "tip": "Thử chèn it: look forward to it → đúng, vậy dùng V-ing.",
+      "easy": "Đặt *it* vào sau *to*. Nếu câu vẫn ổn thì *to* là giới từ và động từ phải thêm *-ing*."
+    },
+    {
+      "heading": "Câu kết email",
+      "body": [],
+      "points": [
+        "Sai: *I look forward to hear from you.*",
+        "*Looking forward to your reply* (bỏ chủ ngữ) dùng được trong email ngắn."
+      ],
+      "table": {
+        "head": [
+          "Mức",
+          "Câu"
+        ],
+        "rows": [
+          [
+            "Trang trọng",
+            "*I look forward to hearing from you.*"
+          ],
+          [
+            "Thân thiện",
+            "*I'm looking forward to hearing from you.*"
+          ],
+          [
+            "Thân mật",
+            "*Can't wait to hear from you!*"
+          ]
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *I look forward to ___ you next week.*",
+      "options": [
+        "see",
+        "seeing",
+        "saw"
+      ],
+      "answer": 1,
+      "explain": "Sau giới từ to → V-ing."
+    },
+    {
+      "prompt": "Câu nào đúng?",
+      "options": [
+        "I'm used to working late.",
+        "I'm used to work late.",
+        "I'm used to worked late."
+      ],
+      "answer": 0,
+      "explain": "be used to + V-ing."
+    },
+    {
+      "prompt": "Câu nào trang trọng nhất cho email xin việc?",
+      "options": [
+        "Can't wait to hear from you!",
+        "I look forward to hearing from you.",
+        "Hope to hear you soon."
+      ],
+      "answer": 1,
+      "explain": "Câu kết chuẩn, trang trọng."
+    },
+    {
+      "prompt": "Trong *I want to leave*, to là gì?",
+      "options": [
+        "Giới từ",
+        "To của động từ nguyên mẫu",
+        "Trạng từ"
+      ],
+      "answer": 1,
+      "explain": "want + to V: to của nguyên mẫu."
+    }
+  ],
+  "related": [
+    "verb-ing-to",
+    "used-to"
+  ],
+  "book": {
+    "quick": [
+      "**look forward to + V-ing** (hoặc danh từ): *I look forward to hearing from you.*",
+      "Phép thử: thay bằng *it*. Nếu được thì *to* là giới từ."
+    ],
+    "faq": [
+      {
+        "q": "Look forward to hear có sai không?",
+        "a": "Sai. Viết *look forward to hearing*."
+      },
+      {
+        "q": "I look forward hay I'm looking forward?",
+        "a": "*I look forward to* trang trọng hơn, hợp thư công việc. *I'm looking forward to* thân thiện hơn."
+      },
+      {
+        "q": "Còn cụm nào giống look forward to?",
+        "a": "*be used to, get used to, object to, when it comes to, be committed to, in addition to*."
+      },
+      {
+        "q": "Looking forward to it đứng một mình được không?",
+        "a": "Được, khi trả lời tin nhắn: *See you Saturday! – Looking forward to it!*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – look forward to",
+        "url": "https://dictionary.cambridge.org/dictionary/english/look-forward-to"
+      },
+      {
+        "title": "Cambridge Dictionary – used to",
+        "url": "https://dictionary.cambridge.org/dictionary/english/used-to"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "id": "too-vs-enough",
+  "category": "grammar",
+  "title": "Too hay enough: «quá» hay «đủ»?",
+  "summary": "Too đứng trước tính từ và mang nghĩa tiêu cực (quá… nên không). Enough đứng sau tính từ nhưng trước danh từ. Cách nói «quá… để làm gì» và «đủ… để làm gì».",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Vị trí là chỗ hay sai",
+      "body": [],
+      "table": {
+        "head": [
+          "Cấu trúc",
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*too* + tính từ",
+            "quá (vượt mức, có vấn đề)",
+            "*too hot, too expensive*"
+          ],
+          [
+            "tính từ + *enough*",
+            "đủ",
+            "*hot enough, old enough*"
+          ],
+          [
+            "*enough* + danh từ",
+            "đủ (cái gì)",
+            "*enough money, enough time*"
+          ]
+        ]
+      },
+      "easy": "*too* đứng trước, *enough* đứng sau tính từ: *too big*, *big enough*. Nhưng với đồ vật thì *enough* đứng trước: *enough chairs*."
+    },
+    {
+      "heading": "Too không phải «rất»",
+      "body": [
+        "Người Việt hay dùng *too* như «rất» để khen: *This dress is too beautiful* nghe như «đẹp quá mức, có vấn đề». Khi khen, dùng **very / so / really**."
+      ],
+      "examples": [
+        {
+          "en": "This coffee is too sweet. I can't drink it.",
+          "vi": "Cà phê ngọt quá, tôi không uống được."
+        },
+        {
+          "en": "This coffee is really good.",
+          "vi": "Cà phê này ngon thật."
+        }
+      ],
+      "tip": "too = quá đến mức gây phiền. Khen thì dùng so hoặc really.",
+      "easy": "*too* luôn kèm một chút phàn nàn. Đồ ăn *too spicy* nghĩa là cay quá không ăn nổi."
+    },
+    {
+      "heading": "Quá… để; đủ… để",
+      "body": [
+        "Thêm **to + động từ** sau cả hai cấu trúc. Thêm **for + người** để nói ai."
+      ],
+      "points": [
+        "Không nói *too young that he can't drive*.",
+        "*not … enough* là cách nói nhẹ hơn: *The room isn't big enough.*"
+      ],
+      "examples": [
+        {
+          "en": "He's too young to drive.",
+          "vi": "Cậu ấy còn quá nhỏ để lái xe."
+        },
+        {
+          "en": "He's old enough to drive.",
+          "vi": "Cậu ấy đủ tuổi lái xe."
+        },
+        {
+          "en": "The box is too heavy for me to carry.",
+          "vi": "Cái hộp nặng quá, tôi không bê nổi."
+        }
+      ],
+      "easy": "*too young to drive* và *not old enough to drive* cùng một ý, chỉ khác cách nhìn."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *I don't have ___ to buy a car.*",
+      "options": [
+        "money enough",
+        "enough money",
+        "too money"
+      ],
+      "answer": 1,
+      "explain": "enough đứng trước danh từ."
+    },
+    {
+      "prompt": "Điền: *The water isn't ___ for swimming.*",
+      "options": [
+        "enough warm",
+        "warm enough",
+        "too warm"
+      ],
+      "answer": 1,
+      "explain": "enough đứng sau tính từ."
+    },
+    {
+      "prompt": "Bạn muốn khen bức ảnh đẹp. Chọn câu đúng.",
+      "options": [
+        "It's too beautiful.",
+        "It's so beautiful.",
+        "It's beautiful enough."
+      ],
+      "answer": 1,
+      "explain": "Khen dùng so hoặc really, không dùng too."
+    },
+    {
+      "prompt": "Điền: *She's ___ tired to go out tonight.*",
+      "options": [
+        "very",
+        "enough",
+        "too"
+      ],
+      "answer": 2,
+      "explain": "Quá mệt nên không đi được → too … to."
+    }
+  ],
+  "related": [
+    "too-enough"
+  ],
+  "book": {
+    "quick": [
+      "**too** + tính từ = quá (có vấn đề): *too hot*. Tính từ + **enough** = đủ: *hot enough*. **enough** + danh từ: *enough time*.",
+      "Khen thì dùng *so / really*, không dùng *too*."
+    ],
+    "faq": [
+      {
+        "q": "Too much và too many khác gì?",
+        "a": "*too much* + danh từ không đếm được (*too much sugar*), *too many* + số nhiều (*too many people*)."
+      },
+      {
+        "q": "Enough đứng trước hay sau?",
+        "a": "Sau tính từ và trạng từ (*fast enough*), trước danh từ (*enough chairs*)."
+      },
+      {
+        "q": "Too beautiful có bao giờ đúng không?",
+        "a": "Có, khi thật sự đẹp quá mức gây phiền: *She's too beautiful to be a spy* (đẹp quá, ai cũng chú ý). Còn khi khen thường thì không dùng."
+      },
+      {
+        "q": "Too… to có giống so… that không?",
+        "a": "Gần nghĩa: *too tired to walk* ≈ *so tired that I couldn't walk*. *too… to* gọn hơn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – too",
+        "url": "https://dictionary.cambridge.org/dictionary/english/too"
+      },
+      {
+        "title": "Cambridge Dictionary – enough",
+        "url": "https://dictionary.cambridge.org/dictionary/english/enough"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

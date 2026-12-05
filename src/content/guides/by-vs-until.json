@@ -1,0 +1,150 @@
+{
+  "id": "by-vs-until",
+  "category": "words",
+  "title": "By hay until: «trước» hay «đến tận»?",
+  "summary": "By là hạn chót: việc phải xong trước hoặc đúng lúc đó. Until là kéo dài liên tục đến lúc đó. Người Việt dịch cả hai là «đến» nên hay dùng lẫn.",
+  "levels": [
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Hạn chót và kéo dài",
+      "body": [],
+      "table": {
+        "head": [
+          "Từ",
+          "Ý",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*by*",
+            "không muộn hơn (hạn chót)",
+            "*Send it by Friday.*"
+          ],
+          [
+            "*until*",
+            "kéo dài liên tục đến lúc đó",
+            "*I'll be here until Friday.*"
+          ]
+        ]
+      },
+      "easy": "*by* là vạch đích: xong trước vạch là được. *until* là sợi dây kéo dài: cứ tiếp tục cho tới lúc đó mới dừng."
+    },
+    {
+      "heading": "Thử bằng câu hỏi",
+      "body": [
+        "Hỏi: việc này xảy ra **một lần** trước mốc, hay **kéo dài** đến mốc? Một lần → *by*. Kéo dài → *until*."
+      ],
+      "examples": [
+        {
+          "en": "Please reply by 5 p.m.",
+          "vi": "Vui lòng trả lời trước 5 giờ chiều.",
+          "note": "một việc, hạn chót"
+        },
+        {
+          "en": "The shop is open until 10 p.m.",
+          "vi": "Cửa hàng mở đến 10 giờ tối.",
+          "note": "kéo dài"
+        },
+        {
+          "en": "I didn't know until yesterday.",
+          "vi": "Mãi đến hôm qua tôi mới biết.",
+          "note": "not… until = mãi đến… mới"
+        }
+      ],
+      "tip": "not … until = mãi đến … mới. Một cấu trúc rất hay gặp.",
+      "easy": "*Nộp bài by thứ Sáu*: nộp thứ Tư cũng được. *Ở đây until thứ Sáu*: ở suốt từ giờ đến thứ Sáu."
+    },
+    {
+      "heading": "Những dạng hay gặp",
+      "body": [],
+      "points": [
+        "*by the time* + mệnh đề: *By the time we arrived, the film had started.*",
+        "*till* là cách nói thân mật của *until*.",
+        "*until* không nói hạn chót: không viết *finish until Friday*.",
+        "*by then* = đến lúc đó (thì đã…)."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *Can you finish the report ___ Monday?*",
+      "options": [
+        "by",
+        "until"
+      ],
+      "answer": 0,
+      "explain": "Hạn chót → by."
+    },
+    {
+      "prompt": "Điền: *We waited ___ midnight, but he didn't come.*",
+      "options": [
+        "by",
+        "until"
+      ],
+      "answer": 1,
+      "explain": "Chờ liên tục → until."
+    },
+    {
+      "prompt": "Điền: *I didn't learn to swim ___ I was 20.*",
+      "options": [
+        "by",
+        "until",
+        "since"
+      ],
+      "answer": 1,
+      "explain": "not… until = mãi đến… mới."
+    },
+    {
+      "prompt": "Điền: *___ the time I got home, everyone was asleep.*",
+      "options": [
+        "Until",
+        "By",
+        "At"
+      ],
+      "answer": 1,
+      "explain": "By the time + mệnh đề."
+    }
+  ],
+  "related": [
+    "prepositions-time",
+    "past-perfect"
+  ],
+  "book": {
+    "quick": [
+      "**by** = hạn chót, không muộn hơn: *by Friday*. **until** = kéo dài đến: *until Friday*.",
+      "*not … until* = mãi đến … mới: *I didn't know until today.*"
+    ],
+    "faq": [
+      {
+        "q": "By Friday có tính cả thứ Sáu không?",
+        "a": "Có. Xong trong ngày thứ Sáu vẫn kịp. Nếu cần chắc chắn, ghi giờ: *by 5 p.m. Friday*."
+      },
+      {
+        "q": "Till và until khác nhau không?",
+        "a": "Nghĩa như nhau; *till* thân mật hơn. Không viết *'til* trong văn bản trang trọng."
+      },
+      {
+        "q": "Up to có giống until không?",
+        "a": "*up to* hay dùng cho số lượng (*up to 50 people*). Với thời gian, *until* tự nhiên hơn."
+      },
+      {
+        "q": "By the time dùng thì gì?",
+        "a": "Thường: *By the time + quá khứ đơn, quá khứ hoàn thành*: *By the time I arrived, she had left.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – by",
+        "url": "https://dictionary.cambridge.org/dictionary/english/by"
+      },
+      {
+        "title": "Cambridge Dictionary – until",
+        "url": "https://dictionary.cambridge.org/dictionary/english/until"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

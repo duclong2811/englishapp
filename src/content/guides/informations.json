@@ -1,0 +1,163 @@
+{
+  "id": "informations",
+  "category": "mistakes",
+  "title": "Informations, advices, homeworks có đúng không?",
+  "summary": "Information, advice, homework, furniture là danh từ không đếm được trong tiếng Anh, không thêm -s và không đi với a. Muốn đếm thì dùng a piece of.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Đếm được trong tiếng Việt, không đếm được trong tiếng Anh",
+      "body": [],
+      "table": {
+        "head": [
+          "Sai",
+          "Đúng",
+          "Muốn đếm"
+        ],
+        "rows": [
+          [
+            "*informations*",
+            "*information*",
+            "*a piece of information*"
+          ],
+          [
+            "*advices*",
+            "*advice*",
+            "*a piece of advice*"
+          ],
+          [
+            "*homeworks*",
+            "*homework*",
+            "*a homework task*"
+          ],
+          [
+            "*furnitures*",
+            "*furniture*",
+            "*a piece of furniture*"
+          ],
+          [
+            "*luggages*",
+            "*luggage*",
+            "*a bag, a suitcase*"
+          ]
+        ]
+      },
+      "easy": "Tiếng Việt nói «một lời khuyên», nhưng tiếng Anh coi *advice* như nước: không đếm từng giọt. Muốn đếm thì dùng «một mẩu»: *a piece of advice*."
+    },
+    {
+      "heading": "Chia động từ và từ chỉ lượng",
+      "body": [
+        "Danh từ không đếm được đi với **động từ số ít** và với **much, a little, some, a lot of**, không đi với *many, a few* hay *a/an*."
+      ],
+      "examples": [
+        {
+          "en": "This information is very useful.",
+          "vi": "Thông tin này rất hữu ích."
+        },
+        {
+          "en": "Can I give you some advice?",
+          "vi": "Tôi khuyên bạn một chút nhé?"
+        },
+        {
+          "en": "I have a lot of homework tonight.",
+          "vi": "Tối nay tôi có nhiều bài tập."
+        }
+      ],
+      "tip": "much information, not many informations.",
+      "easy": "Không đếm được thì không có *a*, không có *-s*, và dùng *much* thay cho *many*."
+    },
+    {
+      "heading": "Những từ khác hay gặp",
+      "body": [],
+      "points": [
+        "*equipment, research, evidence, knowledge, traffic, money, news, weather*",
+        "*work* (việc) không đếm được; *a job* thì đếm được.",
+        "*a bad weather* là lỗi; nói *bad weather* hoặc *a bad day*."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Chọn câu đúng.",
+      "options": [
+        "She gave me many advices.",
+        "She gave me a lot of advice.",
+        "She gave me an advice."
+      ],
+      "answer": 1,
+      "explain": "advice không đếm được."
+    },
+    {
+      "prompt": "Điền: *The information ___ wrong.*",
+      "options": [
+        "was",
+        "were"
+      ],
+      "answer": 0,
+      "explain": "Không đếm được → động từ số ít."
+    },
+    {
+      "prompt": "Muốn nói «một lời khuyên»:",
+      "options": [
+        "an advice",
+        "a piece of advice",
+        "one advices"
+      ],
+      "answer": 1,
+      "explain": "a piece of + danh từ không đếm được."
+    },
+    {
+      "prompt": "Chọn câu đúng.",
+      "options": [
+        "We bought new furnitures.",
+        "We bought some new furniture.",
+        "We bought a new furniture."
+      ],
+      "answer": 1,
+      "explain": "furniture không đếm được."
+    }
+  ],
+  "related": [
+    "how-much-many",
+    "quantifiers"
+  ],
+  "book": {
+    "quick": [
+      "**information, advice, homework, furniture, luggage** không đếm được: không *-s*, không *a*, động từ số ít.",
+      "Muốn đếm: *a piece of advice*, *two pieces of information*."
+    ],
+    "faq": [
+      {
+        "q": "Informations có bao giờ đúng không?",
+        "a": "Trong tiếng Anh chuẩn thì không. Một số tài liệu dịch máy dùng, nhưng đó là lỗi."
+      },
+      {
+        "q": "Researches có đúng không?",
+        "a": "Thường dùng *research* không đếm được: *a lot of research*. *studies* là cách nói số nhiều tự nhiên."
+      },
+      {
+        "q": "Sao hair đếm được lúc này lúc khác?",
+        "a": "*hair* (cả mái tóc) không đếm được; *a hair / two hairs* là từng sợi tóc."
+      },
+      {
+        "q": "Làm sao biết danh từ nào không đếm được?",
+        "a": "Từ điển ghi [U] (uncountable) hoặc [C] (countable). Tra khi không chắc."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – information",
+        "url": "https://dictionary.cambridge.org/dictionary/english/information"
+      },
+      {
+        "title": "Cambridge Dictionary – advice",
+        "url": "https://dictionary.cambridge.org/dictionary/english/advice"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

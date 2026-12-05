@@ -1,0 +1,153 @@
+{
+  "id": "how-are-you-answers",
+  "category": "words",
+  "title": "Trả lời How are you? sao cho tự nhiên?",
+  "summary": "Câu sách giáo khoa I'm fine, thank you, and you? không sai nhưng nghe như học thuộc. Cách trả lời tự nhiên theo tâm trạng, và vì sao How are you? nhiều khi chỉ là lời chào.",
+  "levels": [
+    "A1",
+    "A2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "How are you? thường chỉ là lời chào",
+      "body": [
+        "Người nói tiếng Anh hay hỏi *How are you?* như một câu chào, không chờ nghe kể chuyện. Trả lời ngắn, rồi hỏi lại là đủ."
+      ],
+      "examples": [
+        {
+          "en": "Hi, how are you? – Good, thanks. You?",
+          "vi": "Chào, khỏe không? – Khỏe, cảm ơn. Còn bạn?"
+        },
+        {
+          "en": "How's it going? – Not bad. How about you?",
+          "vi": "Dạo này sao rồi? – Cũng ổn. Còn bạn?"
+        }
+      ],
+      "easy": "Giống «Đi đâu đấy?» của người Việt: hỏi cho có, không cần trả lời chi tiết. Đáp ngắn rồi hỏi lại."
+    },
+    {
+      "heading": "Trả lời theo tâm trạng",
+      "body": [],
+      "points": [
+        "*I'm fine* đúng, nhưng thường nghe hơi lạnh hoặc như đang giận.",
+        "*Good* phổ biến hơn *fine* khi nói chuyện."
+      ],
+      "table": {
+        "head": [
+          "Tâm trạng",
+          "Câu trả lời"
+        ],
+        "rows": [
+          [
+            "Rất tốt",
+            "*Great, thanks!* / *Really good!*"
+          ],
+          [
+            "Bình thường",
+            "*Good, thanks.* / *Not bad.* / *Pretty good.*"
+          ],
+          [
+            "Hơi mệt",
+            "*Okay, a bit tired.* / *Hanging in there.*"
+          ],
+          [
+            "Không tốt (với bạn thân)",
+            "*Not great, to be honest.*"
+          ]
+        ]
+      },
+      "tip": "Luôn hỏi lại: You? / And you? / How about you?",
+      "easy": "*Good, thanks. You?* là câu an toàn nhất. Bốn từ, ai cũng dùng."
+    },
+    {
+      "heading": "Các câu hỏi cùng kiểu",
+      "body": [],
+      "points": [
+        "*How's it going?* *How are you doing?* *How have you been?* (lâu không gặp)",
+        "*What's up?* (thân mật) → đáp *Not much.* chứ không phải *I'm fine.*",
+        "*How do you do?* (rất trang trọng, cũ) → đáp lại *How do you do?*"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Đồng nghiệp đi ngang hỏi *How are you?* Câu tự nhiên nhất:",
+      "options": [
+        "I'm fine, thank you, and you?",
+        "Good, thanks. You?",
+        "I'm very well, I slept 8 hours."
+      ],
+      "answer": 1,
+      "explain": "Ngắn và hỏi lại."
+    },
+    {
+      "prompt": "Bạn hỏi *What's up?* Bạn đáp:",
+      "options": [
+        "I'm fine.",
+        "Not much. You?",
+        "Up is the sky."
+      ],
+      "answer": 1,
+      "explain": "What's up → Not much."
+    },
+    {
+      "prompt": "Gặp lại bạn sau 1 năm, họ hỏi:",
+      "options": [
+        "How have you been?",
+        "How do you do?",
+        "What are you?"
+      ],
+      "answer": 0,
+      "explain": "How have you been = dạo này thế nào."
+    },
+    {
+      "prompt": "Câu nào thể hiện «hơi mệt nhưng vẫn ổn»?",
+      "options": [
+        "Hanging in there.",
+        "Pretty great!",
+        "Not much."
+      ],
+      "answer": 0,
+      "explain": "Hanging in there = vẫn cố."
+    }
+  ],
+  "related": [
+    "be-present"
+  ],
+  "book": {
+    "quick": [
+      "Đáp ngắn rồi hỏi lại: **Good, thanks. You?** / **Not bad. How about you?**",
+      "*What's up?* → *Not much.*"
+    ],
+    "faq": [
+      {
+        "q": "I'm fine, thank you, and you? có sai không?",
+        "a": "Không sai, nhưng nghe như học thuộc. *Good, thanks. You?* tự nhiên hơn."
+      },
+      {
+        "q": "I'm good có sai ngữ pháp không?",
+        "a": "Không. Đây là câu trả lời phổ biến nhất hiện nay."
+      },
+      {
+        "q": "Có nên kể thật nếu đang buồn?",
+        "a": "Với người lạ, đồng nghiệp: đáp ngắn. Với bạn thân, cứ nói thật: *Not great, honestly.*"
+      },
+      {
+        "q": "How do you do có trả lời I'm fine không?",
+        "a": "Không. *How do you do?* là lời chào khi mới gặp, rất trang trọng; đáp lại bằng chính câu đó."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – fine",
+        "url": "https://dictionary.cambridge.org/dictionary/english/fine"
+      },
+      {
+        "title": "Cambridge Dictionary – how",
+        "url": "https://dictionary.cambridge.org/dictionary/english/how"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

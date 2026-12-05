@@ -1,0 +1,149 @@
+{
+  "id": "people-is",
+  "category": "mistakes",
+  "title": "People is hay people are?",
+  "summary": "People đã là số nhiều (một người là person), nên đi với are. Những danh từ số nhiều không có -s như people, police, children và cattle hay bị chia sai động từ.",
+  "levels": [
+    "A2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "People là số nhiều",
+      "body": [
+        "**people** là số nhiều của **person**. Dù không có *-s*, nó luôn đi với động từ số nhiều."
+      ],
+      "table": {
+        "head": [
+          "Số ít",
+          "Số nhiều"
+        ],
+        "rows": [
+          [
+            "*a person is*",
+            "*people are*"
+          ],
+          [
+            "*a child is*",
+            "*children are*"
+          ],
+          [
+            "*a man / woman is*",
+            "*men / women are*"
+          ]
+        ]
+      },
+      "easy": "*people* giống chữ «mọi người»: luôn là nhiều người. Nhiều người thì dùng *are*."
+    },
+    {
+      "heading": "Ví dụ",
+      "body": [],
+      "points": [
+        "Không nói *peoples* khi nói «mọi người»; *peoples* chỉ dùng khi nói «các dân tộc».",
+        "*police* cũng luôn số nhiều: *The police are…*",
+        "Một người cảnh sát: *a police officer*."
+      ],
+      "examples": [
+        {
+          "en": "People are very friendly here.",
+          "vi": "Người ở đây rất thân thiện."
+        },
+        {
+          "en": "There are many people at the market.",
+          "vi": "Ở chợ có nhiều người."
+        },
+        {
+          "en": "The police are looking for him.",
+          "vi": "Cảnh sát đang tìm anh ta."
+        }
+      ],
+      "tip": "Không viết many peoples. Viết many people.",
+      "easy": "*people* không thêm *-s* nữa. *Peoples* chỉ dùng khi nói về nhiều dân tộc khác nhau."
+    },
+    {
+      "heading": "Ngược lại: có -s mà số ít",
+      "body": [
+        "Một số từ có *-s* nhưng lại là **số ít**: *news, mathematics, physics, economics*: *The news is good.*"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *People ___ waiting outside.*",
+      "options": [
+        "is",
+        "are",
+        "was"
+      ],
+      "answer": 1,
+      "explain": "people số nhiều → are."
+    },
+    {
+      "prompt": "Chọn câu đúng.",
+      "options": [
+        "There are many peoples here.",
+        "There is many people here.",
+        "There are many people here."
+      ],
+      "answer": 2,
+      "explain": "people không thêm -s, đi với are."
+    },
+    {
+      "prompt": "Điền: *The police ___ arrived.*",
+      "options": [
+        "has",
+        "have",
+        "is"
+      ],
+      "answer": 1,
+      "explain": "police luôn số nhiều."
+    },
+    {
+      "prompt": "Điền: *The news ___ on at 7.*",
+      "options": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "explain": "news có -s nhưng số ít."
+    }
+  ],
+  "related": [
+    "articles-plurals"
+  ],
+  "book": {
+    "quick": [
+      "**people** = số nhiều của *person*: *People are…*",
+      "*police, children, men, women* cũng số nhiều; *news, maths* có -s nhưng số ít."
+    ],
+    "faq": [
+      {
+        "q": "Peoples có bao giờ đúng không?",
+        "a": "Có, khi nghĩa là «các dân tộc»: *the peoples of Southeast Asia*. Khi nói «mọi người», luôn là *people*."
+      },
+      {
+        "q": "Everyone is hay everyone are?",
+        "a": "*everyone* đi với động từ số ít: *Everyone is here.*"
+      },
+      {
+        "q": "Family is hay family are?",
+        "a": "Tiếng Anh Mỹ thường *is*. Tiếng Anh Anh dùng được *are* khi nghĩ đến từng thành viên. *is* luôn an toàn."
+      },
+      {
+        "q": "A people có nghĩa không?",
+        "a": "*a people* = một dân tộc. Một người là *a person*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – people",
+        "url": "https://dictionary.cambridge.org/dictionary/english/people"
+      },
+      {
+        "title": "Cambridge Dictionary – person",
+        "url": "https://dictionary.cambridge.org/dictionary/english/person"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

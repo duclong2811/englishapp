@@ -1,0 +1,161 @@
+{
+  "id": "negative-questions-answer",
+  "category": "grammar",
+  "title": "Trả lời câu hỏi phủ định: Yes hay No?",
+  "summary": "Don't you like it? Tiếng Việt trả lời theo câu hỏi («Ừ, không thích»), tiếng Anh trả lời theo sự thật: không thích thì No. Đây là chỗ người Việt hay bị hiểu ngược.",
+  "levels": [
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Tiếng Anh trả lời theo sự thật",
+      "body": [
+        "Trong tiếng Anh, *Yes* luôn đi với câu khẳng định, *No* luôn đi với câu phủ định, **dù câu hỏi là gì**."
+      ],
+      "table": {
+        "head": [
+          "Câu hỏi",
+          "Sự thật",
+          "Tiếng Anh",
+          "Tiếng Việt tự nhiên"
+        ],
+        "rows": [
+          [
+            "*Don't you like coffee?*",
+            "không thích",
+            "*No, I don't.*",
+            "Ừ, không thích."
+          ],
+          [
+            "*Don't you like coffee?*",
+            "có thích",
+            "*Yes, I do!*",
+            "Có chứ, thích mà!"
+          ],
+          [
+            "*Aren't you tired?*",
+            "không mệt",
+            "*No, I'm not.*",
+            "Ừ, không mệt."
+          ]
+        ]
+      },
+      "easy": "Bỏ qua chữ *not* trong câu hỏi. Chỉ tự hỏi: mình có thích không? Có → *Yes, I do*. Không → *No, I don't*."
+    },
+    {
+      "heading": "Luôn thêm phần sau",
+      "body": [
+        "Để không ai hiểu nhầm, đừng trả lời trơn *Yes* hay *No*. Thêm trợ động từ hoặc nói rõ."
+      ],
+      "examples": [
+        {
+          "en": "You haven't eaten yet? – No, I haven't.",
+          "vi": "Bạn chưa ăn à? – Ừ, chưa.",
+          "note": "No = chưa ăn"
+        },
+        {
+          "en": "Isn't she coming? – Yes, she is. She's just late.",
+          "vi": "Cô ấy không đến à? – Có chứ, chỉ đến muộn thôi."
+        },
+        {
+          "en": "Didn't you get my email? – No, I didn't. Can you resend it?",
+          "vi": "Bạn không nhận được email à? – Ừ, không. Gửi lại giúp mình nhé."
+        }
+      ],
+      "tip": "Yes đi với do/is/have; No đi với don't/isn't/haven't. Không bao giờ Yes, I don't.",
+      "easy": "*Yes* và *not* không bao giờ đứng chung một câu trả lời. *Yes, I don't* là không có."
+    },
+    {
+      "heading": "Câu hỏi đuôi cũng vậy",
+      "body": [
+        "*You're not from Hanoi, are you?* → đúng là không: *No, I'm not.* Sai, thật ra là người Hà Nội: *Yes, I am.*"
+      ],
+      "points": [
+        "Câu hỏi phủ định thường thể hiện ngạc nhiên hoặc mong chờ: *Isn't it beautiful?* (Đẹp quá phải không?)",
+        "Trả lời *Yes, it is!* khi đồng ý là đẹp."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "*Don't you eat meat?* Bạn ăn chay. Đáp:",
+      "options": [
+        "Yes, I don't.",
+        "No, I don't.",
+        "Yes."
+      ],
+      "answer": 1,
+      "explain": "Không ăn → câu phủ định → No."
+    },
+    {
+      "prompt": "*Aren't you coming to the party?* Bạn có đến. Đáp:",
+      "options": [
+        "No, I'm coming.",
+        "Yes, I am.",
+        "Yes, I'm not."
+      ],
+      "answer": 1,
+      "explain": "Có đến → câu khẳng định → Yes."
+    },
+    {
+      "prompt": "*You didn't lock the door, did you?* Bạn đã khóa. Đáp:",
+      "options": [
+        "Yes, I did.",
+        "No, I did.",
+        "No, I didn't."
+      ],
+      "answer": 0,
+      "explain": "Đã khóa → Yes, I did."
+    },
+    {
+      "prompt": "*Isn't the view amazing?* Bạn đồng ý. Đáp:",
+      "options": [
+        "No, it isn't.",
+        "Yes, it is!",
+        "Yes, it isn't."
+      ],
+      "answer": 1,
+      "explain": "Đồng ý là đẹp → Yes, it is."
+    }
+  ],
+  "related": [
+    "question-tags",
+    "present-simple-questions"
+  ],
+  "book": {
+    "quick": [
+      "Trả lời theo **sự thật**, không theo câu hỏi: không thích → **No, I don't**; có thích → **Yes, I do**.",
+      "Luôn thêm trợ động từ cho rõ: *No, I haven't. / Yes, I am.*"
+    ],
+    "faq": [
+      {
+        "q": "Vì sao người Việt hay trả lời ngược?",
+        "a": "Tiếng Việt «Ừ» xác nhận câu hỏi: «Bạn không đi à? – Ừ (không đi)». Tiếng Anh *Yes/No* xác nhận sự thật."
+      },
+      {
+        "q": "Trả lời Right có được không?",
+        "a": "Được và rất an toàn: *You're not coming? – Right, I'm not.* *Right* = đúng như bạn nói."
+      },
+      {
+        "q": "Tiếng Anh có giống tiếng Việt chỗ nào không?",
+        "a": "Khi nói *That's right* hoặc *Correct* là xác nhận câu hỏi, giống «Ừ» của tiếng Việt."
+      },
+      {
+        "q": "Lỡ trả lời sai thì sửa sao?",
+        "a": "Nói thêm câu đầy đủ: *Sorry, I mean I don't eat meat.*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – yes",
+        "url": "https://dictionary.cambridge.org/dictionary/english/yes"
+      },
+      {
+        "title": "Cambridge Dictionary – no",
+        "url": "https://dictionary.cambridge.org/dictionary/english/no"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

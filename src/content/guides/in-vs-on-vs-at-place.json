@@ -1,0 +1,188 @@
+{
+  "id": "in-vs-on-vs-at-place",
+  "category": "words",
+  "title": "In, on, at với nơi chốn",
+  "summary": "At là một điểm, in là bên trong một không gian, on là trên một bề mặt hoặc một đường. Mẹo hình học và những cụm cố định người Việt hay nói sai.",
+  "levels": [
+    "A1",
+    "A2"
+  ],
+  "minutes": 5,
+  "sections": [
+    {
+      "heading": "Điểm, mặt, khối",
+      "body": [],
+      "table": {
+        "head": [
+          "Giới từ",
+          "Hình dung",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*at*",
+            "một điểm, một địa chỉ",
+            "*at the bus stop, at 25 Le Loi Street*"
+          ],
+          [
+            "*on*",
+            "trên bề mặt, trên một đường",
+            "*on the table, on the wall, on Le Loi Street*"
+          ],
+          [
+            "*in*",
+            "bên trong một khối, một vùng",
+            "*in the box, in Hanoi, in Vietnam*"
+          ]
+        ]
+      },
+      "easy": "Tưởng tượng một chấm (*at*), một tờ giấy (*on*) và một cái hộp (*in*). Chọn hình hợp với nơi bạn nói."
+    },
+    {
+      "heading": "Cùng một nơi, hai cách nói",
+      "body": [
+        "Giới từ phụ thuộc vào cách bạn **nhìn** nơi đó: là một điểm hẹn hay là một không gian có bên trong."
+      ],
+      "examples": [
+        {
+          "en": "Let's meet at the cinema.",
+          "vi": "Gặp nhau ở rạp chiếu phim nhé.",
+          "note": "điểm hẹn"
+        },
+        {
+          "en": "It's cold in the cinema.",
+          "vi": "Trong rạp lạnh lắm.",
+          "note": "bên trong"
+        },
+        {
+          "en": "I live on Tran Phu Street.",
+          "vi": "Tôi sống trên phố Trần Phú.",
+          "note": "tên đường"
+        },
+        {
+          "en": "I live at 12 Tran Phu Street.",
+          "vi": "Tôi sống ở số 12 Trần Phú.",
+          "note": "địa chỉ cụ thể"
+        }
+      ],
+      "tip": "Có số nhà → at. Chỉ tên đường → on (Anh cũng nói in the street).",
+      "easy": "Ở số 12 là một chấm cụ thể nên dùng *at*. Cả con phố là một đường dài nên dùng *on*."
+    },
+    {
+      "heading": "Cụm cố định nên thuộc",
+      "body": [],
+      "points": [
+        "*in the car* nhưng *on the bus*: xe nhỏ ngồi gọn bên trong → in; xe lớn đứng đi lại được → on.",
+        "Không nói *in home*; nói *at home*."
+      ],
+      "table": {
+        "head": [
+          "at",
+          "in",
+          "on"
+        ],
+        "rows": [
+          [
+            "*at home, at work, at school*",
+            "*in bed, in hospital (Anh)*",
+            "*on the bus, on the train, on a plane*"
+          ],
+          [
+            "*at the top/bottom*",
+            "*in the car, in a taxi*",
+            "*on the left/right*"
+          ],
+          [
+            "*at the door, at the party*",
+            "*in the picture, in the newspaper*",
+            "*on the first floor, on the internet*"
+          ]
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *I'll wait for you ___ the station entrance.*",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer": 2,
+      "explain": "Một điểm hẹn → at."
+    },
+    {
+      "prompt": "Điền: *There's a spider ___ the ceiling.*",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "answer": 0,
+      "explain": "Trên bề mặt trần → on."
+    },
+    {
+      "prompt": "Điền: *She's ___ the bus now.*",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer": 1,
+      "explain": "Xe buýt → on."
+    },
+    {
+      "prompt": "Câu nào đúng?",
+      "options": [
+        "I'm in home now.",
+        "I'm at home now.",
+        "I'm on home now."
+      ],
+      "answer": 1,
+      "explain": "Cụm cố định at home."
+    }
+  ],
+  "related": [
+    "prepositions-place"
+  ],
+  "book": {
+    "quick": [
+      "**at** = một điểm (*at the door*), **on** = bề mặt hoặc đường (*on the wall, on Le Loi Street*), **in** = bên trong (*in the room, in Hanoi*).",
+      "*in the car* nhưng *on the bus / train / plane*."
+    ],
+    "faq": [
+      {
+        "q": "In the street hay on the street?",
+        "a": "Cả hai đều dùng. Tiếng Anh Mỹ thiên về *on the street*, tiếng Anh Anh hay nói *in the street*."
+      },
+      {
+        "q": "At Hanoi có đúng không?",
+        "a": "Thành phố, đất nước dùng *in*: *in Hanoi*. Chỉ dùng *at* khi xem thành phố như một điểm dừng trên hành trình: *The train stops at Hue.*"
+      },
+      {
+        "q": "On the internet hay in the internet?",
+        "a": "Luôn là *on the internet*, *online*."
+      },
+      {
+        "q": "In the corner hay at the corner?",
+        "a": "*in the corner* của căn phòng (bên trong góc), *at/on the corner* của ngã tư (điểm ngoài đường)."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – at",
+        "url": "https://dictionary.cambridge.org/dictionary/english/at"
+      },
+      {
+        "title": "Cambridge Dictionary – on",
+        "url": "https://dictionary.cambridge.org/dictionary/english/on"
+      },
+      {
+        "title": "Cambridge Dictionary – in",
+        "url": "https://dictionary.cambridge.org/dictionary/english/in"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

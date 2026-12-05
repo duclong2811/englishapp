@@ -1,0 +1,155 @@
+{
+  "id": "thank-you-replies",
+  "category": "words",
+  "title": "Đáp lại lời cảm ơn thế nào ngoài You're welcome?",
+  "summary": "You're welcome đúng nhưng không phải cách duy nhất. Các cách đáp theo mức thân mật: No problem, Anytime, My pleasure, Don't mention it. Not at all có sai không?",
+  "levels": [
+    "A1",
+    "A2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "Theo mức thân mật",
+      "body": [],
+      "table": {
+        "head": [
+          "Mức",
+          "Câu",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Trang trọng",
+            "*You're welcome.* / *My pleasure.*",
+            "phục vụ, công việc"
+          ],
+          [
+            "Thân thiện",
+            "*No problem.* / *No worries.*",
+            "rất phổ biến"
+          ],
+          [
+            "Thân mật",
+            "*Anytime!* / *Sure!*",
+            "bạn bè"
+          ],
+          [
+            "Nhẹ nhàng",
+            "*Don't mention it.* / *Not at all.*",
+            "việc nhỏ, hơi cổ"
+          ]
+        ]
+      },
+      "easy": "Với khách hàng hay người lớn: *You're welcome*, *My pleasure*. Với bạn bè: *No problem*, *Anytime*."
+    },
+    {
+      "heading": "Trong đời thường",
+      "body": [],
+      "examples": [
+        {
+          "en": "Thanks for the ride! – Anytime!",
+          "vi": "Cảm ơn đã chở mình! – Lúc nào cũng được!"
+        },
+        {
+          "en": "Thank you for your help. – My pleasure.",
+          "vi": "Cảm ơn sự giúp đỡ của anh. – Rất hân hạnh."
+        },
+        {
+          "en": "Thanks a lot! – No worries.",
+          "vi": "Cảm ơn nhiều! – Không có gì."
+        }
+      ],
+      "tip": "My pleasure là câu chuẩn trong nhà hàng, khách sạn.",
+      "easy": "Nhân viên khách sạn hay nói *My pleasure*, nghĩa là «giúp anh/chị là niềm vui của tôi»."
+    },
+    {
+      "heading": "Những điểm cần biết",
+      "body": [],
+      "points": [
+        "*Not at all* đúng, nghe kiểu Anh và hơi cũ.",
+        "Người Mỹ thường đáp *Sure* hoặc *Uh-huh*: không phải bất lịch sự.",
+        "Không nói *Never mind* để đáp lời cảm ơn; *never mind* = «thôi bỏ qua đi».",
+        "Không nói *Welcome!* đứng một mình; nghĩa là «Chào mừng»."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Khách khách sạn cảm ơn bạn. Câu hợp nhất:",
+      "options": [
+        "Never mind.",
+        "My pleasure.",
+        "Welcome!"
+      ],
+      "answer": 1,
+      "explain": "My pleasure dùng trong dịch vụ."
+    },
+    {
+      "prompt": "Bạn thân cảm ơn vì cho mượn sạc. Câu tự nhiên:",
+      "options": [
+        "Anytime!",
+        "You are most welcome, sir.",
+        "Not mention."
+      ],
+      "answer": 0,
+      "explain": "Anytime thân mật."
+    },
+    {
+      "prompt": "*Never mind* nghĩa là gì?",
+      "options": [
+        "Không có gì (đáp cảm ơn)",
+        "Thôi bỏ qua, không sao",
+        "Rất vui được giúp"
+      ],
+      "answer": 1,
+      "explain": "Never mind = thôi bỏ qua."
+    },
+    {
+      "prompt": "Câu nào sai?",
+      "options": [
+        "No problem.",
+        "Don't mention it.",
+        "Welcome."
+      ],
+      "answer": 2,
+      "explain": "Welcome đứng một mình là lời chào mừng."
+    }
+  ],
+  "related": [],
+  "book": {
+    "quick": [
+      "Trang trọng: **You're welcome / My pleasure**. Thân thiện: **No problem / No worries**. Bạn bè: **Anytime!**",
+      "Đừng đáp *Never mind* hay *Welcome* một mình."
+    ],
+    "faq": [
+      {
+        "q": "No problem có bất lịch sự không?",
+        "a": "Không. Rất phổ biến. Chỉ trong dịch vụ cao cấp người ta chuộng *My pleasure* hơn."
+      },
+      {
+        "q": "Not at all có sai không?",
+        "a": "Không sai, nghe kiểu Anh và hơi trang trọng, cũ. Vẫn dùng được."
+      },
+      {
+        "q": "You're welcome có lạnh lùng không?",
+        "a": "Không. Câu chuẩn, trung tính. Nói với nụ cười là đủ ấm áp."
+      },
+      {
+        "q": "Đáp lời cảm ơn qua email thế nào?",
+        "a": "*You're welcome. Let me know if you need anything else.* hoặc *Happy to help!*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – welcome",
+        "url": "https://dictionary.cambridge.org/dictionary/english/welcome"
+      },
+      {
+        "title": "Cambridge Dictionary – pleasure",
+        "url": "https://dictionary.cambridge.org/dictionary/english/pleasure"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

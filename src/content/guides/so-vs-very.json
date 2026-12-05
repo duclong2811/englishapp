@@ -1,0 +1,161 @@
+{
+  "id": "so-vs-very",
+  "category": "words",
+  "title": "So hay very: «rất», «quá»?",
+  "summary": "Very là «rất», trung tính. So mang cảm xúc mạnh hơn, hay dùng khi nói chuyện, và đi được với that (so tired that…). Very không đứng một mình trước danh từ.",
+  "levels": [
+    "A2",
+    "B1"
+  ],
+  "minutes": 4,
+  "sections": [
+    {
+      "heading": "Khác nhau ở cảm xúc",
+      "body": [],
+      "table": {
+        "head": [
+          "Từ",
+          "Sắc thái",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*very*",
+            "trung tính, mô tả",
+            "*The room is very small.*"
+          ],
+          [
+            "*so*",
+            "cảm xúc, nhấn mạnh, hay dùng khi nói",
+            "*Oh, the room is so small!*"
+          ]
+        ]
+      },
+      "easy": "*very* giống người kể chuyện bình tĩnh. *so* giống người đang thốt lên: «Trời ơi, nhỏ quá!»"
+    },
+    {
+      "heading": "So… that: quá… đến nỗi",
+      "body": [
+        "Chỉ **so** nối được với mệnh đề kết quả *that*: *so* + tính từ/trạng từ + *that*… Không nói *very… that*."
+      ],
+      "examples": [
+        {
+          "en": "I was so tired that I fell asleep on the bus.",
+          "vi": "Tôi mệt đến nỗi ngủ gật trên xe buýt."
+        },
+        {
+          "en": "She speaks so fast that I can't follow.",
+          "vi": "Cô ấy nói nhanh đến mức tôi không theo kịp."
+        }
+      ],
+      "tip": "Khi nói, that thường được bỏ: I was so tired I fell asleep.",
+      "easy": "Muốn nói «đến nỗi», «đến mức» thì dùng *so … that*. *very* không làm được việc này."
+    },
+    {
+      "heading": "Trước danh từ: such, không phải so",
+      "body": [
+        "Khi có danh từ, dùng **such (a)** thay cho *so*, hoặc **very** + tính từ + danh từ."
+      ],
+      "points": [
+        "Không nói *so good film* hay *a so good film*.",
+        "*so much / so many* + danh từ thì được: *so many people*.",
+        "Với cảm xúc mạnh như *amazing, terrible*, không dùng *very*: nói *really amazing* hoặc *absolutely amazing*."
+      ],
+      "examples": [
+        {
+          "en": "It was such a good film.",
+          "vi": "Phim hay quá."
+        },
+        {
+          "en": "It was a very good film.",
+          "vi": "Đó là một bộ phim rất hay."
+        }
+      ],
+      "easy": "Có danh từ thì đổi *so* thành *such a*: *such a good film*. Không có danh từ thì *so good*."
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Điền: *The soup was ___ hot that I couldn't eat it.*",
+      "options": [
+        "very",
+        "so",
+        "such"
+      ],
+      "answer": 1,
+      "explain": "Có that phía sau → so."
+    },
+    {
+      "prompt": "Điền: *It was ___ a long day.*",
+      "options": [
+        "so",
+        "very",
+        "such"
+      ],
+      "answer": 2,
+      "explain": "Có a + danh từ → such."
+    },
+    {
+      "prompt": "Câu nào đúng?",
+      "options": [
+        "The view is very amazing.",
+        "The view is really amazing.",
+        "The view is very much amazing."
+      ],
+      "answer": 1,
+      "explain": "Tính từ mạnh như amazing không đi với very."
+    },
+    {
+      "prompt": "Câu nào trung tính nhất, hợp văn viết mô tả?",
+      "options": [
+        "The bridge is so old!",
+        "The bridge is very old.",
+        "The bridge is such old."
+      ],
+      "answer": 1,
+      "explain": "very trung tính, không cảm thán."
+    }
+  ],
+  "related": [
+    "so-such"
+  ],
+  "book": {
+    "quick": [
+      "**very** = rất (trung tính). **so** = quá, mang cảm xúc, và dùng được với *that*: *so tired that…*",
+      "Có danh từ thì dùng *such a*: *such a nice day*."
+    ],
+    "faq": [
+      {
+        "q": "So và very có thay nhau được không?",
+        "a": "Trong câu đơn giản thì thường được: *I'm very/so happy*. *so* nghe cảm xúc hơn và hay dùng khi nói."
+      },
+      {
+        "q": "Very much đặt ở đâu?",
+        "a": "*very much* đi với động từ, đứng cuối: *I like it very much*. Không nói *I very much like it* khi nói thông thường."
+      },
+      {
+        "q": "So good film có đúng không?",
+        "a": "Không. Nói *such a good film* hoặc *a very good film*."
+      },
+      {
+        "q": "Very amazing có sai không?",
+        "a": "Tính từ mang nghĩa cực mạnh (*amazing, terrible, delicious*) không đi với *very*. Dùng *really* hoặc *absolutely*."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – so",
+        "url": "https://dictionary.cambridge.org/dictionary/english/so"
+      },
+      {
+        "title": "Cambridge Dictionary – very",
+        "url": "https://dictionary.cambridge.org/dictionary/english/very"
+      },
+      {
+        "title": "Cambridge Dictionary – such",
+        "url": "https://dictionary.cambridge.org/dictionary/english/such"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

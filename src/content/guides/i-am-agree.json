@@ -1,0 +1,169 @@
+{
+  "id": "i-am-agree",
+  "category": "mistakes",
+  "title": "Vì sao I am agree là sai?",
+  "summary": "Agree là động từ, không phải tính từ, nên không đi với am/is/are. Lỗi đến từ cách nói «tôi đồng ý». Kèm I'm not agree, I'm agree with you và cách sửa.",
+  "levels": [
+    "A2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "Agree là động từ",
+      "body": [
+        "*agree* là **động từ** giống *like, want*. Ta không nói *I am like*, nên cũng không nói *I am agree*."
+      ],
+      "table": {
+        "head": [
+          "Sai",
+          "Đúng"
+        ],
+        "rows": [
+          [
+            "*I am agree.*",
+            "*I agree.*"
+          ],
+          [
+            "*I'm not agree.*",
+            "*I don't agree.* / *I disagree.*"
+          ],
+          [
+            "*Are you agree?*",
+            "*Do you agree?*"
+          ]
+        ]
+      },
+      "easy": "*agree* là một hành động như *like*. Nói *I like it* thì cũng nói *I agree*, không có *am* chen vào."
+    },
+    {
+      "heading": "Agree with, agree to, agree on",
+      "body": [],
+      "table": {
+        "head": [
+          "Cụm",
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "*agree with* + người/ý kiến",
+            "đồng ý với ai",
+            "*I agree with you.*"
+          ],
+          [
+            "*agree to* + đề nghị",
+            "chấp nhận",
+            "*She agreed to the plan.*"
+          ],
+          [
+            "*agree on* + điều cần quyết",
+            "thống nhất",
+            "*We agreed on a price.*"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "I totally agree with you.",
+          "vi": "Tôi hoàn toàn đồng ý với bạn."
+        },
+        {
+          "en": "He agreed to help me.",
+          "vi": "Anh ấy đồng ý giúp tôi."
+        }
+      ],
+      "easy": "Đồng ý với một người thì *with*. Nhận lời một đề nghị thì *to*. Cùng chốt một chuyện thì *on*."
+    },
+    {
+      "heading": "Lỗi cùng kiểu",
+      "body": [
+        "Những động từ hay bị thêm *be* vì tiếng Việt: *I am worry* (→ *I'm worried* hoặc *I worry*), *I am understand* (→ *I understand*), *I am live in Hue* (→ *I live in Hue*)."
+      ],
+      "points": [
+        "Có thể nói *I'm in agreement* (trang trọng), nhưng ít dùng.",
+        "*Agreed!* đứng một mình = Nhất trí!"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Sửa câu: *I am agree with your idea.*",
+      "options": [
+        "I agree with your idea.",
+        "I am agree your idea.",
+        "I am agreeing with your idea."
+      ],
+      "answer": 0,
+      "explain": "agree là động từ, không cần am."
+    },
+    {
+      "prompt": "Câu phủ định đúng:",
+      "options": [
+        "I'm not agree.",
+        "I don't agree.",
+        "I not agree."
+      ],
+      "answer": 1,
+      "explain": "Phủ định động từ thường: don't + V."
+    },
+    {
+      "prompt": "Điền: *They finally agreed ___ a date for the wedding.*",
+      "options": [
+        "with",
+        "to",
+        "on"
+      ],
+      "answer": 2,
+      "explain": "Thống nhất một điều → agree on."
+    },
+    {
+      "prompt": "Câu nào cũng sai cùng kiểu với I am agree?",
+      "options": [
+        "I'm worried.",
+        "I am understand.",
+        "I'm tired."
+      ],
+      "answer": 1,
+      "explain": "understand là động từ, không đi với am."
+    }
+  ],
+  "related": [
+    "present-simple",
+    "present-simple-questions"
+  ],
+  "book": {
+    "quick": [
+      "**agree** là động từ: *I agree*, *I don't agree*, *Do you agree?* Không dùng *am/is/are*.",
+      "*agree with* (ai), *agree to* (đề nghị), *agree on* (điều chốt chung)."
+    ],
+    "faq": [
+      {
+        "q": "I'm agree có bao giờ đúng không?",
+        "a": "Không. Viết *I agree*."
+      },
+      {
+        "q": "Disagree và don't agree khác nhau không?",
+        "a": "Nghĩa như nhau. *I disagree* nghe dứt khoát hơn một chút."
+      },
+      {
+        "q": "Nói đồng ý lịch sự hơn thế nào?",
+        "a": "*I couldn't agree more* (hoàn toàn đồng ý), *That's a good point*, *Fair enough* (cũng có lý)."
+      },
+      {
+        "q": "Agree with me hay agree me?",
+        "a": "Luôn cần *with*: *Do you agree with me?*"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – agree",
+        "url": "https://dictionary.cambridge.org/dictionary/english/agree"
+      },
+      {
+        "title": "Cambridge Dictionary – disagree",
+        "url": "https://dictionary.cambridge.org/dictionary/english/disagree"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}

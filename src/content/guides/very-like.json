@@ -1,0 +1,155 @@
+{
+  "id": "very-like",
+  "category": "mistakes",
+  "title": "Vì sao I very like là sai?",
+  "summary": "Very chỉ đứng trước tính từ và trạng từ, không đứng trước động từ. «Tôi rất thích» là I really like hoặc I like it very much. Vị trí của very much cũng hay bị đặt sai.",
+  "levels": [
+    "A2"
+  ],
+  "minutes": 3,
+  "sections": [
+    {
+      "heading": "Very không đi với động từ",
+      "body": [],
+      "table": {
+        "head": [
+          "Sai",
+          "Đúng",
+          "Nghĩa"
+        ],
+        "rows": [
+          [
+            "*I very like it.*",
+            "*I really like it.* / *I like it very much.*",
+            "Tôi rất thích nó."
+          ],
+          [
+            "*I very want to go.*",
+            "*I really want to go.*",
+            "Tôi rất muốn đi."
+          ],
+          [
+            "*She very loves him.*",
+            "*She loves him very much.*",
+            "Cô ấy rất yêu anh ấy."
+          ]
+        ]
+      },
+      "easy": "*very* chỉ thích đứng trước chữ chỉ tính chất: *very good, very fast*. Trước động từ thì cho *really* đứng thay."
+    },
+    {
+      "heading": "Very much đứng cuối",
+      "body": [
+        "**very much** đi theo động từ nhưng đứng **sau tân ngữ**, cuối câu. Không đặt *very much* giữa động từ và tân ngữ."
+      ],
+      "points": [
+        "Sai: *I like very much Vietnamese coffee.*",
+        "*really* đứng trước động từ: *I really like it.*",
+        "*a lot* cũng đứng cuối: *I like it a lot.*"
+      ],
+      "examples": [
+        {
+          "en": "I like Vietnamese coffee very much.",
+          "vi": "Tôi rất thích cà phê Việt."
+        },
+        {
+          "en": "Thank you very much.",
+          "vi": "Cảm ơn rất nhiều."
+        }
+      ],
+      "tip": "really + động từ; động từ + tân ngữ + very much.",
+      "easy": "*really* đứng trước động từ, *very much* chạy ra cuối câu. Hai bạn không đứng cùng chỗ."
+    },
+    {
+      "heading": "Cách nói tự nhiên hơn",
+      "body": [],
+      "points": [
+        "*I love it!* (rất thích, thân mật)",
+        "*I'm a big fan of…* (rất thích một thứ)",
+        "*I'm really into…* (đang rất mê)",
+        "*I'm crazy about…* (mê mẩn)"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "prompt": "Chọn câu đúng.",
+      "options": [
+        "I very like this song.",
+        "I really like this song.",
+        "I like very much this song."
+      ],
+      "answer": 1,
+      "explain": "really đứng trước động từ."
+    },
+    {
+      "prompt": "Đặt very much đúng chỗ:",
+      "options": [
+        "I very much enjoy the film.",
+        "I enjoyed very much the film.",
+        "I enjoyed the film very much."
+      ],
+      "answer": 2,
+      "explain": "very much đứng sau tân ngữ, cuối câu."
+    },
+    {
+      "prompt": "Điền: *She's ___ good at maths.*",
+      "options": [
+        "very",
+        "very much",
+        "really much"
+      ],
+      "answer": 0,
+      "explain": "good là tính từ → very."
+    },
+    {
+      "prompt": "Câu nào nghĩa «đang rất mê»?",
+      "options": [
+        "I'm really into K-pop.",
+        "I'm very into K-pop much.",
+        "I very am into K-pop."
+      ],
+      "answer": 0,
+      "explain": "be really into = rất mê."
+    }
+  ],
+  "related": [
+    "frequency-adverbs",
+    "adverbs-manner"
+  ],
+  "book": {
+    "quick": [
+      "Không nói *I very like*. Nói **I really like it** hoặc **I like it very much**.",
+      "*very* + tính từ (*very good*), *really* + động từ (*really like*)."
+    ],
+    "faq": [
+      {
+        "q": "I very much like it có đúng không?",
+        "a": "Đúng ngữ pháp nhưng trang trọng, hay gặp trong văn viết. Khi nói, *I really like it* tự nhiên hơn."
+      },
+      {
+        "q": "Thank you very much có giống I like very much không?",
+        "a": "*Thank you very much* là câu cố định, đúng. Với *like*, phải đặt tân ngữ trước: *I like it very much*."
+      },
+      {
+        "q": "So like có được không?",
+        "a": "Không. Nói *I so love it* là tiếng lóng Mỹ, không nên dùng khi chưa quen. Dùng *really*."
+      },
+      {
+        "q": "Very well có dùng được không?",
+        "a": "Được, với động từ: *She sings very well.* Vì *well* là trạng từ."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – very",
+        "url": "https://dictionary.cambridge.org/dictionary/english/very"
+      },
+      {
+        "title": "Cambridge Dictionary – really",
+        "url": "https://dictionary.cambridge.org/dictionary/english/really"
+      }
+    ],
+    "updated": "2026-12-05"
+  }
+}
