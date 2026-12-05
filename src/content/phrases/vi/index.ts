@@ -33,5 +33,7 @@ import batch31 from "./batch-31.json";
 import batch32 from "./batch-32.json";
 import batch33 from "./batch-33.json";
 import batch34 from "./batch-34.json";
+import batch35 from "./batch-35.json";
+import batch36 from "./batch-36.json";
 
-export const phraseBatches: unknown[] = [batch01, batch02, batch03, batch04, batch05, batch06, batch07, batch08, batch09, batch10, batch11, batch12, batch13, batch14, batch15, batch16, batch17, batch18, batch19, batch20, batch21, batch22, batch23, batch24, batch25, batch26, batch27, batch28, batch29, batch30, batch31, batch32, batch33, batch34];
+export const phraseBatches: unknown[] = [batch01, batch02, batch03, batch04, batch05, batch06, batch07, batch08, batch09, batch10, batch11, batch12, batch13, batch14, batch15, batch16, batch17, batch18, batch19, batch20, batch21, batch22, batch23, batch24, batch25, batch26, batch27, batch28, batch29, batch30, batch31, batch32, batch33, batch34, batch35, batch36];
